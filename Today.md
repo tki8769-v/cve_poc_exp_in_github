@@ -31,6 +31,11 @@
 
 - [https://github.com/Sayre-Tnunu/actions-hardening-showcase](https://github.com/Sayre-Tnunu/actions-hardening-showcase) : ![starts](https://img.shields.io/github/stars/Sayre-Tnunu/actions-hardening-showcase.svg) ![forks](https://img.shields.io/github/forks/Sayre-Tnunu/actions-hardening-showcase.svg)
 
+## CVE-2025-55182
+> A pre-authentication remote code execution vulnerability exists in React Server Components versions 19.0.0, 19.1.0, 19.1.1, and 19.2.0 including the following packages: react-server-dom-parcel, react-server-dom-turbopack, and react-server-dom-webpack. The vulnerable code unsafely deserializes payloads from HTTP requests to Server Function endpoints.
+
+- [https://github.com/ashrafzaryouh/CVE-2025-55182](https://github.com/ashrafzaryouh/CVE-2025-55182) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2025-55182.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2025-55182.svg)
+
 ## CVE-2026-111497
 > A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.
 

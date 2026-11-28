@@ -13625,3 +13625,4 @@
 {"cve_id": "CVE-2026-45321", "ts": "2026-11-28T18:05:50Z", "type": "new_poc", "url": "https://github.com/ghapvharmo/gha-lab-b113cc39e8"}
 {"cve_id": "CVE-2026-45321", "ts": "2026-11-28T18:05:51Z", "type": "new_poc", "url": "https://github.com/7starL/CVE-2026-45321-Tanstack"}
 {"cve_id": "CVE-2026-21385", "ts": "2026-11-28T18:05:57Z", "type": "new_poc", "url": "https://github.com/fancyzll/qualcomm-vulnerability-scanner"}
+{"cve_id": "CVE-2025-55182", "ts": "2026-11-28T18:18:35Z", "type": "new_poc", "url": "https://github.com/ashrafzaryouh/CVE-2025-55182"}

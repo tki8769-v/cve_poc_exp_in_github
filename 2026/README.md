@@ -626,6 +626,7 @@
 - [https://github.com/cveForge/CVE-2026-134891](https://github.com/cveForge/CVE-2026-134891) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-134891.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-134891.svg)
 
 ## CVE-2026-134882
+> A weakness has been identified in TOTOLINK A7100RU 7.4cu.2313_B20191024. This issue affects the function exportOvpn of the file /cgi-bin/cstecgi.cgi of the component CGI Handler. This manipulation of the argument Username causes os command injection. The attack is possible to be carried out remotely.
 
 - [https://github.com/cveForge/CVE-2026-134882](https://github.com/cveForge/CVE-2026-134882) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-134882.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-134882.svg)
 
@@ -3652,6 +3653,7 @@ Impact  *  SQL injection — The attribute parameter is concatenated into the qu
 - [https://github.com/VulnSVNC/CVE-2026-115904](https://github.com/VulnSVNC/CVE-2026-115904) : ![starts](https://img.shields.io/github/stars/VulnSVNC/CVE-2026-115904.svg) ![forks](https://img.shields.io/github/forks/VulnSVNC/CVE-2026-115904.svg)
 
 ## CVE-2026-115899
+> An attacker must control pagination data returned by an upstream API or service queried by an existing REST Collector. The Collector must use affected response-based pagination and process the crafted data during a job run. Successful exploitation executes code with the Worker service account&#x27;s permissions.
 
 - [https://github.com/cveForge/CVE-2026-115899](https://github.com/cveForge/CVE-2026-115899) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-115899.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-115899.svg)
 
@@ -3673,6 +3675,7 @@ Impact  *  SQL injection — The attribute parameter is concatenated into the qu
 - [https://github.com/federiconbaez/cortex9-stanza-lemma-pickle-to-json-model](https://github.com/federiconbaez/cortex9-stanza-lemma-pickle-to-json-model) : ![starts](https://img.shields.io/github/stars/federiconbaez/cortex9-stanza-lemma-pickle-to-json-model.svg) ![forks](https://img.shields.io/github/forks/federiconbaez/cortex9-stanza-lemma-pickle-to-json-model.svg)
 
 ## CVE-2026-115873
+> A remote attacker must authenticate with Read Only (GroupRead) access to at least one Worker Group and reach the Leader API. A crafted expression can exploit the nested compiler to bypass expression restrictions and execute code with the Leader service account&#x27;s permissions.
 
 - [https://github.com/cveForge/CVE-2026-115873](https://github.com/cveForge/CVE-2026-115873) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-115873.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-115873.svg)
 
