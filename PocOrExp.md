@@ -15,6 +15,10 @@
 
 - [https://github.com/syrex1013/CVE-2026-2031226](https://github.com/syrex1013/CVE-2026-2031226) : ![starts](https://img.shields.io/github/stars/syrex1013/CVE-2026-2031226.svg) ![forks](https://img.shields.io/github/forks/syrex1013/CVE-2026-2031226.svg)
 
+## CVE-2026-137974
+
+- [https://github.com/D7EAD/CVE-2026-137974](https://github.com/D7EAD/CVE-2026-137974) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-137974.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-137974.svg)
+
 ## CVE-2026-137390
 
 - [https://github.com/googlesky/CVE-2026-137390](https://github.com/googlesky/CVE-2026-137390) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-137390.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-137390.svg)
@@ -626,6 +630,7 @@
 - [https://github.com/cveForge/CVE-2026-134882](https://github.com/cveForge/CVE-2026-134882) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-134882.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-134882.svg)
 
 ## CVE-2026-134859
+> Assimp through 6.0.6 contains an out-of-bounds read vulnerability in PLYImporter::LoadFace and createFromeTriStrip that fails to validate face vertex indices against the vertex count. Attackers can supply a crafted PLY file processed with normal generation but without aiProcess_ValidateDataStructure to crash the application or leak adjacent heap memory into generated normals.
 
 - [https://github.com/cveForge/CVE-2026-134859](https://github.com/cveForge/CVE-2026-134859) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-134859.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-134859.svg)
 
@@ -634,102 +639,126 @@
 - [https://github.com/cveForge/CVE-2026-134850](https://github.com/cveForge/CVE-2026-134850) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-134850.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-134850.svg)
 
 ## CVE-2026-134840
+> HumHub before 1.19.4 contains a missing authorization vulnerability in GroupController actionNewMemberSearch and actionAdminUserSearch, which skip the checkGroupAccess check. A manager of any single group can query admin-user-search and new-member-search with another group&#x27;s id parameter to enumerate members, including administrators.
 
 - [https://github.com/googlesky/CVE-2026-134840](https://github.com/googlesky/CVE-2026-134840) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134840.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134840.svg)
 
 ## CVE-2026-134839
+> Linkwarden before 2.17.0 contains an incorrect authorization vulnerability in the archive upload handler that allows collection members with only add permission to modify other users&#x27; links. Attackers can send POST requests to /api/v1/archives/&lt;linkId&gt; to replace another user&#x27;s stored screenshot, PDF, readable, or HTML archive with attacker-supplied content.
 
 - [https://github.com/googlesky/CVE-2026-134839](https://github.com/googlesky/CVE-2026-134839) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134839.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134839.svg)
 
 ## CVE-2026-134838
+> Weblate before 2026.11 contains an account takeover vulnerability in the reset_password view that allows unauthenticated attackers to reset victim passwords by abusing case-insensitive Unicode e-mail matching. Attackers controlling a lookalike mailbox using a dotless i or other case-folding variant receive the victim&#x27;s reset link, since it is sent to the typed address, and set a new password.
 
 - [https://github.com/googlesky/CVE-2026-134838](https://github.com/googlesky/CVE-2026-134838) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134838.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134838.svg)
 
 ## CVE-2026-134837
+> Frappe before 15.126.0 and 16.x before 16.55.0 contains a prototype pollution vulnerability that allows Dashboard Manager users to pollute Object.prototype by storing __proto__ keys in Dashboard Chart custom_options. When any user, including administrators, views a dashboard rendering the chart, Object.assign merges attacker properties into Object.prototype, altering Frappe desk client behavior for that session.
 
 - [https://github.com/googlesky/CVE-2026-134837](https://github.com/googlesky/CVE-2026-134837) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134837.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134837.svg)
 
 ## CVE-2026-134836
+> Dashy 4.0.0 before 4.9.12 contains a credential disclosure vulnerability in isLocalRequest that attaches user credentials to lookalike hosts due to prefix-only origin checks. Attackers can lure logged-in users to a crafted ?config= link pointing to a lookalike host, capturing bearer tokens or HTTP auth headers to read configuration and stored API keys, or modify them when the victim is an admin.
 
 - [https://github.com/googlesky/CVE-2026-134836](https://github.com/googlesky/CVE-2026-134836) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134836.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134836.svg)
 
 - [https://github.com/cveForge/CVE-2026-134836](https://github.com/cveForge/CVE-2026-134836) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-134836.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-134836.svg)
 
 ## CVE-2026-134835
+> Langfuse before 4.82.0 contains a server-side request forgery vulnerability that allows organization admins to target internal hosts by setting the GitHub Enterprise SSO baseUrl, which skips outbound-URL validation. Attackers can point baseUrl to loopback, RFC1918, or cloud metadata addresses so user sign-ins trigger server requests carrying stored OAuth client credentials.
 
 - [https://github.com/googlesky/CVE-2026-134835](https://github.com/googlesky/CVE-2026-134835) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134835.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134835.svg)
 
 ## CVE-2026-134834
+> Tandoor Recipes before 2.7.4 contains a path traversal vulnerability in Nextcloud.get_file that allows authenticated recipe editors to write and delete files by using unsanitized recipe names in temporary paths. Attackers can set a recipe name containing ../ segments via PATCH /api/recipe/&lt;pk&gt;/ and request /api/get_recipe_file/&lt;pk&gt;/ to overwrite and remove .pdf files outside the temporary directory.
 
 - [https://github.com/googlesky/CVE-2026-134834](https://github.com/googlesky/CVE-2026-134834) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134834.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134834.svg)
 
 ## CVE-2026-134833
+> RSSHub before 2026.11.01-8521.e529e9b contains a domain validation bypass in the javdb routes that allows unauthenticated attackers to capture the operator&#x27;s JAVDB_SESSION cookie. Attackers can pass an absolute javdb.com URL in the category parameter and set the domain query to a host they control, causing processItems to send the _jdb_session cookie there.
 
 - [https://github.com/googlesky/CVE-2026-134833](https://github.com/googlesky/CVE-2026-134833) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134833.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134833.svg)
 
 ## CVE-2026-134832
+> Vim 9.2.0405 before 9.2.1352 contains a security bypass vulnerability in expand_tag_fname() that allows attackers to evade &#x27;tagsecure&#x27; URL checks by escaping URLs in tags file entries. Attackers can supply a crafted tags file in a cloned repository so that jumping to a tag makes netrw fetch an attacker-controlled URL leaking environment variable values.
 
 - [https://github.com/googlesky/CVE-2026-134832](https://github.com/googlesky/CVE-2026-134832) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134832.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134832.svg)
 
 ## CVE-2026-134831
+> Chatwoot before 4.20.0 contains an information disclosure vulnerability that allows unauthenticated attackers to read unpublished help center articles through the public portal API. Attackers can request archived articles by slug via the ArticlesController show actions or read draft translations exposed through associated_articles in article JSON responses.
 
 - [https://github.com/googlesky/CVE-2026-134831](https://github.com/googlesky/CVE-2026-134831) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134831.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134831.svg)
 
 ## CVE-2026-134830
+> Casdoor before 4.27.1 contains an uncontrolled resource consumption vulnerability in decodeSamlMessage that allows unauthenticated attackers to exhaust memory by sending unbounded DEFLATE-compressed SAML messages. Attackers can send a small, highly compressed SAMLRequest or SAMLResponse to the /api/saml/logout/:owner/:application endpoint, which inflates to gigabytes and crashes or stalls the server.
 
 - [https://github.com/googlesky/CVE-2026-134830](https://github.com/googlesky/CVE-2026-134830) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134830.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134830.svg)
 
 ## CVE-2026-134829
+> Umami 3.3.0 before 3.5.0 contains a race condition in two-factor authentication attempt limiting that allows attackers holding a user&#x27;s password to bypass lockout. Attackers can send many concurrent POST requests to /api/2fa/verify that pass checkRateLimit before recordFailedAttempt runs, brute-forcing TOTP or backup codes beyond the five-attempt limit.
 
 - [https://github.com/googlesky/CVE-2026-134829](https://github.com/googlesky/CVE-2026-134829) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134829.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134829.svg)
 
 ## CVE-2026-134828
+> Penpot 2.18.0 before 2.19.1 contains a stored cross-site scripting vulnerability in the sanitize-svg function that allows authenticated users to bypass filtering through unescaped re-serialization. Attackers with file edit permission can upload SVGs using entity-encoded or CDATA-wrapped markup or attribute quote breakouts to execute JavaScript in the Penpot origin when victims open them.
 
 - [https://github.com/googlesky/CVE-2026-134828](https://github.com/googlesky/CVE-2026-134828) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134828.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134828.svg)
 
 ## CVE-2026-134827
+> Lightdash before 3.212.0 contains an insufficiently protected credentials vulnerability in getGitlabInstallationRepoReadAccess that sends the organization GitLab app token to unverified hosts. Project developers can set the dbt connection host_domain to an attacker-controlled server and capture the token when the AI agent reads the repository, gaining access to every reachable repository.
 
 - [https://github.com/googlesky/CVE-2026-134827](https://github.com/googlesky/CVE-2026-134827) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134827.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134827.svg)
 
 - [https://github.com/cveForge/CVE-2026-134827](https://github.com/cveForge/CVE-2026-134827) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-134827.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-134827.svg)
 
 ## CVE-2026-134825
+> Gradio 6.27.0 before 6.32.0 contains an authentication bypass vulnerability in gradio/history.py that allows remote unauthenticated attackers to use the operator&#x27;s locally saved Hugging Face token by sending a forged Host: localhost header. When ssr_mode is enabled, requests proxied through the local Node SSR server pass the loopback check, letting attackers call run history endpoints to list buckets, read records and assets, and write buckets under the operator&#x27;s account.
 
 - [https://github.com/googlesky/CVE-2026-134825](https://github.com/googlesky/CVE-2026-134825) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134825.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134825.svg)
 
 ## CVE-2026-134824
+> Nektos act 0.2.92 before 0.2.98 contains a link following vulnerability that allows malicious repositories to read host files by setting --eventpath in an untrusted project .actrc to a symlink. Attackers can commit an event.json symlink pointing to files like ~/.ssh/id_rsa, which act copies into the job container as GITHUB_EVENT_PATH for workflow steps to exfiltrate.
 
 - [https://github.com/googlesky/CVE-2026-134824](https://github.com/googlesky/CVE-2026-134824) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134824.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134824.svg)
 
 ## CVE-2026-134823
+> Kitty 0.43.0 before 0.51.0 contains a terminal escape sequence injection vulnerability that allows attackers to emit escape sequences by crafting malicious file or archive member names. When a victim highlights such an entry in the choose-files kitten preview panel, unsanitized names are written raw, enabling OSC 52 clipboard overwrites, OSC 8 links, window title changes, or screen spoofing.
 
 - [https://github.com/googlesky/CVE-2026-134823](https://github.com/googlesky/CVE-2026-134823) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134823.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134823.svg)
 
 ## CVE-2026-134822
+> Sustainsys.Saml2 before 1.0.4 and 2.x before 2.11.1 contains an improper signature verification vulnerability that allows attackers to tamper with signed parameters by exploiting mis-parsing in CheckSignature() of Saml2RedirectBinding.cs. Attackers can append data after an extra &#x27;=&#x27; in RelayState of an intercepted or replayed Redirect-binding message, causing applications to trust the tampered value.
 
 - [https://github.com/googlesky/CVE-2026-134822](https://github.com/googlesky/CVE-2026-134822) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134822.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134822.svg)
 
 ## CVE-2026-134821
+> Gunicorn 25.2.0 before 27.0.0 contains a memory exhaustion vulnerability in the pure-Python ASGI HTTP/1 parser that buffers protocol lines without size limits. Unauthenticated remote attackers can send request lines, headers, chunk-size lines or trailers lacking CRLF to grow worker memory and consume CPU, causing denial of service.
 
 - [https://github.com/googlesky/CVE-2026-134821](https://github.com/googlesky/CVE-2026-134821) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134821.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134821.svg)
 
 ## CVE-2026-134820
+> Gunicorn 25.2.0 before 27.0.0 contains an HTTP request smuggling vulnerability in the pure-Python ASGI parser that allows unauthenticated remote attackers to desynchronize request framing by sending malformed framing headers. Attackers can send whitespace-padded Transfer-Encoding or Content-Length headers, signed Content-Length values, or invalid chunk terminators to smuggle requests past front-end proxies to the ASGI application.
 
 - [https://github.com/googlesky/CVE-2026-134820](https://github.com/googlesky/CVE-2026-134820) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134820.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134820.svg)
 
 ## CVE-2026-134818
+> oasdiff 1.24.0 before 1.34.1 fails to enforce --allow-external-refs=false when --open is used, because the recordingReader() capture reader in load/capture.go never applies the external-reference policy. Attackers supplying an untrusted OpenAPI spec can use external $ref values to read local files or trigger HTTP requests, with contents uploaded in the review bundle.
 
 - [https://github.com/googlesky/CVE-2026-134818](https://github.com/googlesky/CVE-2026-134818) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134818.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134818.svg)
 
 ## CVE-2026-134817
+> mcp-server-kubernetes before 4.2.0 contains an argument injection vulnerability that allows remote MCP clients to inject kubectl flags by supplying dash-prefixed values as positional operands in tools such as exec_in_pod, kubectl_patch, and kubectl_logs. Attackers connected over SSE or Streamable HTTP transport can supply values like --filename to make kubectl read files from the server host, bypassing file-read restrictions.
 
 - [https://github.com/googlesky/CVE-2026-134817](https://github.com/googlesky/CVE-2026-134817) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134817.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134817.svg)
 
 ## CVE-2026-134816
+> sigstore-js @sigstore/oci before 0.8.0 contains a credential exposure vulnerability that leaks registry credentials by replaying OAuth2 password-grant request bodies on cross-origin 307 or 308 redirects. Attackers who can make a trusted token service redirect to their host via open redirect or compromise receive the username and password POSTed by RegistryClient.
 
 - [https://github.com/googlesky/CVE-2026-134816](https://github.com/googlesky/CVE-2026-134816) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134816.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134816.svg)
 
 ## CVE-2026-134815
+> simple-git before 4.1.0 contains an argument injection vulnerability that allows attackers to bypass the allowUnsafePack guard by supplying the --exec option to non-push git operations. Attackers who influence arguments passed to listRemote() or raw() can inject --exec for ls-remote, archive, fetch-pack or send-pack to execute commands on the host.
 
 - [https://github.com/googlesky/CVE-2026-134815](https://github.com/googlesky/CVE-2026-134815) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134815.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134815.svg)
 
@@ -738,6 +767,7 @@
 - [https://github.com/tc4dy/CVE-2026-134815-PoC-Exploit](https://github.com/tc4dy/CVE-2026-134815-PoC-Exploit) : ![starts](https://img.shields.io/github/stars/tc4dy/CVE-2026-134815-PoC-Exploit.svg) ![forks](https://img.shields.io/github/forks/tc4dy/CVE-2026-134815-PoC-Exploit.svg)
 
 ## CVE-2026-134814
+> binary-parser before 2.3.1 contains a code injection vulnerability that allows attackers controlling parser definitions to inject JavaScript through string-typed options passed unvalidated by Context.generateOption(). Attackers can supply crafted length, lengthInBytes, key, tag, offset, or namely() alias values to execute arbitrary JavaScript in the Node.js process when the parser is compiled.
 
 - [https://github.com/googlesky/CVE-2026-134814](https://github.com/googlesky/CVE-2026-134814) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134814.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134814.svg)
 
@@ -746,18 +776,22 @@
 - [https://github.com/cveForge/CVE-2026-134814](https://github.com/cveForge/CVE-2026-134814) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-134814.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-134814.svg)
 
 ## CVE-2026-134808
+> Gogs before 0.14.4 on Windows contains a path equivalence vulnerability in isRepositoryGitPath that allows authenticated users with write access to bypass .git directory protection using NTFS aliases. Attackers can create, rename or upload files via aliases like git~1 or .git::$INDEX_ALLOCATION to overwrite .git/config or hooks and execute commands as the Gogs process.
 
 - [https://github.com/googlesky/CVE-2026-134808](https://github.com/googlesky/CVE-2026-134808) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134808.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134808.svg)
 
 ## CVE-2026-134805
+> Zipline before 4.8.3 contains a server-side request forgery vulnerability that allows authenticated OIDC users to make the server fetch arbitrary URLs via the userinfo picture claim. Attackers who control their picture claim at the identity provider can force fetchToDataURL() to request internal or cloud-metadata URLs and read responses from their stored avatar.
 
 - [https://github.com/googlesky/CVE-2026-134805](https://github.com/googlesky/CVE-2026-134805) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134805.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134805.svg)
 
 ## CVE-2026-134804
+> Portainer 2.39.0 before 2.39.9, 2.40.0 before 2.45.4, and 3.0.0 before 3.1.0 contains an authorization bypass vulnerability that allows Standard users to access other users&#x27; containers via the WebSocket attach and exec endpoints. Attackers with shared environment access can use leaked container or exec IDs to hijack sessions over /api/websocket/attach or /api/websocket/exec, gaining interactive root shells.
 
 - [https://github.com/googlesky/CVE-2026-134804](https://github.com/googlesky/CVE-2026-134804) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134804.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134804.svg)
 
 ## CVE-2026-134802
+> VoidAuth before 1.19.2 contains an access control bypass vulnerability that allows authenticated users to evade stricter ProxyAuth domain rules by sending percent-encoded path separators. Attackers can request paths with encoded slashes, backslashes, semicolons, or dot segments that match a broader rule, reaching restricted paths once the reverse proxy or backend decodes them.
 
 - [https://github.com/googlesky/CVE-2026-134802](https://github.com/googlesky/CVE-2026-134802) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134802.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134802.svg)
 
@@ -1523,6 +1557,8 @@ In non-thread-safe builds, a diagnostic written to a file-based error_log during
 - [https://github.com/cveForge/CVE-2026-129496](https://github.com/cveForge/CVE-2026-129496) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-129496.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-129496.svg)
 
 - [https://github.com/googlesky/CVE-2026-129496](https://github.com/googlesky/CVE-2026-129496) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-129496.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-129496.svg)
+
+- [https://github.com/trustrgb/cve-2026-129496-poc](https://github.com/trustrgb/cve-2026-129496-poc) : ![starts](https://img.shields.io/github/stars/trustrgb/cve-2026-129496-poc.svg) ![forks](https://img.shields.io/github/forks/trustrgb/cve-2026-129496-poc.svg)
 
 ## CVE-2026-129494
 > CloudPaste 1.1.0 through 1.9.1 contains an information disclosure vulnerability that allows unauthenticated attackers to obtain WebDAV storage credentials through the unauthenticated /api/proxy/link endpoint. Attackers who know a public share slug can retrieve the Basic Authorization header containing the WebDAV username and password, then read, modify, or delete files on the WebDAV server.
@@ -7280,6 +7316,8 @@ dereferences the freed pointer, leading to a Use-Afte
 
 - [https://github.com/ChaYeWuu/prague-CVE-2026-99491](https://github.com/ChaYeWuu/prague-CVE-2026-99491) : ![starts](https://img.shields.io/github/stars/ChaYeWuu/prague-CVE-2026-99491.svg) ![forks](https://img.shields.io/github/forks/ChaYeWuu/prague-CVE-2026-99491.svg)
 
+- [https://github.com/Subtle-profound/ExtractKit-99491](https://github.com/Subtle-profound/ExtractKit-99491) : ![starts](https://img.shields.io/github/stars/Subtle-profound/ExtractKit-99491.svg) ![forks](https://img.shields.io/github/forks/Subtle-profound/ExtractKit-99491.svg)
+
 ## CVE-2026-99490
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -7337,6 +7375,8 @@ SEQUENCE opcode but not the status word that foll
 - [https://github.com/seguridadentrerios/CVE-2026-99362](https://github.com/seguridadentrerios/CVE-2026-99362) : ![starts](https://img.shields.io/github/stars/seguridadentrerios/CVE-2026-99362.svg) ![forks](https://img.shields.io/github/forks/seguridadentrerios/CVE-2026-99362.svg)
 
 - [https://github.com/al00000000al/nfs2root_demo](https://github.com/al00000000al/nfs2root_demo) : ![starts](https://img.shields.io/github/stars/al00000000al/nfs2root_demo.svg) ![forks](https://img.shields.io/github/forks/al00000000al/nfs2root_demo.svg)
+
+- [https://github.com/Quaerendir/cve-2026-99362-audit](https://github.com/Quaerendir/cve-2026-99362-audit) : ![starts](https://img.shields.io/github/stars/Quaerendir/cve-2026-99362-audit.svg) ![forks](https://img.shields.io/github/forks/Quaerendir/cve-2026-99362-audit.svg)
 
 ## CVE-2026-99320
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -7930,6 +7970,8 @@ but the node is still queued on tsk, which
 - [https://github.com/CrystalXYN/cve-2026-98260](https://github.com/CrystalXYN/cve-2026-98260) : ![starts](https://img.shields.io/github/stars/CrystalXYN/cve-2026-98260.svg) ![forks](https://img.shields.io/github/forks/CrystalXYN/cve-2026-98260.svg)
 
 - [https://github.com/laobinggunzhao-lab/TimerRoot-Next](https://github.com/laobinggunzhao-lab/TimerRoot-Next) : ![starts](https://img.shields.io/github/stars/laobinggunzhao-lab/TimerRoot-Next.svg) ![forks](https://img.shields.io/github/forks/laobinggunzhao-lab/TimerRoot-Next.svg)
+
+- [https://github.com/Huang22333/ghostroot](https://github.com/Huang22333/ghostroot) : ![starts](https://img.shields.io/github/stars/Huang22333/ghostroot.svg) ![forks](https://img.shields.io/github/forks/Huang22333/ghostroot.svg)
 
 ## CVE-2026-98258
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -17270,6 +17312,8 @@ Arbitrary Perl in the output glob executes at the calling process's privilege.
 
 - [https://github.com/ashrafzaryouh/CVE-2026-48907](https://github.com/ashrafzaryouh/CVE-2026-48907) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-48907.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-48907.svg)
 
+- [https://github.com/aramosf/poc-cve-2026-48907](https://github.com/aramosf/poc-cve-2026-48907) : ![starts](https://img.shields.io/github/stars/aramosf/poc-cve-2026-48907.svg) ![forks](https://img.shields.io/github/forks/aramosf/poc-cve-2026-48907.svg)
+
 ## CVE-2026-48866
  Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in Rocketgenius Inc. Gravity Forms allows Path Traversal.
 
@@ -24369,6 +24413,8 @@ AD directly.
 
 - [https://github.com/ssm-shell/copy-fail-ctypes](https://github.com/ssm-shell/copy-fail-ctypes) : ![starts](https://img.shields.io/github/stars/ssm-shell/copy-fail-ctypes.svg) ![forks](https://img.shields.io/github/forks/ssm-shell/copy-fail-ctypes.svg)
 
+- [https://github.com/momokii/shirudo-poc](https://github.com/momokii/shirudo-poc) : ![starts](https://img.shields.io/github/stars/momokii/shirudo-poc.svg) ![forks](https://img.shields.io/github/forks/momokii/shirudo-poc.svg)
+
 ## CVE-2026-31429
  In the Linux kernel, the following vulnerability has been resolved:
 
@@ -29048,6 +29094,8 @@ This issue affects N-central: through 2026.1.
  The Smart Popup by Supsystic plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 1.12.0. This is due to a permission map collision in the `havePermissions()` function in `classes/frame.php`, where `array_merge()` overwrites the popup module's administrator-restricted method list with the base controller's value, silently removing `save` from protected actions; this is compounded by the subscription confirmation email embedding the same generic `pps_nonce` that the unauthenticated `wp_ajax_nopriv_save` endpoint accepts, and by the complete absence of any server-side role allowlist in `createWpSubscriber()`. This makes it possible for unauthenticated attackers to submit a crafted POST request to `admin-ajax.php` using a nonce obtained from a public subscription confirmation email, setting `params[tpl][sub_wp_create_user_role]` to `administrator` via the exposed `popupControllerPps::save()` action, and then triggering the stored confirmation flow to create a persistent WordPress Administrator account with attacker-chosen credentials.
 
 - [https://github.com/I3IT/CVE-2026-18322](https://github.com/I3IT/CVE-2026-18322) : ![starts](https://img.shields.io/github/stars/I3IT/CVE-2026-18322.svg) ![forks](https://img.shields.io/github/forks/I3IT/CVE-2026-18322.svg)
+
+- [https://github.com/im0xfay/CVE-2026-18322](https://github.com/im0xfay/CVE-2026-18322) : ![starts](https://img.shields.io/github/stars/im0xfay/CVE-2026-18322.svg) ![forks](https://img.shields.io/github/forks/im0xfay/CVE-2026-18322.svg)
 
 ## CVE-2026-18315
  The TrueBooker – Appointment Booking and Scheduler System plugin for WordPress is vulnerable to Authorization Bypass Through User-Controlled Key leading to Account Takeover in all versions up to, and including, 1.2.6. This is due to the admin_user_create_cus AJAX handler lacking any authentication or capability check before passing the attacker-supplied truebooker_wp_user_id parameter directly to wp_update_user. This makes it possible for unauthenticated attackers to overwrite the email address of any WordPress user — including an administrator — and then complete the standard WordPress lost-password flow to fully take over the targeted account.
@@ -38430,6 +38478,8 @@ Users are recommended to upgrade to version 3.2.2, which fixes this issue.
  tj-actions/branch-names is a Github actions repository that contains workflows to retrieve branch or tag names with support for all events. In versions 8.2.1 and below, a critical vulnerability has been identified in the tj-actions/branch-names' GitHub Action workflow which allows arbitrary command execution in downstream workflows. This issue arises due to inconsistent input sanitization and unescaped output, enabling malicious actors to exploit specially crafted branch names or tags. While internal sanitization mechanisms have been implemented, the action outputs remain vulnerable, exposing consuming workflows to significant security risks. This is fixed in version 9.0.0
 
 - [https://github.com/HexborneStudio/atlas-tj-actions-poc](https://github.com/HexborneStudio/atlas-tj-actions-poc) : ![starts](https://img.shields.io/github/stars/HexborneStudio/atlas-tj-actions-poc.svg) ![forks](https://img.shields.io/github/forks/HexborneStudio/atlas-tj-actions-poc.svg)
+
+- [https://github.com/Sayre-Tnunu/actions-hardening-showcase](https://github.com/Sayre-Tnunu/actions-hardening-showcase) : ![starts](https://img.shields.io/github/stars/Sayre-Tnunu/actions-hardening-showcase.svg) ![forks](https://img.shields.io/github/forks/Sayre-Tnunu/actions-hardening-showcase.svg)
 
 ## CVE-2025-54415
  dag-factory is a library for Apache Airflow® to construct DAGs declaratively via configuration files. In versions 0.23.0a8 and below, a high-severity vulnerability has been identified in the cicd.yml workflow within the astronomer/dag-factory GitHub repository. The workflow, specifically when triggered by pull_request_target, is susceptible to exploitation, allowing an attacker to execute arbitrary code within the GitHub Actions runner environment. This misconfiguration enables an attacker to establish a reverse shell, exfiltrate sensitive secrets, including the highly-privileged GITHUB_TOKEN, and ultimately gain full control over the repository. This is fixed in version 0.23.0a9.
@@ -61832,6 +61882,10 @@ Through a series of complex obfuscations, the liblzma build process extracts a p
  The Advanced Form Integration – Connect WooCommerce and Contact Form 7 to Google Sheets and other platforms plugin for WordPress is vulnerable to SQL Injection via the ‘integration_id’ parameter in all versions up to, and including, 1.82.0 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query.  This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries and subsequently inject arbitrary web scripts in pages that execute if they can successfully trick a user into performing an action such as clicking on a link.
 
 - [https://github.com/RandomRobbieBF/CVE-2024-2387](https://github.com/RandomRobbieBF/CVE-2024-2387) : ![starts](https://img.shields.io/github/stars/RandomRobbieBF/CVE-2024-2387.svg) ![forks](https://img.shields.io/github/forks/RandomRobbieBF/CVE-2024-2387.svg)
+
+## CVE-2024-2319
+
+- [https://github.com/Yasinnozbek/django-markdownx-cve-2024-2319-poc](https://github.com/Yasinnozbek/django-markdownx-cve-2024-2319-poc) : ![starts](https://img.shields.io/github/stars/Yasinnozbek/django-markdownx-cve-2024-2319-poc.svg) ![forks](https://img.shields.io/github/forks/Yasinnozbek/django-markdownx-cve-2024-2319-poc.svg)
 
 ## CVE-2024-2300
  HP Advance Mobile Applications for iOS and Android are potentially vulnerable to information disclosure when using an outdated version of the application via mobile devices.
@@ -92750,6 +92804,8 @@ UPDATE August 10, 2021: Microsoft has completed the investigation and has releas
 
 - [https://github.com/rigby721/CEV-2020-25213_wp-file-manger_exploit](https://github.com/rigby721/CEV-2020-25213_wp-file-manger_exploit) : ![starts](https://img.shields.io/github/stars/rigby721/CEV-2020-25213_wp-file-manger_exploit.svg) ![forks](https://img.shields.io/github/forks/rigby721/CEV-2020-25213_wp-file-manger_exploit.svg)
 
+- [https://github.com/yaikgz18/wp-file-manager-cve-2020-25213](https://github.com/yaikgz18/wp-file-manager-cve-2020-25213) : ![starts](https://img.shields.io/github/stars/yaikgz18/wp-file-manager-cve-2020-25213.svg) ![forks](https://img.shields.io/github/forks/yaikgz18/wp-file-manager-cve-2020-25213.svg)
+
 ## CVE-2020-25200
  Pritunl 1.29.2145.25 allows attackers to enumerate valid VPN usernames via a series of /auth/session login attempts. Initially, the server will return error 401. However, if the username is valid, then after 20 login attempts, the server will start responding with error 400. Invalid usernames will receive error 401 indefinitely. Note: This has been disputed by the vendor as not a vulnerability. They argue that this is an intended design
 
@@ -99489,6 +99545,8 @@ use after free.
 
 - [https://github.com/Fl0sec/RTCore64-CVE-2019-16098](https://github.com/Fl0sec/RTCore64-CVE-2019-16098) : ![starts](https://img.shields.io/github/stars/Fl0sec/RTCore64-CVE-2019-16098.svg) ![forks](https://img.shields.io/github/forks/Fl0sec/RTCore64-CVE-2019-16098.svg)
 
+- [https://github.com/00xAuto/RTCore64.sys-CVE-2019-16098-Writeup](https://github.com/00xAuto/RTCore64.sys-CVE-2019-16098-Writeup) : ![starts](https://img.shields.io/github/stars/00xAuto/RTCore64.sys-CVE-2019-16098-Writeup.svg) ![forks](https://img.shields.io/github/forks/00xAuto/RTCore64.sys-CVE-2019-16098-Writeup.svg)
+
 ## CVE-2019-16097
  core/api/user.go in Harbor 1.7.0 through 1.8.2 allows non-admin users to create admin accounts via the POST /api/users API, when Harbor is setup with DB as authentication backend and allow user to do self-registration. Fixed version: v1.7.6 v1.8.3. v.1.9.0. Workaround without applying the fix: configure Harbor to use non-DB authentication backend such as LDAP.
 
@@ -103639,6 +103697,8 @@ The security update addresses the vulnerability by correcting how Hyper-V valida
 - [https://github.com/zoujialan/CVE-2019-0708-RCE](https://github.com/zoujialan/CVE-2019-0708-RCE) : ![starts](https://img.shields.io/github/stars/zoujialan/CVE-2019-0708-RCE.svg) ![forks](https://img.shields.io/github/forks/zoujialan/CVE-2019-0708-RCE.svg)
 
 - [https://github.com/googlesky/CVE-2019-0708](https://github.com/googlesky/CVE-2019-0708) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2019-0708.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2019-0708.svg)
+
+- [https://github.com/binddns/bluekeep_CVE-2019-0708_poc_to_exploit](https://github.com/binddns/bluekeep_CVE-2019-0708_poc_to_exploit) : ![starts](https://img.shields.io/github/stars/binddns/bluekeep_CVE-2019-0708_poc_to_exploit.svg) ![forks](https://img.shields.io/github/forks/binddns/bluekeep_CVE-2019-0708_poc_to_exploit.svg)
 
 ## CVE-2019-0683
  An elevation of privilege vulnerability exists in Active Directory Forest trusts due to a default setting that lets an attacker in the trusting forest request delegation of a TGT for an identity from the trusted forest, aka 'Active Directory Elevation of Privilege Vulnerability'.

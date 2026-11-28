@@ -1213,6 +1213,8 @@ use after free.
 
 - [https://github.com/Fl0sec/RTCore64-CVE-2019-16098](https://github.com/Fl0sec/RTCore64-CVE-2019-16098) : ![starts](https://img.shields.io/github/stars/Fl0sec/RTCore64-CVE-2019-16098.svg) ![forks](https://img.shields.io/github/forks/Fl0sec/RTCore64-CVE-2019-16098.svg)
 
+- [https://github.com/00xAuto/RTCore64.sys-CVE-2019-16098-Writeup](https://github.com/00xAuto/RTCore64.sys-CVE-2019-16098-Writeup) : ![starts](https://img.shields.io/github/stars/00xAuto/RTCore64.sys-CVE-2019-16098-Writeup.svg) ![forks](https://img.shields.io/github/forks/00xAuto/RTCore64.sys-CVE-2019-16098-Writeup.svg)
+
 ## CVE-2019-16097
  core/api/user.go in Harbor 1.7.0 through 1.8.2 allows non-admin users to create admin accounts via the POST /api/users API, when Harbor is setup with DB as authentication backend and allow user to do self-registration. Fixed version: v1.7.6 v1.8.3. v.1.9.0. Workaround without applying the fix: configure Harbor to use non-DB authentication backend such as LDAP.
 
@@ -5363,6 +5365,8 @@ The security update addresses the vulnerability by correcting how Hyper-V valida
 - [https://github.com/zoujialan/CVE-2019-0708-RCE](https://github.com/zoujialan/CVE-2019-0708-RCE) : ![starts](https://img.shields.io/github/stars/zoujialan/CVE-2019-0708-RCE.svg) ![forks](https://img.shields.io/github/forks/zoujialan/CVE-2019-0708-RCE.svg)
 
 - [https://github.com/googlesky/CVE-2019-0708](https://github.com/googlesky/CVE-2019-0708) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2019-0708.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2019-0708.svg)
+
+- [https://github.com/binddns/bluekeep_CVE-2019-0708_poc_to_exploit](https://github.com/binddns/bluekeep_CVE-2019-0708_poc_to_exploit) : ![starts](https://img.shields.io/github/stars/binddns/bluekeep_CVE-2019-0708_poc_to_exploit.svg) ![forks](https://img.shields.io/github/forks/binddns/bluekeep_CVE-2019-0708_poc_to_exploit.svg)
 
 ## CVE-2019-0683
  An elevation of privilege vulnerability exists in Active Directory Forest trusts due to a default setting that lets an attacker in the trusting forest request delegation of a TGT for an identity from the trusted forest, aka 'Active Directory Elevation of Privilege Vulnerability'.

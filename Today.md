@@ -3,13 +3,33 @@
 
 - [https://github.com/fantasmakm4/LAB-008-IGNITE](https://github.com/fantasmakm4/LAB-008-IGNITE) : ![starts](https://img.shields.io/github/stars/fantasmakm4/LAB-008-IGNITE.svg) ![forks](https://img.shields.io/github/forks/fantasmakm4/LAB-008-IGNITE.svg)
 
+## CVE-2019-0708
+
+- [https://github.com/binddns/bluekeep_CVE-2019-0708_poc_to_exploit](https://github.com/binddns/bluekeep_CVE-2019-0708_poc_to_exploit) : ![starts](https://img.shields.io/github/stars/binddns/bluekeep_CVE-2019-0708_poc_to_exploit.svg) ![forks](https://img.shields.io/github/forks/binddns/bluekeep_CVE-2019-0708_poc_to_exploit.svg)
+
+## CVE-2019-16098
+
+- [https://github.com/00xAuto/RTCore64.sys-CVE-2019-16098-Writeup](https://github.com/00xAuto/RTCore64.sys-CVE-2019-16098-Writeup) : ![starts](https://img.shields.io/github/stars/00xAuto/RTCore64.sys-CVE-2019-16098-Writeup.svg) ![forks](https://img.shields.io/github/forks/00xAuto/RTCore64.sys-CVE-2019-16098-Writeup.svg)
+
+## CVE-2020-25213
+
+- [https://github.com/yaikgz18/wp-file-manager-cve-2020-25213](https://github.com/yaikgz18/wp-file-manager-cve-2020-25213) : ![starts](https://img.shields.io/github/stars/yaikgz18/wp-file-manager-cve-2020-25213.svg) ![forks](https://img.shields.io/github/forks/yaikgz18/wp-file-manager-cve-2020-25213.svg)
+
 ## CVE-2021-44228
 
 - [https://github.com/johnyProDev/CVE-2021-44228-Study](https://github.com/johnyProDev/CVE-2021-44228-Study) : ![starts](https://img.shields.io/github/stars/johnyProDev/CVE-2021-44228-Study.svg) ![forks](https://img.shields.io/github/forks/johnyProDev/CVE-2021-44228-Study.svg)
 
+## CVE-2024-2319
+
+- [https://github.com/Yasinnozbek/django-markdownx-cve-2024-2319-poc](https://github.com/Yasinnozbek/django-markdownx-cve-2024-2319-poc) : ![starts](https://img.shields.io/github/stars/Yasinnozbek/django-markdownx-cve-2024-2319-poc.svg) ![forks](https://img.shields.io/github/forks/Yasinnozbek/django-markdownx-cve-2024-2319-poc.svg)
+
 ## CVE-2024-41570
 
 - [https://github.com/0k1dok1/havoc-CVE-2024-41570](https://github.com/0k1dok1/havoc-CVE-2024-41570) : ![starts](https://img.shields.io/github/stars/0k1dok1/havoc-CVE-2024-41570.svg) ![forks](https://img.shields.io/github/forks/0k1dok1/havoc-CVE-2024-41570.svg)
+
+## CVE-2025-54416
+
+- [https://github.com/Sayre-Tnunu/actions-hardening-showcase](https://github.com/Sayre-Tnunu/actions-hardening-showcase) : ![starts](https://img.shields.io/github/stars/Sayre-Tnunu/actions-hardening-showcase.svg) ![forks](https://img.shields.io/github/forks/Sayre-Tnunu/actions-hardening-showcase.svg)
 
 ## CVE-2026-111497
 > A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.
@@ -21,6 +41,13 @@
 Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.0 to the latest available version: 1.0.10 or 1.1.1 or 1
 
 - [https://github.com/Tenrion618/brscan](https://github.com/Tenrion618/brscan) : ![starts](https://img.shields.io/github/stars/Tenrion618/brscan.svg) ![forks](https://img.shields.io/github/forks/Tenrion618/brscan.svg)
+
+## CVE-2026-129496
+> Timezone cache use-after-free can lead to remote code execution.
+
+In non-thread-safe builds, a diagnostic written to a file-based error_log during module startup, for example for an invalid date.timezone value or a session configuration warning, causes the timezone cache to be allocated in startup memory that is freed while a reference to it is kept. A diagnostic raised early in the first request of a worker, such as the max_input_vars warning, then accesses the freed cache. On such a deployment
+
+- [https://github.com/trustrgb/cve-2026-129496-poc](https://github.com/trustrgb/cve-2026-129496-poc) : ![starts](https://img.shields.io/github/stars/trustrgb/cve-2026-129496-poc.svg) ![forks](https://img.shields.io/github/forks/trustrgb/cve-2026-129496-poc.svg)
 
 ## CVE-2026-129863
 > GitBucket through 4.48.0 contains an incorrect authorization vulnerability that allows authenticated users to edit and merge other users&#x27; pull requests because the PATCH pulls and PUT pulls merge REST API endpoints only check read access. Attackers can close, reopen, retitle, retarget, or merge pull requests into the base branch without write permission on public repositories or as private-repository guest collaborators.
@@ -35,6 +62,29 @@ Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.
 ## CVE-2026-133742
 
 - [https://github.com/tryformy/CVE-2026-133742](https://github.com/tryformy/CVE-2026-133742) : ![starts](https://img.shields.io/github/stars/tryformy/CVE-2026-133742.svg) ![forks](https://img.shields.io/github/forks/tryformy/CVE-2026-133742.svg)
+
+## CVE-2026-137974
+
+- [https://github.com/D7EAD/CVE-2026-137974](https://github.com/D7EAD/CVE-2026-137974) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-137974.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-137974.svg)
+
+## CVE-2026-18322
+
+- [https://github.com/im0xfay/CVE-2026-18322](https://github.com/im0xfay/CVE-2026-18322) : ![starts](https://img.shields.io/github/stars/im0xfay/CVE-2026-18322.svg) ![forks](https://img.shields.io/github/forks/im0xfay/CVE-2026-18322.svg)
+
+## CVE-2026-31431
+> In the Linux kernel, the following vulnerability has been resolved:
+
+crypto: algif_aead - Revert to operating out-of-place
+
+This mostly reverts commit 72548b093ee3 except for the copying of
+the associated data.
+
+There is no benefit in operating in-place in algif_aead since the
+source and destination come from different mappings.  Get rid of
+all the complexity added for in-place operation and just copy the
+AD directly.
+
+- [https://github.com/momokii/shirudo-poc](https://github.com/momokii/shirudo-poc) : ![starts](https://img.shields.io/github/stars/momokii/shirudo-poc.svg) ![forks](https://img.shields.io/github/forks/momokii/shirudo-poc.svg)
 
 ## CVE-2026-34990
 
@@ -55,6 +105,10 @@ That leaves an ESP-in-UDP packet made from shared pipe pages looking
 
 
 - [https://github.com/username-enzo/Fold7-Canada-TempRoot-Lock](https://github.com/username-enzo/Fold7-Canada-TempRoot-Lock) : ![starts](https://img.shields.io/github/stars/username-enzo/Fold7-Canada-TempRoot-Lock.svg) ![forks](https://img.shields.io/github/forks/username-enzo/Fold7-Canada-TempRoot-Lock.svg)
+
+## CVE-2026-48907
+
+- [https://github.com/aramosf/poc-cve-2026-48907](https://github.com/aramosf/poc-cve-2026-48907) : ![starts](https://img.shields.io/github/stars/aramosf/poc-cve-2026-48907.svg) ![forks](https://img.shields.io/github/forks/aramosf/poc-cve-2026-48907.svg)
 
 ## CVE-2026-53361
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -85,6 +139,7 @@ When a non-leader thread exec()s, de_thread() changes which task owns
 that PID. pid_task(timer-&gt;it.cpu.pid, PIDTYPE_PID) then returns NULL,
 but the node is still queued on tsk, which
 
+- [https://github.com/Huang22333/ghostroot](https://github.com/Huang22333/ghostroot) : ![starts](https://img.shields.io/github/stars/Huang22333/ghostroot.svg) ![forks](https://img.shields.io/github/forks/Huang22333/ghostroot.svg)
 - [https://github.com/laobinggunzhao-lab/TimerRoot-Next](https://github.com/laobinggunzhao-lab/TimerRoot-Next) : ![starts](https://img.shields.io/github/stars/laobinggunzhao-lab/TimerRoot-Next.svg) ![forks](https://img.shields.io/github/forks/laobinggunzhao-lab/TimerRoot-Next.svg)
 
 ## CVE-2026-99233
@@ -114,6 +169,7 @@ nfsd4_alloc_slot() then gives every slot a zero-length sl_data[]. A
 COMPOUND tag can fill that narrowed buffer until it holds the
 SEQUENCE opcode but not the status word that foll
 
+- [https://github.com/Quaerendir/cve-2026-99362-audit](https://github.com/Quaerendir/cve-2026-99362-audit) : ![starts](https://img.shields.io/github/stars/Quaerendir/cve-2026-99362-audit.svg) ![forks](https://img.shields.io/github/forks/Quaerendir/cve-2026-99362-audit.svg)
 - [https://github.com/al00000000al/nfs2root_demo](https://github.com/al00000000al/nfs2root_demo) : ![starts](https://img.shields.io/github/stars/al00000000al/nfs2root_demo.svg) ![forks](https://img.shields.io/github/forks/al00000000al/nfs2root_demo.svg)
 
 ## CVE-2026-99489
@@ -131,3 +187,17 @@ This pointer management is fragile.  When the representative device
 i
 
 - [https://github.com/Aoki-Shinshi/CVE-2026-99489](https://github.com/Aoki-Shinshi/CVE-2026-99489) : ![starts](https://img.shields.io/github/stars/Aoki-Shinshi/CVE-2026-99489.svg) ![forks](https://img.shields.io/github/forks/Aoki-Shinshi/CVE-2026-99489.svg)
+
+## CVE-2026-99491
+> In the Linux kernel, the following vulnerability has been resolved:
+
+HID: wacom: Fix Use-After-Free in wacom_intuos_pad
+
+wacom_intuos_pad() accesses wacom-&gt;shared-&gt;touch_input locklessly
+inside the interrupt handler context.  If the Touch sibling device
+is disconnected, wacom_remove_shared_data() clears &#x27;touch_input&#x27;
+outside any lock, creating a Time-of-Check to Time-of-Use (TOCTOU)
+race condition where a preempted reader in interrupt context
+dereferences the freed pointer, leading to a Use-Afte
+
+- [https://github.com/Subtle-profound/ExtractKit-99491](https://github.com/Subtle-profound/ExtractKit-99491) : ![starts](https://img.shields.io/github/stars/Subtle-profound/ExtractKit-99491.svg) ![forks](https://img.shields.io/github/forks/Subtle-profound/ExtractKit-99491.svg)

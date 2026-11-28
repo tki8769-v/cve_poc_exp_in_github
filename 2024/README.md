@@ -12191,6 +12191,10 @@ Through a series of complex obfuscations, the liblzma build process extracts a p
 
 - [https://github.com/RandomRobbieBF/CVE-2024-2387](https://github.com/RandomRobbieBF/CVE-2024-2387) : ![starts](https://img.shields.io/github/stars/RandomRobbieBF/CVE-2024-2387.svg) ![forks](https://img.shields.io/github/forks/RandomRobbieBF/CVE-2024-2387.svg)
 
+## CVE-2024-2319
+
+- [https://github.com/Yasinnozbek/django-markdownx-cve-2024-2319-poc](https://github.com/Yasinnozbek/django-markdownx-cve-2024-2319-poc) : ![starts](https://img.shields.io/github/stars/Yasinnozbek/django-markdownx-cve-2024-2319-poc.svg) ![forks](https://img.shields.io/github/forks/Yasinnozbek/django-markdownx-cve-2024-2319-poc.svg)
+
 ## CVE-2024-2300
  HP Advance Mobile Applications for iOS and Android are potentially vulnerable to information disclosure when using an outdated version of the application via mobile devices.
 
