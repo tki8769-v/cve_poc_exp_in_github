@@ -42,6 +42,10 @@ Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.
 
 - [https://github.com/Tenrion618/brscan](https://github.com/Tenrion618/brscan) : ![starts](https://img.shields.io/github/stars/Tenrion618/brscan.svg) ![forks](https://img.shields.io/github/forks/Tenrion618/brscan.svg)
 
+## CVE-2026-125812
+
+- [https://github.com/dinosn/cve-2026-125812-poc](https://github.com/dinosn/cve-2026-125812-poc) : ![starts](https://img.shields.io/github/stars/dinosn/cve-2026-125812-poc.svg) ![forks](https://img.shields.io/github/forks/dinosn/cve-2026-125812-poc.svg)
+
 ## CVE-2026-129496
 > Timezone cache use-after-free can lead to remote code execution.
 
@@ -59,6 +63,10 @@ In non-thread-safe builds, a diagnostic written to a file-based error_log during
 
 - [https://github.com/googlesky/CVE-2026-133250](https://github.com/googlesky/CVE-2026-133250) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-133250.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-133250.svg)
 
+## CVE-2026-133336
+
+- [https://github.com/Rayaauy/CVE-2026-133336](https://github.com/Rayaauy/CVE-2026-133336) : ![starts](https://img.shields.io/github/stars/Rayaauy/CVE-2026-133336.svg) ![forks](https://img.shields.io/github/forks/Rayaauy/CVE-2026-133336.svg)
+
 ## CVE-2026-133742
 
 - [https://github.com/tryformy/CVE-2026-133742](https://github.com/tryformy/CVE-2026-133742) : ![starts](https://img.shields.io/github/stars/tryformy/CVE-2026-133742.svg) ![forks](https://img.shields.io/github/forks/tryformy/CVE-2026-133742.svg)
@@ -70,6 +78,10 @@ In non-thread-safe builds, a diagnostic written to a file-based error_log during
 ## CVE-2026-18322
 
 - [https://github.com/im0xfay/CVE-2026-18322](https://github.com/im0xfay/CVE-2026-18322) : ![starts](https://img.shields.io/github/stars/im0xfay/CVE-2026-18322.svg) ![forks](https://img.shields.io/github/forks/im0xfay/CVE-2026-18322.svg)
+
+## CVE-2026-21385
+
+- [https://github.com/fancyzll/qualcomm-vulnerability-scanner](https://github.com/fancyzll/qualcomm-vulnerability-scanner) : ![starts](https://img.shields.io/github/stars/fancyzll/qualcomm-vulnerability-scanner.svg) ![forks](https://img.shields.io/github/forks/fancyzll/qualcomm-vulnerability-scanner.svg)
 
 ## CVE-2026-31431
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -105,6 +117,11 @@ That leaves an ESP-in-UDP packet made from shared pipe pages looking
 
 
 - [https://github.com/username-enzo/Fold7-Canada-TempRoot-Lock](https://github.com/username-enzo/Fold7-Canada-TempRoot-Lock) : ![starts](https://img.shields.io/github/stars/username-enzo/Fold7-Canada-TempRoot-Lock.svg) ![forks](https://img.shields.io/github/forks/username-enzo/Fold7-Canada-TempRoot-Lock.svg)
+
+## CVE-2026-45321
+
+- [https://github.com/7starL/CVE-2026-45321-Tanstack](https://github.com/7starL/CVE-2026-45321-Tanstack) : ![starts](https://img.shields.io/github/stars/7starL/CVE-2026-45321-Tanstack.svg) ![forks](https://img.shields.io/github/forks/7starL/CVE-2026-45321-Tanstack.svg)
+- [https://github.com/ghapvharmo/gha-lab-b113cc39e8](https://github.com/ghapvharmo/gha-lab-b113cc39e8) : ![starts](https://img.shields.io/github/stars/ghapvharmo/gha-lab-b113cc39e8.svg) ![forks](https://img.shields.io/github/forks/ghapvharmo/gha-lab-b113cc39e8.svg)
 
 ## CVE-2026-48907
 

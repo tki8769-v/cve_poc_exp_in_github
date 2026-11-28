@@ -618,6 +618,7 @@
 - [https://github.com/googlesky/CVE-2026-135055](https://github.com/googlesky/CVE-2026-135055) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135055.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135055.svg)
 
 ## CVE-2026-134935
+> The dell-xps-touchpad-haptics package before 1.0.0-4 for Omarchy allows local users to change ownership of a root-owned file by making their own .config/omarchy/dell-haptic.conf file a symlink to that target file.
 
 - [https://github.com/googlesky/CVE-2026-134935](https://github.com/googlesky/CVE-2026-134935) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134935.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134935.svg)
 
@@ -635,6 +636,7 @@
 - [https://github.com/cveForge/CVE-2026-134859](https://github.com/cveForge/CVE-2026-134859) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-134859.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-134859.svg)
 
 ## CVE-2026-134850
+> A security vulnerability has been detected in aceberg WatchYourLAN up to 2.1.4. Affected by this issue is the function getPortState of the file backend/internal/api/api-network.go of the component Web API. The manipulation of the argument addr leads to server-side request forgery. The attack is possible to be carried out remotely. The vendor was contacted early about this disclosure but did not respond in any way.
 
 - [https://github.com/cveForge/CVE-2026-134850](https://github.com/cveForge/CVE-2026-134850) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-134850.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-134850.svg)
 
@@ -810,6 +812,7 @@
 - [https://github.com/cveForge/CVE-2026-134753](https://github.com/cveForge/CVE-2026-134753) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-134753.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-134753.svg)
 
 ## CVE-2026-134732
+> A flaw has been found in Open Asset Import Library Assimp up to 6.0.5. This affects the function ASEImporter::InternReadFile of the file code/AssetLib/ASE/ASELoader.cpp of the component ASE File Importer. This manipulation causes out-of-bounds write. The attack is possible to be carried out remotely. The exploit has been published and may be used. Upgrading to version 6.0.6 mitigates this issue. Patch name: 7ccc44a338dcdcc81023484388126ab1a8250e94. You should upgrade the affected component.
 
 - [https://github.com/googlesky/CVE-2026-134732](https://github.com/googlesky/CVE-2026-134732) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134732.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134732.svg)
 
@@ -1097,6 +1100,8 @@ Th
 ## CVE-2026-133336
 
 - [https://github.com/googlesky/CVE-2026-133336](https://github.com/googlesky/CVE-2026-133336) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-133336.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-133336.svg)
+
+- [https://github.com/Rayaauy/CVE-2026-133336](https://github.com/Rayaauy/CVE-2026-133336) : ![starts](https://img.shields.io/github/stars/Rayaauy/CVE-2026-133336.svg) ![forks](https://img.shields.io/github/forks/Rayaauy/CVE-2026-133336.svg)
 
 ## CVE-2026-133325
 > Key exchange without entity authentication vulnerability in Apache Tomcat allowed an unauthenticated node to join a cluster when the cluster was secured with TLS 1.3 and TLS-PSK.
@@ -1518,6 +1523,7 @@ Users are recommended to u
 - [https://github.com/cveForge/CVE-2026-129837](https://github.com/cveForge/CVE-2026-129837) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-129837.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-129837.svg)
 
 ## CVE-2026-129830
+> When the rsyslog&#x27;s `imuxsock` is parsing the TAG field from a message with a accepted shorter timestamp, the cursor used to read the message fields and the remaining message length to be read are left in a inconsistent state in relation to the content in the raw message, leading the module to read one byte past the end of the buffer holding the message.
 
 - [https://github.com/googlesky/CVE-2026-129830](https://github.com/googlesky/CVE-2026-129830) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-129830.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-129830.svg)
 
@@ -2207,6 +2213,8 @@ This vulnerability was patched on 10 October 2026, and no customer action is nee
 ## CVE-2026-125812
 
 - [https://github.com/joshuavanderpoll/CVE-2026-125812](https://github.com/joshuavanderpoll/CVE-2026-125812) : ![starts](https://img.shields.io/github/stars/joshuavanderpoll/CVE-2026-125812.svg) ![forks](https://img.shields.io/github/forks/joshuavanderpoll/CVE-2026-125812.svg)
+
+- [https://github.com/dinosn/cve-2026-125812-poc](https://github.com/dinosn/cve-2026-125812-poc) : ![starts](https://img.shields.io/github/stars/dinosn/cve-2026-125812-poc.svg) ![forks](https://img.shields.io/github/forks/dinosn/cve-2026-125812-poc.svg)
 
 ## CVE-2026-125757
 > mailcow: dockerized before 2026-11 contains a server-side template injection vulnerability that allows domain administrators to execute commands in the shared rspamd container by storing a malicious domain-wide footer. Attackers can embed a Jinja macro with an os.execute default value, rendered by the rspamd MOO_FOOTER prefilter, to read or inject mail for every tenant and disable filtering.
@@ -2907,6 +2915,7 @@ This vulnerability may allow remote attackers to cause
 - [https://github.com/cveForge/CVE-2026-121481](https://github.com/cveForge/CVE-2026-121481) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-121481.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-121481.svg)
 
 ## CVE-2026-121480
+> Insufficient authorization in personal notification rules in Checkmk &lt;2.5.0p20, &lt;2.4.0p41 and 2.3.0 (EOL) allows authenticated users to receive notifications for hosts and services they are not a contact of by defining broad personal notification rules.
 
 - [https://github.com/googlesky/CVE-2026-121480](https://github.com/googlesky/CVE-2026-121480) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-121480.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-121480.svg)
 
@@ -3002,6 +3011,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 - [https://github.com/sadshade/checkpoint-gexec-poc](https://github.com/sadshade/checkpoint-gexec-poc) : ![starts](https://img.shields.io/github/stars/sadshade/checkpoint-gexec-poc.svg) ![forks](https://img.shields.io/github/forks/sadshade/checkpoint-gexec-poc.svg)
 
 ## CVE-2026-120382
+> An improper neutralization of argument delimiters in a command vulnerability in the OAuth API in Synology DiskStation Manager (DSM) before 7.1.1-42962-10, 7.2.1-69057-14, 7.2.2-72806-11, 7.3.2-86009-6, and 7.4.1-90080-2 allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks.
 
 - [https://github.com/cveForge/CVE-2026-120382](https://github.com/cveForge/CVE-2026-120382) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-120382.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-120382.svg)
 
@@ -3748,6 +3758,19 @@ Session upload progress, when enabled, can store attacker-controlled data in a s
 - [https://github.com/evenomn/CVE-2026-115252](https://github.com/evenomn/CVE-2026-115252) : ![starts](https://img.shields.io/github/stars/evenomn/CVE-2026-115252.svg) ![forks](https://img.shields.io/github/forks/evenomn/CVE-2026-115252.svg)
 
 ## CVE-2026-115232
+> In iceoryx2 versions from 0.6.0 to 0.10.0, The C API getters that copy a service&#x27;s hash into a caller-provided buffer (e.g. iox2_port_factory_pub_sub_service_hash and its other messaging protocol counterparts) write one byte past the end of the caller&#x27;s buffer when `buffer_len` is less or equal to 40. The out-of-bounds byte is the string&#x27;s NUL terminator, written at `buffer[buffer_len]`.
+
+
+
+Resolution:
+
+
+
+Resolution
+
+
+
+The bugfix is released with iceoryx2 version 0.10.1 and on main branch (commi
 
 - [https://github.com/googlesky/CVE-2026-115232](https://github.com/googlesky/CVE-2026-115232) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-115232.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-115232.svg)
 
@@ -18479,6 +18502,10 @@ issue, as the affected code is outside the OpenSSL FIPS module boundary.
 
 - [https://github.com/Breakingcircuitsllc/teampcp_shai_hulud.yar](https://github.com/Breakingcircuitsllc/teampcp_shai_hulud.yar) : ![starts](https://img.shields.io/github/stars/Breakingcircuitsllc/teampcp_shai_hulud.yar.svg) ![forks](https://img.shields.io/github/forks/Breakingcircuitsllc/teampcp_shai_hulud.yar.svg)
 
+- [https://github.com/7starL/CVE-2026-45321-Tanstack](https://github.com/7starL/CVE-2026-45321-Tanstack) : ![starts](https://img.shields.io/github/stars/7starL/CVE-2026-45321-Tanstack.svg) ![forks](https://img.shields.io/github/forks/7starL/CVE-2026-45321-Tanstack.svg)
+
+- [https://github.com/ghapvharmo/gha-lab-b113cc39e8](https://github.com/ghapvharmo/gha-lab-b113cc39e8) : ![starts](https://img.shields.io/github/stars/ghapvharmo/gha-lab-b113cc39e8.svg) ![forks](https://img.shields.io/github/forks/ghapvharmo/gha-lab-b113cc39e8.svg)
+
 ## CVE-2026-45316
  Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Prior to 0.9.3, the POST /api/v1/notes/{id}/pin endpoint performs a write operation (toggling the is_pinned field) but only checks for read permission. Users with read-only access to a shared note can pin/unpin it, which is a state-modifying action that should require write permission. This vulnerability is fixed in 0.9.3.
 
@@ -28096,6 +28123,8 @@ In the moment of this vulnerability, network permissions (`--allow-net`) are sti
 - [https://github.com/DaRkZ2012/qualcomm-vulnerability-scanner](https://github.com/DaRkZ2012/qualcomm-vulnerability-scanner) : ![starts](https://img.shields.io/github/stars/DaRkZ2012/qualcomm-vulnerability-scanner.svg) ![forks](https://img.shields.io/github/forks/DaRkZ2012/qualcomm-vulnerability-scanner.svg)
 
 - [https://github.com/zhanghangjie/CVE-2026-21385-CYL1](https://github.com/zhanghangjie/CVE-2026-21385-CYL1) : ![starts](https://img.shields.io/github/stars/zhanghangjie/CVE-2026-21385-CYL1.svg) ![forks](https://img.shields.io/github/forks/zhanghangjie/CVE-2026-21385-CYL1.svg)
+
+- [https://github.com/fancyzll/qualcomm-vulnerability-scanner](https://github.com/fancyzll/qualcomm-vulnerability-scanner) : ![starts](https://img.shields.io/github/stars/fancyzll/qualcomm-vulnerability-scanner.svg) ![forks](https://img.shields.io/github/forks/fancyzll/qualcomm-vulnerability-scanner.svg)
 
 ## CVE-2026-21250
  Untrusted pointer dereference in Windows HTTP.sys allows an authorized attacker to elevate privileges locally.

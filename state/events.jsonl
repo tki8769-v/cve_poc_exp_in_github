@@ -13620,3 +13620,8 @@
 {"cve_id": "CVE-2026-31431", "ts": "2026-11-28T17:37:40Z", "type": "new_poc", "url": "https://github.com/momokii/shirudo-poc"}
 {"cve_id": "CVE-2026-99491", "ts": "2026-11-28T17:37:51Z", "type": "new_poc", "url": "https://github.com/Subtle-profound/ExtractKit-99491"}
 {"cve_id": "CVE-2019-0708", "ts": "2026-11-28T17:40:05Z", "type": "new_poc", "url": "https://github.com/binddns/bluekeep_CVE-2019-0708_poc_to_exploit"}
+{"cve_id": "CVE-2026-125812", "ts": "2026-11-28T17:57:32Z", "type": "new_poc", "url": "https://github.com/dinosn/cve-2026-125812-poc"}
+{"cve_id": "CVE-2026-133336", "ts": "2026-11-28T17:57:33Z", "type": "new_poc", "url": "https://github.com/Rayaauy/CVE-2026-133336"}
+{"cve_id": "CVE-2026-45321", "ts": "2026-11-28T18:05:50Z", "type": "new_poc", "url": "https://github.com/ghapvharmo/gha-lab-b113cc39e8"}
+{"cve_id": "CVE-2026-45321", "ts": "2026-11-28T18:05:51Z", "type": "new_poc", "url": "https://github.com/7starL/CVE-2026-45321-Tanstack"}
+{"cve_id": "CVE-2026-21385", "ts": "2026-11-28T18:05:57Z", "type": "new_poc", "url": "https://github.com/fancyzll/qualcomm-vulnerability-scanner"}
