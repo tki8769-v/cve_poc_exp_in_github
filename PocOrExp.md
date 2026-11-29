@@ -15,6 +15,10 @@
 
 - [https://github.com/syrex1013/CVE-2026-2031226](https://github.com/syrex1013/CVE-2026-2031226) : ![starts](https://img.shields.io/github/stars/syrex1013/CVE-2026-2031226.svg) ![forks](https://img.shields.io/github/forks/syrex1013/CVE-2026-2031226.svg)
 
+## CVE-2026-138294
+
+- [https://github.com/rxsklife/CVE-2026-138294](https://github.com/rxsklife/CVE-2026-138294) : ![starts](https://img.shields.io/github/stars/rxsklife/CVE-2026-138294.svg) ![forks](https://img.shields.io/github/forks/rxsklife/CVE-2026-138294.svg)
+
 ## CVE-2026-138154
 
 - [https://github.com/drbloop2000/Postal2-RCE](https://github.com/drbloop2000/Postal2-RCE) : ![starts](https://img.shields.io/github/stars/drbloop2000/Postal2-RCE.svg) ![forks](https://img.shields.io/github/forks/drbloop2000/Postal2-RCE.svg)
@@ -709,10 +713,12 @@ This allowed a sync user belonging to one organisation to remove galaxy cluster 
 - [https://github.com/abraxas/cve-2026-135150-lab](https://github.com/abraxas/cve-2026-135150-lab) : ![starts](https://img.shields.io/github/stars/abraxas/cve-2026-135150-lab.svg) ![forks](https://img.shields.io/github/forks/abraxas/cve-2026-135150-lab.svg)
 
 ## CVE-2026-135090
+> A vulnerability was determined in humhub lets-meet up to 1.2.1. Affected by this vulnerability is the function NewInviteNotification::html of the file notifications/NewInviteNotification.php of the component Notification Rendering. Executing a manipulation can lead to cross site scripting. The attack may be performed from remote. The exploit has been publicly disclosed and may be utilized. Upgrading to version 1.2.2 addresses this issue. This patch is called 6c82534ffcb90e74229671a76caef1a8285c5
 
 - [https://github.com/googlesky/CVE-2026-135090](https://github.com/googlesky/CVE-2026-135090) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135090.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135090.svg)
 
 ## CVE-2026-135089
+> A vulnerability was found in humhub questions up to 1.1.5. Affected is an unknown function of the file widgets/views/answer.php of the component QA Module. Performing a manipulation of the argument displayName results in cross site scripting. The attack is possible to be carried out remotely. The exploit has been made public and could be used. Upgrading to version 1.1.6 is able to address this issue. The patch is named cdc39878ba457ca71271c1ec3cf05fe025e3e9fc. It is recommended to upgrade the af
 
 - [https://github.com/googlesky/CVE-2026-135089](https://github.com/googlesky/CVE-2026-135089) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135089.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135089.svg)
 
@@ -1232,6 +1238,8 @@ Users are recommended to switch to TLS 1.2 and PLDS-PSK or upgrade to version 11
 - [https://github.com/cveForge/CVE-2026-133323](https://github.com/cveForge/CVE-2026-133323) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-133323.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-133323.svg)
 
 - [https://github.com/foxcornlab/mitel-micollab-scanner](https://github.com/foxcornlab/mitel-micollab-scanner) : ![starts](https://img.shields.io/github/stars/foxcornlab/mitel-micollab-scanner.svg) ![forks](https://img.shields.io/github/forks/foxcornlab/mitel-micollab-scanner.svg)
+
+- [https://github.com/mehmet-emir-eroglu/CVE-2026-133323](https://github.com/mehmet-emir-eroglu/CVE-2026-133323) : ![starts](https://img.shields.io/github/stars/mehmet-emir-eroglu/CVE-2026-133323.svg) ![forks](https://img.shields.io/github/forks/mehmet-emir-eroglu/CVE-2026-133323.svg)
 
 ## CVE-2026-133305
 > sqlmap before 1.10.11.89 contains a credential exposure vulnerability that allows attackers to capture user-supplied Cookie and Authorization headers by redirecting requests to another host. Attackers controlling the scanned target or abusing an open redirect can make RedirectHandler.http_error_302 forward session cookies or bearer tokens to an attacker-controlled host.
@@ -2546,6 +2554,8 @@ Telco Cloud Platform 3.0, 4.x, 5.0.x, 5.1.x, 5.2 and Telco Cloud Infrastructure 
 - [https://github.com/dinosn/CVE-2026-123890](https://github.com/dinosn/CVE-2026-123890) : ![starts](https://img.shields.io/github/stars/dinosn/CVE-2026-123890.svg) ![forks](https://img.shields.io/github/forks/dinosn/CVE-2026-123890.svg)
 
 - [https://github.com/cveForge/CVE-2026-123890](https://github.com/cveForge/CVE-2026-123890) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-123890.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-123890.svg)
+
+- [https://github.com/mehmet-emir-eroglu/CVE-2026-123890](https://github.com/mehmet-emir-eroglu/CVE-2026-123890) : ![starts](https://img.shields.io/github/stars/mehmet-emir-eroglu/CVE-2026-123890.svg) ![forks](https://img.shields.io/github/forks/mehmet-emir-eroglu/CVE-2026-123890.svg)
 
 ## CVE-2026-123886
 > Spring Data Elasticsearch replaces positional placeholders in string-based @Query methods with the method arguments before it evaluates SpEL expressions in the resulting query string.
@@ -4191,6 +4201,8 @@ The specific flaw exists within the handling of PUBACK packets. The issue result
 - [https://github.com/Nguemoue/project2026_20261030_tokengate](https://github.com/Nguemoue/project2026_20261030_tokengate) : ![starts](https://img.shields.io/github/stars/Nguemoue/project2026_20261030_tokengate.svg) ![forks](https://img.shields.io/github/forks/Nguemoue/project2026_20261030_tokengate.svg)
 
 - [https://github.com/nextmend/laravel-type-juggling-auth-bypass](https://github.com/nextmend/laravel-type-juggling-auth-bypass) : ![starts](https://img.shields.io/github/stars/nextmend/laravel-type-juggling-auth-bypass.svg) ![forks](https://img.shields.io/github/forks/nextmend/laravel-type-juggling-auth-bypass.svg)
+
+- [https://github.com/douglasmun/CVE-2026-114509-LaravelGuard-lab](https://github.com/douglasmun/CVE-2026-114509-LaravelGuard-lab) : ![starts](https://img.shields.io/github/stars/douglasmun/CVE-2026-114509-LaravelGuard-lab.svg) ![forks](https://img.shields.io/github/forks/douglasmun/CVE-2026-114509-LaravelGuard-lab.svg)
 
 ## CVE-2026-114469
 > Out-of-bounds read can crash git-apply(1) when binary patch inflates to very large size
@@ -8135,6 +8147,8 @@ but the node is still queued on tsk, which
 
 - [https://github.com/Huang22333/ghostroot](https://github.com/Huang22333/ghostroot) : ![starts](https://img.shields.io/github/stars/Huang22333/ghostroot.svg) ![forks](https://img.shields.io/github/forks/Huang22333/ghostroot.svg)
 
+- [https://github.com/lovelisy/CVE-2026-98260-GhostKey](https://github.com/lovelisy/CVE-2026-98260-GhostKey) : ![starts](https://img.shields.io/github/stars/lovelisy/CVE-2026-98260-GhostKey.svg) ![forks](https://img.shields.io/github/forks/lovelisy/CVE-2026-98260-GhostKey.svg)
+
 ## CVE-2026-98258
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -10196,6 +10210,8 @@ unmarshal() verified the modification detection code only when the message was a
 - [https://github.com/jamezx32/CVE-2026-85046](https://github.com/jamezx32/CVE-2026-85046) : ![starts](https://img.shields.io/github/stars/jamezx32/CVE-2026-85046.svg) ![forks](https://img.shields.io/github/forks/jamezx32/CVE-2026-85046.svg)
 
 - [https://github.com/dexteon/cve-2026-85046-poc](https://github.com/dexteon/cve-2026-85046-poc) : ![starts](https://img.shields.io/github/stars/dexteon/cve-2026-85046-poc.svg) ![forks](https://img.shields.io/github/forks/dexteon/cve-2026-85046-poc.svg)
+
+- [https://github.com/joomo-enterprises/chrome](https://github.com/joomo-enterprises/chrome) : ![starts](https://img.shields.io/github/stars/joomo-enterprises/chrome.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/chrome.svg)
 
 ## CVE-2026-85045
  Race condition in V8 in Google Chrome prior to 152.0.7977.82 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)
@@ -17113,6 +17129,7 @@ This issue affects Apache HTTP Server: from 2.4.17 through 2.4.67.
 - [https://github.com/yym8538/CVE-2026-49975](https://github.com/yym8538/CVE-2026-49975) : ![starts](https://img.shields.io/github/stars/yym8538/CVE-2026-49975.svg) ![forks](https://img.shields.io/github/forks/yym8538/CVE-2026-49975.svg)
 
 ## CVE-2026-49965
+> DreameHome cloud API before 2026-11-19 contained an insecure direct object reference vulnerability in the POST /smart-app/meari-cloud/bindDevice endpoint that allows authenticated attackers to reassign another user&#x27;s camera to their own Dreame account. The endpoint accepted binding requests from accounts that did not own the camera, so an attacker with the camera identifiers could supply their own user identity, become the camera&#x27;s masterUid, and remove the camera from the owner&#x27;s device list, d
 
 - [https://github.com/cveForge/CVE-2026-49965](https://github.com/cveForge/CVE-2026-49965) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-49965.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-49965.svg)
 
@@ -19071,6 +19088,10 @@ Not affected:
 
 - [https://github.com/TRX-0/CVE-2026-44011-craftcms-rce](https://github.com/TRX-0/CVE-2026-44011-craftcms-rce) : ![starts](https://img.shields.io/github/stars/TRX-0/CVE-2026-44011-craftcms-rce.svg) ![forks](https://img.shields.io/github/forks/TRX-0/CVE-2026-44011-craftcms-rce.svg)
 
+## CVE-2026-43964
+
+- [https://github.com/joomo-enterprises/postfix](https://github.com/joomo-enterprises/postfix) : ![starts](https://img.shields.io/github/stars/joomo-enterprises/postfix.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/postfix.svg)
+
 ## CVE-2026-43914
  Vaultwarden is a Bitwarden-compatible server written in Rust. Prior to 1.35.4, there is a security vulnerability in Vaultwarden that allows bypassing the login brute-force protection if email 2fa is enabled. If email 2fa is enabled, the unprotected 2fa-function send_email_login (email.rs, api endpoint /api/two-factor/send-email-login) also acts as an oracle determining whether a username-password combination is correct. An attacker can abuse that endpoint to brute-force passwords without rate-limiting. This works even for users who don't have email 2fa configured. This vulnerability is fixed in 1.35.4.
 
@@ -19955,6 +19976,8 @@ remove_waiter() to cure those problems.
 - [https://github.com/Ywbjxk/iQOO-Neo3-temp-root](https://github.com/Ywbjxk/iQOO-Neo3-temp-root) : ![starts](https://img.shields.io/github/stars/Ywbjxk/iQOO-Neo3-temp-root.svg) ![forks](https://img.shields.io/github/forks/Ywbjxk/iQOO-Neo3-temp-root.svg)
 
 - [https://github.com/barmxds6ch/ghostlock-pd2156](https://github.com/barmxds6ch/ghostlock-pd2156) : ![starts](https://img.shields.io/github/stars/barmxds6ch/ghostlock-pd2156.svg) ![forks](https://img.shields.io/github/forks/barmxds6ch/ghostlock-pd2156.svg)
+
+- [https://github.com/Hazystrider/kirilock](https://github.com/Hazystrider/kirilock) : ![starts](https://img.shields.io/github/stars/Hazystrider/kirilock.svg) ![forks](https://img.shields.io/github/forks/Hazystrider/kirilock.svg)
 
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:
@@ -21140,6 +21163,10 @@ A local unprivileged user can install arbitrary RPM packages as root, including 
 - [https://github.com/0xv01d/CVE-2026-41651](https://github.com/0xv01d/CVE-2026-41651) : ![starts](https://img.shields.io/github/stars/0xv01d/CVE-2026-41651.svg) ![forks](https://img.shields.io/github/forks/0xv01d/CVE-2026-41651.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-41651](https://github.com/ashrafzaryouh/CVE-2026-41651) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-41651.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-41651.svg)
+
+## CVE-2026-41642
+
+- [https://github.com/joomo-enterprises/gobgp](https://github.com/joomo-enterprises/gobgp) : ![starts](https://img.shields.io/github/stars/joomo-enterprises/gobgp.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/gobgp.svg)
 
 ## CVE-2026-41575
  In th30d4y/IP from version 1.0.1 to before version 2.0.1, a DOM-Based Cross-Site Scripting (XSS) vulnerability was identified in an IP Reputation Checker application. Unsanitized user input was directly rendered in the browser, allowing attackers to execute arbitrary JavaScript. This issue has been patched in version 2.0.1.
@@ -45035,6 +45062,8 @@ of the register mutex lock again.
 - [https://github.com/open-flaw/CVE-2025-23061](https://github.com/open-flaw/CVE-2025-23061) : ![starts](https://img.shields.io/github/stars/open-flaw/CVE-2025-23061.svg) ![forks](https://img.shields.io/github/forks/open-flaw/CVE-2025-23061.svg)
 
 - [https://github.com/amikanev/CVE-2025-23061-LAB](https://github.com/amikanev/CVE-2025-23061-LAB) : ![starts](https://img.shields.io/github/stars/amikanev/CVE-2025-23061-LAB.svg) ![forks](https://img.shields.io/github/forks/amikanev/CVE-2025-23061-LAB.svg)
+
+- [https://github.com/avgustavo/cve-2025-23061-usp](https://github.com/avgustavo/cve-2025-23061-usp) : ![starts](https://img.shields.io/github/stars/avgustavo/cve-2025-23061-usp.svg) ![forks](https://img.shields.io/github/forks/avgustavo/cve-2025-23061-usp.svg)
 
 ## CVE-2025-23048
  In some mod_ssl configurations on Apache HTTP Server 2.4.35 through to 2.4.63, an access control bypass by trusted clients is possible using TLS 1.3 session resumption.
@@ -71650,6 +71679,8 @@ Insufficient validation in the IOCTL (Input Output Control) input buffer in AMD 
 
 - [https://github.com/waynec1eated-bot/CVE-2023-20198-Cisco-IOS-XE](https://github.com/waynec1eated-bot/CVE-2023-20198-Cisco-IOS-XE) : ![starts](https://img.shields.io/github/stars/waynec1eated-bot/CVE-2023-20198-Cisco-IOS-XE.svg) ![forks](https://img.shields.io/github/forks/waynec1eated-bot/CVE-2023-20198-Cisco-IOS-XE.svg)
 
+- [https://github.com/sweetpotatohack/cisco-iosxe-cve-2023-20198-poc](https://github.com/sweetpotatohack/cisco-iosxe-cve-2023-20198-poc) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/cisco-iosxe-cve-2023-20198-poc.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/cisco-iosxe-cve-2023-20198-poc.svg)
+
 ## CVE-2023-20178
  A vulnerability in the client update process of Cisco AnyConnect Secure Mobility Client Software for Windows and Cisco Secure Client Software for Windows could allow a low-privileged, authenticated, local attacker to elevate privileges to those of SYSTEM. The client update process is executed after a successful VPN connection is established.
 
@@ -85349,6 +85380,8 @@ Discovered by Eugene Lim of GovTech Singapore.
 - [https://github.com/xlondra/CVE-2021-41773](https://github.com/xlondra/CVE-2021-41773) : ![starts](https://img.shields.io/github/stars/xlondra/CVE-2021-41773.svg) ![forks](https://img.shields.io/github/forks/xlondra/CVE-2021-41773.svg)
 
 - [https://github.com/YunesMa/CVE-2021-41773](https://github.com/YunesMa/CVE-2021-41773) : ![starts](https://img.shields.io/github/stars/YunesMa/CVE-2021-41773.svg) ![forks](https://img.shields.io/github/forks/YunesMa/CVE-2021-41773.svg)
+
+- [https://github.com/Axe1592-code/CVE-2021-41773](https://github.com/Axe1592-code/CVE-2021-41773) : ![starts](https://img.shields.io/github/stars/Axe1592-code/CVE-2021-41773.svg) ![forks](https://img.shields.io/github/forks/Axe1592-code/CVE-2021-41773.svg)
 
 ## CVE-2021-41753
  A denial-of-service attack in WPA2, and WPA3-SAE authentication methods in D-Link DIR-X1560, v1.04B04, and DIR-X6060, v1.11B04 allows a remote unauthenticated attacker to disconnect a wireless client via sending specific spoofed SAE authentication frames.

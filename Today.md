@@ -17,11 +17,16 @@
 
 ## CVE-2021-41773
 
+- [https://github.com/Axe1592-code/CVE-2021-41773](https://github.com/Axe1592-code/CVE-2021-41773) : ![starts](https://img.shields.io/github/stars/Axe1592-code/CVE-2021-41773.svg) ![forks](https://img.shields.io/github/forks/Axe1592-code/CVE-2021-41773.svg)
 - [https://github.com/YunesMa/CVE-2021-41773](https://github.com/YunesMa/CVE-2021-41773) : ![starts](https://img.shields.io/github/stars/YunesMa/CVE-2021-41773.svg) ![forks](https://img.shields.io/github/forks/YunesMa/CVE-2021-41773.svg)
 
 ## CVE-2022-42889
 
 - [https://github.com/Zhaoyi-Fan/text4shell-request-poc](https://github.com/Zhaoyi-Fan/text4shell-request-poc) : ![starts](https://img.shields.io/github/stars/Zhaoyi-Fan/text4shell-request-poc.svg) ![forks](https://img.shields.io/github/forks/Zhaoyi-Fan/text4shell-request-poc.svg)
+
+## CVE-2023-20198
+
+- [https://github.com/sweetpotatohack/cisco-iosxe-cve-2023-20198-poc](https://github.com/sweetpotatohack/cisco-iosxe-cve-2023-20198-poc) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/cisco-iosxe-cve-2023-20198-poc.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/cisco-iosxe-cve-2023-20198-poc.svg)
 
 ## CVE-2024-0582
 > A memory leak flaw was found in the Linux kernel’s io_uring functionality in how a user registers a buffer ring with IORING_REGISTER_PBUF_RING, mmap() it, and then frees it. This flaw allows a local user to crash or potentially escalate their privileges on the system.
@@ -32,6 +37,10 @@
 
 - [https://github.com/stevenhainley/frameeagle](https://github.com/stevenhainley/frameeagle) : ![starts](https://img.shields.io/github/stars/stevenhainley/frameeagle.svg) ![forks](https://img.shields.io/github/forks/stevenhainley/frameeagle.svg)
 
+## CVE-2025-23061
+
+- [https://github.com/avgustavo/cve-2025-23061-usp](https://github.com/avgustavo/cve-2025-23061-usp) : ![starts](https://img.shields.io/github/stars/avgustavo/cve-2025-23061-usp.svg) ![forks](https://img.shields.io/github/forks/avgustavo/cve-2025-23061-usp.svg)
+
 ## CVE-2026-111183
 > GStreamer rtpL16depay Heap-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of GStreamer. Interaction with this library is required to exploit this vulnerability but attack vectors may vary depending on the implementation.
 
@@ -39,14 +48,31 @@ The specific flaw exists within the processing of RTP payload elements. The issu
 
 - [https://github.com/googlesky/CVE-2026-111183](https://github.com/googlesky/CVE-2026-111183) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-111183.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-111183.svg)
 
+## CVE-2026-114509
+> Laravel is a web application framework. Prior to 12.68.0 and 13.29.0, TokenGuard configured as a standard token-based API guard does not reject a crafted non-string credential. Under affected MySQL or MariaDB configurations, the authentication lookup can match an unintended existing user, allowing an unauthenticated attacker to bypass authentication and take over an account on routes protected by TokenGuard. This issue is fixed in versions 12.68.0 and 13.29.0.
+
+- [https://github.com/douglasmun/CVE-2026-114509-LaravelGuard-lab](https://github.com/douglasmun/CVE-2026-114509-LaravelGuard-lab) : ![starts](https://img.shields.io/github/stars/douglasmun/CVE-2026-114509-LaravelGuard-lab.svg) ![forks](https://img.shields.io/github/forks/douglasmun/CVE-2026-114509-LaravelGuard-lab.svg)
+
 ## CVE-2026-11824
 > SQLite before 3.53.2 contains a heap-based buffer overflow vulnerability in the FTS5 full-text search extension that allows attackers to cause a crash or execute arbitrary code by supplying a crafted database with malicious continuation page metadata specifying a szLeaf value smaller than 4. Attackers can trigger an integer underflow in fts5ChunkIterate() causing an inflated remaining byte count during FTS5 MATCH query processing, leading to a heap buffer overflow of attacker-controlled data in 
 
 - [https://github.com/googlesky/CVE-2026-11824](https://github.com/googlesky/CVE-2026-11824) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-11824.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-11824.svg)
 
+## CVE-2026-123890
+> VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service.
+Affected versions: 9.1.x (fixed in 9.1.1.0200); 9.0.x (fixed in 9.0.2.0200); 8.0 (fixed in 8.0 U3m); 5.x (fixed in 5.2.5).
+Telco Cloud Platform 3.0, 4.x, 5.0.x, 5.1.x, 5.2 and Telco Cloud Infrastructure 3.0 are also affected (see KB463116).
+
+- [https://github.com/mehmet-emir-eroglu/CVE-2026-123890](https://github.com/mehmet-emir-eroglu/CVE-2026-123890) : ![starts](https://img.shields.io/github/stars/mehmet-emir-eroglu/CVE-2026-123890.svg) ![forks](https://img.shields.io/github/forks/mehmet-emir-eroglu/CVE-2026-123890.svg)
+
 ## CVE-2026-125812
 
 - [https://github.com/foxcornlab/wp-rocket-scanner](https://github.com/foxcornlab/wp-rocket-scanner) : ![starts](https://img.shields.io/github/stars/foxcornlab/wp-rocket-scanner.svg) ![forks](https://img.shields.io/github/forks/foxcornlab/wp-rocket-scanner.svg)
+
+## CVE-2026-133323
+> A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct a blind command injection attack due to insufficient parameter sanitization. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. This is MTLVULN-1864.
+
+- [https://github.com/mehmet-emir-eroglu/CVE-2026-133323](https://github.com/mehmet-emir-eroglu/CVE-2026-133323) : ![starts](https://img.shields.io/github/stars/mehmet-emir-eroglu/CVE-2026-133323.svg) ![forks](https://img.shields.io/github/forks/mehmet-emir-eroglu/CVE-2026-133323.svg)
 
 ## CVE-2026-137907
 
@@ -55,6 +81,14 @@ The specific flaw exists within the processing of RTP payload elements. The issu
 ## CVE-2026-138154
 
 - [https://github.com/drbloop2000/Postal2-RCE](https://github.com/drbloop2000/Postal2-RCE) : ![starts](https://img.shields.io/github/stars/drbloop2000/Postal2-RCE.svg) ![forks](https://img.shields.io/github/forks/drbloop2000/Postal2-RCE.svg)
+
+## CVE-2026-138294
+
+- [https://github.com/rxsklife/CVE-2026-138294](https://github.com/rxsklife/CVE-2026-138294) : ![starts](https://img.shields.io/github/stars/rxsklife/CVE-2026-138294.svg) ![forks](https://img.shields.io/github/forks/rxsklife/CVE-2026-138294.svg)
+
+## CVE-2026-41642
+
+- [https://github.com/joomo-enterprises/gobgp](https://github.com/joomo-enterprises/gobgp) : ![starts](https://img.shields.io/github/stars/joomo-enterprises/gobgp.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/gobgp.svg)
 
 ## CVE-2026-43284
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -101,14 +135,23 @@ problems:
 
   1) the rbtree dequeue happens without waiter::task::pi_l
 
+- [https://github.com/Hazystrider/kirilock](https://github.com/Hazystrider/kirilock) : ![starts](https://img.shields.io/github/stars/Hazystrider/kirilock.svg) ![forks](https://img.shields.io/github/forks/Hazystrider/kirilock.svg)
 - [https://github.com/Ywbjxk/iQOO-Neo3-temp-root](https://github.com/Ywbjxk/iQOO-Neo3-temp-root) : ![starts](https://img.shields.io/github/stars/Ywbjxk/iQOO-Neo3-temp-root.svg) ![forks](https://img.shields.io/github/forks/Ywbjxk/iQOO-Neo3-temp-root.svg)
 - [https://github.com/barmxds6ch/ghostlock-pd2156](https://github.com/barmxds6ch/ghostlock-pd2156) : ![starts](https://img.shields.io/github/stars/barmxds6ch/ghostlock-pd2156.svg) ![forks](https://img.shields.io/github/forks/barmxds6ch/ghostlock-pd2156.svg)
 - [https://github.com/djakh564/LIO-AL00-Proot](https://github.com/djakh564/LIO-AL00-Proot) : ![starts](https://img.shields.io/github/stars/djakh564/LIO-AL00-Proot.svg) ![forks](https://img.shields.io/github/forks/djakh564/LIO-AL00-Proot.svg)
+
+## CVE-2026-43964
+
+- [https://github.com/joomo-enterprises/postfix](https://github.com/joomo-enterprises/postfix) : ![starts](https://img.shields.io/github/stars/joomo-enterprises/postfix.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/postfix.svg)
 
 ## CVE-2026-7473
 > On affected platforms running Arista EOS where a tunnel decapsulation configuration—such as VXLAN (Virtual Extensible LAN), decap-groups, or a GRE (Generic Routing Encapsulation) tunnel interface—is present, the switch will incorrectly decapsulate and forward other unexpected tunneled packet with a destination IP matching its configured decapsulation IP. This occurs because the switch does not verify the tunnel protocol type, potentially leading to the unexpected processing of non-configured tun
 
 - [https://github.com/joomo-enterprises/arista-eos](https://github.com/joomo-enterprises/arista-eos) : ![starts](https://img.shields.io/github/stars/joomo-enterprises/arista-eos.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/arista-eos.svg)
+
+## CVE-2026-85046
+
+- [https://github.com/joomo-enterprises/chrome](https://github.com/joomo-enterprises/chrome) : ![starts](https://img.shields.io/github/stars/joomo-enterprises/chrome.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/chrome.svg)
 
 ## CVE-2026-88771
 > Improper input validation vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.
@@ -124,6 +167,21 @@ This issue affects ADC: before 14.1-73.37, before 13.1-64.23, before 14.1-73.37 
 ## CVE-2026-94476
 
 - [https://github.com/toanln-cov/CVE-2026-94476](https://github.com/toanln-cov/CVE-2026-94476) : ![starts](https://img.shields.io/github/stars/toanln-cov/CVE-2026-94476.svg) ![forks](https://img.shields.io/github/forks/toanln-cov/CVE-2026-94476.svg)
+
+## CVE-2026-98260
+> In the Linux kernel, the following vulnerability has been resolved:
+
+exec: Cleanup POSIX timers right after de_thread()
+
+A per-thread CPU timer holds a reference to the PID of the thread it is
+attached to and, while it is armed, its node is queued in that thread&#x27;s
+posix_cputimers. The task is looked up by that PID.
+
+When a non-leader thread exec()s, de_thread() changes which task owns
+that PID. pid_task(timer-&gt;it.cpu.pid, PIDTYPE_PID) then returns NULL,
+but the node is still queued on tsk, which
+
+- [https://github.com/lovelisy/CVE-2026-98260-GhostKey](https://github.com/lovelisy/CVE-2026-98260-GhostKey) : ![starts](https://img.shields.io/github/stars/lovelisy/CVE-2026-98260-GhostKey.svg) ![forks](https://img.shields.io/github/forks/lovelisy/CVE-2026-98260-GhostKey.svg)
 
 ## CVE-2026-99491
 > In the Linux kernel, the following vulnerability has been resolved:

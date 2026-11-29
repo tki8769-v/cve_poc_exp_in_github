@@ -13667,3 +13667,23 @@
 {"cve_id": "CVE-2026-12429", "ts": "2026-11-29T14:53:59Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-12431", "ts": "2026-11-29T14:54:00Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-12543", "ts": "2026-11-29T14:54:03Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-121994", "ts": "2026-11-29T23:08:44Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-121995", "ts": "2026-11-29T23:08:46Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-121996", "ts": "2026-11-29T23:08:47Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-121997", "ts": "2026-11-29T23:08:49Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-123151", "ts": "2026-11-29T23:08:53Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-12429", "ts": "2026-11-29T23:08:57Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-12431", "ts": "2026-11-29T23:08:58Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-12543", "ts": "2026-11-29T23:09:02Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-123890", "ts": "2026-11-29T23:20:44Z", "type": "new_poc", "url": "https://github.com/mehmet-emir-eroglu/CVE-2026-123890"}
+{"cve_id": "CVE-2026-138294", "ts": "2026-11-29T23:20:44Z", "type": "new_poc", "url": "https://github.com/rxsklife/CVE-2026-138294"}
+{"cve_id": "CVE-2021-41773", "ts": "2026-11-29T23:20:44Z", "type": "new_poc", "url": "https://github.com/Axe1592-code/CVE-2021-41773"}
+{"cve_id": "CVE-2026-133323", "ts": "2026-11-29T23:20:46Z", "type": "new_poc", "url": "https://github.com/mehmet-emir-eroglu/CVE-2026-133323"}
+{"cve_id": "CVE-2025-23061", "ts": "2026-11-29T23:20:46Z", "type": "new_poc", "url": "https://github.com/avgustavo/cve-2025-23061-usp"}
+{"cve_id": "CVE-2026-98260", "ts": "2026-11-29T23:20:47Z", "type": "new_poc", "url": "https://github.com/lovelisy/CVE-2026-98260-GhostKey"}
+{"cve_id": "CVE-2026-114509", "ts": "2026-11-29T23:20:47Z", "type": "new_poc", "url": "https://github.com/douglasmun/CVE-2026-114509-LaravelGuard-lab"}
+{"cve_id": "CVE-2023-20198", "ts": "2026-11-29T23:20:47Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/cisco-iosxe-cve-2023-20198-poc"}
+{"cve_id": "CVE-2026-43964", "ts": "2026-11-29T23:20:47Z", "type": "new_poc", "url": "https://github.com/joomo-enterprises/postfix"}
+{"cve_id": "CVE-2026-85046", "ts": "2026-11-29T23:20:48Z", "type": "new_poc", "url": "https://github.com/joomo-enterprises/chrome"}
+{"cve_id": "CVE-2026-41642", "ts": "2026-11-29T23:20:49Z", "type": "new_poc", "url": "https://github.com/joomo-enterprises/gobgp"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-11-29T23:20:49Z", "type": "new_poc", "url": "https://github.com/Hazystrider/kirilock"}

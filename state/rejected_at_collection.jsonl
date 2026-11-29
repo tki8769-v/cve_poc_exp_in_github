@@ -4500,3 +4500,5 @@
 {"cve_id": "CVE-2026-9999", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T14:50:22Z", "url": "https://github.com/01luyicheng/CVE-2026-99999-exploit", "url_ids": ["CVE-2026-99999"]}
 {"cve_id": "CVE-2026-9999", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T14:50:22Z", "url": "https://github.com/01luyicheng/CVE-2026-99999-analysis", "url_ids": ["CVE-2026-99999"]}
 {"cve_id": "CVE-2026-9999", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T14:50:22Z", "url": "https://github.com/nsrg-fmlorg/kpatch-alma-cve-2026-99999", "url_ids": ["CVE-2026-99999"]}
+{"cve_id": "CVE-2023-2732", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T23:24:04Z", "url": "https://github.com/Malwareman007/CVE-2023-27326", "url_ids": ["CVE-2023-27326"]}
+{"cve_id": "CVE-2025-4460", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T23:28:57Z", "url": "https://github.com/mr-xmen786/CVE-2025-44608", "url_ids": ["CVE-2025-44608"]}
