@@ -4486,3 +4486,5 @@
 {"cve_id": "CVE-2024-2319", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T03:02:34Z", "url": "https://github.com/l00neyhacker/CVE-2024-23199", "url_ids": ["CVE-2024-23199"]}
 {"cve_id": "CVE-2024-5737", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T03:02:53Z", "url": "https://github.com/DelspoN/CVE-2024-57376", "url_ids": ["CVE-2024-57376"]}
 {"cve_id": "CVE-2024-5737", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T03:02:53Z", "url": "https://github.com/rxerium/CVE-2024-57378", "url_ids": ["CVE-2024-57378"]}
+{"cve_id": "CVE-2026-8196", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T14:29:43Z", "url": "https://github.com/BarwSirati/CVE-2026-81963-TrustedDpx", "url_ids": ["CVE-2026-81963"]}
+{"cve_id": "CVE-2026-8196", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T14:29:43Z", "url": "https://github.com/cveForge/CVE-2026-81962", "url_ids": ["CVE-2026-81962"]}

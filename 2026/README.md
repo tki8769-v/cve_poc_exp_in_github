@@ -431,116 +431,186 @@
 - [https://github.com/googlesky/CVE-2026-135288](https://github.com/googlesky/CVE-2026-135288) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135288.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135288.svg)
 
 ## CVE-2026-135260
+> MISP contains multiple flaws in its login and one-time-password (OTP) brute-force lockout mechanism that collectively weaken authentication protection.
+
+- Lockout counter bypass: the lockout stored and matched usernames using a single-byte case-fold function. An email address containing a non-ASCII capital letter (for example a Latin-1 or Cyrillic uppercase) was never counted toward the lockout threshold, allowing unlimited failed login attempts against that account.
+- Collation-folding authenti
 
 - [https://github.com/googlesky/CVE-2026-135260](https://github.com/googlesky/CVE-2026-135260) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135260.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135260.svg)
 
 ## CVE-2026-135259
+> MISP contains a type confusion vulnerability in the authentication key creation endpoint. When a user submits a floating-point value as the target user identifier, the authorization check truncates the value to an integer (matching the attacker&#x27;s own account), while the persistence layer rounds the same value to a different integer (the next account in the sequence). This discrepancy allows an authenticated user with key-creation permission to generate an API authentication key belonging to anot
 
 - [https://github.com/googlesky/CVE-2026-135259](https://github.com/googlesky/CVE-2026-135259) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135259.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135259.svg)
 
 ## CVE-2026-135257
+> MISP contains an improper output sanitization vulnerability in the Zeek (Bro) intelligence export functionality.
+
+The export module constructs tab-separated lines for downstream Zeek/Bro intelligence feeds. The sanitization routine was intended to strip tab, newline, and carriage-return characters from user-controlled fields (organisation names and attribute values) before they were embedded into the export line format. However, the sanitization pipeline applied character replacement before HTML
 
 - [https://github.com/googlesky/CVE-2026-135257](https://github.com/googlesky/CVE-2026-135257) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135257.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135257.svg)
 
 ## CVE-2026-135256
+> MISP contains a Regular Expression Denial of Service (ReDoS) vulnerability in its Warninglist feature. Warninglist entries of type &quot;regex&quot; are evaluated against attribute values without any backtracking limit. An authenticated user with permission to add or import warninglist entries can supply a crafted regular expression pattern that triggers excessive backtracking in the PCRE engine, causing sustained CPU consumption and denial of service.
+
+Additionally, imported warninglists were not validat
 
 - [https://github.com/googlesky/CVE-2026-135256](https://github.com/googlesky/CVE-2026-135256) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135256.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135256.svg)
 
 ## CVE-2026-135253
+> MISP&#x27;s NIDS rule export functionality for Snort and Suricata formats does not properly escape user-controlled data before embedding it into generated rule text. Attribute values, tag names, and URL paths are inserted directly into rule options (msg, metadata, content matches) without neutralizing characters that are syntactically significant in the NIDS rule grammar, such as double quotes, semicolons, backslashes, commas, and control characters.
+
+An authenticated user with the ability to create 
 
 - [https://github.com/googlesky/CVE-2026-135253](https://github.com/googlesky/CVE-2026-135253) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135253.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135253.svg)
 
 ## CVE-2026-135252
+> MISP contains a Server-Side Request Forgery (SSRF) vulnerability in its feed and sync HTTP request handling. When the application uses libcurl as the HTTP transport, the CURLOPT_FOLLOWLOCATION option was enabled by default, causing the library to automatically follow HTTP redirects without the application&#x27;s own per-hop validation logic being invoked.
+
+- Feed requests: MISP implements its own redirect validation for feed sources, but libcurl was following redirects before that validation could ex
 
 - [https://github.com/googlesky/CVE-2026-135252](https://github.com/googlesky/CVE-2026-135252) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135252.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135252.svg)
 
 ## CVE-2026-135250
+> MISP contains a denial-of-service vulnerability in its image processing pipeline. When generating attachment thumbnails or rendering event graph preview images, the application decodes user-supplied image data using the GD library without first validating the declared pixel dimensions in the image header.
+
+Because GD allocates its pixel buffers outside the scope of PHP&#x27;s memory_limit directive, a crafted image with an extremely large declared resolution (for example, 20000 x 20000 pixels) can tr
 
 - [https://github.com/googlesky/CVE-2026-135250](https://github.com/googlesky/CVE-2026-135250) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135250.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135250.svg)
 
 ## CVE-2026-135249
+> MISP accepted compressed HTTP request bodies (gzip, brotli, zstd) and decompressed them before authentication was performed, with no limit on the size of the resulting decompressed data. An unauthenticated attacker could send a small compressed payload that expands to a very large decompressed body, exhausting server memory and causing a denial of service. Brotli and zstd, with their high compression ratios, made the attack particularly effective.
+
+The vulnerability required no authentication an
 
 - [https://github.com/googlesky/CVE-2026-135249](https://github.com/googlesky/CVE-2026-135249) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135249.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135249.svg)
 
 ## CVE-2026-135248
+> MISP contains a vulnerability in its password reset (forgot password) functionality where the base URL used to construct the reset link sent by email could be derived from the HTTP request&#x27;s Host header rather than from an explicitly configured value.
+
+An unauthenticated attacker can send a crafted request with a malicious Host header. If the application&#x27;s base URL was not explicitly configured (MISP.baseurl or MISP.external_baseurl), the bootstrap would derive it from the request, and the resul
 
 - [https://github.com/googlesky/CVE-2026-135248](https://github.com/googlesky/CVE-2026-135248) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135248.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135248.svg)
 
 ## CVE-2026-135247
+> MISP&#x27;s LinOTPAuth plugin, used for one-time-password authentication against a LinOTP server, did not enforce TLS server certificate verification when the LinOTPAuth.verifyssl configuration option was not explicitly set. In a default or minimally configured deployment, the authentication request to the LinOTP server was sent without peer or peer-name certificate validation, effectively allowing self-signed or spoofed certificates.
+
+An attacker with a network position between the MISP instance and
 
 - [https://github.com/googlesky/CVE-2026-135247](https://github.com/googlesky/CVE-2026-135247) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135247.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135247.svg)
 
 ## CVE-2026-135245
+> MISP&#x27;s LDAP authentication components (LdapAuth plugin and Apache LDAP authentication) unconditionally re-enabled user accounts that had been disabled by an administrator. During the user provisioning or update step of an LDAP login, the disabled flag was reset to enabled regardless of the account&#x27;s current state.
+
+This allowed any user with valid LDAP credentials to bypass an administrative disable action simply by authenticating, effectively nullifying the ability to revoke access through acco
 
 - [https://github.com/googlesky/CVE-2026-135245](https://github.com/googlesky/CVE-2026-135245) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135245.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135245.svg)
 
 ## CVE-2026-135244
+> MISP trusted client-supplied forwarded IP headers (such as X-Forwarded-For) without verifying that the request originated from a known proxy or that the value was a valid IP address. The configured header value was accepted as the authoritative client IP for all security-relevant functions.
+
+An unauthenticated remote attacker could forge the forwarded header to:
+- Bypass IP-based restrictions on API authentication keys
+- Evade brute-force / rate-limiting protection
+- Inject arbitrary values into
 
 - [https://github.com/googlesky/CVE-2026-135244](https://github.com/googlesky/CVE-2026-135244) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135244.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135244.svg)
 
 ## CVE-2026-135243
+> MISP contains an authorization bypass vulnerability in the handling of sightings during server synchronization and bulk operations. The vulnerability allows a remote attacker with access to a synchronized MISP instance to pull sightings for events that are not shared with their organization or community. The sighting pull mechanism previously executed with elevated privileges and accepted event identifiers without verifying that the local event was authorized for sharing with the remote server. 
 
 - [https://github.com/googlesky/CVE-2026-135243](https://github.com/googlesky/CVE-2026-135243) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135243.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135243.svg)
 
 ## CVE-2026-135242
+> MISP contains an authorization flaw in the Sharing Group Blueprint execution path. When a blueprint is executed, it rewrites the organisation roster of the associated sharing group. The check verifying that the blueprint&#x27;s owning organisation still holds the right to extend (modify) that group was performed only once, at the time the blueprint was created. It was not re-evaluated at execution time.
+
+As a result, an organisation that subsequently lost its extend permission or was entirely removed
 
 - [https://github.com/googlesky/CVE-2026-135242](https://github.com/googlesky/CVE-2026-135242) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135242.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135242.svg)
 
 ## CVE-2026-135241
+> MISP contains an authorization bypass vulnerability in the handling of Galaxy and Galaxy Cluster publish/unpublish operations. The application failed to enforce consistent permission checks when users attempted to unpublish a Galaxy or Galaxy Cluster. Specifically, the unpublish action only required the &#x27;perm_galaxy_editor&#x27; permission, whereas the publish action required both &#x27;perm_galaxy_editor&#x27; and &#x27;perm_publish&#x27;.
+
+This inconsistency allowed a user from a different organization who possessed t
 
 - [https://github.com/googlesky/CVE-2026-135241](https://github.com/googlesky/CVE-2026-135241) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135241.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135241.svg)
 
 ## CVE-2026-135239
+> MISP contains an authorization flaw in the data capture and import paths for events, galaxies, galaxy clusters, analyst data, and sightings. A user who is neither a sync user nor a site admin could create or import records attributed to an organisation other than their own, or cause the creation of a new organisation from a payload-supplied identifier.
+
+The root cause is an inconsistent authorization check: the code validated one representation of the creator organisation (for example a numeric 
 
 - [https://github.com/googlesky/CVE-2026-135239](https://github.com/googlesky/CVE-2026-135239) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135239.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135239.svg)
 
 ## CVE-2026-135237
+> MISP contains a DOM-based Cross-Site Scripting (XSS) vulnerability in the event report element rendering pipeline. The client-side sanitization function used to prepare values for doT templates only escaped ampersand, less-than, and greater-than characters. However, the templates place these values inside double-quoted HTML attributes. Because double-quote and single-quote characters were not escaped, a user with the ability to author or modify report element values could inject a quote characte
 
 - [https://github.com/googlesky/CVE-2026-135237](https://github.com/googlesky/CVE-2026-135237) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135237.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135237.svg)
 
 ## CVE-2026-135236
+> MISP contains a stored cross-site scripting (XSS) vulnerability in its map attachment rendering. When a GPX or GeoJSON file is uploaded as an attachment to a MISP event, the waypoint names (GPX) and property names and values (GeoJSON) are inserted into Leaflet map popups without HTML escaping. Because Leaflet renders popup content as raw HTML, any markup or script embedded in those fields is executed in the browser of every user who views the map and interacts with the affected marker or icon.
+
+
 
 - [https://github.com/googlesky/CVE-2026-135236](https://github.com/googlesky/CVE-2026-135236) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135236.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135236.svg)
 
 ## CVE-2026-135235
+> MISP contains a stored cross-site script (XSS) vulnerability in the event review page used for merge, import, and enrichment workflows.
+
+Object references displayed on this page include the UUID, name, and meta-category of the referenced object. These values originate from imported data (another event, a module result, or an import file) and were rendered into the HTML output without any encoding or sanitization.
+
+An attacker who can supply or influence imported MISP-format data can embed arbitr
 
 - [https://github.com/googlesky/CVE-2026-135235](https://github.com/googlesky/CVE-2026-135235) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135235.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135235.svg)
 
 ## CVE-2026-135233
+> MISP&#x27;s interactive CLI shell, when used to edit or disable a user account, did not update the user record&#x27;s modification timestamp. The application&#x27;s session validation mechanism relies on this timestamp to detect that a user&#x27;s record has changed and to reload the user&#x27;s state in all active sessions.
+
+As a result, a user who was disabled or had their role or permissions modified through the CLI would retain their existing authenticated session and continue to operate with their previous privileg
 
 - [https://github.com/googlesky/CVE-2026-135233](https://github.com/googlesky/CVE-2026-135233) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135233.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135233.svg)
 
 ## CVE-2026-135232
+> MISP Collections retained a sharing group reference (sharing_group_id) even when the collection&#x27;s distribution level was below 4 (i.e., not restricted to a sharing group). As a result, the sharing group name and UUID were displayed in the collection index and view endpoints to any user who could see the collection, regardless of whether that user was a member of the sharing group. Additionally, when collections were pushed to remote MISP servers, the sharing group data was included in the push p
 
 - [https://github.com/googlesky/CVE-2026-135232](https://github.com/googlesky/CVE-2026-135232) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135232.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135232.svg)
 
 ## CVE-2026-135231
+> MISP contains an authorization bypass in the galaxy cluster detachment functionality. Users holding the sync role permission were incorrectly exempted from the tagger and organisation ownership checks when detaching galaxy clusters from events or attributes.
+
+This allowed a sync user belonging to one organisation to remove galaxy cluster associations (threat intelligence tags) from events and attributes owned by a different organisation. The sync permission was intended for replication workflows
 
 - [https://github.com/googlesky/CVE-2026-135231](https://github.com/googlesky/CVE-2026-135231) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135231.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135231.svg)
 
 ## CVE-2026-135213
+> Worklenz before 3.4.3 contains an insecure direct object reference vulnerability in GET /api/v1/activity-logs/:id that allows authenticated users to read other teams&#x27; task activity logs because it lacks the verifyTaskAccess middleware. Attackers who know another team&#x27;s task UUID can retrieve reporter and assignee names and avatars plus the full timeline of status, priority, label and estimation changes.
 
 - [https://github.com/googlesky/CVE-2026-135213](https://github.com/googlesky/CVE-2026-135213) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135213.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135213.svg)
 
 ## CVE-2026-135212
+> AiSOC before 23.6.1 contains a missing authorization vulnerability in the agents service that allows authenticated users to read other tenants&#x27; investigation runs by supplying their run_id. Attackers can query GET /api/v1/investigations/{run_id}, report variants, the WebSocket stream, or agent-runs routes to obtain audit logs, forensic output, and incident reports.
 
 - [https://github.com/googlesky/CVE-2026-135212](https://github.com/googlesky/CVE-2026-135212) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135212.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135212.svg)
 
 ## CVE-2026-135211
+> BISHENG before 3.0.0 contains a missing authentication vulnerability in the /api/v2/workflow/invoke and /api/v2/workflow/stop routes that allows unauthenticated attackers to run workflows as the administrator. Attackers knowing a workflow UUID can supply an override replacing a Code node&#x27;s code parameter with Python passed to exec(), achieving remote code execution, or stop other users&#x27; workflow sessions.
 
 - [https://github.com/cveForge/CVE-2026-135211](https://github.com/cveForge/CVE-2026-135211) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-135211.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-135211.svg)
 
 ## CVE-2026-135210
+> Plane before 1.5.0 contains a missing authorization vulnerability in WorkspaceDraftIssueViewSet that allows authenticated workspace members to create drafts in unauthorized projects by supplying an arbitrary project_id. Attackers can convert drafts into work items in private or removed-from projects with chosen title, state, assignees, cycle_id and module_ids, triggering notifications and disclosing project membership.
 
 - [https://github.com/googlesky/CVE-2026-135210](https://github.com/googlesky/CVE-2026-135210) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135210.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135210.svg)
 
 ## CVE-2026-135208
+> Kerberos Agent before 3.14.4 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge administrator tokens because JWTMiddleWare() falls back to the hard-coded key TOBECHANGED. Attackers can sign HS256 tokens with arbitrary username and role claims to access /api and /config routes, exposing RTSP, ONVIF, Hub and encryption keys, rewriting configuration, and stopping the camera.
 
 - [https://github.com/cveForge/CVE-2026-135208](https://github.com/cveForge/CVE-2026-135208) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-135208.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-135208.svg)
 
 - [https://github.com/googlesky/CVE-2026-135208](https://github.com/googlesky/CVE-2026-135208) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135208.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135208.svg)
 
 ## CVE-2026-135207
+> Healthchecks before 4.4 contains a verification bypass vulnerability that allows project users to mark arbitrary email addresses as verified because Channel.make_token() omits the email address. Attackers can verify an address they control, change the integration to a victim address, then reuse the original link to send unsolicited alert emails.
 
 - [https://github.com/googlesky/CVE-2026-135207](https://github.com/googlesky/CVE-2026-135207) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135207.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135207.svg)
 
@@ -1040,6 +1110,7 @@ Affected connections include:
 - [https://github.com/cveForge/CVE-2026-133648](https://github.com/cveForge/CVE-2026-133648) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-133648.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-133648.svg)
 
 ## CVE-2026-133632
+> In astro-airflow-mcp 0.5.0 through 0.9.1, the af CLI and the MCP server send telemetry from a Python subprocess that can import modules from the current working directory. If a user runs an af command or an MCP tool call from inside a project that contains an attacker-supplied json.py, that file runs with the user&#x27;s privileges. Users who only run the tool in projects they trust are not affected. Fixed in 0.9.2; in earlier versions, setting AF_TELEMETRY_DISABLED=1 prevents it.
 
 - [https://github.com/googlesky/CVE-2026-133632](https://github.com/googlesky/CVE-2026-133632) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-133632.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-133632.svg)
 
@@ -1299,6 +1370,10 @@ Users are recommended to switch to TLS 1.2 and PLDS-PSK or upgrade to version 11
 - [https://github.com/googlesky/CVE-2026-132825](https://github.com/googlesky/CVE-2026-132825) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-132825.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-132825.svg)
 
 ## CVE-2026-132779
+> When NGINX Plus or NGINX Open Source is configured to use TLS 1.3 early data using the ssl_early_data on directive, an attacker can use a specially crafted TLS 1.3 connection to drive an NGINX worker into a tight loop in which it repeatedly retries the same send without ever making progress. The worker continues accepting new connections and handling existing ones, but one CPU core is pinned at 100%.
+
+Impact:
+System performance can degrade until the NGINX worker process is either forced to resta
 
 - [https://github.com/suominen/CVE-2026-132779](https://github.com/suominen/CVE-2026-132779) : ![starts](https://img.shields.io/github/stars/suominen/CVE-2026-132779.svg) ![forks](https://img.shields.io/github/forks/suominen/CVE-2026-132779.svg)
 
@@ -1532,6 +1607,7 @@ Users are recommended to u
 - [https://github.com/cveForge/CVE-2026-129987](https://github.com/cveForge/CVE-2026-129987) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-129987.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-129987.svg)
 
 ## CVE-2026-129975
+> A flaw was found in gpgme. When processing crafted input, an early return following memory reallocation can leave internal buffer pointers referencing previously freed memory, resulting in a double-free condition during cleanup. A remote attacker could exploit this vulnerability to corrupt process memory, potentially leading to arbitrary code execution or a Denial of Service (DoS) crash.
 
 - [https://github.com/techdevfun/gpgme2shell](https://github.com/techdevfun/gpgme2shell) : ![starts](https://img.shields.io/github/stars/techdevfun/gpgme2shell.svg) ![forks](https://img.shields.io/github/forks/techdevfun/gpgme2shell.svg)
 
@@ -2240,6 +2316,8 @@ This vulnerability was patched on 10 October 2026, and no customer action is nee
 - [https://github.com/joshuavanderpoll/CVE-2026-125812](https://github.com/joshuavanderpoll/CVE-2026-125812) : ![starts](https://img.shields.io/github/stars/joshuavanderpoll/CVE-2026-125812.svg) ![forks](https://img.shields.io/github/forks/joshuavanderpoll/CVE-2026-125812.svg)
 
 - [https://github.com/dinosn/cve-2026-125812-poc](https://github.com/dinosn/cve-2026-125812-poc) : ![starts](https://img.shields.io/github/stars/dinosn/cve-2026-125812-poc.svg) ![forks](https://img.shields.io/github/forks/dinosn/cve-2026-125812-poc.svg)
+
+- [https://github.com/foxcornlab/wp-rocket-scanner](https://github.com/foxcornlab/wp-rocket-scanner) : ![starts](https://img.shields.io/github/stars/foxcornlab/wp-rocket-scanner.svg) ![forks](https://img.shields.io/github/forks/foxcornlab/wp-rocket-scanner.svg)
 
 ## CVE-2026-125757
 > mailcow: dockerized before 2026-11 contains a server-side template injection vulnerability that allows domain administrators to execute commands in the shared rspamd container by storing a malicious domain-wide footer. Attackers can embed a Jinja macro with an os.execute default value, rendered by the rspamd MOO_FOOTER prefilter, to read or inject mail for every tenant and disable filtering.
@@ -4739,6 +4817,13 @@ Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.
 
 - [https://github.com/im0xfay/CVE-ARFORMS](https://github.com/im0xfay/CVE-ARFORMS) : ![starts](https://img.shields.io/github/stars/im0xfay/CVE-ARFORMS.svg) ![forks](https://img.shields.io/github/forks/im0xfay/CVE-ARFORMS.svg)
 
+## CVE-2026-111183
+> GStreamer rtpL16depay Heap-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of GStreamer. Interaction with this library is required to exploit this vulnerability but attack vectors may vary depending on the implementation.
+
+The specific flaw exists within the processing of RTP payload elements. The issue results from the lack of proper validation of the length of user-supplied data prior to c
+
+- [https://github.com/googlesky/CVE-2026-111183](https://github.com/googlesky/CVE-2026-111183) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-111183.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-111183.svg)
+
 ## CVE-2026-111058
 > Mercury is a Python framework for sharing Jupyter notebooks as web applications and dashboards. Prior to 3.2.6, default tokenless deployments allow anonymous clients to create Jupyter kernels and send execute_request messages containing arbitrary Python. The endpoint blocklist does not cover /api/kernels, and the websocket wrapper previously tracked idle activity without authorizing executable messages. This issue is fixed in version 3.2.6.
 
@@ -6011,6 +6096,7 @@ privileges. Exploitation requir
 - [https://github.com/murrez/CVE-2026-107806](https://github.com/murrez/CVE-2026-107806) : ![starts](https://img.shields.io/github/stars/murrez/CVE-2026-107806.svg) ![forks](https://img.shields.io/github/forks/murrez/CVE-2026-107806.svg)
 
 ## CVE-2026-107784
+> On Windows, the tarfile &quot;tar&quot; and &quot;data&quot; extraction filters did not reject member names or link targets that have a drive but no root, such as &quot;C:foo&quot;. When extracting to a relative destination, such a member was written to the current working directory of that drive instead of the destination, and a symbolic link with such a target pointed outside the destination. The filters now refuse these member names and link targets with AbsolutePathError and AbsoluteLinkError.
 
 - [https://github.com/googlesky/CVE-2026-107784](https://github.com/googlesky/CVE-2026-107784) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-107784.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-107784.svg)
 
@@ -8611,6 +8697,10 @@ The following versions were EOL at the time the CVE was created but are known to
 
 - [https://github.com/Wayang1337/CVE-2026-94503](https://github.com/Wayang1337/CVE-2026-94503) : ![starts](https://img.shields.io/github/stars/Wayang1337/CVE-2026-94503.svg) ![forks](https://img.shields.io/github/forks/Wayang1337/CVE-2026-94503.svg)
 
+## CVE-2026-94476
+
+- [https://github.com/toanln-cov/CVE-2026-94476](https://github.com/toanln-cov/CVE-2026-94476) : ![starts](https://img.shields.io/github/stars/toanln-cov/CVE-2026-94476.svg) ![forks](https://img.shields.io/github/forks/toanln-cov/CVE-2026-94476.svg)
+
 ## CVE-2026-94434
 > Improper neutralization of special elements used in an OS command (&#x27;OS command injection&#x27;) vulnerability in TÜBİTAK BİLGEM Software Technologies Research Institute Pardus Boot Repair allows OS Command Injection.
 
@@ -9484,6 +9574,8 @@ This issue affects ADC: before 14.1-73.37, before 13.1-64.23, before 14.1-73.37 
 - [https://github.com/irfanr-source/Get-NetScalerTimeline](https://github.com/irfanr-source/Get-NetScalerTimeline) : ![starts](https://img.shields.io/github/stars/irfanr-source/Get-NetScalerTimeline.svg) ![forks](https://img.shields.io/github/forks/irfanr-source/Get-NetScalerTimeline.svg)
 
 - [https://github.com/CompleteTech-Security/netscaler-pitscaler-cve-2026-88771-check](https://github.com/CompleteTech-Security/netscaler-pitscaler-cve-2026-88771-check) : ![starts](https://img.shields.io/github/stars/CompleteTech-Security/netscaler-pitscaler-cve-2026-88771-check.svg) ![forks](https://img.shields.io/github/forks/CompleteTech-Security/netscaler-pitscaler-cve-2026-88771-check.svg)
+
+- [https://github.com/joomo-enterprises/netscaler](https://github.com/joomo-enterprises/netscaler) : ![starts](https://img.shields.io/github/stars/joomo-enterprises/netscaler.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/netscaler.svg)
 
 ## CVE-2026-88765
 
@@ -19849,6 +19941,12 @@ remove_waiter() to cure those problems.
 
 - [https://github.com/Github-Oriented-Programmer/GhostLock-CVE-2026-43499-ZTE_A2322_4.19](https://github.com/Github-Oriented-Programmer/GhostLock-CVE-2026-43499-ZTE_A2322_4.19) : ![starts](https://img.shields.io/github/stars/Github-Oriented-Programmer/GhostLock-CVE-2026-43499-ZTE_A2322_4.19.svg) ![forks](https://img.shields.io/github/forks/Github-Oriented-Programmer/GhostLock-CVE-2026-43499-ZTE_A2322_4.19.svg)
 
+- [https://github.com/djakh564/LIO-AL00-Proot](https://github.com/djakh564/LIO-AL00-Proot) : ![starts](https://img.shields.io/github/stars/djakh564/LIO-AL00-Proot.svg) ![forks](https://img.shields.io/github/forks/djakh564/LIO-AL00-Proot.svg)
+
+- [https://github.com/Ywbjxk/iQOO-Neo3-temp-root](https://github.com/Ywbjxk/iQOO-Neo3-temp-root) : ![starts](https://img.shields.io/github/stars/Ywbjxk/iQOO-Neo3-temp-root.svg) ![forks](https://img.shields.io/github/forks/Ywbjxk/iQOO-Neo3-temp-root.svg)
+
+- [https://github.com/barmxds6ch/ghostlock-pd2156](https://github.com/barmxds6ch/ghostlock-pd2156) : ![starts](https://img.shields.io/github/stars/barmxds6ch/ghostlock-pd2156.svg) ![forks](https://img.shields.io/github/forks/barmxds6ch/ghostlock-pd2156.svg)
+
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:
 
@@ -20145,6 +20243,8 @@ destination-frag path or fall back to skb_cow_data().
 - [https://github.com/fakehec/plex2shell-to-root](https://github.com/fakehec/plex2shell-to-root) : ![starts](https://img.shields.io/github/stars/fakehec/plex2shell-to-root.svg) ![forks](https://img.shields.io/github/forks/fakehec/plex2shell-to-root.svg)
 
 - [https://github.com/username-enzo/Fold7-Canada-TempRoot-Lock](https://github.com/username-enzo/Fold7-Canada-TempRoot-Lock) : ![starts](https://img.shields.io/github/stars/username-enzo/Fold7-Canada-TempRoot-Lock.svg) ![forks](https://img.shields.io/github/forks/username-enzo/Fold7-Canada-TempRoot-Lock.svg)
+
+- [https://github.com/nmsglmg/temproot-tools-backup](https://github.com/nmsglmg/temproot-tools-backup) : ![starts](https://img.shields.io/github/stars/nmsglmg/temproot-tools-backup.svg) ![forks](https://img.shields.io/github/forks/nmsglmg/temproot-tools-backup.svg)
 
 ## CVE-2026-43074
  In the Linux kernel, the following vulnerability has been resolved:
@@ -30181,6 +30281,11 @@ compromise of the affected device and unauthorized administrative control.
 
 - [https://github.com/mattgsys/CVE-2026-11834](https://github.com/mattgsys/CVE-2026-11834) : ![starts](https://img.shields.io/github/stars/mattgsys/CVE-2026-11834.svg) ![forks](https://img.shields.io/github/forks/mattgsys/CVE-2026-11834.svg)
 
+## CVE-2026-11824
+> SQLite before 3.53.2 contains a heap-based buffer overflow vulnerability in the FTS5 full-text search extension that allows attackers to cause a crash or execute arbitrary code by supplying a crafted database with malicious continuation page metadata specifying a szLeaf value smaller than 4. Attackers can trigger an integer underflow in fts5ChunkIterate() causing an inflated remaining byte count during FTS5 MATCH query processing, leading to a heap buffer overflow of attacker-controlled data in 
+
+- [https://github.com/googlesky/CVE-2026-11824](https://github.com/googlesky/CVE-2026-11824) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-11824.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-11824.svg)
+
 ## CVE-2026-11800
 
 - [https://github.com/federiconbaez/cortex9-keycloak-jwt-grant-alg-confusion-model](https://github.com/federiconbaez/cortex9-keycloak-jwt-grant-alg-confusion-model) : ![starts](https://img.shields.io/github/stars/federiconbaez/cortex9-keycloak-jwt-grant-alg-confusion-model.svg) ![forks](https://img.shields.io/github/forks/federiconbaez/cortex9-keycloak-jwt-grant-alg-confusion-model.svg)
@@ -30841,6 +30946,8 @@ This issue affects Drupal core: from 8.9.0 before 10.4.10, from 10.5.0 before 10
 
 - [https://github.com/yifengchen-cc/CVE-2026-8933](https://github.com/yifengchen-cc/CVE-2026-8933) : ![starts](https://img.shields.io/github/stars/yifengchen-cc/CVE-2026-8933.svg) ![forks](https://img.shields.io/github/forks/yifengchen-cc/CVE-2026-8933.svg)
 
+- [https://github.com/d4ytox/CVE-2026-8933](https://github.com/d4ytox/CVE-2026-8933) : ![starts](https://img.shields.io/github/stars/d4ytox/CVE-2026-8933.svg) ![forks](https://img.shields.io/github/forks/d4ytox/CVE-2026-8933.svg)
+
 ## CVE-2026-8932
  libcurl would reuse a previously created connection even when some mTLS config
 related option had been changed that should have prohibited reuse.
@@ -31283,6 +31390,8 @@ This issue impacts MongoDB Server v5.0 versions prior to 5.0.33, v6.0 versions p
 This issue has been reported as being exploited in the wild.
 
 - [https://github.com/fevar54/CVE-2026-7473---Arista-EOS-Tunnel-Decapsulation-Bypass](https://github.com/fevar54/CVE-2026-7473---Arista-EOS-Tunnel-Decapsulation-Bypass) : ![starts](https://img.shields.io/github/stars/fevar54/CVE-2026-7473---Arista-EOS-Tunnel-Decapsulation-Bypass.svg) ![forks](https://img.shields.io/github/forks/fevar54/CVE-2026-7473---Arista-EOS-Tunnel-Decapsulation-Bypass.svg)
+
+- [https://github.com/joomo-enterprises/arista-eos](https://github.com/joomo-enterprises/arista-eos) : ![starts](https://img.shields.io/github/stars/joomo-enterprises/arista-eos.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/arista-eos.svg)
 
 ## CVE-2026-7465
  The Spectra Gutenberg Blocks – Website Builder for the Block Editor plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 2.19.25. This makes it possible for authenticated attackers, with Contributor-level access and above, to execute code on the server. Exploitation requires a two-block payload embedded in post content: the first block registers a fake uagb/-prefixed block type with an attacker-specified render_callback, and the second block of the same fake type triggers invocation of that callback via call_user_func() during sequential block rendering in the same page request.

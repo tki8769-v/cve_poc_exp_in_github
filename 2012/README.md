@@ -34,6 +34,8 @@
 
 - [https://github.com/hmrumman777-beep/NetAudit-IoT](https://github.com/hmrumman777-beep/NetAudit-IoT) : ![starts](https://img.shields.io/github/stars/hmrumman777-beep/NetAudit-IoT.svg) ![forks](https://img.shields.io/github/forks/hmrumman777-beep/NetAudit-IoT.svg)
 
+- [https://github.com/T4EY4NN/upnp-cve-2012-lab](https://github.com/T4EY4NN/upnp-cve-2012-lab) : ![starts](https://img.shields.io/github/stars/T4EY4NN/upnp-cve-2012-lab.svg) ![forks](https://img.shields.io/github/forks/T4EY4NN/upnp-cve-2012-lab.svg)
+
 ## CVE-2012-5664
  DO NOT USE THIS CANDIDATE NUMBER. ConsultIDs: CVE-2012-6496, CVE-2012-6497. Reason: this candidate was intended for one issue, but the candidate was publicly used to label concerns about multiple products. Notes: All CVE users should consult CVE-2012-6496 and CVE-2012-6497 to determine which ID is appropriate. All references and descriptions in this candidate have been removed to prevent accidental usage.
 

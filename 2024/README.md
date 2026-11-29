@@ -12755,6 +12755,8 @@ This issue affects BIND 9 versions 9.18.1 through 9.18.27, 9.19.0 through 9.19.2
 
 - [https://github.com/nanabingies/CVE-2024-0582](https://github.com/nanabingies/CVE-2024-0582) : ![starts](https://img.shields.io/github/stars/nanabingies/CVE-2024-0582.svg) ![forks](https://img.shields.io/github/forks/nanabingies/CVE-2024-0582.svg)
 
+- [https://github.com/river-kris/CVE-2024-0582](https://github.com/river-kris/CVE-2024-0582) : ![starts](https://img.shields.io/github/stars/river-kris/CVE-2024-0582.svg) ![forks](https://img.shields.io/github/forks/river-kris/CVE-2024-0582.svg)
+
 ## CVE-2024-0566
  The Smart Manager WordPress plugin before 8.28.0 does not properly sanitise and escape a parameter before using it in a SQL statement, leading to a SQL injection exploitable by high privilege users such as admin.
 

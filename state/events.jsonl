@@ -13637,3 +13637,21 @@
 {"cve_id": "CVE-2026-12429", "ts": "2026-11-29T02:46:56Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-12431", "ts": "2026-11-29T02:46:58Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-12543", "ts": "2026-11-29T02:47:01Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-12429", "ts": "2026-11-29T14:14:01Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-12431", "ts": "2026-11-29T14:14:02Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-12543", "ts": "2026-11-29T14:14:05Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-11-29T14:21:17Z", "type": "new_poc", "url": "https://github.com/djakh564/LIO-AL00-Proot"}
+{"cve_id": "CVE-2026-8933", "ts": "2026-11-29T14:21:17Z", "type": "new_poc", "url": "https://github.com/d4ytox/CVE-2026-8933"}
+{"cve_id": "CVE-2021-41773", "ts": "2026-11-29T14:21:17Z", "type": "new_poc", "url": "https://github.com/YunesMa/CVE-2021-41773"}
+{"cve_id": "CVE-2026-111183", "ts": "2026-11-29T14:21:17Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-111183"}
+{"cve_id": "CVE-2026-11824", "ts": "2026-11-29T14:21:18Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-11824"}
+{"cve_id": "CVE-2026-94476", "ts": "2026-11-29T14:21:18Z", "type": "new_poc", "url": "https://github.com/toanln-cov/CVE-2026-94476"}
+{"cve_id": "CVE-2024-0582", "ts": "2026-11-29T14:21:18Z", "type": "new_poc", "url": "https://github.com/river-kris/CVE-2024-0582"}
+{"cve_id": "CVE-2012-5958", "ts": "2026-11-29T14:21:18Z", "type": "new_poc", "url": "https://github.com/T4EY4NN/upnp-cve-2012-lab"}
+{"cve_id": "CVE-2006-3464", "ts": "2026-11-29T14:21:19Z", "type": "new_poc", "url": "https://github.com/vitural2904/libtiff-cve-2006-3464"}
+{"cve_id": "CVE-2026-88771", "ts": "2026-11-29T14:21:19Z", "type": "new_poc", "url": "https://github.com/joomo-enterprises/netscaler"}
+{"cve_id": "CVE-2026-43284", "ts": "2026-11-29T14:21:19Z", "type": "new_poc", "url": "https://github.com/nmsglmg/temproot-tools-backup"}
+{"cve_id": "CVE-2026-7473", "ts": "2026-11-29T14:21:20Z", "type": "new_poc", "url": "https://github.com/joomo-enterprises/arista-eos"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-11-29T14:21:20Z", "type": "new_poc", "url": "https://github.com/Ywbjxk/iQOO-Neo3-temp-root"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-11-29T14:21:20Z", "type": "new_poc", "url": "https://github.com/barmxds6ch/ghostlock-pd2156"}
+{"cve_id": "CVE-2026-125812", "ts": "2026-11-29T14:21:20Z", "type": "new_poc", "url": "https://github.com/foxcornlab/wp-rocket-scanner"}
