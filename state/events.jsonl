@@ -13634,3 +13634,6 @@
 {"cve_id": "CVE-2024-3661", "ts": "2026-11-29T02:13:19Z", "type": "new_poc", "url": "https://github.com/stevenhainley/frameeagle"}
 {"cve_id": "CVE-2026-99491", "ts": "2026-11-29T02:35:07Z", "type": "new_poc", "url": "https://github.com/jing032-ai/pd2505-oneroot"}
 {"cve_id": "CVE-2026-138154", "ts": "2026-11-29T02:35:33Z", "type": "new_poc", "url": "https://github.com/drbloop2000/Postal2-RCE"}
+{"cve_id": "CVE-2026-12429", "ts": "2026-11-29T02:46:56Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-12431", "ts": "2026-11-29T02:46:58Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-12543", "ts": "2026-11-29T02:47:01Z", "type": "cve_rejected"}

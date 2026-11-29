@@ -549,62 +549,76 @@
 - [https://github.com/cveForge/CVE-2026-135202](https://github.com/cveForge/CVE-2026-135202) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-135202.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-135202.svg)
 
 ## CVE-2026-135175
+> ZITADEL 4.19.5 before 4.20.3 contains a host header injection vulnerability that allows unauthenticated attackers to redirect notification links by placing a trusted host in the userinfo portion of the x-zitadel-public-host header. Attackers knowing a victim&#x27;s login name can harvest single-use codes from password-reset links sent to their host, reset passwords, and take over accounts including administrators.
 
 - [https://github.com/cveForge/CVE-2026-135175](https://github.com/cveForge/CVE-2026-135175) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-135175.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-135175.svg)
 
 - [https://github.com/googlesky/CVE-2026-135175](https://github.com/googlesky/CVE-2026-135175) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135175.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135175.svg)
 
 ## CVE-2026-135173
+> PdfPig through 0.1.16 contains an uncontrolled recursion vulnerability that allows attackers to crash applications by supplying crafted PDF documents with self-referencing AcroForm /Kids or deeply nested marked content. Attackers can trigger an uncatchable StackOverflowException in AcroFormFactory.GetAcroField or Page.GetOptionalContentsRecursively, terminating any process reading form fields or optional content.
 
 - [https://github.com/googlesky/CVE-2026-135173](https://github.com/googlesky/CVE-2026-135173) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135173.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135173.svg)
 
 ## CVE-2026-135171
+> Wing FTP Server before 8.2.8 contains a predictable session identifier vulnerability that allows unauthenticated attackers to hijack administrator sessions by deriving identifiers from process, time, ServerID, and client IP state. Attackers can enumerate candidate identifiers using the service_get_license.html endpoint as a validity oracle and replay live sessions to gain administrative control including the Lua console.
 
 - [https://github.com/cveForge/CVE-2026-135171](https://github.com/cveForge/CVE-2026-135171) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-135171.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-135171.svg)
 
 ## CVE-2026-135167
+> LibRaw 0.22.0 through 0.22.3 contains a heap out-of-bounds read vulnerability in HuffTable::len() because parse_dht() stores Huffman DC symbols without validating them as difference categories. Attackers can supply a crafted TIFF/ARW file with oversized Huffman symbols in a Sony YCbCr lossless JPEG stream to crash applications decoding it, causing denial of service.
 
 - [https://github.com/googlesky/CVE-2026-135167](https://github.com/googlesky/CVE-2026-135167) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135167.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135167.svg)
 
 ## CVE-2026-135166
+> Umbraco CMS 17.4.0 before 17.8.2 and 18.0.0 before 18.3.2 contains an information disclosure vulnerability because MemberValueSetBuilder.GetValueSets writes sensitive member properties into the Examine members index. Backoffice users with Settings and Members access but outside the Sensitive data group can search the index via the Examine Management dashboard or Management API to read hidden sensitive member values.
 
 - [https://github.com/googlesky/CVE-2026-135166](https://github.com/googlesky/CVE-2026-135166) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135166.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135166.svg)
 
 ## CVE-2026-135165
+> CISO Assistant before 4.2.3 contains a denial of service vulnerability that allows unauthenticated attackers to block all logins by exhausting a shared rate limit keyed on the frontend server IP. Attackers can send a low sustained rate of failed login attempts through the SvelteKit frontend to exhaust the django-allauth per-address budget, locking out every user.
 
 - [https://github.com/googlesky/CVE-2026-135165](https://github.com/googlesky/CVE-2026-135165) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135165.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135165.svg)
 
 ## CVE-2026-135164
+> Formance Ledger 2.2.0-beta.3 before 2.4.18 contains an SQL injection vulnerability that allows remote API callers to execute SQL by supplying unvalidated account expand values. Attackers can inject comment-separated SQL through the expand query parameter or base64 pagination cursor to run queries with the ledger database role&#x27;s privileges.
 
 - [https://github.com/googlesky/CVE-2026-135164](https://github.com/googlesky/CVE-2026-135164) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135164.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135164.svg)
 
 ## CVE-2026-135163
+> Okou API before 1.762.0 contains a missing authentication vulnerability in its Microsoft Teams, legacy Slack, and GitHub App integration OAuth flows that trusts caller-supplied userId and orgId values. Unauthenticated attackers who know a member&#x27;s identifiers can complete the flow with their own external account to bind that identity or installation to the victim&#x27;s Okou user and organization.
 
 - [https://github.com/googlesky/CVE-2026-135163](https://github.com/googlesky/CVE-2026-135163) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135163.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135163.svg)
 
 ## CVE-2026-135162
+> Sim 0.5.61 before 0.9.41 contains an incorrect authorization vulnerability that allows write-level workspace members to change workflow MCP server visibility without admin permission. Attackers can set isPublic via POST or PATCH to /api/mcp/workflow-servers, exposing deployed workflows to unauthenticated invocation through /api/mcp/serve.
 
 - [https://github.com/googlesky/CVE-2026-135162](https://github.com/googlesky/CVE-2026-135162) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135162.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135162.svg)
 
 ## CVE-2026-135160
+> Medplum server 5.1.4 before 5.1.42 contains an incorrect authorization vulnerability in the Binary $presigned-url operation that allows non-admin project members to overwrite other projects&#x27; Binary content. Attackers in a project linked to another project can request a signed upload URL with upload=true for a readable Binary and overwrite its stored content, since project ownership is never verified.
 
 - [https://github.com/googlesky/CVE-2026-135160](https://github.com/googlesky/CVE-2026-135160) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135160.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135160.svg)
 
 ## CVE-2026-135158
+> Windmill 1.607.0 before 1.819.0 contains an authorization bypass vulnerability that allows workspace members to resume or cancel suspended flows in other workspaces by abusing the jobs_u/resume and jobs_u/cancel endpoints. Attackers can mint a resume signature for an arbitrary job id via their own workspace&#x27;s job_signature endpoint to approve or cancel another workspace&#x27;s suspended flow steps.
 
 - [https://github.com/googlesky/CVE-2026-135158](https://github.com/googlesky/CVE-2026-135158) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135158.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135158.svg)
 
 ## CVE-2026-135157
+> Future AGI before 1.51.0 contains an authentication bypass vulnerability in ACSView.post that allows authenticated members of any organization to take over accounts in other organizations by asserting arbitrary e-mail addresses. Attackers can register a controlled identity provider through IDPUploadViews to obtain sessions as cross-tenant users, and can modify or delete other organizations&#x27; identity-provider configurations.
 
 - [https://github.com/cveForge/CVE-2026-135157](https://github.com/cveForge/CVE-2026-135157) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-135157.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-135157.svg)
 
 - [https://github.com/googlesky/CVE-2026-135157](https://github.com/googlesky/CVE-2026-135157) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135157.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135157.svg)
 
 ## CVE-2026-135155
+> PodFetch 5.2.0 before 5.3.1 contains a missing authorization vulnerability in the Audiobookshelf-compatible POST /api/podcasts endpoint that allows authenticated low-privilege users to add podcasts by bypassing role and USER_PODCAST_LIMIT checks. Attackers with the plain user role can submit attacker-chosen feed URLs in media.metadata.feedUrl to force server-side fetching and episode downloads, consuming disk and bandwidth.
 
 - [https://github.com/googlesky/CVE-2026-135155](https://github.com/googlesky/CVE-2026-135155) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135155.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135155.svg)
 
 ## CVE-2026-135154
+> Tolgee before 3.242.5 fails to enforce email verification on the TOTP enable and recovery-code regeneration endpoints, allowing attackers to enroll MFA on unverified accounts via the @BypassEmailVerification annotation. Attackers can register with a victim&#x27;s email, enroll an attacker-controlled TOTP factor through PUT /v2/user/mfa/totp, and permanently lock the legitimate owner out after verification and password reset.
 
 - [https://github.com/googlesky/CVE-2026-135154](https://github.com/googlesky/CVE-2026-135154) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135154.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135154.svg)
 
