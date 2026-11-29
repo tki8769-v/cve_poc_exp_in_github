@@ -13687,3 +13687,14 @@
 {"cve_id": "CVE-2026-85046", "ts": "2026-11-29T23:20:48Z", "type": "new_poc", "url": "https://github.com/joomo-enterprises/chrome"}
 {"cve_id": "CVE-2026-41642", "ts": "2026-11-29T23:20:49Z", "type": "new_poc", "url": "https://github.com/joomo-enterprises/gobgp"}
 {"cve_id": "CVE-2026-43499", "ts": "2026-11-29T23:20:49Z", "type": "new_poc", "url": "https://github.com/Hazystrider/kirilock"}
+{"cve_id": "CVE-2026-121994", "ts": "2026-11-29T23:32:53Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-121995", "ts": "2026-11-29T23:32:55Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-121996", "ts": "2026-11-29T23:32:56Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-121997", "ts": "2026-11-29T23:32:58Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-123151", "ts": "2026-11-29T23:33:02Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-12422", "ts": "2026-11-29T23:33:05Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-12429", "ts": "2026-11-29T23:33:07Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-12431", "ts": "2026-11-29T23:33:09Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-12543", "ts": "2026-11-29T23:33:13Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-113425", "ts": "2026-11-29T23:45:06Z", "type": "new_poc", "url": "https://github.com/OV-0-VO/CVE-2026-113425-RCE-PoC"}
+{"cve_id": "CVE-2024-30804", "ts": "2026-11-29T23:47:03Z", "type": "new_poc", "url": "https://github.com/ekfkawl/CVE-2024-30804"}

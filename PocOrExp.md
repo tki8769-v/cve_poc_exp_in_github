@@ -4290,6 +4290,8 @@ A remote unauthenticated attacker may crash an nginx worker process or corrupt i
 
 - [https://github.com/cveForge/CVE-2026-113425](https://github.com/cveForge/CVE-2026-113425) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-113425.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-113425.svg)
 
+- [https://github.com/OV-0-VO/CVE-2026-113425-RCE-PoC](https://github.com/OV-0-VO/CVE-2026-113425-RCE-PoC) : ![starts](https://img.shields.io/github/stars/OV-0-VO/CVE-2026-113425-RCE-PoC.svg) ![forks](https://img.shields.io/github/forks/OV-0-VO/CVE-2026-113425-RCE-PoC.svg)
+
 ## CVE-2026-113408
 > Path traversal in Git allows writing to arbitrary file via cloning and committing to bad repository
 
@@ -55401,6 +55403,8 @@ Users are recommended to upgrade to versions 8.1.10 or 9.2.4 which fixes the iss
  An issue discovered in the DeviceIoControl component in ASUS Fan_Xpert before v.10013 allows an attacker to execute arbitrary code via crafted IOCTL requests.
 
 - [https://github.com/Geozstevenzz/CVE-2024-30804](https://github.com/Geozstevenzz/CVE-2024-30804) : ![starts](https://img.shields.io/github/stars/Geozstevenzz/CVE-2024-30804.svg) ![forks](https://img.shields.io/github/forks/Geozstevenzz/CVE-2024-30804.svg)
+
+- [https://github.com/ekfkawl/CVE-2024-30804](https://github.com/ekfkawl/CVE-2024-30804) : ![starts](https://img.shields.io/github/stars/ekfkawl/CVE-2024-30804.svg) ![forks](https://img.shields.io/github/forks/ekfkawl/CVE-2024-30804.svg)
 
 ## CVE-2024-30656
  An issue in Fireboltt Dream Wristphone BSW202_FB_AAC_v2.0_20240110-20240110-1956 allows attackers to cause a Denial of Service (DoS) via a crafted deauth frame.

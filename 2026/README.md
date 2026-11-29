@@ -4289,6 +4289,8 @@ A remote unauthenticated attacker may crash an nginx worker process or corrupt i
 
 - [https://github.com/cveForge/CVE-2026-113425](https://github.com/cveForge/CVE-2026-113425) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-113425.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-113425.svg)
 
+- [https://github.com/OV-0-VO/CVE-2026-113425-RCE-PoC](https://github.com/OV-0-VO/CVE-2026-113425-RCE-PoC) : ![starts](https://img.shields.io/github/stars/OV-0-VO/CVE-2026-113425-RCE-PoC.svg) ![forks](https://img.shields.io/github/forks/OV-0-VO/CVE-2026-113425-RCE-PoC.svg)
+
 ## CVE-2026-113408
 > Path traversal in Git allows writing to arbitrary file via cloning and committing to bad repository
 

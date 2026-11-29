@@ -5450,6 +5450,8 @@ Users are recommended to upgrade to versions 8.1.10 or 9.2.4 which fixes the iss
 
 - [https://github.com/Geozstevenzz/CVE-2024-30804](https://github.com/Geozstevenzz/CVE-2024-30804) : ![starts](https://img.shields.io/github/stars/Geozstevenzz/CVE-2024-30804.svg) ![forks](https://img.shields.io/github/forks/Geozstevenzz/CVE-2024-30804.svg)
 
+- [https://github.com/ekfkawl/CVE-2024-30804](https://github.com/ekfkawl/CVE-2024-30804) : ![starts](https://img.shields.io/github/stars/ekfkawl/CVE-2024-30804.svg) ![forks](https://img.shields.io/github/forks/ekfkawl/CVE-2024-30804.svg)
+
 ## CVE-2024-30656
  An issue in Fireboltt Dream Wristphone BSW202_FB_AAC_v2.0_20240110-20240110-1956 allows attackers to cause a Denial of Service (DoS) via a crafted deauth frame.
 
