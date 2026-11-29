@@ -13659,3 +13659,11 @@
 {"cve_id": "CVE-2026-12431", "ts": "2026-11-29T14:33:04Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-12543", "ts": "2026-11-29T14:33:06Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-9999", "ts": "2026-11-29T14:50:22Z", "type": "new_poc", "url": "https://github.com/Hazem-A-Fouda/CVE-2026-9999-PoC"}
+{"cve_id": "CVE-2026-121994", "ts": "2026-11-29T14:53:48Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-121995", "ts": "2026-11-29T14:53:49Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-121996", "ts": "2026-11-29T14:53:51Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-121997", "ts": "2026-11-29T14:53:52Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-123151", "ts": "2026-11-29T14:53:56Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-12429", "ts": "2026-11-29T14:53:59Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-12431", "ts": "2026-11-29T14:54:00Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-12543", "ts": "2026-11-29T14:54:03Z", "type": "cve_rejected"}
