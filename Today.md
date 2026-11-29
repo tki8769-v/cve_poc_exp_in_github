@@ -138,3 +138,7 @@ race condition where a preempted reader in interrupt context
 dereferences the freed pointer, leading to a Use-Afte
 
 - [https://github.com/jing032-ai/pd2505-oneroot](https://github.com/jing032-ai/pd2505-oneroot) : ![starts](https://img.shields.io/github/stars/jing032-ai/pd2505-oneroot.svg) ![forks](https://img.shields.io/github/forks/jing032-ai/pd2505-oneroot.svg)
+
+## CVE-2026-9999
+
+- [https://github.com/Hazem-A-Fouda/CVE-2026-9999-PoC](https://github.com/Hazem-A-Fouda/CVE-2026-9999-PoC) : ![starts](https://img.shields.io/github/stars/Hazem-A-Fouda/CVE-2026-9999-PoC.svg) ![forks](https://img.shields.io/github/forks/Hazem-A-Fouda/CVE-2026-9999-PoC.svg)

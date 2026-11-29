@@ -13655,3 +13655,7 @@
 {"cve_id": "CVE-2026-43499", "ts": "2026-11-29T14:21:20Z", "type": "new_poc", "url": "https://github.com/Ywbjxk/iQOO-Neo3-temp-root"}
 {"cve_id": "CVE-2026-43499", "ts": "2026-11-29T14:21:20Z", "type": "new_poc", "url": "https://github.com/barmxds6ch/ghostlock-pd2156"}
 {"cve_id": "CVE-2026-125812", "ts": "2026-11-29T14:21:20Z", "type": "new_poc", "url": "https://github.com/foxcornlab/wp-rocket-scanner"}
+{"cve_id": "CVE-2026-12429", "ts": "2026-11-29T14:33:02Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-12431", "ts": "2026-11-29T14:33:04Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-12543", "ts": "2026-11-29T14:33:06Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-9999", "ts": "2026-11-29T14:50:22Z", "type": "new_poc", "url": "https://github.com/Hazem-A-Fouda/CVE-2026-9999-PoC"}

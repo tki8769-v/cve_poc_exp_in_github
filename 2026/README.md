@@ -405,28 +405,34 @@
 - [https://github.com/cveForge/CVE-2026-135436](https://github.com/cveForge/CVE-2026-135436) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-135436.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-135436.svg)
 
 ## CVE-2026-135300
+> Pomerium from 0.30.0 before 0.34.0 contains an authentication bypass vulnerability in the MCP token endpoint that skips client secret verification for client_secret_basic clients. Attackers holding an intercepted authorization code or refresh token can redeem it at /.pomerium/mcp/token with any secret to obtain the victim&#x27;s access tokens.
 
 - [https://github.com/cveForge/CVE-2026-135300](https://github.com/cveForge/CVE-2026-135300) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-135300.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-135300.svg)
 
 - [https://github.com/googlesky/CVE-2026-135300](https://github.com/googlesky/CVE-2026-135300) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135300.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135300.svg)
 
 ## CVE-2026-135298
+> Convoy before 26.6.0 contains an insecure direct object reference vulnerability in /portal-api single-resource handlers that allows portal link token holders to access other tenants&#x27; resources by ID. Attackers with another tenant&#x27;s resource IDs in the same project can read endpoint signing secrets and webhook payloads, rotate secrets, pause or delete endpoints, and force event re-delivery.
 
 - [https://github.com/cveForge/CVE-2026-135298](https://github.com/cveForge/CVE-2026-135298) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-135298.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-135298.svg)
 
 ## CVE-2026-135295
+> FontForge through 20251009 contains a heap out-of-bounds write vulnerability in PcfReadEncodingsNames() that allows attackers to corrupt memory via negative glyph indices from truncated PCF encodings tables. Attackers can supply a crafted .pcf file imported through the GUI or scripting Import() command to write before the encs array, causing crashes or potential code execution.
 
 - [https://github.com/googlesky/CVE-2026-135295](https://github.com/googlesky/CVE-2026-135295) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135295.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135295.svg)
 
 ## CVE-2026-135294
+> LibreCAD through 2.2.1.6 contains a heap-based out-of-bounds write vulnerability in RS_FilterDXF1::readFileInBuffer() caused by unvalidated truncation of the 64-bit file size. Attackers can persuade users to open a crafted DXF file sized 0xFFFFFFF8 bytes, writing a NUL byte before an 8-byte buffer to corrupt heap metadata and crash the application.
 
 - [https://github.com/googlesky/CVE-2026-135294](https://github.com/googlesky/CVE-2026-135294) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135294.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135294.svg)
 
 ## CVE-2026-135290
+> OpenCV through 4.14.0 and 5.0.0 through 5.1.0 contains an infinite loop vulnerability in YAMLParser::parse that allows attackers to cause denial of service via crafted YAML dash lines. Attackers can supply YAML files with a non-separator &#x27;-&#x27; line after the first document, opened through cv::FileStorage, to hang the thread at full CPU.
 
 - [https://github.com/googlesky/CVE-2026-135290](https://github.com/googlesky/CVE-2026-135290) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135290.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135290.svg)
 
 ## CVE-2026-135288
+> AIOStreams 2.9.0 through 2.38.1 contains an information disclosure vulnerability in makeRequest() that leaks the internal secret header by matching URLs against INTERNAL_URL using a string-prefix check. Attackers can supply a custom addon manifest URL or redirect to a prefix-matching host or port to capture the secret and directly call internal addon routes.
 
 - [https://github.com/googlesky/CVE-2026-135288](https://github.com/googlesky/CVE-2026-135288) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135288.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135288.svg)
 
@@ -30687,6 +30693,8 @@ A successful match grants role=2 (admin-level access) and creates a valid sessio
 - [https://github.com/George0Papasotiriou/CVE-2026-9999-Serverless-Event-Injection-to-Code-Overwrite](https://github.com/George0Papasotiriou/CVE-2026-9999-Serverless-Event-Injection-to-Code-Overwrite) : ![starts](https://img.shields.io/github/stars/George0Papasotiriou/CVE-2026-9999-Serverless-Event-Injection-to-Code-Overwrite.svg) ![forks](https://img.shields.io/github/forks/George0Papasotiriou/CVE-2026-9999-Serverless-Event-Injection-to-Code-Overwrite.svg)
 
 - [https://github.com/Hazem777-G/CVE-2026-9999-PoC](https://github.com/Hazem777-G/CVE-2026-9999-PoC) : ![starts](https://img.shields.io/github/stars/Hazem777-G/CVE-2026-9999-PoC.svg) ![forks](https://img.shields.io/github/forks/Hazem777-G/CVE-2026-9999-PoC.svg)
+
+- [https://github.com/Hazem-A-Fouda/CVE-2026-9999-PoC](https://github.com/Hazem-A-Fouda/CVE-2026-9999-PoC) : ![starts](https://img.shields.io/github/stars/Hazem-A-Fouda/CVE-2026-9999-PoC.svg) ![forks](https://img.shields.io/github/forks/Hazem-A-Fouda/CVE-2026-9999-PoC.svg)
 
 ## CVE-2026-9998
  Integer overflow in Skia in Google Chrome prior to 148.0.7778.216 allowed a remote attacker who had compromised the renderer process to potentially perform a sandbox escape via a crafted HTML page. (Chromium security severity: High)

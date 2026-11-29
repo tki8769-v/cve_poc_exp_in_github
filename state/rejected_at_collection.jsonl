@@ -4488,3 +4488,15 @@
 {"cve_id": "CVE-2024-5737", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T03:02:53Z", "url": "https://github.com/rxerium/CVE-2024-57378", "url_ids": ["CVE-2024-57378"]}
 {"cve_id": "CVE-2026-8196", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T14:29:43Z", "url": "https://github.com/BarwSirati/CVE-2026-81963-TrustedDpx", "url_ids": ["CVE-2026-81963"]}
 {"cve_id": "CVE-2026-8196", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T14:29:43Z", "url": "https://github.com/cveForge/CVE-2026-81962", "url_ids": ["CVE-2026-81962"]}
+{"cve_id": "CVE-2026-3326", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T14:45:23Z", "url": "https://github.com/Boreas37/CVE-2026-33267-PoC", "url_ids": ["CVE-2026-33267"]}
+{"cve_id": "CVE-2023-3076", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T14:46:12Z", "url": "https://github.com/0xfml/CVE-2023-30765", "url_ids": ["CVE-2023-30765"]}
+{"cve_id": "CVE-2026-5050", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T14:48:27Z", "url": "https://github.com/HORKimhab/CVE-2026-50507", "url_ids": ["CVE-2026-50507"]}
+{"cve_id": "CVE-2026-9999", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T14:50:22Z", "url": "https://github.com/PeronGH/CVE-2026-99999", "url_ids": ["CVE-2026-99999"]}
+{"cve_id": "CVE-2026-9999", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T14:50:22Z", "url": "https://github.com/01luyicheng/CVE-2026-99999", "url_ids": ["CVE-2026-99999"]}
+{"cve_id": "CVE-2026-9999", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T14:50:22Z", "url": "https://github.com/Quaerendir/cve-2026-99999-audit", "url_ids": ["CVE-2026-99999"]}
+{"cve_id": "CVE-2026-9999", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T14:50:22Z", "url": "https://github.com/gandli/CVE-2026-99999-pwnescape", "url_ids": ["CVE-2026-99999"]}
+{"cve_id": "CVE-2026-9999", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T14:50:22Z", "url": "https://github.com/nsrg-fmlorg/kpatch-rocky-cve-2026-99999", "url_ids": ["CVE-2026-99999"]}
+{"cve_id": "CVE-2026-9999", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T14:50:22Z", "url": "https://github.com/debuman/cve-2026-99999-scanner", "url_ids": ["CVE-2026-99999"]}
+{"cve_id": "CVE-2026-9999", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T14:50:22Z", "url": "https://github.com/01luyicheng/CVE-2026-99999-exploit", "url_ids": ["CVE-2026-99999"]}
+{"cve_id": "CVE-2026-9999", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T14:50:22Z", "url": "https://github.com/01luyicheng/CVE-2026-99999-analysis", "url_ids": ["CVE-2026-99999"]}
+{"cve_id": "CVE-2026-9999", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T14:50:22Z", "url": "https://github.com/nsrg-fmlorg/kpatch-alma-cve-2026-99999", "url_ids": ["CVE-2026-99999"]}
