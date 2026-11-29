@@ -13626,3 +13626,9 @@
 {"cve_id": "CVE-2026-45321", "ts": "2026-11-28T18:05:51Z", "type": "new_poc", "url": "https://github.com/7starL/CVE-2026-45321-Tanstack"}
 {"cve_id": "CVE-2026-21385", "ts": "2026-11-28T18:05:57Z", "type": "new_poc", "url": "https://github.com/fancyzll/qualcomm-vulnerability-scanner"}
 {"cve_id": "CVE-2025-55182", "ts": "2026-11-28T18:18:35Z", "type": "new_poc", "url": "https://github.com/ashrafzaryouh/CVE-2025-55182"}
+{"cve_id": "CVE-2026-137907", "ts": "2026-11-29T02:13:14Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-137907"}
+{"cve_id": "CVE-2012-2982", "ts": "2026-11-29T02:13:17Z", "type": "new_poc", "url": "https://github.com/YunesMa/CVE-2012-2982-PoC"}
+{"cve_id": "CVE-2017-11882", "ts": "2026-11-29T02:13:18Z", "type": "new_poc", "url": "https://github.com/ugartificalg8djpg/SOC114-Phishing-Malware-Containment"}
+{"cve_id": "CVE-2022-42889", "ts": "2026-11-29T02:13:18Z", "type": "new_poc", "url": "https://github.com/Zhaoyi-Fan/text4shell-request-poc"}
+{"cve_id": "CVE-2026-43366", "ts": "2026-11-29T02:13:19Z", "type": "new_poc", "url": "https://github.com/hiighbob/yoc-probe"}
+{"cve_id": "CVE-2024-3661", "ts": "2026-11-29T02:13:19Z", "type": "new_poc", "url": "https://github.com/stevenhainley/frameeagle"}

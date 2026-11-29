@@ -193,6 +193,8 @@
 
 - [https://github.com/danielvilaca/PoC_Webmin](https://github.com/danielvilaca/PoC_Webmin) : ![starts](https://img.shields.io/github/stars/danielvilaca/PoC_Webmin.svg) ![forks](https://img.shields.io/github/forks/danielvilaca/PoC_Webmin.svg)
 
+- [https://github.com/YunesMa/CVE-2012-2982-PoC](https://github.com/YunesMa/CVE-2012-2982-PoC) : ![starts](https://img.shields.io/github/stars/YunesMa/CVE-2012-2982-PoC.svg) ![forks](https://img.shields.io/github/forks/YunesMa/CVE-2012-2982-PoC.svg)
+
 ## CVE-2012-2688
  Unspecified vulnerability in the _php_stream_scandir function in the stream implementation in PHP before 5.3.15 and 5.4.x before 5.4.5 has unknown impact and remote attack vectors, related to an "overflow."
 

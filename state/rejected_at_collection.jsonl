@@ -4474,3 +4474,10 @@
 {"cve_id": "CVE-2026-2406", "reason": "prefix_conflict_evidenced", "ts": "2026-11-28T18:02:51Z", "url": "https://github.com/Ish3ng0m4/CVE-2026-24061-Telnetd", "url_ids": ["CVE-2026-24061"]}
 {"cve_id": "CVE-2026-2406", "reason": "prefix_conflict_evidenced", "ts": "2026-11-28T18:02:51Z", "url": "https://github.com/anxs3c/CVE-2026-24061-GNU-InetUtils-telnetd", "url_ids": ["CVE-2026-24061"]}
 {"cve_id": "CVE-2026-2406", "reason": "prefix_conflict_evidenced", "ts": "2026-11-28T18:02:51Z", "url": "https://github.com/nrnw/CVE-2026-24061-GNU-inetutils-Telnet-Detector", "url_ids": ["CVE-2026-24061"]}
+{"cve_id": "CVE-2026-5977", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T02:20:27Z", "url": "https://github.com/FlowerWitch/CVE-2026-59774_docker", "url_ids": ["CVE-2026-59774"]}
+{"cve_id": "CVE-2026-5977", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T02:20:27Z", "url": "https://github.com/Ly0kha/CVE-2026-59774", "url_ids": ["CVE-2026-59774"]}
+{"cve_id": "CVE-2026-5977", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T02:20:27Z", "url": "https://github.com/asvorg/CVE-2026-59774-poc", "url_ids": ["CVE-2026-59774"]}
+{"cve_id": "CVE-2024-3701", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T02:20:28Z", "url": "https://github.com/SarpantKeltiek/CVE-2024-37010", "url_ids": ["CVE-2024-37010"]}
+{"cve_id": "CVE-2023-1234", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T02:21:22Z", "url": "https://github.com/emotest1/CVE-2023-123456", "url_ids": ["CVE-2023-123456"]}
+{"cve_id": "CVE-2025-5241", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T02:21:28Z", "url": "https://github.com/GoldenTicketLabs/CVE-2025-52413", "url_ids": ["CVE-2025-52413"]}
+{"cve_id": "CVE-2026-3333", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T02:22:29Z", "url": "https://github.com/abhayclasher/CVE-2026-33331", "url_ids": ["CVE-2026-33331"]}

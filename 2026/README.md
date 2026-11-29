@@ -18,6 +18,10 @@
 
 - [https://github.com/D7EAD/CVE-2026-137974](https://github.com/D7EAD/CVE-2026-137974) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-137974.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-137974.svg)
 
+## CVE-2026-137907
+
+- [https://github.com/googlesky/CVE-2026-137907](https://github.com/googlesky/CVE-2026-137907) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-137907.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-137907.svg)
+
 ## CVE-2026-137390
 
 - [https://github.com/googlesky/CVE-2026-137390](https://github.com/googlesky/CVE-2026-137390) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-137390.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-137390.svg)
@@ -613,6 +617,7 @@
 - [https://github.com/googlesky/CVE-2026-135089](https://github.com/googlesky/CVE-2026-135089) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135089.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135089.svg)
 
 ## CVE-2026-135055
+> A flaw was found in the GLib DMA-BUF path of WebKitGTK. The UIProcess trusted fds.size() as the DMA-BUF plane count when handling AcceleratedBackingStore::DidCreateDMABufBuffer and copied offsets and strides without verifying that those vectors had the same length. A compromised WebProcess can send mismatched vector lengths, causing an out-of-bounds read in the privileged UIProcess. This can disclose UIProcess memory and crash the UIProcess, and may be used as part of a Web Content sandbox-escap
 
 - [https://github.com/googlesky/CVE-2026-135055](https://github.com/googlesky/CVE-2026-135055) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135055.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135055.svg)
 
@@ -622,6 +627,7 @@
 - [https://github.com/googlesky/CVE-2026-134935](https://github.com/googlesky/CVE-2026-134935) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134935.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134935.svg)
 
 ## CVE-2026-134891
+> A weakness has been identified in osCommerce 4.14.63493. This affects the function actionGiftCard of the file lib/frontend/controllers/CatalogController.php of the component Virtual Gift Card Basket. Executing a manipulation of the argument products_id can lead to authorization bypass. The attack can be executed remotely. The vendor was contacted early about this disclosure but did not respond in any way.
 
 - [https://github.com/cveForge/CVE-2026-134891](https://github.com/cveForge/CVE-2026-134891) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-134891.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-134891.svg)
 
@@ -2124,6 +2130,7 @@ The files session save handler, which is the default, writes updated session dat
 - [https://github.com/cveForge/CVE-2026-126708](https://github.com/cveForge/CVE-2026-126708) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-126708.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-126708.svg)
 
 ## CVE-2026-126657
+> A flaw was found in QEMU&#x27;s NBD block driver. A malicious NBD server can send an incomplete structured read reply marked as done, causing QEMU to return uninitialized host heap memory to the guest VM, resulting in host memory disclosure.
 
 - [https://github.com/googlesky/CVE-2026-126657](https://github.com/googlesky/CVE-2026-126657) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-126657.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-126657.svg)
 
@@ -2227,6 +2234,7 @@ This vulnerability was patched on 10 October 2026, and no customer action is nee
 - [https://github.com/yuwkaaa/CVE-2026-125753](https://github.com/yuwkaaa/CVE-2026-125753) : ![starts](https://img.shields.io/github/stars/yuwkaaa/CVE-2026-125753.svg) ![forks](https://img.shields.io/github/forks/yuwkaaa/CVE-2026-125753.svg)
 
 ## CVE-2026-125683
+> A flaw was found in QEMU&#x27;s NBD server. A remote attacker can crash qemu-nbd, qemu-storage-daemon, or qemu-system by sending NBD_OPT_SET_META_CONTEXT or NBD_OPT_LIST_META_CONTEXT with a declared option length exceeding the actual payload, triggering an assertion failure and denial of service.
 
 - [https://github.com/googlesky/CVE-2026-125683](https://github.com/googlesky/CVE-2026-125683) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-125683.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-125683.svg)
 
@@ -2334,6 +2342,7 @@ Note: Software versions which have reached End of Technical Support
 - [https://github.com/capivara-research/CVE-2026-124576](https://github.com/capivara-research/CVE-2026-124576) : ![starts](https://img.shields.io/github/stars/capivara-research/CVE-2026-124576.svg) ![forks](https://img.shields.io/github/forks/capivara-research/CVE-2026-124576.svg)
 
 ## CVE-2026-124559
+> A flaw was found in QEMU&#x27;s NBD server. A remote attacker can crash a multi-export NBD server process by exploiting stale metadata export state during an extended BLOCK_STATUS request, resulting in an assertion failure and denial of service.
 
 - [https://github.com/googlesky/CVE-2026-124559](https://github.com/googlesky/CVE-2026-124559) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-124559.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-124559.svg)
 
@@ -2429,6 +2438,19 @@ Telco Cloud Platform 3.0, 4.x, 5.0.x, 5.1.x, 5.2 and Telco Cloud Infrastructure 
 - [https://github.com/cveForge/CVE-2026-123890](https://github.com/cveForge/CVE-2026-123890) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-123890.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-123890.svg)
 
 ## CVE-2026-123886
+> Spring Data Elasticsearch replaces positional placeholders in string-based @Query methods with the method arguments before it evaluates SpEL expressions in the resulting query string.
+
+
+
+As a result, an argument that contains a SpEL expression is evaluated as part of the query, even if the declared query does not use SpEL.
+
+
+
+ An application is affected if it passes untrusted input as an argument to a repository query method that declares a @Query with positional placeholders.
+
+
+
+In that case, a
 
 - [https://github.com/googlesky/CVE-2026-123886](https://github.com/googlesky/CVE-2026-123886) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-123886.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-123886.svg)
 
@@ -14750,6 +14772,15 @@ Users are recommended to upgrade to version 4.22.0, which fixes the issue. If us
 - [https://github.com/FLX-0x00/CVE-2026-59550](https://github.com/FLX-0x00/CVE-2026-59550) : ![starts](https://img.shields.io/github/stars/FLX-0x00/CVE-2026-59550.svg) ![forks](https://img.shields.io/github/forks/FLX-0x00/CVE-2026-59550.svg)
 
 ## CVE-2026-59442
+> TypesenseFilterExpressionConverter does not correctly translate grouped (parenthesized) filter expressions into the Typesense filter syntax.
+
+
+
+As a result, the filter sent to Typesense can have a different meaning than the one the application defined, and some conditions may not be applied as intended.
+
+
+
+ An application is affected if it uses the Typesense vector store with filter expressions that contain groups and relies on them to restrict results, for example to enforce tenant isolation or
 
 - [https://github.com/googlesky/CVE-2026-59442](https://github.com/googlesky/CVE-2026-59442) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-59442.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-59442.svg)
 
@@ -14772,6 +14803,19 @@ Affected versions:
 - [https://github.com/0xCyberstan/CVE-2026-59346-POC](https://github.com/0xCyberstan/CVE-2026-59346-POC) : ![starts](https://img.shields.io/github/stars/0xCyberstan/CVE-2026-59346-POC.svg) ![forks](https://img.shields.io/github/forks/0xCyberstan/CVE-2026-59346-POC.svg)
 
 ## CVE-2026-59340
+> PagePdfDocumentReader and ParagraphPdfDocumentReader are vulnerable to a denial of service when processing untrusted PDF input.
+
+
+
+ The underlying text extraction logic reconstructs layout from a PDF&#x27;s glyph positions and limits how much memory can be allocated for any single computed gap, but does not limit the cumulative allocation across an entire page.
+
+
+
+A specially crafted PDF can exploit this to force excessive memory allocation during processing, resulting in OutOfMemoryError.
+
+
+
+Dependi
 
 - [https://github.com/googlesky/CVE-2026-59340](https://github.com/googlesky/CVE-2026-59340) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-59340.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-59340.svg)
 
@@ -19903,6 +19947,20 @@ head: 000fffffc0000040 ffff888001042000 00000
 ---truncated---
 
 - [https://github.com/Daniyal48/ghostlock-vagrant-box](https://github.com/Daniyal48/ghostlock-vagrant-box) : ![starts](https://img.shields.io/github/stars/Daniyal48/ghostlock-vagrant-box.svg) ![forks](https://img.shields.io/github/forks/Daniyal48/ghostlock-vagrant-box.svg)
+
+## CVE-2026-43366
+> In the Linux kernel, the following vulnerability has been resolved:
+
+io_uring/kbuf: check if target buffer list is still legacy on recycle
+
+There&#x27;s a gap between when the buffer was grabbed and when it
+potentially gets recycled, where if the list is empty, someone could&#x27;ve
+upgraded it to a ring provided type. This can happen if the request
+is forced via io-wq. The legacy recycling is missing checking if the
+buffer_list still exists, and if it&#x27;s of the correct type. Add those
+checks.
+
+- [https://github.com/hiighbob/yoc-probe](https://github.com/hiighbob/yoc-probe) : ![starts](https://img.shields.io/github/stars/hiighbob/yoc-probe.svg) ![forks](https://img.shields.io/github/forks/hiighbob/yoc-probe.svg)
 
 ## CVE-2026-43284
  In the Linux kernel, the following vulnerability has been resolved:
