@@ -13632,3 +13632,5 @@
 {"cve_id": "CVE-2022-42889", "ts": "2026-11-29T02:13:18Z", "type": "new_poc", "url": "https://github.com/Zhaoyi-Fan/text4shell-request-poc"}
 {"cve_id": "CVE-2026-43366", "ts": "2026-11-29T02:13:19Z", "type": "new_poc", "url": "https://github.com/hiighbob/yoc-probe"}
 {"cve_id": "CVE-2024-3661", "ts": "2026-11-29T02:13:19Z", "type": "new_poc", "url": "https://github.com/stevenhainley/frameeagle"}
+{"cve_id": "CVE-2026-99491", "ts": "2026-11-29T02:35:07Z", "type": "new_poc", "url": "https://github.com/jing032-ai/pd2505-oneroot"}
+{"cve_id": "CVE-2026-138154", "ts": "2026-11-29T02:35:33Z", "type": "new_poc", "url": "https://github.com/drbloop2000/Postal2-RCE"}

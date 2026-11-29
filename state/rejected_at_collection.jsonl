@@ -4481,3 +4481,5 @@
 {"cve_id": "CVE-2023-1234", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T02:21:22Z", "url": "https://github.com/emotest1/CVE-2023-123456", "url_ids": ["CVE-2023-123456"]}
 {"cve_id": "CVE-2025-5241", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T02:21:28Z", "url": "https://github.com/GoldenTicketLabs/CVE-2025-52413", "url_ids": ["CVE-2025-52413"]}
 {"cve_id": "CVE-2026-3333", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T02:22:29Z", "url": "https://github.com/abhayclasher/CVE-2026-33331", "url_ids": ["CVE-2026-33331"]}
+{"cve_id": "CVE-2025-2748", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T02:44:23Z", "url": "https://github.com/mrk336/CVE-2025-27480", "url_ids": ["CVE-2025-27480"]}
+{"cve_id": "CVE-2025-2748", "reason": "prefix_conflict_evidenced", "ts": "2026-11-29T02:44:23Z", "url": "https://github.com/mrk336/CVE-2025-27480-The-Silent-Gateway-Risk", "url_ids": ["CVE-2025-27480"]}

@@ -19,6 +19,10 @@
 
 - [https://github.com/googlesky/CVE-2026-137907](https://github.com/googlesky/CVE-2026-137907) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-137907.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-137907.svg)
 
+## CVE-2026-138154
+
+- [https://github.com/drbloop2000/Postal2-RCE](https://github.com/drbloop2000/Postal2-RCE) : ![starts](https://img.shields.io/github/stars/drbloop2000/Postal2-RCE.svg) ![forks](https://img.shields.io/github/forks/drbloop2000/Postal2-RCE.svg)
+
 ## CVE-2026-43366
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -32,3 +36,17 @@ buffer_list still exists, and if it&#x27;s of the correct type. Add those
 checks.
 
 - [https://github.com/hiighbob/yoc-probe](https://github.com/hiighbob/yoc-probe) : ![starts](https://img.shields.io/github/stars/hiighbob/yoc-probe.svg) ![forks](https://img.shields.io/github/forks/hiighbob/yoc-probe.svg)
+
+## CVE-2026-99491
+> In the Linux kernel, the following vulnerability has been resolved:
+
+HID: wacom: Fix Use-After-Free in wacom_intuos_pad
+
+wacom_intuos_pad() accesses wacom-&gt;shared-&gt;touch_input locklessly
+inside the interrupt handler context.  If the Touch sibling device
+is disconnected, wacom_remove_shared_data() clears &#x27;touch_input&#x27;
+outside any lock, creating a Time-of-Check to Time-of-Use (TOCTOU)
+race condition where a preempted reader in interrupt context
+dereferences the freed pointer, leading to a Use-Afte
+
+- [https://github.com/jing032-ai/pd2505-oneroot](https://github.com/jing032-ai/pd2505-oneroot) : ![starts](https://img.shields.io/github/stars/jing032-ai/pd2505-oneroot.svg) ![forks](https://img.shields.io/github/forks/jing032-ai/pd2505-oneroot.svg)
