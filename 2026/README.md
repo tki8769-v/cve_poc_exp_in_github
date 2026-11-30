@@ -1641,6 +1641,7 @@ Users are recommended to u
 - [https://github.com/n4n45h1/CVE-2026-129863](https://github.com/n4n45h1/CVE-2026-129863) : ![starts](https://img.shields.io/github/stars/n4n45h1/CVE-2026-129863.svg) ![forks](https://img.shields.io/github/forks/n4n45h1/CVE-2026-129863.svg)
 
 ## CVE-2026-129837
+> A flaw was found in rsyslog. A remote, unauthenticated attacker can cause a Denial of Service (DoS) by sending a specially crafted log message with an unusual timestamp. When the service processes this message using weekday formatting templates, an out-of-bounds memory read occurs, causing the application to crash.
 
 - [https://github.com/cveForge/CVE-2026-129837](https://github.com/cveForge/CVE-2026-129837) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-129837.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-129837.svg)
 
