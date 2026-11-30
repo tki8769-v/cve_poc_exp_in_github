@@ -1006,6 +1006,7 @@ This allowed a sync user belonging to one organisation to remove galaxy cluster 
 - [https://github.com/cveForge/CVE-2026-134404](https://github.com/cveForge/CVE-2026-134404) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-134404.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-134404.svg)
 
 ## CVE-2026-134401
+> Improper input validation in Variations in Google Chrome prior to 158.0.8127.88 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)
 
 - [https://github.com/abraxas/cve-2026-134401-chrome-variations-http-seed](https://github.com/abraxas/cve-2026-134401-chrome-variations-http-seed) : ![starts](https://img.shields.io/github/stars/abraxas/cve-2026-134401-chrome-variations-http-seed.svg) ![forks](https://img.shields.io/github/forks/abraxas/cve-2026-134401-chrome-variations-http-seed.svg)
 
@@ -1062,10 +1063,12 @@ This allowed a sync user belonging to one organisation to remove galaxy cluster 
 - [https://github.com/cveForge/CVE-2026-134246](https://github.com/cveForge/CVE-2026-134246) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-134246.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-134246.svg)
 
 ## CVE-2026-134023
+> TastyIgniter is an open-source online ordering, table reservation, and restaurant management system. Prior to 4.2.0, checkResetPasswordCode() in src/Auth/Models/User.php compares a submitted reset code with the stored 42-character token using a normal string comparison, which can return after the first differing byte instead of taking constant time. The password-reset flow exposes this comparison to remote requests, but the endpoint is rate-limited to six requests per minute per IP, and the advi
 
 - [https://github.com/googlesky/CVE-2026-134023](https://github.com/googlesky/CVE-2026-134023) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134023.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134023.svg)
 
 ## CVE-2026-134022
+> TastyIgniter is an open-source online ordering, table reservation, and restaurant management system. Prior to 4.2.0, the User extension’s onRequestResetPassword() handler in src/Http/Controllers/Login.php calls resetPassword() and mailSendResetPasswordRequest() only when an account matches. The resulting database write and reset-email send take longer than the nonexistent-account path despite the endpoint returning the same response, allowing timing measurements against a production deployment u
 
 - [https://github.com/googlesky/CVE-2026-134022](https://github.com/googlesky/CVE-2026-134022) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134022.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134022.svg)
 
@@ -1181,6 +1184,7 @@ Th
 - [https://github.com/googlesky/CVE-2026-133469](https://github.com/googlesky/CVE-2026-133469) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-133469.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-133469.svg)
 
 ## CVE-2026-133455
+> AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. Prior to 0.9.0, nested tools invoked by OrchestratorBlock bypass the main execution queue and are charged only after succeeding, but post-run billing still refunds a failed tool&#x27;s catalogue price as a presumed pre-flight charge. Any authenticated customer can trigger failed nested calls to add uncharged credits to their balance and fund later executions using the operator&#x27;s 
 
 - [https://github.com/googlesky/CVE-2026-133455](https://github.com/googlesky/CVE-2026-133455) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-133455.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-133455.svg)
 
@@ -2454,6 +2458,7 @@ Note: Software versions which have reached End of Technical Support
 - [https://github.com/im0xfay/CVE-2026-124990](https://github.com/im0xfay/CVE-2026-124990) : ![starts](https://img.shields.io/github/stars/im0xfay/CVE-2026-124990.svg) ![forks](https://img.shields.io/github/forks/im0xfay/CVE-2026-124990.svg)
 
 ## CVE-2026-124851
+> An information disclosure vulnerability in Zstandard versions 1.5.1 through 1.5.7 allows specially crafted compressed data to expose the contents of an internal buffer through decompressed output. The buffer is 64 KiB in the default configuration and may contain uninitialized memory or literals from earlier decompressions performed using the same decompression context. An attacker who can submit compressed data and observe the resulting output can recover the buffer&#x27;s contents.
 
 - [https://github.com/suominen/CVE-2026-124851](https://github.com/suominen/CVE-2026-124851) : ![starts](https://img.shields.io/github/stars/suominen/CVE-2026-124851.svg) ![forks](https://img.shields.io/github/forks/suominen/CVE-2026-124851.svg)
 
