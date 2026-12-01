@@ -13785,3 +13785,11 @@
 {"cve_id": "CVE-2025-24071", "ts": "2026-12-01T03:58:16Z", "type": "new_poc", "url": "https://github.com/DAEMON-404/PoC-CVE-2025-24071"}
 {"cve_id": "CVE-2026-28995", "ts": "2026-12-01T04:05:26Z", "type": "new_poc", "url": "https://github.com/b0bb1-bobovski/CVE-2026-28995"}
 {"cve_id": "CVE-2025-3248", "ts": "2026-12-01T04:07:24Z", "type": "new_poc", "url": "https://github.com/A5omics/exposecheck"}
+{"cve_id": "CVE-2026-13345", "ts": "2026-12-01T04:16:06Z", "type": "new_poc", "url": "https://github.com/piratemoo/CVE-2026-13345-nday-gdmoo"}
+{"cve_id": "CVE-2026-99223", "ts": "2026-12-01T04:16:06Z", "type": "new_poc", "url": "https://github.com/0xdeadcat/CVE-2026-99223"}
+{"cve_id": "CVE-2026-98260", "ts": "2026-12-01T04:16:06Z", "type": "new_poc", "url": "https://github.com/RMDycz/IQOO11S-PD2304-CVE-2026-98260"}
+{"cve_id": "CVE-2026-48908", "ts": "2026-12-01T04:16:17Z", "type": "new_poc", "url": "https://github.com/xksd/CVE-2026-48908"}
+{"cve_id": "CVE-2026-99477", "ts": "2026-12-01T04:16:18Z", "type": "new_poc", "url": "https://github.com/Adiakys/CVE-2026-99477"}
+{"cve_id": "CVE-2026-123158", "ts": "2026-12-01T04:16:19Z", "type": "new_poc", "url": "https://github.com/hosun-hwang/CVE-2026-123158_PoC"}
+{"cve_id": "CVE-2026-131914", "ts": "2026-12-01T04:16:19Z", "type": "new_poc", "url": "https://github.com/eh-amish/CVE-2026-131914-Advanced-Vulnerability-Scanner-Exploit-Framework"}
+{"cve_id": "CVE-2026-99362", "ts": "2026-12-01T04:16:44Z", "type": "new_poc", "url": "https://github.com/Oviainc/nfs2root-check-ovia-inc"}

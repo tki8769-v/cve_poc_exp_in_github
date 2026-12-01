@@ -109,10 +109,20 @@ code.
 
 - [https://github.com/alpha-bet-404/SSHole-CVE-2026-123158-Exploit](https://github.com/alpha-bet-404/SSHole-CVE-2026-123158-Exploit) : ![starts](https://img.shields.io/github/stars/alpha-bet-404/SSHole-CVE-2026-123158-Exploit.svg) ![forks](https://img.shields.io/github/forks/alpha-bet-404/SSHole-CVE-2026-123158-Exploit.svg)
 - [https://github.com/ch3m1cl/CVE-2026-123158](https://github.com/ch3m1cl/CVE-2026-123158) : ![starts](https://img.shields.io/github/stars/ch3m1cl/CVE-2026-123158.svg) ![forks](https://img.shields.io/github/forks/ch3m1cl/CVE-2026-123158.svg)
+- [https://github.com/hosun-hwang/CVE-2026-123158_PoC](https://github.com/hosun-hwang/CVE-2026-123158_PoC) : ![starts](https://img.shields.io/github/stars/hosun-hwang/CVE-2026-123158_PoC.svg) ![forks](https://img.shields.io/github/forks/hosun-hwang/CVE-2026-123158_PoC.svg)
 
 ## CVE-2026-127750
 
 - [https://github.com/protonnegativo/CVE-2026-127750](https://github.com/protonnegativo/CVE-2026-127750) : ![starts](https://img.shields.io/github/stars/protonnegativo/CVE-2026-127750.svg) ![forks](https://img.shields.io/github/forks/protonnegativo/CVE-2026-127750.svg)
+
+## CVE-2026-131914
+> Deserialization of untrusted data in double-submit cookie vs. form field validation in Idunno.AntiCsrf versions through 0.9.1 Beta on ASP.NET allows remote unauthenticated attackers to execute code via object injection
+
+- [https://github.com/eh-amish/CVE-2026-131914-Advanced-Vulnerability-Scanner-Exploit-Framework](https://github.com/eh-amish/CVE-2026-131914-Advanced-Vulnerability-Scanner-Exploit-Framework) : ![starts](https://img.shields.io/github/stars/eh-amish/CVE-2026-131914-Advanced-Vulnerability-Scanner-Exploit-Framework.svg) ![forks](https://img.shields.io/github/forks/eh-amish/CVE-2026-131914-Advanced-Vulnerability-Scanner-Exploit-Framework.svg)
+
+## CVE-2026-13345
+
+- [https://github.com/piratemoo/CVE-2026-13345-nday-gdmoo](https://github.com/piratemoo/CVE-2026-13345-nday-gdmoo) : ![starts](https://img.shields.io/github/stars/piratemoo/CVE-2026-13345-nday-gdmoo.svg) ![forks](https://img.shields.io/github/forks/piratemoo/CVE-2026-13345-nday-gdmoo.svg)
 
 ## CVE-2026-138163
 
@@ -195,6 +205,11 @@ problems:
 
 - [https://github.com/zephyr-xiao/z9x-ghostlock](https://github.com/zephyr-xiao/z9x-ghostlock) : ![starts](https://img.shields.io/github/stars/zephyr-xiao/z9x-ghostlock.svg) ![forks](https://img.shields.io/github/forks/zephyr-xiao/z9x-ghostlock.svg)
 
+## CVE-2026-48908
+> A vulnerability in SP Page Builder for Joomla allows unauthenticated users to upload arbitrary files, ultimately resulting in the upload and execution of PHP code.
+
+- [https://github.com/xksd/CVE-2026-48908](https://github.com/xksd/CVE-2026-48908) : ![starts](https://img.shields.io/github/stars/xksd/CVE-2026-48908.svg) ![forks](https://img.shields.io/github/forks/xksd/CVE-2026-48908.svg)
+
 ## CVE-2026-53361
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -237,9 +252,24 @@ When a non-leader thread exec()s, de_thread() changes which task owns
 that PID. pid_task(timer-&gt;it.cpu.pid, PIDTYPE_PID) then returns NULL,
 but the node is still queued on tsk, which
 
+- [https://github.com/RMDycz/IQOO11S-PD2304-CVE-2026-98260](https://github.com/RMDycz/IQOO11S-PD2304-CVE-2026-98260) : ![starts](https://img.shields.io/github/stars/RMDycz/IQOO11S-PD2304-CVE-2026-98260.svg) ![forks](https://img.shields.io/github/forks/RMDycz/IQOO11S-PD2304-CVE-2026-98260.svg)
 - [https://github.com/askyh-aa/ROL-W60-temp-root](https://github.com/askyh-aa/ROL-W60-temp-root) : ![starts](https://img.shields.io/github/stars/askyh-aa/ROL-W60-temp-root.svg) ![forks](https://img.shields.io/github/forks/askyh-aa/ROL-W60-temp-root.svg)
 - [https://github.com/cv-superding/vivo-pad5-temp-root](https://github.com/cv-superding/vivo-pad5-temp-root) : ![starts](https://img.shields.io/github/stars/cv-superding/vivo-pad5-temp-root.svg) ![forks](https://img.shields.io/github/forks/cv-superding/vivo-pad5-temp-root.svg)
 - [https://github.com/kirito787-neet/k90-temp-root](https://github.com/kirito787-neet/k90-temp-root) : ![starts](https://img.shields.io/github/stars/kirito787-neet/k90-temp-root.svg) ![forks](https://img.shields.io/github/forks/kirito787-neet/k90-temp-root.svg)
+
+## CVE-2026-99223
+> In the Linux kernel, the following vulnerability has been resolved:
+
+keys: make keyring indexes independent of kernel addresses
+
+KEYCTL_READ returns the serial numbers in a keyring in associative-array
+traversal order.  The first word of the index is a public, deterministic
+hash of the type pointer, domain pointer and description.  An unprivileged
+user can therefore insert keys with known descriptions, predict their
+order for each possible KASLR slide, and recover the kernel image address.
+On an
+
+- [https://github.com/0xdeadcat/CVE-2026-99223](https://github.com/0xdeadcat/CVE-2026-99223) : ![starts](https://img.shields.io/github/stars/0xdeadcat/CVE-2026-99223.svg) ![forks](https://img.shields.io/github/forks/0xdeadcat/CVE-2026-99223.svg)
 
 ## CVE-2026-99362
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -253,7 +283,23 @@ nfsd4_alloc_slot() then gives every slot a zero-length sl_data[]. A
 COMPOUND tag can fill that narrowed buffer until it holds the
 SEQUENCE opcode but not the status word that foll
 
+- [https://github.com/Oviainc/nfs2root-check-ovia-inc](https://github.com/Oviainc/nfs2root-check-ovia-inc) : ![starts](https://img.shields.io/github/stars/Oviainc/nfs2root-check-ovia-inc.svg) ![forks](https://img.shields.io/github/forks/Oviainc/nfs2root-check-ovia-inc.svg)
 - [https://github.com/sirakshar-max/cve-2026-99362](https://github.com/sirakshar-max/cve-2026-99362) : ![starts](https://img.shields.io/github/stars/sirakshar-max/cve-2026-99362.svg) ![forks](https://img.shields.io/github/forks/sirakshar-max/cve-2026-99362.svg)
+
+## CVE-2026-99477
+> In the Linux kernel, the following vulnerability has been resolved:
+
+fs/proc/task_mmu: pin mm_users in do_pagemap_scan()
+
+The PAGEMAP_SCAN ioctl takes mmap_read_lock() on an mm obtained from
+/proc/&lt;pid&gt;/pagemap without holding a reference to mm_users.
+
+proc_mem_open() deliberately grabs only mm_count, so a consumer that
+touches the address space has to call mmget_not_zero() first.  Every other
+consumer in this file does -- m_start(), do_procmap_query(),
+show_smaps_rollup() and pagemap_read() -- 
+
+- [https://github.com/Adiakys/CVE-2026-99477](https://github.com/Adiakys/CVE-2026-99477) : ![starts](https://img.shields.io/github/stars/Adiakys/CVE-2026-99477.svg) ![forks](https://img.shields.io/github/forks/Adiakys/CVE-2026-99477.svg)
 
 ## CVE-2026-99491
 > In the Linux kernel, the following vulnerability has been resolved:

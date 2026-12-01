@@ -4527,3 +4527,16 @@
 {"cve_id": "CVE-2024-2997", "reason": "prefix_conflict_evidenced", "ts": "2026-12-01T04:04:20Z", "url": "https://github.com/bigb0x/CVE-2024-29973", "url_ids": ["CVE-2024-29973"]}
 {"cve_id": "CVE-2024-2997", "reason": "prefix_conflict_evidenced", "ts": "2026-12-01T04:04:20Z", "url": "https://github.com/RevoltSecurities/CVE-2024-29973", "url_ids": ["CVE-2024-29973"]}
 {"cve_id": "CVE-2024-2997", "reason": "prefix_conflict_evidenced", "ts": "2026-12-01T04:04:20Z", "url": "https://github.com/p0et08/CVE-2024-29973", "url_ids": ["CVE-2024-29973"]}
+{"cve_id": "CVE-2024-4434", "reason": "prefix_conflict_evidenced", "ts": "2026-12-01T04:17:56Z", "url": "https://github.com/sahil3276/CVE-2024-44346", "url_ids": ["CVE-2024-44346"]}
+{"cve_id": "CVE-2022-2022", "reason": "prefix_conflict_evidenced", "ts": "2026-12-01T04:18:42Z", "url": "https://github.com/dsp-security-workflows/cve-2022-20223", "url_ids": ["CVE-2022-20223"]}
+{"cve_id": "CVE-2026-5159", "reason": "prefix_conflict_evidenced", "ts": "2026-12-01T04:19:50Z", "url": "https://github.com/ardakrg/CVE-2026-51592", "url_ids": ["CVE-2026-51592"]}
+{"cve_id": "CVE-2026-3008", "reason": "prefix_conflict_evidenced", "ts": "2026-12-01T04:25:57Z", "url": "https://github.com/0x5t4l1n/CVE-2026-30081", "url_ids": ["CVE-2026-30081"]}
+{"cve_id": "CVE-2026-4633", "reason": "prefix_conflict_evidenced", "ts": "2026-12-01T04:25:59Z", "url": "https://github.com/ashrafzaryouh/CVE-2026-46333", "url_ids": ["CVE-2026-46333"]}
+{"cve_id": "CVE-2026-4633", "reason": "prefix_conflict_evidenced", "ts": "2026-12-01T04:25:59Z", "url": "https://github.com/ashrafzaryouh/CVE-2026-46331", "url_ids": ["CVE-2026-46331"]}
+{"cve_id": "CVE-2026-4633", "reason": "prefix_conflict_evidenced", "ts": "2026-12-01T04:25:59Z", "url": "https://github.com/studiogangster/CVE-2026-46333", "url_ids": ["CVE-2026-46333"]}
+{"cve_id": "CVE-2026-4633", "reason": "prefix_conflict_evidenced", "ts": "2026-12-01T04:25:59Z", "url": "https://github.com/yanxinwu946/CVE-2026-46331", "url_ids": ["CVE-2026-46331"]}
+{"cve_id": "CVE-2026-4633", "reason": "prefix_conflict_evidenced", "ts": "2026-12-01T04:25:59Z", "url": "https://github.com/HORKimhab/CVE-2026-46331", "url_ids": ["CVE-2026-46331"]}
+{"cve_id": "CVE-2026-4633", "reason": "prefix_conflict_evidenced", "ts": "2026-12-01T04:25:59Z", "url": "https://github.com/Quaerendir/cve-2026-46331-audit", "url_ids": ["CVE-2026-46331"]}
+{"cve_id": "CVE-2026-4633", "reason": "prefix_conflict_evidenced", "ts": "2026-12-01T04:25:59Z", "url": "https://github.com/MarwahHadi/CVE-2026-46331-pedit-cow", "url_ids": ["CVE-2026-46331"]}
+{"cve_id": "CVE-2026-4633", "reason": "prefix_conflict_evidenced", "ts": "2026-12-01T04:25:59Z", "url": "https://github.com/cherrycherrymay/PoC-CVE-2026-46331", "url_ids": ["CVE-2026-46331"]}
+{"cve_id": "CVE-2026-4633", "reason": "prefix_conflict_evidenced", "ts": "2026-12-01T04:25:59Z", "url": "https://github.com/g0thamRabb1t/CVE-2026-46331-pedit-COW-detection", "url_ids": ["CVE-2026-46331"]}
