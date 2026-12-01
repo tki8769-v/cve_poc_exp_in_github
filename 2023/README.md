@@ -6511,6 +6511,10 @@ and `MINIO_ROOT_PASSWORD`, resulting in information disclosure. All users of dis
 
 - [https://github.com/Vampsecure-Labs/vamp-forticheck](https://github.com/Vampsecure-Labs/vamp-forticheck) : ![starts](https://img.shields.io/github/stars/Vampsecure-Labs/vamp-forticheck.svg) ![forks](https://img.shields.io/github/forks/Vampsecure-Labs/vamp-forticheck.svg)
 
+## CVE-2023-27869
+
+- [https://github.com/securifera/CVE-2025-36129_CVE-2023-27869](https://github.com/securifera/CVE-2025-36129_CVE-2023-27869) : ![starts](https://img.shields.io/github/stars/securifera/CVE-2025-36129_CVE-2023-27869.svg) ![forks](https://img.shields.io/github/forks/securifera/CVE-2025-36129_CVE-2023-27869.svg)
+
 ## CVE-2023-27842
  Insecure Permissions vulnerability found in Extplorer File manager eXtplorer v.2.1.15 allows a remote attacker to execute arbitrary code via the index.php compenent
 

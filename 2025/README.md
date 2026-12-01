@@ -7861,6 +7861,10 @@ be in the smb2_sess_setup function which makes use of sess-user.
 
 - [https://github.com/watchtowrlabs/watchTowr-vs-Dell-UnityVSA-PreAuth-CVE-2025-36604](https://github.com/watchtowrlabs/watchTowr-vs-Dell-UnityVSA-PreAuth-CVE-2025-36604) : ![starts](https://img.shields.io/github/stars/watchtowrlabs/watchTowr-vs-Dell-UnityVSA-PreAuth-CVE-2025-36604.svg) ![forks](https://img.shields.io/github/forks/watchtowrlabs/watchTowr-vs-Dell-UnityVSA-PreAuth-CVE-2025-36604.svg)
 
+## CVE-2025-36129
+
+- [https://github.com/securifera/CVE-2025-36129_CVE-2023-27869](https://github.com/securifera/CVE-2025-36129_CVE-2023-27869) : ![starts](https://img.shields.io/github/stars/securifera/CVE-2025-36129_CVE-2023-27869.svg) ![forks](https://img.shields.io/github/forks/securifera/CVE-2025-36129_CVE-2023-27869.svg)
+
 ## CVE-2025-36041
  IBM MQ Operator LTS 2.0.0 through 2.0.29, MQ Operator CD 3.0.0, 3.0.1, 3.1.0 through 3.1.3, 3.3.0, 3.4.0, 3.4.1, 3.5.0, 3.5.1 through 3.5.3, and MQ Operator SC2 3.2.0 through 3.2.12 Native HA CRR could be configured with a private key and chain other than the intended key which could disclose sensitive information or allow the attacker to perform unauthorized actions.
 
@@ -10560,6 +10564,8 @@ Users are recommended to upgrade to version 11.0.3, 10.1.35 or 9.0.99, which fix
 
 - [https://github.com/alinaclark672377250/CVE-2025-24813](https://github.com/alinaclark672377250/CVE-2025-24813) : ![starts](https://img.shields.io/github/stars/alinaclark672377250/CVE-2025-24813.svg) ![forks](https://img.shields.io/github/forks/alinaclark672377250/CVE-2025-24813.svg)
 
+- [https://github.com/johnyProDev/CVE-2025-24813-PoC](https://github.com/johnyProDev/CVE-2025-24813-PoC) : ![starts](https://img.shields.io/github/stars/johnyProDev/CVE-2025-24813-PoC.svg) ![forks](https://img.shields.io/github/forks/johnyProDev/CVE-2025-24813-PoC.svg)
+
 ## CVE-2025-24801
  GLPI is a free asset and IT management software package. An authenticated user can upload and force the execution of *.php files located on the GLPI server. This vulnerability is fixed in 10.0.18.
 
@@ -10840,6 +10846,8 @@ Thank you [lio346](https://hackerone.com/lio346) for reporting this!
 - [https://github.com/Wind010/CVE-2025-24054_PoC](https://github.com/Wind010/CVE-2025-24054_PoC) : ![starts](https://img.shields.io/github/stars/Wind010/CVE-2025-24054_PoC.svg) ![forks](https://img.shields.io/github/forks/Wind010/CVE-2025-24054_PoC.svg)
 
 - [https://github.com/c4bsec/Windows-Explorer-CVE-2025-24071](https://github.com/c4bsec/Windows-Explorer-CVE-2025-24071) : ![starts](https://img.shields.io/github/stars/c4bsec/Windows-Explorer-CVE-2025-24071.svg) ![forks](https://img.shields.io/github/forks/c4bsec/Windows-Explorer-CVE-2025-24071.svg)
+
+- [https://github.com/DAEMON-404/PoC-CVE-2025-24071](https://github.com/DAEMON-404/PoC-CVE-2025-24071) : ![starts](https://img.shields.io/github/stars/DAEMON-404/PoC-CVE-2025-24071.svg) ![forks](https://img.shields.io/github/forks/DAEMON-404/PoC-CVE-2025-24071.svg)
 
 ## CVE-2025-24054
  External control of file name or path in Windows NTLM allows an unauthorized attacker to perform spoofing over a network.
@@ -11512,6 +11520,8 @@ index an Out-Of-Bound class in ets_class_from_arg() when passed clid of
  Out-of-bounds write in libimagecodec.quram.so prior to SMR Apr-2025 Release 1 allows remote attackers to execute arbitrary code.
 
 - [https://github.com/patricnilackshan/Samsung-CVE-2025-21042](https://github.com/patricnilackshan/Samsung-CVE-2025-21042) : ![starts](https://img.shields.io/github/stars/patricnilackshan/Samsung-CVE-2025-21042.svg) ![forks](https://img.shields.io/github/forks/patricnilackshan/Samsung-CVE-2025-21042.svg)
+
+- [https://github.com/patricnilackshan/Samsung-CVE-2025-21042-Analysis](https://github.com/patricnilackshan/Samsung-CVE-2025-21042-Analysis) : ![starts](https://img.shields.io/github/stars/patricnilackshan/Samsung-CVE-2025-21042-Analysis.svg) ![forks](https://img.shields.io/github/forks/patricnilackshan/Samsung-CVE-2025-21042-Analysis.svg)
 
 ## CVE-2025-20701
  In the Airoha Bluetooth audio SDK, there is a possible way to pair Bluetooth audio device without user consent. This could lead to remote escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.
@@ -12695,6 +12705,8 @@ The specific flaw exists within the handling of symbolic links in ZIP files. Cra
 ## CVE-2025-10263
 
 - [https://github.com/mikedejesushuembesrodriguez-max/erratumcheck](https://github.com/mikedejesushuembesrodriguez-max/erratumcheck) : ![starts](https://img.shields.io/github/stars/mikedejesushuembesrodriguez-max/erratumcheck.svg) ![forks](https://img.shields.io/github/forks/mikedejesushuembesrodriguez-max/erratumcheck.svg)
+
+- [https://github.com/OkBruh/erratum4193794-ounce](https://github.com/OkBruh/erratum4193794-ounce) : ![starts](https://img.shields.io/github/stars/OkBruh/erratum4193794-ounce.svg) ![forks](https://img.shields.io/github/forks/OkBruh/erratum4193794-ounce.svg)
 
 ## CVE-2025-10230
  A flaw was found in Samba, in the front-end WINS hook handling: NetBIOS names from registration packets are passed to a shell without proper validation or escaping. Unsanitized NetBIOS name data from WINS registration packets are inserted into a shell command and executed by the Samba Active Directory Domain Controller’s wins hook, allowing an unauthenticated network attacker to achieve remote command execution as the Samba process.
@@ -14981,6 +14993,8 @@ code.
 - [https://github.com/cpwjdgh/CVE-2025-3248-CTF-Lab](https://github.com/cpwjdgh/CVE-2025-3248-CTF-Lab) : ![starts](https://img.shields.io/github/stars/cpwjdgh/CVE-2025-3248-CTF-Lab.svg) ![forks](https://img.shields.io/github/forks/cpwjdgh/CVE-2025-3248-CTF-Lab.svg)
 
 - [https://github.com/Yasinnozbek/langflow-cve-2025-3248-detector](https://github.com/Yasinnozbek/langflow-cve-2025-3248-detector) : ![starts](https://img.shields.io/github/stars/Yasinnozbek/langflow-cve-2025-3248-detector.svg) ![forks](https://img.shields.io/github/forks/Yasinnozbek/langflow-cve-2025-3248-detector.svg)
+
+- [https://github.com/A5omics/exposecheck](https://github.com/A5omics/exposecheck) : ![starts](https://img.shields.io/github/stars/A5omics/exposecheck.svg) ![forks](https://img.shields.io/github/forks/A5omics/exposecheck.svg)
 
 ## CVE-2025-3194
  Versions of the package bigint-buffer from 0.0.0 are vulnerable to Buffer Overflow in the toBigIntLE() function. Attackers can exploit this to crash the application.
