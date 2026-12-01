@@ -4540,3 +4540,6 @@
 {"cve_id": "CVE-2026-4633", "reason": "prefix_conflict_evidenced", "ts": "2026-12-01T04:25:59Z", "url": "https://github.com/MarwahHadi/CVE-2026-46331-pedit-cow", "url_ids": ["CVE-2026-46331"]}
 {"cve_id": "CVE-2026-4633", "reason": "prefix_conflict_evidenced", "ts": "2026-12-01T04:25:59Z", "url": "https://github.com/cherrycherrymay/PoC-CVE-2026-46331", "url_ids": ["CVE-2026-46331"]}
 {"cve_id": "CVE-2026-4633", "reason": "prefix_conflict_evidenced", "ts": "2026-12-01T04:25:59Z", "url": "https://github.com/g0thamRabb1t/CVE-2026-46331-pedit-COW-detection", "url_ids": ["CVE-2026-46331"]}
+{"cve_id": "CVE-2018-1932", "reason": "prefix_conflict_evidenced", "ts": "2026-12-01T04:43:00Z", "url": "https://github.com/hmnthabit/CVE-2018-19320-LPE", "url_ids": ["CVE-2018-19320"]}
+{"cve_id": "CVE-2018-1932", "reason": "prefix_conflict_evidenced", "ts": "2026-12-01T04:43:00Z", "url": "https://github.com/nanabingies/CVE-2018-19321", "url_ids": ["CVE-2018-19321"]}
+{"cve_id": "CVE-2018-1932", "reason": "prefix_conflict_evidenced", "ts": "2026-12-01T04:43:00Z", "url": "https://github.com/blueisbeautiful/CVE-2018-19323", "url_ids": ["CVE-2018-19323"]}

@@ -1180,6 +1180,7 @@ Upgrading to a secure version of pip should be done either by first upgrading Py
 - [https://github.com/cveForge/CVE-2026-133949](https://github.com/cveForge/CVE-2026-133949) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-133949.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-133949.svg)
 
 ## CVE-2026-133780
+> The @symfony/stimulus-bridge npm package includes a Webpack loader called lazy-controller-loader that supports &quot;magic comments&quot; placed above a Stimulus controller import, for example /* stimulusFetch: &#x27;lazy&#x27; */, to control lazy loading behavior. To read those options, the loader extracted the raw text of any stimulus* comment and evaluated it as JavaScript using Node&#x27;s vm.runInNewContext(). The Node.js node:vm module is not a security sandbox, and a crafted comment can break out of the VM contex
 
 - [https://github.com/googlesky/CVE-2026-133780](https://github.com/googlesky/CVE-2026-133780) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-133780.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-133780.svg)
 
@@ -6112,6 +6113,10 @@ This issue has been fixed in version 2.5.
 - [https://github.com/cveForge/CVE-2026-109618](https://github.com/cveForge/CVE-2026-109618) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-109618.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-109618.svg)
 
 - [https://github.com/ggsec-de/php2shell-lab](https://github.com/ggsec-de/php2shell-lab) : ![starts](https://img.shields.io/github/stars/ggsec-de/php2shell-lab.svg) ![forks](https://img.shields.io/github/forks/ggsec-de/php2shell-lab.svg)
+
+- [https://github.com/Aron-2005/CVE-2026-109618-PoC](https://github.com/Aron-2005/CVE-2026-109618-PoC) : ![starts](https://img.shields.io/github/stars/Aron-2005/CVE-2026-109618-PoC.svg) ![forks](https://img.shields.io/github/forks/Aron-2005/CVE-2026-109618-PoC.svg)
+
+- [https://github.com/simomistralii/CVE-2026-109618-PoC](https://github.com/simomistralii/CVE-2026-109618-PoC) : ![starts](https://img.shields.io/github/stars/simomistralii/CVE-2026-109618-PoC.svg) ![forks](https://img.shields.io/github/forks/simomistralii/CVE-2026-109618-PoC.svg)
 
 ## CVE-2026-109566
 > Rapyd Admin from 9.0.0 before 9.20.0 contains a hard-coded credentials vulnerability that allows remote unauthenticated attackers to gain super-admin access through an AuthSeeder-created admin@laravel account with password admin. The account is seeded by the setup installer and silently re-created on every rpd:make run, letting attackers log in as a global super admin bypassing per-record authorization and tenant scoping.
@@ -14805,6 +14810,8 @@ This issue affects Elementor Website Builder: from n/a through 4.3.1.
 > Rejetto HFS 3.0.0 through 3.2.0 derives its session-cookie signing key from the non-cryptographic Math.random() generator and discloses outputs of the same generator to unauthenticated clients during login. A remote attacker can collect a small number of login responses, reconstruct the generator&#x27;s state, recover the signing key, and forge a valid administrator session cookie, leading to full administrative access and remote code execution via the server_code configuration feature.
 
 - [https://github.com/aramosf/CVE-2026-61500](https://github.com/aramosf/CVE-2026-61500) : ![starts](https://img.shields.io/github/stars/aramosf/CVE-2026-61500.svg) ![forks](https://img.shields.io/github/forks/aramosf/CVE-2026-61500.svg)
+
+- [https://github.com/foxcornlab/hfs-scanner](https://github.com/foxcornlab/hfs-scanner) : ![starts](https://img.shields.io/github/stars/foxcornlab/hfs-scanner.svg) ![forks](https://img.shields.io/github/forks/foxcornlab/hfs-scanner.svg)
 
 ## CVE-2026-61498
  Vitec Flamingo 4.12.2 contains an unauthenticated OS command injection vulnerability in the admin/ajax/gen_graphs.php endpoint that allows remote unauthenticated attackers to execute arbitrary commands by supplying shell metacharacters in the start, end, key, or format HTTP GET parameters. Attackers can exploit the lack of input sanitization in the graph generation script, which passes user-supplied values directly to shell commands via passthru(), to execute arbitrary OS commands with root privileges due to the web server context having passwordless sudo access.

@@ -60,6 +60,12 @@ code.
 
 - [https://github.com/Xeyalm/-CVE-2026-106125-](https://github.com/Xeyalm/-CVE-2026-106125-) : ![starts](https://img.shields.io/github/stars/Xeyalm/-CVE-2026-106125-.svg) ![forks](https://img.shields.io/github/forks/Xeyalm/-CVE-2026-106125-.svg)
 
+## CVE-2026-109618
+> PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling of the request. Some contexts may not properly account for this scenario and leave request memory in an uninitialized state before performing an allocation. The subsequent request cleanup procedure may read or branch on this memory. Multiple OOM strategies can consistently trigger this condition and lead to remote code execution (RCE).
+
+- [https://github.com/Aron-2005/CVE-2026-109618-PoC](https://github.com/Aron-2005/CVE-2026-109618-PoC) : ![starts](https://img.shields.io/github/stars/Aron-2005/CVE-2026-109618-PoC.svg) ![forks](https://img.shields.io/github/forks/Aron-2005/CVE-2026-109618-PoC.svg)
+- [https://github.com/simomistralii/CVE-2026-109618-PoC](https://github.com/simomistralii/CVE-2026-109618-PoC) : ![starts](https://img.shields.io/github/stars/simomistralii/CVE-2026-109618-PoC.svg) ![forks](https://img.shields.io/github/forks/simomistralii/CVE-2026-109618-PoC.svg)
+
 ## CVE-2026-109883
 > Improper Neutralization of Input During Web Page Generation (&#x27;Cross-site Scripting&#x27;) vulnerability in Elementor Elementor Website Builder elementor allows Code Injection.This issue affects Elementor Website Builder: from n/a through 4.3.5.
 
@@ -229,6 +235,11 @@ being false if the work is scheduled while running:
 ## CVE-2026-60002
 
 - [https://github.com/PedroAugOliveira/CVE-2026-60002](https://github.com/PedroAugOliveira/CVE-2026-60002) : ![starts](https://img.shields.io/github/stars/PedroAugOliveira/CVE-2026-60002.svg) ![forks](https://img.shields.io/github/forks/PedroAugOliveira/CVE-2026-60002.svg)
+
+## CVE-2026-61500
+> Rejetto HFS 3.0.0 through 3.2.0 derives its session-cookie signing key from the non-cryptographic Math.random() generator and discloses outputs of the same generator to unauthenticated clients during login. A remote attacker can collect a small number of login responses, reconstruct the generator&#x27;s state, recover the signing key, and forge a valid administrator session cookie, leading to full administrative access and remote code execution via the server_code configuration feature.
+
+- [https://github.com/foxcornlab/hfs-scanner](https://github.com/foxcornlab/hfs-scanner) : ![starts](https://img.shields.io/github/stars/foxcornlab/hfs-scanner.svg) ![forks](https://img.shields.io/github/forks/foxcornlab/hfs-scanner.svg)
 
 ## CVE-2026-79591
 

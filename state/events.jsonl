@@ -13793,3 +13793,6 @@
 {"cve_id": "CVE-2026-123158", "ts": "2026-12-01T04:16:19Z", "type": "new_poc", "url": "https://github.com/hosun-hwang/CVE-2026-123158_PoC"}
 {"cve_id": "CVE-2026-131914", "ts": "2026-12-01T04:16:19Z", "type": "new_poc", "url": "https://github.com/eh-amish/CVE-2026-131914-Advanced-Vulnerability-Scanner-Exploit-Framework"}
 {"cve_id": "CVE-2026-99362", "ts": "2026-12-01T04:16:44Z", "type": "new_poc", "url": "https://github.com/Oviainc/nfs2root-check-ovia-inc"}
+{"cve_id": "CVE-2026-61500", "ts": "2026-12-01T04:33:51Z", "type": "new_poc", "url": "https://github.com/foxcornlab/hfs-scanner"}
+{"cve_id": "CVE-2026-109618", "ts": "2026-12-01T04:39:18Z", "type": "new_poc", "url": "https://github.com/Aron-2005/CVE-2026-109618-PoC"}
+{"cve_id": "CVE-2026-109618", "ts": "2026-12-01T04:39:19Z", "type": "new_poc", "url": "https://github.com/simomistralii/CVE-2026-109618-PoC"}
