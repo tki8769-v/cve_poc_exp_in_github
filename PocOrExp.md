@@ -551,6 +551,7 @@
 - [https://github.com/cveForge/CVE-2026-135695](https://github.com/cveForge/CVE-2026-135695) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-135695.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-135695.svg)
 
 ## CVE-2026-135693
+> rConfig Core 8.0.0 before 8.2.17 and rConfig Pro before 8.4.0 contain a stored cross-site scripting vulnerability in the Config Search View Matches dialog, which renders configuration context via v-html without escaping. Attackers can place markup in device banners, interface descriptions, ACL remarks or SNMP locations to execute script in a user&#x27;s session and read stored configurations containing secrets.
 
 - [https://github.com/cveForge/CVE-2026-135693](https://github.com/cveForge/CVE-2026-135693) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-135693.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-135693.svg)
 
@@ -562,10 +563,12 @@
 - [https://github.com/googlesky/CVE-2026-135691](https://github.com/googlesky/CVE-2026-135691) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135691.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135691.svg)
 
 ## CVE-2026-135690
+> CivetWeb through 1.16 built with USE_HTTP2 and enable_http2 contains a heap out-of-bounds read vulnerability in hpack_decode() in src/http2.inl. Unauthenticated remote attackers can send a crafted HEADERS frame ending with a Huffman-coded string over TLS-negotiated HTTP/2 to read one byte past the heap frame buffer.
 
 - [https://github.com/heilig-682/CVE-2026-135690](https://github.com/heilig-682/CVE-2026-135690) : ![starts](https://img.shields.io/github/stars/heilig-682/CVE-2026-135690.svg) ![forks](https://img.shields.io/github/forks/heilig-682/CVE-2026-135690.svg)
 
 ## CVE-2026-135689
+> Community Store for Concrete CMS before 2.8.0 contains a stored cross-site scripting vulnerability that allows unauthenticated attackers to inject script via the order email in single_pages/dashboard/store/orders.php. Attackers can place guest orders with quoted email local parts containing markup to execute script in a store manager&#x27;s session when viewing the order.
 
 - [https://github.com/cveForge/CVE-2026-135689](https://github.com/cveForge/CVE-2026-135689) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-135689.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-135689.svg)
 
@@ -609,6 +612,7 @@
 - [https://github.com/cveForge/CVE-2026-135436](https://github.com/cveForge/CVE-2026-135436) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-135436.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-135436.svg)
 
 ## CVE-2026-135388
+> Pion DTLS is a Go implementation of Datagram Transport Layer Security. From 2.0.0 until 3.1.13, the implementation selected signature verification based on the certificate public key while deriving the digest from the peer-controlled signature scheme without validating that the scheme, key type, and hash requirements were consistent. The affected verification functions are verifyKeySignature for ServerKeyExchange and verifyCertificateVerify for CertificateVerify. An unauthenticated network attac
 
 - [https://github.com/googlesky/CVE-2026-135388](https://github.com/googlesky/CVE-2026-135388) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135388.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135388.svg)
 
@@ -12520,6 +12524,8 @@ to return its existing transport at the limit.
 - [https://github.com/suominen/diagspill](https://github.com/suominen/diagspill) : ![starts](https://img.shields.io/github/stars/suominen/diagspill.svg) ![forks](https://img.shields.io/github/forks/suominen/diagspill.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-74469](https://github.com/ashrafzaryouh/CVE-2026-74469) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-74469.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-74469.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-74469](https://github.com/achrafzaryouh/CVE-2026-74469) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-74469.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-74469.svg)
 
 ## CVE-2026-74252
  Joomla Extension - j2commerce.com - Stored XSS in Guest checkout in J2Store 1.0.0-3.3.20, 4.0.0-4.0.20, 4.1.0-4.1.5 - J2Commerce 4.1.5 is vulnerable to Stored Cross-Site Scripting (XSS) through the guest checkout billing address fields. An unauthenticated attacker exploits a filter bypass in Joomla's Input::getArray() combined with PHP's variables_order=EGPCS (Cookie overrides POST in $_REQUEST ) to store unsanitized HTML in fields such as billing_first_name.
@@ -104083,6 +104089,8 @@ use after free.
 - [https://github.com/neohob/odinroot](https://github.com/neohob/odinroot) : ![starts](https://img.shields.io/github/stars/neohob/odinroot.svg) ![forks](https://img.shields.io/github/forks/neohob/odinroot.svg)
 
 - [https://github.com/RxinnotRstar/CVE-2019-2215-ForMIpad4-NEW-GUI](https://github.com/RxinnotRstar/CVE-2019-2215-ForMIpad4-NEW-GUI) : ![starts](https://img.shields.io/github/stars/RxinnotRstar/CVE-2019-2215-ForMIpad4-NEW-GUI.svg) ![forks](https://img.shields.io/github/forks/RxinnotRstar/CVE-2019-2215-ForMIpad4-NEW-GUI.svg)
+
+- [https://github.com/Swcct553/shv34-root](https://github.com/Swcct553/shv34-root) : ![starts](https://img.shields.io/github/stars/Swcct553/shv34-root.svg) ![forks](https://img.shields.io/github/forks/Swcct553/shv34-root.svg)
 
 ## CVE-2019-2205
  In ProxyResolverV8::SetPacScript of proxy_resolver_v8.cc, there is a possible memory corruption due to a use after free. This could lead to remote code execution with no additional execution privileges needed. User interaction is not needed for exploitation.Product: AndroidVersions: Android-8.0 Android-8.1 Android-9 Android-10Android ID: A-139806216

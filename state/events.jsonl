@@ -13946,3 +13946,9 @@
 {"cve_id": "CVE-2026-12420", "ts": "2026-12-02T23:07:01Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-127044", "ts": "2026-12-02T23:07:19Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-22812", "ts": "2026-12-02T23:22:42Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-22812"}
+{"cve_id": "CVE-2026-12401", "ts": "2026-12-02T23:28:59Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-12403", "ts": "2026-12-02T23:29:01Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-12420", "ts": "2026-12-02T23:29:03Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-127044", "ts": "2026-12-02T23:29:23Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2019-2215", "ts": "2026-12-02T23:40:02Z", "type": "new_poc", "url": "https://github.com/Swcct553/shv34-root"}
+{"cve_id": "CVE-2026-74469", "ts": "2026-12-02T23:47:06Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-74469"}

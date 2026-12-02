@@ -11,6 +11,10 @@
 
 - [https://github.com/vyndatahq/Sudo-Security-Bypass-CVE-2019-14287](https://github.com/vyndatahq/Sudo-Security-Bypass-CVE-2019-14287) : ![starts](https://img.shields.io/github/stars/vyndatahq/Sudo-Security-Bypass-CVE-2019-14287.svg) ![forks](https://img.shields.io/github/forks/vyndatahq/Sudo-Security-Bypass-CVE-2019-14287.svg)
 
+## CVE-2019-2215
+
+- [https://github.com/Swcct553/shv34-root](https://github.com/Swcct553/shv34-root) : ![starts](https://img.shields.io/github/stars/Swcct553/shv34-root.svg) ![forks](https://img.shields.io/github/forks/Swcct553/shv34-root.svg)
+
 ## CVE-2019-3396
 
 - [https://github.com/null1506/CVE-2019-3396-Debug](https://github.com/null1506/CVE-2019-3396-Debug) : ![starts](https://img.shields.io/github/stars/null1506/CVE-2019-3396-Debug.svg) ![forks](https://img.shields.io/github/forks/null1506/CVE-2019-3396-Debug.svg)
@@ -295,6 +299,7 @@ Impact: An attacker could leverage this vulnerability to crash t
 - [https://github.com/googlesky/CVE-2026-134019](https://github.com/googlesky/CVE-2026-134019) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134019.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134019.svg)
 
 ## CVE-2026-135388
+> Pion DTLS is a Go implementation of Datagram Transport Layer Security. From 2.0.0 until 3.1.13, the implementation selected signature verification based on the certificate public key while deriving the digest from the peer-controlled signature scheme without validating that the scheme, key type, and hash requirements were consistent. The affected verification functions are verifyKeySignature for ServerKeyExchange and verifyCertificateVerify for CertificateVerify. An unauthenticated network attac
 
 - [https://github.com/googlesky/CVE-2026-135388](https://github.com/googlesky/CVE-2026-135388) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135388.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135388.svg)
 
@@ -547,6 +552,22 @@ an OOB write past the allocated kernel buffer.  Add
 ## CVE-2026-72920
 
 - [https://github.com/googlesky/CVE-2026-72920](https://github.com/googlesky/CVE-2026-72920) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-72920.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-72920.svg)
+
+## CVE-2026-74469
+> In the Linux kernel, the following vulnerability has been resolved:
+
+sctp: prevent peer transport count overflow
+
+sctp_assoc_add_peer() increments the association&#x27;s 16-bit transport_count
+for every new unique peer. Adding the 65,536th transport wraps the count to
+zero.
+
+SCTP sock_diag uses transport_count to reserve the INET_DIAG_PEERS payload,
+then copies one sockaddr_storage for every entry in transport_addr_list.
+After the wrap, a diagnostic dump reserves an empty payload and writes
+8 MiB of 
+
+- [https://github.com/achrafzaryouh/CVE-2026-74469](https://github.com/achrafzaryouh/CVE-2026-74469) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-74469.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-74469.svg)
 
 ## CVE-2026-75650
 

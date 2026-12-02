@@ -4557,3 +4557,4 @@
 {"cve_id": "CVE-2021-4034", "reason": "prefix_conflict_evidenced", "ts": "2026-12-02T23:24:55Z", "url": "https://github.com/Vulnmachines/HAProxy_CVE-2021-40346", "url_ids": ["CVE-2021-40346"]}
 {"cve_id": "CVE-2021-4034", "reason": "prefix_conflict_evidenced", "ts": "2026-12-02T23:24:55Z", "url": "https://github.com/alexOarga/CVE-2021-40346", "url_ids": ["CVE-2021-40346"]}
 {"cve_id": "CVE-2021-4034", "reason": "prefix_conflict_evidenced", "ts": "2026-12-02T23:24:55Z", "url": "https://github.com/jmg0929/CVE-2021-40346", "url_ids": ["CVE-2021-40346"]}
+{"cve_id": "CVE-2023-3640", "reason": "prefix_conflict_evidenced", "ts": "2026-12-02T23:42:55Z", "url": "https://github.com/pwndorei/CVE-2023-36407", "url_ids": ["CVE-2023-36407"]}
