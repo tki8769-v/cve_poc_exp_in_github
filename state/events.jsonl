@@ -13845,3 +13845,7 @@
 {"cve_id": "CVE-2026-123007", "ts": "2026-12-02T00:08:41Z", "type": "new_poc", "url": "https://github.com/0xBlackash/CVE-2026-123007"}
 {"cve_id": "CVE-2026-102256", "ts": "2026-12-02T00:20:00Z", "type": "new_poc", "url": "https://github.com/CompleteTech-Security/sonicwall-sma1000-cve-2026-102256-check"}
 {"cve_id": "CVE-2026-102257", "ts": "2026-12-02T00:20:01Z", "type": "new_poc", "url": "https://github.com/CompleteTech-Security/sonicwall-sma1000-cve-2026-102257-check"}
+{"cve_id": "CVE-2026-12401", "ts": "2026-12-02T00:32:24Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-12403", "ts": "2026-12-02T00:32:25Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-12420", "ts": "2026-12-02T00:32:27Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-127044", "ts": "2026-12-02T00:32:41Z", "type": "cve_rejected"}
