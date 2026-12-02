@@ -422,6 +422,10 @@ Impact: An attacker could leverage this vulnerability to crash t
 
 - [https://github.com/googlesky/CVE-2026-14265](https://github.com/googlesky/CVE-2026-14265) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-14265.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-14265.svg)
 
+## CVE-2026-22812
+
+- [https://github.com/achrafzaryouh/CVE-2026-22812](https://github.com/achrafzaryouh/CVE-2026-22812) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-22812.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-22812.svg)
+
 ## CVE-2026-23921
 
 - [https://github.com/RichJJ98/CVE-2026-23921-Zabbix-Analysis](https://github.com/RichJJ98/CVE-2026-23921-Zabbix-Analysis) : ![starts](https://img.shields.io/github/stars/RichJJ98/CVE-2026-23921-Zabbix-Analysis.svg) ![forks](https://img.shields.io/github/forks/RichJJ98/CVE-2026-23921-Zabbix-Analysis.svg)
