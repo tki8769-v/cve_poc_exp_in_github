@@ -11986,6 +11986,8 @@ Through a series of complex obfuscations, the liblzma build process extracts a p
 
 - [https://github.com/ashrafzaryouh/CVE-2024-3094](https://github.com/ashrafzaryouh/CVE-2024-3094) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2024-3094.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2024-3094.svg)
 
+- [https://github.com/Seif-Abdelhamid/tarball-tag-audit](https://github.com/Seif-Abdelhamid/tarball-tag-audit) : ![starts](https://img.shields.io/github/stars/Seif-Abdelhamid/tarball-tag-audit.svg) ![forks](https://img.shields.io/github/forks/Seif-Abdelhamid/tarball-tag-audit.svg)
+
 ## CVE-2024-2997
  A vulnerability was found in Bdtask Multi-Store Inventory Management System up to 20240320. It has been declared as problematic. Affected by this vulnerability is an unknown functionality. The manipulation of the argument Category Name/Model Name/Brand Name/Unit Name leads to cross site scripting. The attack can be launched remotely. The exploit has been disclosed to the public and may be used. The associated identifier of this vulnerability is VDB-258199. NOTE: The vendor was contacted early about this disclosure but did not respond in any way.
 

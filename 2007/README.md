@@ -14,6 +14,10 @@
 
 - [https://github.com/alt3kx/CVE-2007-6638](https://github.com/alt3kx/CVE-2007-6638) : ![starts](https://img.shields.io/github/stars/alt3kx/CVE-2007-6638.svg) ![forks](https://img.shields.io/github/forks/alt3kx/CVE-2007-6638.svg)
 
+## CVE-2007-6483
+
+- [https://github.com/Lucreza/sentinel_exploit](https://github.com/Lucreza/sentinel_exploit) : ![starts](https://img.shields.io/github/stars/Lucreza/sentinel_exploit.svg) ![forks](https://img.shields.io/github/forks/Lucreza/sentinel_exploit.svg)
+
 ## CVE-2007-6377
  Stack-based buffer overflow in the PassThru functionality in ext.dll in BadBlue 2.72b and earlier allows remote attackers to execute arbitrary code via a long query string.
 

@@ -899,6 +899,10 @@ This command injection vulnerability allows an unauthenticated user to execute a
 
 - [https://github.com/SecurityWillCheck/CVE-2022-43271](https://github.com/SecurityWillCheck/CVE-2022-43271) : ![starts](https://img.shields.io/github/stars/SecurityWillCheck/CVE-2022-43271.svg) ![forks](https://img.shields.io/github/forks/SecurityWillCheck/CVE-2022-43271.svg)
 
+## CVE-2022-43239
+
+- [https://github.com/alevario47/ChainFuzz-Artifact](https://github.com/alevario47/ChainFuzz-Artifact) : ![starts](https://img.shields.io/github/stars/alevario47/ChainFuzz-Artifact.svg) ![forks](https://img.shields.io/github/forks/alevario47/ChainFuzz-Artifact.svg)
+
 ## CVE-2022-43144
  A cross-site scripting (XSS) vulnerability in Canteen Management System v1.0 allows attackers to execute arbitrary web scripts or HTML via a crafted payload.
 
