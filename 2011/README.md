@@ -242,6 +242,8 @@
 
 - [https://github.com/SelimcanG/security-home-lab](https://github.com/SelimcanG/security-home-lab) : ![starts](https://img.shields.io/github/stars/SelimcanG/security-home-lab.svg) ![forks](https://img.shields.io/github/forks/SelimcanG/security-home-lab.svg)
 
+- [https://github.com/jamesudu/-DSA-Cybersecurity-Lab](https://github.com/jamesudu/-DSA-Cybersecurity-Lab) : ![starts](https://img.shields.io/github/stars/jamesudu/-DSA-Cybersecurity-Lab.svg) ![forks](https://img.shields.io/github/forks/jamesudu/-DSA-Cybersecurity-Lab.svg)
+
 ## CVE-2011-2461
  Cross-site scripting (XSS) vulnerability in the Adobe Flex SDK 3.x and 4.x before 4.6 allows remote attackers to inject arbitrary web script or HTML via vectors related to the loading of modules from different domains.
 

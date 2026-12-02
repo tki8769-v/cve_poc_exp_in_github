@@ -6876,6 +6876,8 @@ UPDATE August 10, 2021: Microsoft has completed the investigation and has releas
 
 - [https://github.com/letsr00t/-2021-LOCALROOT-CVE-2021-22555](https://github.com/letsr00t/-2021-LOCALROOT-CVE-2021-22555) : ![starts](https://img.shields.io/github/stars/letsr00t/-2021-LOCALROOT-CVE-2021-22555.svg) ![forks](https://img.shields.io/github/forks/letsr00t/-2021-LOCALROOT-CVE-2021-22555.svg)
 
+- [https://github.com/river-kris/CVE-2021-22555](https://github.com/river-kris/CVE-2021-22555) : ![starts](https://img.shields.io/github/stars/river-kris/CVE-2021-22555.svg) ![forks](https://img.shields.io/github/forks/river-kris/CVE-2021-22555.svg)
+
 ## CVE-2021-22214
  When requests to the internal network for webhooks are enabled, a server-side request forgery vulnerability in GitLab CE/EE affecting all versions starting from 10.5 was possible to exploit for an unauthenticated attacker even on a GitLab instance where registration is limited
 
@@ -8652,6 +8654,10 @@ UPDATE August 10, 2021: Microsoft has completed the investigation and has releas
  ChurchRota 2.6.4 is vulnerable to authenticated remote code execution. The user does not need to have file upload permission in order to upload and execute an arbitrary file via a POST request to resources.php.
 
 - [https://github.com/rmccarth/cve-2021-3164](https://github.com/rmccarth/cve-2021-3164) : ![starts](https://img.shields.io/github/stars/rmccarth/cve-2021-3164.svg) ![forks](https://img.shields.io/github/forks/rmccarth/cve-2021-3164.svg)
+
+## CVE-2021-3163
+
+- [https://github.com/Fredrickighile/fred-blog-security-audit](https://github.com/Fredrickighile/fred-blog-security-audit) : ![starts](https://img.shields.io/github/stars/Fredrickighile/fred-blog-security-audit.svg) ![forks](https://img.shields.io/github/forks/Fredrickighile/fred-blog-security-audit.svg)
 
 ## CVE-2021-3157
  ** RESERVED ** This candidate has been reserved by an organization or individual that will use it when announcing a new security problem. When the candidate has been publicized, the details for this candidate will be provided.

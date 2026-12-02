@@ -4903,6 +4903,10 @@ Users are recommended to upgrade to version 3.2.2, which fixes this issue.
 
 - [https://github.com/Perufitlife/directus-security](https://github.com/Perufitlife/directus-security) : ![starts](https://img.shields.io/github/stars/Perufitlife/directus-security.svg) ![forks](https://img.shields.io/github/forks/Perufitlife/directus-security.svg)
 
+## CVE-2025-53837
+
+- [https://github.com/googlesky/CVE-2025-53837](https://github.com/googlesky/CVE-2025-53837) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2025-53837.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2025-53837.svg)
+
 ## CVE-2025-53833
  LaRecipe is an application that allows users to create documentation with Markdown inside a Laravel app. Versions prior to 2.8.1 are vulnerable to Server-Side Template Injection (SSTI), which could potentially lead to Remote Code Execution (RCE) in vulnerable configurations. Attackers could execute arbitrary commands on the server, access sensitive environment variables, and/or escalate access depending on server configuration. Users are strongly advised to upgrade to version v2.8.1 or later to receive a patch.
 
@@ -9386,6 +9390,8 @@ Users are recommended to upgrade to version 1.15.1, which fixes the issue.
 
 - [https://github.com/gabrielchv/seguranca-informacao-cve-2025-29927](https://github.com/gabrielchv/seguranca-informacao-cve-2025-29927) : ![starts](https://img.shields.io/github/stars/gabrielchv/seguranca-informacao-cve-2025-29927.svg) ![forks](https://img.shields.io/github/forks/gabrielchv/seguranca-informacao-cve-2025-29927.svg)
 
+- [https://github.com/gabrielchv/trabalho-seguranca-cve-2025-29927](https://github.com/gabrielchv/trabalho-seguranca-cve-2025-29927) : ![starts](https://img.shields.io/github/stars/gabrielchv/trabalho-seguranca-cve-2025-29927.svg) ![forks](https://img.shields.io/github/forks/gabrielchv/trabalho-seguranca-cve-2025-29927.svg)
+
 ## CVE-2025-29824
  Use after free in Windows Common Log File System Driver allows an authorized attacker to elevate privileges locally.
 
@@ -12129,6 +12135,8 @@ This issue affects e-Fatura: before 1.2.15.
 
 - [https://github.com/KrE80r/cve-2025-13486-vuln-setup](https://github.com/KrE80r/cve-2025-13486-vuln-setup) : ![starts](https://img.shields.io/github/stars/KrE80r/cve-2025-13486-vuln-setup.svg) ![forks](https://img.shields.io/github/forks/KrE80r/cve-2025-13486-vuln-setup.svg)
 
+- [https://github.com/Jonathan1010/CVE-2025-13486](https://github.com/Jonathan1010/CVE-2025-13486) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-13486.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-13486.svg)
+
 ## CVE-2025-13465
  Lodash versions 4.0.0 through 4.17.22 are vulnerable to prototype pollution in the _.unset and _.omit functions. An attacker can pass crafted paths which cause Lodash to delete methods from global prototypes.
 
@@ -12178,6 +12186,8 @@ This issue is patched on 4.17.23
 - [https://github.com/Altelus1/CVE-2025-13342](https://github.com/Altelus1/CVE-2025-13342) : ![starts](https://img.shields.io/github/stars/Altelus1/CVE-2025-13342.svg) ![forks](https://img.shields.io/github/forks/Altelus1/CVE-2025-13342.svg)
 
 - [https://github.com/Nxploited/CVE-2025-13342](https://github.com/Nxploited/CVE-2025-13342) : ![starts](https://img.shields.io/github/stars/Nxploited/CVE-2025-13342.svg) ![forks](https://img.shields.io/github/forks/Nxploited/CVE-2025-13342.svg)
+
+- [https://github.com/Jonathan1010/CVE-2025-13342](https://github.com/Jonathan1010/CVE-2025-13342) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-13342.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-13342.svg)
 
 ## CVE-2025-13339
  The Hippoo Mobile App for WooCommerce plugin for WordPress is vulnerable to Path Traversal in all versions up to, and including, 1.7.1 via the template_redirect() function. This makes it possible for unauthenticated attackers to read the contents of arbitrary files on the server, which can contain sensitive information.
@@ -12386,6 +12396,8 @@ ServiceNow has addressed this vulnerability by deploying a relevant security upd
 
 - [https://github.com/boroeurnprach/CVE-2025-11953-PoC](https://github.com/boroeurnprach/CVE-2025-11953-PoC) : ![starts](https://img.shields.io/github/stars/boroeurnprach/CVE-2025-11953-PoC.svg) ![forks](https://img.shields.io/github/forks/boroeurnprach/CVE-2025-11953-PoC.svg)
 
+- [https://github.com/Jonathan1010/CVE-2025-11953](https://github.com/Jonathan1010/CVE-2025-11953) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-11953.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-11953.svg)
+
 ## CVE-2025-11926
  The Related Posts Lite plugin for WordPress is vulnerable to Stored Cross-Site Scripting via admin settings in all versions up to, and including, 1.12 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with administrator-level permissions and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This only affects multi-site installations and installations where unfiltered_html has been disabled.
 
@@ -12516,6 +12528,8 @@ The specific flaw exists within the handling of the API_KEY parameter provided t
 ## CVE-2025-11201
 
 - [https://github.com/rmhowe425/POC-CVE-2025-11201](https://github.com/rmhowe425/POC-CVE-2025-11201) : ![starts](https://img.shields.io/github/stars/rmhowe425/POC-CVE-2025-11201.svg) ![forks](https://img.shields.io/github/forks/rmhowe425/POC-CVE-2025-11201.svg)
+
+- [https://github.com/Jonathan1010/CVE-2025-11201](https://github.com/Jonathan1010/CVE-2025-11201) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-11201.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-11201.svg)
 
 ## CVE-2025-11187
  Issue summary: PBMAC1 parameters in PKCS#12 files are missing validation
@@ -12682,6 +12696,8 @@ The specific flaw exists within the handling of symbolic links in ZIP files. Cra
 
 - [https://github.com/ivansmc/CVE-2025-10353-POC](https://github.com/ivansmc/CVE-2025-10353-POC) : ![starts](https://img.shields.io/github/stars/ivansmc/CVE-2025-10353-POC.svg) ![forks](https://img.shields.io/github/forks/ivansmc/CVE-2025-10353-POC.svg)
 
+- [https://github.com/Jonathan1010/CVE-2025-10353](https://github.com/Jonathan1010/CVE-2025-10353) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-10353.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-10353.svg)
+
 ## CVE-2025-10352
  Vulnerability in the melis-core module of Melis Technology's Melis Platform, which, if exploited, allows an unauthenticated attacker to create an administrator account via a request to '/melis/MelisCore/ToolUser/addNewUser'.
 
@@ -12779,6 +12795,8 @@ The root cause is a combination of missing permissions for write operations in s
 - [https://github.com/orange0Mint/CVE-2025-10035_GoAnywhere](https://github.com/orange0Mint/CVE-2025-10035_GoAnywhere) : ![starts](https://img.shields.io/github/stars/orange0Mint/CVE-2025-10035_GoAnywhere.svg) ![forks](https://img.shields.io/github/forks/orange0Mint/CVE-2025-10035_GoAnywhere.svg)
 
 - [https://github.com/dkchaiv/CVE-2025-10035](https://github.com/dkchaiv/CVE-2025-10035) : ![starts](https://img.shields.io/github/stars/dkchaiv/CVE-2025-10035.svg) ![forks](https://img.shields.io/github/forks/dkchaiv/CVE-2025-10035.svg)
+
+- [https://github.com/Jonathan1010/CVE-2025-10035](https://github.com/Jonathan1010/CVE-2025-10035) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-10035.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-10035.svg)
 
 ## CVE-2025-9998
  The sequence of packets received by a Networking server are not correctly checked.
@@ -15609,6 +15627,8 @@ Version 2.x of Vuetify is End-of-Life and will not receive any updates to addres
 
 - [https://github.com/jxcaxtc/CVE-2025-1338](https://github.com/jxcaxtc/CVE-2025-1338) : ![starts](https://img.shields.io/github/stars/jxcaxtc/CVE-2025-1338.svg) ![forks](https://img.shields.io/github/forks/jxcaxtc/CVE-2025-1338.svg)
 
+- [https://github.com/Jonathan1010/CVE-2025-1338](https://github.com/Jonathan1010/CVE-2025-1338) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-1338.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-1338.svg)
+
 ## CVE-2025-1337
  A vulnerability was found in Eastnets PaymentSafe 2.5.26.0. It has been classified as problematic. This affects an unknown part of the component BIC Search. The manipulation leads to cross site scripting. It is possible to initiate the attack remotely. Upgrading to version 2.5.27.0 is able to address this issue.
 
@@ -15644,6 +15664,8 @@ This is caused by an incomplete fix for [CVE-2024-21534](https://security.snyk.i
 - [https://github.com/EQSTLab/CVE-2025-1302](https://github.com/EQSTLab/CVE-2025-1302) : ![starts](https://img.shields.io/github/stars/EQSTLab/CVE-2025-1302.svg) ![forks](https://img.shields.io/github/forks/EQSTLab/CVE-2025-1302.svg)
 
 - [https://github.com/abrewer251/CVE-2025-1302_jsonpath-plus_RCE](https://github.com/abrewer251/CVE-2025-1302_jsonpath-plus_RCE) : ![starts](https://img.shields.io/github/stars/abrewer251/CVE-2025-1302_jsonpath-plus_RCE.svg) ![forks](https://img.shields.io/github/forks/abrewer251/CVE-2025-1302_jsonpath-plus_RCE.svg)
+
+- [https://github.com/Jonathan1010/CVE-2025-1302](https://github.com/Jonathan1010/CVE-2025-1302) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-1302.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-1302.svg)
 
 ## CVE-2025-1242
  The administrative credentials can be extracted through application API responses, mobile application reverse engineering, and device firmware reverse engineering. The exposure may result in an attacker gaining  full administrative access to the Gardyn IoT Hub exposing connected devices to malicious control.
@@ -15722,6 +15744,10 @@ Bypass operating system verification via exploiting the NV_Read functionality du
 
 - [https://github.com/diego-tella/CVE-2025-1055-poc](https://github.com/diego-tella/CVE-2025-1055-poc) : ![starts](https://img.shields.io/github/stars/diego-tella/CVE-2025-1055-poc.svg) ![forks](https://img.shields.io/github/forks/diego-tella/CVE-2025-1055-poc.svg)
 
+## CVE-2025-1023
+
+- [https://github.com/Jonathan1010/CVE-2025-1023](https://github.com/Jonathan1010/CVE-2025-1023) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-1023.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-1023.svg)
+
 ## CVE-2025-1015
  The Thunderbird Address Book URI fields contained unsanitized links. This could be used by an attacker to create and export an address book containing a malicious payload in a field. For example, in the “Other” field of the Instant Messaging section. If another user imported the address book, clicking on the link could result in opening a web page inside Thunderbird, and that page could execute (unprivileged) JavaScript. This vulnerability was fixed in Thunderbird 128.7 and Thunderbird 135.
 
@@ -15757,6 +15783,8 @@ This issue affects DocsGPT: from 0.8.1 through 0.12.0.
 
 - [https://github.com/aidana-gift/CVE-2025-0868](https://github.com/aidana-gift/CVE-2025-0868) : ![starts](https://img.shields.io/github/stars/aidana-gift/CVE-2025-0868.svg) ![forks](https://img.shields.io/github/forks/aidana-gift/CVE-2025-0868.svg)
 
+- [https://github.com/Jonathan1010/CVE-2025-0868](https://github.com/Jonathan1010/CVE-2025-0868) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-0868.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-0868.svg)
+
 ## CVE-2025-0851
  A path traversal issue in ZipUtils.unzip and TarUtils.untar in Deep Java Library (DJL) on all platforms allows a bad actor to write files to arbitrary locations.
 
@@ -15770,6 +15798,11 @@ This issue affects DocsGPT: from 0.8.1 through 0.12.0.
 ## CVE-2025-0651
 
 - [https://github.com/Ghost-Bx1/Cloudflare-Exploits-CVE-2026-14440-CVE-2026-3125-CVE-2025-0651](https://github.com/Ghost-Bx1/Cloudflare-Exploits-CVE-2026-14440-CVE-2026-3125-CVE-2025-0651) : ![starts](https://img.shields.io/github/stars/Ghost-Bx1/Cloudflare-Exploits-CVE-2026-14440-CVE-2026-3125-CVE-2025-0651.svg) ![forks](https://img.shields.io/github/forks/Ghost-Bx1/Cloudflare-Exploits-CVE-2026-14440-CVE-2026-3125-CVE-2025-0651.svg)
+
+## CVE-2025-0520
+> An unrestricted file upload vulnerability in ShowDoc caused by improper validation of file extension allows execution of arbitrary PHP, leading to remote code execution.This issue affects ShowDoc: before 2.8.7.
+
+- [https://github.com/Jonathan1010/CVE-2025-0520](https://github.com/Jonathan1010/CVE-2025-0520) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-0520.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-0520.svg)
 
 ## CVE-2025-0411
  7-Zip Mark-of-the-Web Bypass Vulnerability. This vulnerability allows remote attackers to bypass the Mark-of-the-Web protection mechanism on affected installations of 7-Zip. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.

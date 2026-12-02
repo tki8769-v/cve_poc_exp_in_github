@@ -11159,6 +11159,8 @@ WhatsUp.ExportUtilities.Export.GetFileWithoutZip
 
 - [https://github.com/artnet82/CVE-2024-4577](https://github.com/artnet82/CVE-2024-4577) : ![starts](https://img.shields.io/github/stars/artnet82/CVE-2024-4577.svg) ![forks](https://img.shields.io/github/forks/artnet82/CVE-2024-4577.svg)
 
+- [https://github.com/TrangTuanAnh/php2shell](https://github.com/TrangTuanAnh/php2shell) : ![starts](https://img.shields.io/github/stars/TrangTuanAnh/php2shell.svg) ![forks](https://img.shields.io/github/forks/TrangTuanAnh/php2shell.svg)
+
 ## CVE-2024-4573
  ** RESERVED ** This candidate has been reserved by an organization or individual that will use it when announcing a new security problem. When the candidate has been publicized, the details for this candidate will be provided.
 

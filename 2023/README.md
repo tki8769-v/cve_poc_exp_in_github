@@ -3263,6 +3263,8 @@ AMI AptioV contains a vulnerability in BIOS where a User may cause an unrestrict
 
 - [https://github.com/googlesky/CVE-2023-38831](https://github.com/googlesky/CVE-2023-38831) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2023-38831.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2023-38831.svg)
 
+- [https://github.com/DangGPhuc/CVE-Amadey-Detection-Labs](https://github.com/DangGPhuc/CVE-Amadey-Detection-Labs) : ![starts](https://img.shields.io/github/stars/DangGPhuc/CVE-Amadey-Detection-Labs.svg) ![forks](https://img.shields.io/github/forks/DangGPhuc/CVE-Amadey-Detection-Labs.svg)
+
 ## CVE-2023-38829
  An issue in NETIS SYSTEMS WF2409E v.3.6.42541 allows a remote attacker to execute arbitrary code via the ping and traceroute functions of the diagnostic tools component in the admin management interface.
 
