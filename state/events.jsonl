@@ -13843,3 +13843,5 @@
 {"cve_id": "CVE-2026-98232", "ts": "2026-12-02T00:01:41Z", "type": "new_poc", "url": "https://github.com/Pauloxc6/usb2shell-check"}
 {"cve_id": "CVE-2019-14287", "ts": "2026-12-02T00:02:10Z", "type": "new_poc", "url": "https://github.com/vyndatahq/Sudo-Security-Bypass-CVE-2019-14287"}
 {"cve_id": "CVE-2026-123007", "ts": "2026-12-02T00:08:41Z", "type": "new_poc", "url": "https://github.com/0xBlackash/CVE-2026-123007"}
+{"cve_id": "CVE-2026-102256", "ts": "2026-12-02T00:20:00Z", "type": "new_poc", "url": "https://github.com/CompleteTech-Security/sonicwall-sma1000-cve-2026-102256-check"}
+{"cve_id": "CVE-2026-102257", "ts": "2026-12-02T00:20:01Z", "type": "new_poc", "url": "https://github.com/CompleteTech-Security/sonicwall-sma1000-cve-2026-102257-check"}

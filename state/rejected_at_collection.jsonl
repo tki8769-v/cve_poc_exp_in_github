@@ -4547,3 +4547,4 @@
 {"cve_id": "CVE-2023-2603", "reason": "prefix_conflict_evidenced", "ts": "2026-12-02T00:03:44Z", "url": "https://github.com/heapbytes/CVE-2023-26035", "url_ids": ["CVE-2023-26035"]}
 {"cve_id": "CVE-2023-2603", "reason": "prefix_conflict_evidenced", "ts": "2026-12-02T00:03:44Z", "url": "https://github.com/0xfalafel/zoneminder_CVE-2023-26035", "url_ids": ["CVE-2023-26035"]}
 {"cve_id": "CVE-2023-2603", "reason": "prefix_conflict_evidenced", "ts": "2026-12-02T00:03:44Z", "url": "https://github.com/ungabunga-ctf/CVE-2023-26039", "url_ids": ["CVE-2023-26039"]}
+{"cve_id": "CVE-2026-13184", "reason": "prefix_conflict_evidenced", "ts": "2026-12-02T00:28:11Z", "url": "https://github.com/googlesky/CVE-2026-131842", "url_ids": ["CVE-2026-131842"]}
