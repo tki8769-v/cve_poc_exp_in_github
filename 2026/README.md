@@ -685,6 +685,7 @@
 - [https://github.com/cveForge/CVE-2026-135436](https://github.com/cveForge/CVE-2026-135436) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-135436.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-135436.svg)
 
 ## CVE-2026-135414
+> Server-side request forgery in Amazon OpenSearch Service service software before R20260720 might allow an authenticated user with permission to manage snapshots to make the service send requests to network destinations of their choosing via the snapshot repository endpoint setting. This issue is addressed in service software R20260720. Customers should update their domains to R20260720 or later.
 
 - [https://github.com/HeshamASH/CVE-2026-135414-AWS-OpenSearch-SSRF](https://github.com/HeshamASH/CVE-2026-135414-AWS-OpenSearch-SSRF) : ![starts](https://img.shields.io/github/stars/HeshamASH/CVE-2026-135414-AWS-OpenSearch-SSRF.svg) ![forks](https://img.shields.io/github/forks/HeshamASH/CVE-2026-135414-AWS-OpenSearch-SSRF.svg)
 
@@ -1711,6 +1712,8 @@ Users are recommended to switch to TLS 1.2 and PLDS-PSK or upgrade to version 11
 - [https://github.com/techdevfun/ruby2shell](https://github.com/techdevfun/ruby2shell) : ![starts](https://img.shields.io/github/stars/techdevfun/ruby2shell.svg) ![forks](https://img.shields.io/github/forks/techdevfun/ruby2shell.svg)
 
 - [https://github.com/googlesky/CVE-2026-132825](https://github.com/googlesky/CVE-2026-132825) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-132825.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-132825.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-132825](https://github.com/achrafzaryouh/CVE-2026-132825) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-132825.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-132825.svg)
 
 ## CVE-2026-132779
 > When NGINX Plus or NGINX Open Source is configured to use TLS 1.3 early data using the ssl_early_data on directive, an attacker can use a specially crafted TLS 1.3 connection to drive an NGINX worker into a tight loop in which it repeatedly retries the same send without ever making progress. The worker continues accepting new connections and handling existing ones, but one CPU core is pinned at 100%.
@@ -3046,6 +3049,8 @@ This vulnerability may allow remote attackers to cause a denial-of-service (D
 - [https://github.com/dinosn/CVE-2026-123488-CraftCMS-Lab](https://github.com/dinosn/CVE-2026-123488-CraftCMS-Lab) : ![starts](https://img.shields.io/github/stars/dinosn/CVE-2026-123488-CraftCMS-Lab.svg) ![forks](https://img.shields.io/github/forks/dinosn/CVE-2026-123488-CraftCMS-Lab.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-123488](https://github.com/ashrafzaryouh/CVE-2026-123488) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-123488.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-123488.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-123488](https://github.com/achrafzaryouh/CVE-2026-123488) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-123488.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-123488.svg)
 
 ## CVE-2026-123218
 > IBM Aspera Faspex 5.0.0 through 5.0.19 could allow an authorized user to craft a specific message to bypass user authorization and gain full administrative privileges.
@@ -21180,6 +21185,8 @@ destination-frag path or fall back to skb_cow_data().
 - [https://github.com/username-enzo/Fold7-Canada-TempRoot-Lock](https://github.com/username-enzo/Fold7-Canada-TempRoot-Lock) : ![starts](https://img.shields.io/github/stars/username-enzo/Fold7-Canada-TempRoot-Lock.svg) ![forks](https://img.shields.io/github/forks/username-enzo/Fold7-Canada-TempRoot-Lock.svg)
 
 - [https://github.com/nmsglmg/temproot-tools-backup](https://github.com/nmsglmg/temproot-tools-backup) : ![starts](https://img.shields.io/github/stars/nmsglmg/temproot-tools-backup.svg) ![forks](https://img.shields.io/github/forks/nmsglmg/temproot-tools-backup.svg)
+
+- [https://github.com/Star-ZER0/DirtyFrag](https://github.com/Star-ZER0/DirtyFrag) : ![starts](https://img.shields.io/github/stars/Star-ZER0/DirtyFrag.svg) ![forks](https://img.shields.io/github/forks/Star-ZER0/DirtyFrag.svg)
 
 ## CVE-2026-43074
  In the Linux kernel, the following vulnerability has been resolved:

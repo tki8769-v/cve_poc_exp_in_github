@@ -14053,3 +14053,14 @@
 {"cve_id": "CVE-2025-59528", "ts": "2026-12-04T02:31:38Z", "type": "new_poc", "url": "https://github.com/thatCharlotte/CVE-2025-59528"}
 {"cve_id": "CVE-2023-0264", "ts": "2026-12-04T02:31:50Z", "type": "new_poc", "url": "https://github.com/iam-s21-caece/PoC-CVE-2023-0264"}
 {"cve_id": "CVE-2026-7275", "ts": "2026-12-04T02:40:01Z", "type": "new_poc", "url": "https://github.com/ExDev994/CVE-2026-7275-moodle"}
+{"cve_id": "CVE-2026-12401", "ts": "2026-12-04T02:43:54Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-12403", "ts": "2026-12-04T02:43:55Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-12420", "ts": "2026-12-04T02:43:56Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-127044", "ts": "2026-12-04T02:44:11Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-94441", "ts": "2026-12-04T02:48:56Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2017-10025", "ts": "2026-12-04T02:51:35Z", "type": "new_poc", "url": "https://github.com/qsuv/CVE-2017-10025"}
+{"cve_id": "CVE-2026-43284", "ts": "2026-12-04T02:51:56Z", "type": "new_poc", "url": "https://github.com/Star-ZER0/DirtyFrag"}
+{"cve_id": "CVE-2025-32433", "ts": "2026-12-04T02:52:45Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2025-32433"}
+{"cve_id": "CVE-2023-23397", "ts": "2026-12-04T02:56:43Z", "type": "new_poc", "url": "https://github.com/CKevens/CVE-2023-23397-POC"}
+{"cve_id": "CVE-2026-132825", "ts": "2026-12-04T02:58:49Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-132825"}
+{"cve_id": "CVE-2026-123488", "ts": "2026-12-04T03:01:47Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-123488"}

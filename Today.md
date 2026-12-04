@@ -12,6 +12,10 @@
 
 - [https://github.com/Jonathan1010/CVE-2010-4239](https://github.com/Jonathan1010/CVE-2010-4239) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2010-4239.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2010-4239.svg)
 
+## CVE-2017-10025
+
+- [https://github.com/qsuv/CVE-2017-10025](https://github.com/qsuv/CVE-2017-10025) : ![starts](https://img.shields.io/github/stars/qsuv/CVE-2017-10025.svg) ![forks](https://img.shields.io/github/forks/qsuv/CVE-2017-10025.svg)
+
 ## CVE-2021-41773
 
 - [https://github.com/buonguquaaa/soc-home-lab](https://github.com/buonguquaaa/soc-home-lab) : ![starts](https://img.shields.io/github/stars/buonguquaaa/soc-home-lab.svg) ![forks](https://img.shields.io/github/forks/buonguquaaa/soc-home-lab.svg)
@@ -19,6 +23,10 @@
 ## CVE-2023-0264
 
 - [https://github.com/iam-s21-caece/PoC-CVE-2023-0264](https://github.com/iam-s21-caece/PoC-CVE-2023-0264) : ![starts](https://img.shields.io/github/stars/iam-s21-caece/PoC-CVE-2023-0264.svg) ![forks](https://img.shields.io/github/forks/iam-s21-caece/PoC-CVE-2023-0264.svg)
+
+## CVE-2023-23397
+
+- [https://github.com/CKevens/CVE-2023-23397-POC](https://github.com/CKevens/CVE-2023-23397-POC) : ![starts](https://img.shields.io/github/stars/CKevens/CVE-2023-23397-POC.svg) ![forks](https://img.shields.io/github/forks/CKevens/CVE-2023-23397-POC.svg)
 
 ## CVE-2023-33107
 
@@ -89,6 +97,10 @@
 - [https://github.com/bruno-soares-meerkat/shield-canary](https://github.com/bruno-soares-meerkat/shield-canary) : ![starts](https://img.shields.io/github/stars/bruno-soares-meerkat/shield-canary.svg) ![forks](https://img.shields.io/github/forks/bruno-soares-meerkat/shield-canary.svg)
 - [https://github.com/dante2798/nextjs-cve-2025-29927-lab](https://github.com/dante2798/nextjs-cve-2025-29927-lab) : ![starts](https://img.shields.io/github/stars/dante2798/nextjs-cve-2025-29927-lab.svg) ![forks](https://img.shields.io/github/forks/dante2798/nextjs-cve-2025-29927-lab.svg)
 
+## CVE-2025-32433
+
+- [https://github.com/achrafzaryouh/CVE-2025-32433](https://github.com/achrafzaryouh/CVE-2025-32433) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2025-32433.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2025-32433.svg)
+
 ## CVE-2025-38616
 
 - [https://github.com/nanabingies/cve-2025-38616](https://github.com/nanabingies/cve-2025-38616) : ![starts](https://img.shields.io/github/stars/nanabingies/cve-2025-38616.svg) ![forks](https://img.shields.io/github/forks/nanabingies/cve-2025-38616.svg)
@@ -147,6 +159,11 @@
 
 - [https://github.com/Dannners/CVE-2026-118148_POC](https://github.com/Dannners/CVE-2026-118148_POC) : ![starts](https://img.shields.io/github/stars/Dannners/CVE-2026-118148_POC.svg) ![forks](https://img.shields.io/github/forks/Dannners/CVE-2026-118148_POC.svg)
 
+## CVE-2026-123488
+> Craft CMS 4.0.0 before 4.18.9 and 5.0.0 before 5.11.2 contains an unauthenticated SQL injection vulnerability in the element search endpoint because the attribute parameter is concatenated into the query unsanitized and emulated PDO prepares allow stacked statements. Remote attackers can read and write the database, setting the admin flag or overwriting password hashes in the users table to gain administrator access.
+
+- [https://github.com/achrafzaryouh/CVE-2026-123488](https://github.com/achrafzaryouh/CVE-2026-123488) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-123488.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-123488.svg)
+
 ## CVE-2026-124827
 
 - [https://github.com/Christbowel/CVE-2026-124827-POC](https://github.com/Christbowel/CVE-2026-124827-POC) : ![starts](https://img.shields.io/github/stars/Christbowel/CVE-2026-124827-POC.svg) ![forks](https://img.shields.io/github/forks/Christbowel/CVE-2026-124827-POC.svg)
@@ -170,6 +187,11 @@
 ## CVE-2026-128457
 
 - [https://github.com/admin-ping/CVE-2026-128457](https://github.com/admin-ping/CVE-2026-128457) : ![starts](https://img.shields.io/github/stars/admin-ping/CVE-2026-128457.svg) ![forks](https://img.shields.io/github/forks/admin-ping/CVE-2026-128457.svg)
+
+## CVE-2026-132825
+> Ruby before 3.3.14, 3.4.13, and 4.0.10 has a heap-based buffer overflow during case conversion. One byte can be written outside a buffer for, for example, ISO-8859-1 or Windows-1252.
+
+- [https://github.com/achrafzaryouh/CVE-2026-132825](https://github.com/achrafzaryouh/CVE-2026-132825) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-132825.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-132825.svg)
 
 ## CVE-2026-133347
 
@@ -195,6 +217,7 @@
 - [https://github.com/googlesky/CVE-2026-135392](https://github.com/googlesky/CVE-2026-135392) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135392.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135392.svg)
 
 ## CVE-2026-135414
+> Server-side request forgery in Amazon OpenSearch Service service software before R20260720 might allow an authenticated user with permission to manage snapshots to make the service send requests to network destinations of their choosing via the snapshot repository endpoint setting. This issue is addressed in service software R20260720. Customers should update their domains to R20260720 or later.
 
 - [https://github.com/HeshamASH/CVE-2026-135414-AWS-OpenSearch-SSRF](https://github.com/HeshamASH/CVE-2026-135414-AWS-OpenSearch-SSRF) : ![starts](https://img.shields.io/github/stars/HeshamASH/CVE-2026-135414-AWS-OpenSearch-SSRF.svg) ![forks](https://img.shields.io/github/forks/HeshamASH/CVE-2026-135414-AWS-OpenSearch-SSRF.svg)
 
@@ -287,6 +310,22 @@
 ## CVE-2026-42140
 
 - [https://github.com/lukasz-rybak/xwiki-cve](https://github.com/lukasz-rybak/xwiki-cve) : ![starts](https://img.shields.io/github/stars/lukasz-rybak/xwiki-cve.svg) ![forks](https://img.shields.io/github/forks/lukasz-rybak/xwiki-cve.svg)
+
+## CVE-2026-43284
+> In the Linux kernel, the following vulnerability has been resolved:
+
+xfrm: esp: avoid in-place decrypt on shared skb frags
+
+MSG_SPLICE_PAGES can attach pages from a pipe directly to an skb. TCP
+marks such skbs with SKBFL_SHARED_FRAG after skb_splice_from_iter(),
+so later paths that may modify packet data can first make a private
+copy. The IPv4/IPv6 datagram append paths did not set this flag when
+splicing pages into UDP skbs.
+
+That leaves an ESP-in-UDP packet made from shared pipe pages looking
+
+
+- [https://github.com/Star-ZER0/DirtyFrag](https://github.com/Star-ZER0/DirtyFrag) : ![starts](https://img.shields.io/github/stars/Star-ZER0/DirtyFrag.svg) ![forks](https://img.shields.io/github/forks/Star-ZER0/DirtyFrag.svg)
 
 ## CVE-2026-46331
 > In the Linux kernel, the following vulnerability has been resolved:

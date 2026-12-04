@@ -1585,6 +1585,10 @@
 
 - [https://github.com/vah13/OracleCVE](https://github.com/vah13/OracleCVE) : ![starts](https://img.shields.io/github/stars/vah13/OracleCVE.svg) ![forks](https://img.shields.io/github/forks/vah13/OracleCVE.svg)
 
+## CVE-2017-10025
+
+- [https://github.com/qsuv/CVE-2017-10025](https://github.com/qsuv/CVE-2017-10025) : ![starts](https://img.shields.io/github/stars/qsuv/CVE-2017-10025.svg) ![forks](https://img.shields.io/github/forks/qsuv/CVE-2017-10025.svg)
+
 ## CVE-2017-9999
  DO NOT USE THIS CANDIDATE NUMBER.  ConsultIDs: none.  Reason: This candidate was used as an example and was not assigned for a  security issue.  Notes: none
 

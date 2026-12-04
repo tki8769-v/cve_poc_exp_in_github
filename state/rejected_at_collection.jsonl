@@ -4566,3 +4566,4 @@
 {"cve_id": "CVE-2026-5392", "reason": "prefix_conflict_evidenced", "ts": "2026-12-04T02:31:32Z", "url": "https://github.com/achrafzaryouh/CVE-2026-53921", "url_ids": ["CVE-2026-53921"]}
 {"cve_id": "CVE-2022-1111", "reason": "prefix_conflict_evidenced", "ts": "2026-12-04T02:33:04Z", "url": "https://github.com/thelostworldFree/CVE-2022-111111", "url_ids": ["CVE-2022-111111"]}
 {"cve_id": "CVE-2025-3604", "reason": "prefix_conflict_evidenced", "ts": "2026-12-04T02:35:54Z", "url": "https://github.com/byteReaper77/CVE-2025-36041", "url_ids": ["CVE-2025-36041"]}
+{"cve_id": "CVE-2018-1156", "reason": "prefix_conflict_evidenced", "ts": "2026-12-04T02:56:49Z", "url": "https://github.com/GeunSam2/CVE-2018-11564", "url_ids": ["CVE-2018-11564"]}
