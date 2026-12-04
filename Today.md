@@ -186,9 +186,20 @@
 
 - [https://github.com/nyanfox87/CVE-2024-30088-IORING](https://github.com/nyanfox87/CVE-2024-30088-IORING) : ![starts](https://img.shields.io/github/stars/nyanfox87/CVE-2024-30088-IORING.svg) ![forks](https://img.shields.io/github/forks/nyanfox87/CVE-2024-30088-IORING.svg)
 
+## CVE-2024-3094
+> Malicious code was discovered in the upstream tarballs of xz, starting with version 5.6.0. 
+Through a series of complex obfuscations, the liblzma build process extracts a prebuilt object file from a disguised test file existing in the source code, which is then used to modify specific functions in the liblzma code. This results in a modified liblzma library that can be used by any software linked against this library, intercepting and modifying the data interaction with this library.
+
+- [https://github.com/achrafzaryouh/CVE-2024-3094](https://github.com/achrafzaryouh/CVE-2024-3094) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2024-3094.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2024-3094.svg)
+
 ## CVE-2024-4956
 
 - [https://github.com/Orewek/Charykov_Danila_HW10](https://github.com/Orewek/Charykov_Danila_HW10) : ![starts](https://img.shields.io/github/stars/Orewek/Charykov_Danila_HW10.svg) ![forks](https://img.shields.io/github/forks/Orewek/Charykov_Danila_HW10.svg)
+
+## CVE-2024-6387
+> A security regression (CVE-2006-5051) was discovered in OpenSSH&#x27;s server (sshd). There is a race condition which can lead sshd to handle some signals in an unsafe manner. An unauthenticated, remote attacker may be able to trigger it by failing to authenticate within a set time period.
+
+- [https://github.com/CKevens/CVE-2024-6387](https://github.com/CKevens/CVE-2024-6387) : ![starts](https://img.shields.io/github/stars/CKevens/CVE-2024-6387.svg) ![forks](https://img.shields.io/github/forks/CKevens/CVE-2024-6387.svg)
 
 ## CVE-2025-13605
 
@@ -288,6 +299,22 @@ The security risk posed by this issue is minimized by restricting access to the 
 
 - [https://github.com/googlesky/CVE-2026-10055](https://github.com/googlesky/CVE-2026-10055) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-10055.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-10055.svg)
 
+## CVE-2026-102182
+> A Stack-based Buffer Overflow vulnerability in the kmd component of Juniper Networks Junos OS on MX Series allows an unauthenticated network attacker to execute code as root via specific IKE certificate-based packets.
+
+This issue requires IKE to be enabled with an RSA-signature IKE policy to be vulnerable.
+
+This issue affects Junos OS on MX Series:
+
+
+  *  All versions before 21.2R3-S11;
+  *  from 21.4 before 21.4R3-S12;
+  *  from 22.2 before 22.2R3-S8;
+  *  from 22.3 before 22.3R3-S5;
+  *  from 
+
+- [https://github.com/joomo-enterprises/juniper-cve-2026-102182](https://github.com/joomo-enterprises/juniper-cve-2026-102182) : ![starts](https://img.shields.io/github/stars/joomo-enterprises/juniper-cve-2026-102182.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/juniper-cve-2026-102182.svg)
+
 ## CVE-2026-107934
 
 - [https://github.com/piratemoo/CVE-2026-107934-nday-mooipa](https://github.com/piratemoo/CVE-2026-107934-nday-mooipa) : ![starts](https://img.shields.io/github/stars/piratemoo/CVE-2026-107934-nday-mooipa.svg) ![forks](https://img.shields.io/github/forks/piratemoo/CVE-2026-107934-nday-mooipa.svg)
@@ -335,6 +362,11 @@ The security risk posed by this issue is minimized by restricting access to the 
 > rsync before 3.5.2 contains a denial of service vulnerability in the delta-transfer sender&#x27;s hash_search() in match.c that allows malicious receivers to trigger unbounded strong-checksum work at consecutive offsets. Unauthenticated attackers pulling from a public daemon module can supply weak checksums colliding with consecutive rolling windows plus non-matching strong checksums, exhausting sender CPU across concurrent connections.
 
 - [https://github.com/0417jinze-glitch/CVE-2026-119741-](https://github.com/0417jinze-glitch/CVE-2026-119741-) : ![starts](https://img.shields.io/github/stars/0417jinze-glitch/CVE-2026-119741-.svg) ![forks](https://img.shields.io/github/forks/0417jinze-glitch/CVE-2026-119741-.svg)
+
+## CVE-2026-119977
+> WordPress Core is vulnerable to Remote Code Execution in versions 4.7 through 7.1.3. This is due to predictable, web-accessible staging paths used during full-package core upgrades. This makes it possible for unauthenticated attackers to execute code on the server during the upgrade window.
+
+- [https://github.com/joomo-enterprises/wordpress-cve-2026-119977](https://github.com/joomo-enterprises/wordpress-cve-2026-119977) : ![starts](https://img.shields.io/github/stars/joomo-enterprises/wordpress-cve-2026-119977.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/wordpress-cve-2026-119977.svg)
 
 ## CVE-2026-123488
 > Craft CMS 4.0.0 before 4.18.9 and 5.0.0 before 5.11.2 contains an unauthenticated SQL injection vulnerability in the element search endpoint because the attribute parameter is concatenated into the query unsanitized and emulated PDO prepares allow stacked statements. Remote attackers can read and write the database, setting the admin flag or overwriting password hashes in the users table to gain administrator access.
@@ -530,6 +562,14 @@ The files session save handler, which is the default, writes updated session dat
 
 - [https://github.com/carlosmenezes0209-rgb/CVE-2026-20637](https://github.com/carlosmenezes0209-rgb/CVE-2026-20637) : ![starts](https://img.shields.io/github/stars/carlosmenezes0209-rgb/CVE-2026-20637.svg) ![forks](https://img.shields.io/github/forks/carlosmenezes0209-rgb/CVE-2026-20637.svg)
 
+## CVE-2026-22241
+
+- [https://github.com/achrafzaryouh/CVE-2026-22241](https://github.com/achrafzaryouh/CVE-2026-22241) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-22241.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-22241.svg)
+
+## CVE-2026-25049
+
+- [https://github.com/achrafzaryouh/CVE-2026-25049](https://github.com/achrafzaryouh/CVE-2026-25049) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-25049.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-25049.svg)
+
 ## CVE-2026-33017
 
 - [https://github.com/K3ysTr0K3R/CVE-2026-33017](https://github.com/K3ysTr0K3R/CVE-2026-33017) : ![starts](https://img.shields.io/github/stars/K3ysTr0K3R/CVE-2026-33017.svg) ![forks](https://img.shields.io/github/forks/K3ysTr0K3R/CVE-2026-33017.svg)
@@ -571,6 +611,10 @@ problems:
 
 - [https://github.com/LuckyEnough-Z/NOH-AN00-temp-root-magisk](https://github.com/LuckyEnough-Z/NOH-AN00-temp-root-magisk) : ![starts](https://img.shields.io/github/stars/LuckyEnough-Z/NOH-AN00-temp-root-magisk.svg) ![forks](https://img.shields.io/github/forks/LuckyEnough-Z/NOH-AN00-temp-root-magisk.svg)
 
+## CVE-2026-45829
+
+- [https://github.com/achrafzaryouh/CVE-2026-45829](https://github.com/achrafzaryouh/CVE-2026-45829) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-45829.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-45829.svg)
+
 ## CVE-2026-46331
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -598,6 +642,11 @@ the actual write offset is known, and add overflow
 > Cap-go before 12.128.2 contains an authentication logic flaw that lets an attacker register and control an account bound to a victim&#x27;s email address before that email is verified. By enabling two-factor authentication on the pre-registered account, the attacker gains control over the account claimed under the victim&#x27;s identity, allowing them to read and modify its state and enforce organization-level policies, while the legitimate user is denied access to the account tied to their own email.
 
 - [https://github.com/Theeherbie/theepikajayasekaran](https://github.com/Theeherbie/theepikajayasekaran) : ![starts](https://img.shields.io/github/stars/Theeherbie/theepikajayasekaran.svg) ![forks](https://img.shields.io/github/forks/Theeherbie/theepikajayasekaran.svg)
+
+## CVE-2026-57227
+> Suricata is a network Intrusion Detection System, Intrusion Prevention System and Network Security Monitoring engine. From 7.0.0 until 7.0.17 and 8.0.6, the MQTT parser in rust/src/mqtt/mqtt.rs permits repeated PUBREC or PUBREL messages to be appended to one transaction without a limit. Crafted MQTT traffic can grow transaction state indefinitely, consuming CPU and memory and causing slowdown or denial of service. This issue is fixed in versions 8.0.6 and 7.0.17.
+
+- [https://github.com/joomo-enterprises/suricata-cve-2026-57227](https://github.com/joomo-enterprises/suricata-cve-2026-57227) : ![starts](https://img.shields.io/github/stars/joomo-enterprises/suricata-cve-2026-57227.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/suricata-cve-2026-57227.svg)
 
 ## CVE-2026-63192
 > OpenMRS module bahmnicore contains Core OpenMRS modules for Bahmni (including ERP &amp; ELIS Atom Feed Clients). In version 0.93, an attacker with authenticated access could potentially exfiltrate sensitive data from the database. This issue has been patched in version 0.93.1.

@@ -2,22 +2,13 @@
   "changed": [
     "/home/runner/work/cve_poc_exp_in_github/cve_poc_exp_in_github/2026/README.md",
     "/home/runner/work/cve_poc_exp_in_github/cve_poc_exp_in_github/2024/README.md",
-    "/home/runner/work/cve_poc_exp_in_github/cve_poc_exp_in_github/2021/README.md",
-    "/home/runner/work/cve_poc_exp_in_github/cve_poc_exp_in_github/2017/README.md",
-    "/home/runner/work/cve_poc_exp_in_github/cve_poc_exp_in_github/2016/README.md",
-    "/home/runner/work/cve_poc_exp_in_github/cve_poc_exp_in_github/2015/README.md",
-    "/home/runner/work/cve_poc_exp_in_github/cve_poc_exp_in_github/2014/README.md",
-    "/home/runner/work/cve_poc_exp_in_github/cve_poc_exp_in_github/2013/README.md",
-    "/home/runner/work/cve_poc_exp_in_github/cve_poc_exp_in_github/2012/README.md",
-    "/home/runner/work/cve_poc_exp_in_github/cve_poc_exp_in_github/2011/README.md",
-    "/home/runner/work/cve_poc_exp_in_github/cve_poc_exp_in_github/2010/README.md",
     "/home/runner/work/cve_poc_exp_in_github/cve_poc_exp_in_github/PocOrExp.md",
     "/home/runner/work/cve_poc_exp_in_github/cve_poc_exp_in_github/Today.md"
   ],
-  "relations": 34612,
+  "relations": 34620,
   "rule_version": "2",
-  "sections": 14095,
+  "sections": 14097,
   "today_owned": true,
-  "ts": "2026-12-04T14:29:57Z",
+  "ts": "2026-12-04T15:00:29Z",
   "years": 28
 }

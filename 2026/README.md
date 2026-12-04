@@ -410,6 +410,7 @@
 - [https://github.com/googlesky/CVE-2026-135818](https://github.com/googlesky/CVE-2026-135818) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135818.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135818.svg)
 
 ## CVE-2026-135817
+> A vulnerability was determined in beenuar AiSOC up to 17.0.0. Affected by this vulnerability is an unknown functionality of the component AuditMiddleware. This manipulation causes improper verification of cryptographic signature. The attack may be initiated remotely. Upgrading to version 17.1.0 addresses this issue. Patch name: 8f2224299124010536ff0e3ebcd9efb0149af26c. Upgrading the affected component is recommended.
 
 - [https://github.com/googlesky/CVE-2026-135817](https://github.com/googlesky/CVE-2026-135817) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135817.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135817.svg)
 
@@ -3731,6 +3732,8 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 - [https://github.com/googlesky/CVE-2026-119977](https://github.com/googlesky/CVE-2026-119977) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-119977.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-119977.svg)
 
 - [https://github.com/raoufmaklouf/CVE-2026-119977-PoC-](https://github.com/raoufmaklouf/CVE-2026-119977-PoC-) : ![starts](https://img.shields.io/github/stars/raoufmaklouf/CVE-2026-119977-PoC-.svg) ![forks](https://img.shields.io/github/forks/raoufmaklouf/CVE-2026-119977-PoC-.svg)
+
+- [https://github.com/joomo-enterprises/wordpress-cve-2026-119977](https://github.com/joomo-enterprises/wordpress-cve-2026-119977) : ![starts](https://img.shields.io/github/stars/joomo-enterprises/wordpress-cve-2026-119977.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/wordpress-cve-2026-119977.svg)
 
 ## CVE-2026-119958
 
@@ -7907,6 +7910,22 @@ Note that this vulnerability can only be exploited prior to the device being onb
 > iperf3 versions prior to 3.22 contains a denial of service vulnerability that allows unauthenticated remote attackers to crash-loop the server&#x27;s UDP receive worker into an unrecoverable infinite loop by sending a single crafted control-channel parameter message followed by one 16-byte UDP datagram. Attackers can permanently pin the affected per-stream receive thread at approximately 100% CPU usage, rendering the server unusable until forcibly killed with SIGKILL, as the process does not respond 
 
 - [https://github.com/Ravi-lk/CVE-2026-102253-POC](https://github.com/Ravi-lk/CVE-2026-102253-POC) : ![starts](https://img.shields.io/github/stars/Ravi-lk/CVE-2026-102253-POC.svg) ![forks](https://img.shields.io/github/forks/Ravi-lk/CVE-2026-102253-POC.svg)
+
+## CVE-2026-102182
+> A Stack-based Buffer Overflow vulnerability in the kmd component of Juniper Networks Junos OS on MX Series allows an unauthenticated network attacker to execute code as root via specific IKE certificate-based packets.
+
+This issue requires IKE to be enabled with an RSA-signature IKE policy to be vulnerable.
+
+This issue affects Junos OS on MX Series:
+
+
+  *  All versions before 21.2R3-S11;
+  *  from 21.4 before 21.4R3-S12;
+  *  from 22.2 before 22.2R3-S8;
+  *  from 22.3 before 22.3R3-S5;
+  *  from 
+
+- [https://github.com/joomo-enterprises/juniper-cve-2026-102182](https://github.com/joomo-enterprises/juniper-cve-2026-102182) : ![starts](https://img.shields.io/github/stars/joomo-enterprises/juniper-cve-2026-102182.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/juniper-cve-2026-102182.svg)
 
 ## CVE-2026-101894
 > The decompress package for Node.js extracts archives. Prior to 10.2.2 and 11.1.4, the default decompress(input, output) API relies on lexical containment checks that do not account for the kernel following a planted symlink chain. An attacker can supply a crafted archive containing chained symlink entries so that a later entry resolves outside the output directory. This allows files outside output to be read or written, and overwriting startup scripts or configuration can lead to remote code exe
@@ -16275,6 +16294,11 @@ Users are recommended to upgrade to version 2.57.0, which fixes the issue.
 
 - [https://github.com/Paradoxis/CVE-2026-57239](https://github.com/Paradoxis/CVE-2026-57239) : ![starts](https://img.shields.io/github/stars/Paradoxis/CVE-2026-57239.svg) ![forks](https://img.shields.io/github/forks/Paradoxis/CVE-2026-57239.svg)
 
+## CVE-2026-57227
+> Suricata is a network Intrusion Detection System, Intrusion Prevention System and Network Security Monitoring engine. From 7.0.0 until 7.0.17 and 8.0.6, the MQTT parser in rust/src/mqtt/mqtt.rs permits repeated PUBREC or PUBREL messages to be appended to one transaction without a limit. Crafted MQTT traffic can grow transaction state indefinitely, consuming CPU and memory and causing slowdown or denial of service. This issue is fixed in versions 8.0.6 and 7.0.17.
+
+- [https://github.com/joomo-enterprises/suricata-cve-2026-57227](https://github.com/joomo-enterprises/suricata-cve-2026-57227) : ![starts](https://img.shields.io/github/stars/joomo-enterprises/suricata-cve-2026-57227.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/suricata-cve-2026-57227.svg)
+
 ## CVE-2026-57155
 > OPNsense is a FreeBSD based firewall and routing platform. Prior to version 26.1.11, the Firewall Alias GeoIP importer&#x27;s process_zip() and process_gzip() paths in src/opnsense/scripts/filter/lib/alias/geoip.py use an unvalidated CSV country_code value to construct output filenames below /usr/local/share/GeoIP/alias. A user with Firewall Alias Edit privilege can configure an attacker-controlled GeoIP source URL and supply an archive whose country code traverses into another existing directory, ca
 
@@ -19466,6 +19490,8 @@ v2: cleanups of error paths
 - [https://github.com/fevar54/FULL-ANALYSIS---CVE-2026-45829-ChromaDB-](https://github.com/fevar54/FULL-ANALYSIS---CVE-2026-45829-ChromaDB-) : ![starts](https://img.shields.io/github/stars/fevar54/FULL-ANALYSIS---CVE-2026-45829-ChromaDB-.svg) ![forks](https://img.shields.io/github/forks/fevar54/FULL-ANALYSIS---CVE-2026-45829-ChromaDB-.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-45829](https://github.com/ashrafzaryouh/CVE-2026-45829) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-45829.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-45829.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-45829](https://github.com/achrafzaryouh/CVE-2026-45829) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-45829.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-45829.svg)
 
 ## CVE-2026-45806
  Penpot is an open-source design tool for design and code collaboration. Prior to 2.15.0, Penpot's remote image import passed the user-controlled url from frontend/src/app/main/data/workspace/media.cljs into the backend RPC method :create-file-media-object-from-url in backend/src/app/rpc/commands/media.clj, where media/download-image in backend/src/app/media.clj used the shared HTTP client without destination filtering, allowing an authenticated file editor to reach internal-only endpoints. This issue is fixed in version 2.15.0.
@@ -27257,6 +27283,8 @@ This issue was fixed in 3.18.4.
 
 - [https://github.com/ashrafzaryouh/CVE-2026-25049](https://github.com/ashrafzaryouh/CVE-2026-25049) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-25049.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-25049.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-25049](https://github.com/achrafzaryouh/CVE-2026-25049) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-25049.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-25049.svg)
+
 ## CVE-2026-25047
  deepHas provides a test for the existence of a nested object key and optionally returns that key. A prototype pollution vulnerability exists in version 1.0.7 of the deephas npm package that allows an attacker to modify global object behavior. This issue was fixed in version 1.0.8.
 
@@ -28910,6 +28938,8 @@ Users can mitigate this by enabling Solr's RuleBasedAuthorizationPlugin (if disa
 
 - [https://github.com/ashrafzaryouh/CVE-2026-22241](https://github.com/ashrafzaryouh/CVE-2026-22241) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-22241.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-22241.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-22241](https://github.com/achrafzaryouh/CVE-2026-22241) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-22241.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-22241.svg)
+
 ## CVE-2026-22226
  A command injection vulnerability may be exploited after the admin's authentication in the VPN server configuration module on TP-Link Archer BE230 v1.2 and Archer AX73 v2. Successful exploitation could allow an attacker to gain full administrative control of the device, resulting in severe compromise of configuration integrity, network security, and service availability.
 
@@ -30547,10 +30577,14 @@ This issue affects pgAdmin 4: from 9.13 before 9.17.
 - [https://github.com/googlesky/CVE-2026-16668](https://github.com/googlesky/CVE-2026-16668) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-16668.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-16668.svg)
 
 ## CVE-2026-16665
+> Summary
+
+MCUboot enforces several security-critical invariants on the boot, image-swap, and validation paths using assert(). In a standard release/production build (NDEBUG defined) assert() expands to a no-op, so an invariant the code intends to halt on instead falls through, and execution continues with the bad or inconsistent state. Where the guarded condition is attacker-influenceable through the flash-write boundary (serial-recovery / DFU), this is a security check that is simply absent in r
 
 - [https://github.com/googlesky/CVE-2026-16665](https://github.com/googlesky/CVE-2026-16665) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-16665.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-16665.svg)
 
 ## CVE-2026-16663
+> MCUboot&#x27;s encrypted serial-recovery path contains an attacker-controlled out-of-bounds stack write in decrypt_region_inplace() in boot/boot_serial/src/boot_serial_encryption.c. The routine decrypts an uploaded encrypted image one flash sector at a time into a sector-sized stack VLA buf[sz], but when the current sector is still inside the image header it sets the destination index to the absolute header size (idx = hdr-&gt;ih_hdr_size; at boot/boot_serial/src/boot_serial_encryption.c:156) and then d
 
 - [https://github.com/googlesky/CVE-2026-16663](https://github.com/googlesky/CVE-2026-16663) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-16663.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-16663.svg)
 

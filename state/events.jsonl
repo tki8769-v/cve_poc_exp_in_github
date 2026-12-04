@@ -14131,3 +14131,20 @@
 {"cve_id": "CVE-2021-42574", "ts": "2026-12-04T14:19:30Z", "type": "new_poc", "url": "https://github.com/Unskilled0ne/reveal"}
 {"cve_id": "CVE-2026-125396", "ts": "2026-12-04T14:22:37Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-125396"}
 {"cve_id": "CVE-2026-126714", "ts": "2026-12-04T14:22:39Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-126714"}
+{"cve_id": "CVE-2026-12401", "ts": "2026-12-04T14:36:33Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-12403", "ts": "2026-12-04T14:36:34Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-12420", "ts": "2026-12-04T14:36:38Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-127044", "ts": "2026-12-04T14:36:59Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-57837", "ts": "2026-12-04T14:42:13Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-57838", "ts": "2026-12-04T14:42:15Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-57840", "ts": "2026-12-04T14:42:16Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-66734", "ts": "2026-12-04T14:42:49Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-94441", "ts": "2026-12-04T14:43:55Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-57227", "ts": "2026-12-04T14:50:06Z", "type": "new_poc", "url": "https://github.com/joomo-enterprises/suricata-cve-2026-57227"}
+{"cve_id": "CVE-2026-119977", "ts": "2026-12-04T14:50:07Z", "type": "new_poc", "url": "https://github.com/joomo-enterprises/wordpress-cve-2026-119977"}
+{"cve_id": "CVE-2026-102182", "ts": "2026-12-04T14:50:07Z", "type": "new_poc", "url": "https://github.com/joomo-enterprises/juniper-cve-2026-102182"}
+{"cve_id": "CVE-2024-3094", "ts": "2026-12-04T14:52:07Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2024-3094"}
+{"cve_id": "CVE-2026-45829", "ts": "2026-12-04T14:52:17Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-45829"}
+{"cve_id": "CVE-2024-6387", "ts": "2026-12-04T14:53:08Z", "type": "new_poc", "url": "https://github.com/CKevens/CVE-2024-6387"}
+{"cve_id": "CVE-2026-25049", "ts": "2026-12-04T14:57:15Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-25049"}
+{"cve_id": "CVE-2026-22241", "ts": "2026-12-04T14:58:21Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-22241"}
