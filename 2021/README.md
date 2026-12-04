@@ -2317,6 +2317,8 @@
 
 - [https://github.com/gitstq/GlyphGuard](https://github.com/gitstq/GlyphGuard) : ![starts](https://img.shields.io/github/stars/gitstq/GlyphGuard.svg) ![forks](https://img.shields.io/github/forks/gitstq/GlyphGuard.svg)
 
+- [https://github.com/Unskilled0ne/reveal](https://github.com/Unskilled0ne/reveal) : ![starts](https://img.shields.io/github/stars/Unskilled0ne/reveal.svg) ![forks](https://img.shields.io/github/forks/Unskilled0ne/reveal.svg)
+
 ## CVE-2021-42562
  An issue was discovered in CALDERA 2.8.1. It does not properly segregate user privileges, resulting in non-admin users having access to read and modify configuration or other components that should only be accessible by admin users.
 

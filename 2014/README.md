@@ -72,6 +72,10 @@
 
 - [https://github.com/irsl/lgosp-poc](https://github.com/irsl/lgosp-poc) : ![starts](https://img.shields.io/github/stars/irsl/lgosp-poc.svg) ![forks](https://img.shields.io/github/forks/irsl/lgosp-poc.svg)
 
+## CVE-2014-8739
+
+- [https://github.com/Jonathan1010/CVE-2014-8739](https://github.com/Jonathan1010/CVE-2014-8739) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2014-8739.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2014-8739.svg)
+
 ## CVE-2014-8731
  PHPMemcachedAdmin 1.2.2 and earlier allows remote attackers to execute arbitrary PHP code via vectors related "serialized data and the last part of the concatenated filename," which creates a file in webroot.
 
@@ -471,6 +475,8 @@
 
 - [https://github.com/ashrafzaryouh/CVE-2014-6271](https://github.com/ashrafzaryouh/CVE-2014-6271) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2014-6271.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2014-6271.svg)
 
+- [https://github.com/Jonathan1010/CVE-2014-6271](https://github.com/Jonathan1010/CVE-2014-6271) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2014-6271.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2014-6271.svg)
+
 ## CVE-2014-5460
  Unrestricted file upload vulnerability in the Tribulant Slideshow Gallery plugin before 1.4.7 for WordPress allows remote authenticated users to execute arbitrary code by uploading a PHP file, then accessing it via a direct request to the file in wp-content/uploads/slideshow-gallery/.
 
@@ -721,6 +727,8 @@
 
 - [https://github.com/laccart/CVE-2014-3206](https://github.com/laccart/CVE-2014-3206) : ![starts](https://img.shields.io/github/stars/laccart/CVE-2014-3206.svg) ![forks](https://img.shields.io/github/forks/laccart/CVE-2014-3206.svg)
 
+- [https://github.com/Jonathan1010/CVE-2014-3206](https://github.com/Jonathan1010/CVE-2014-3206) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2014-3206.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2014-3206.svg)
+
 ## CVE-2014-3153
  The futex_requeue function in kernel/futex.c in the Linux kernel through 3.14.5 does not ensure that calls have two different futex addresses, which allows local users to gain privileges via a crafted FUTEX_REQUEUE command that facilitates unsafe waiter modification.
 
@@ -791,12 +799,16 @@
 
 - [https://github.com/cirocosta/lighty-sqlinj-demo](https://github.com/cirocosta/lighty-sqlinj-demo) : ![starts](https://img.shields.io/github/stars/cirocosta/lighty-sqlinj-demo.svg) ![forks](https://img.shields.io/github/forks/cirocosta/lighty-sqlinj-demo.svg)
 
+- [https://github.com/Jonathan1010/CVE-2014-2323](https://github.com/Jonathan1010/CVE-2014-2323) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2014-2323.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2014-2323.svg)
+
 ## CVE-2014-2321
  web_shell_cmd.gch on ZTE F460 and F660 cable modems allows remote attackers to obtain administrative access via sendcmd requests, as demonstrated by using "set TelnetCfg" commands to enable a TELNET service with specified credentials.
 
 - [https://github.com/injectionmethod/ZTE-Vuln-4-Skids](https://github.com/injectionmethod/ZTE-Vuln-4-Skids) : ![starts](https://img.shields.io/github/stars/injectionmethod/ZTE-Vuln-4-Skids.svg) ![forks](https://img.shields.io/github/forks/injectionmethod/ZTE-Vuln-4-Skids.svg)
 
 - [https://github.com/injectionmethod/Windows-ZTE-Loader](https://github.com/injectionmethod/Windows-ZTE-Loader) : ![starts](https://img.shields.io/github/stars/injectionmethod/Windows-ZTE-Loader.svg) ![forks](https://img.shields.io/github/forks/injectionmethod/Windows-ZTE-Loader.svg)
+
+- [https://github.com/Jonathan1010/CVE-2014-2321](https://github.com/Jonathan1010/CVE-2014-2321) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2014-2321.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2014-2321.svg)
 
 ## CVE-2014-2064
  The loadUserByUsername function in hudson/security/HudsonPrivateSecurityRealm.java in Jenkins before 1.551 and LTS before 1.532.2 allows remote attackers to determine whether a user exists via vectors related to failed login attempts.
@@ -868,6 +880,10 @@
 - [https://github.com/macressler/SSLPatch](https://github.com/macressler/SSLPatch) : ![starts](https://img.shields.io/github/stars/macressler/SSLPatch.svg) ![forks](https://img.shields.io/github/forks/macressler/SSLPatch.svg)
 
 - [https://github.com/meetlight942/PentesterLab-Intercept-CVE-2014-1266](https://github.com/meetlight942/PentesterLab-Intercept-CVE-2014-1266) : ![starts](https://img.shields.io/github/stars/meetlight942/PentesterLab-Intercept-CVE-2014-1266.svg) ![forks](https://img.shields.io/github/forks/meetlight942/PentesterLab-Intercept-CVE-2014-1266.svg)
+
+## CVE-2014-1203
+
+- [https://github.com/Jonathan1010/CVE-2014-1203](https://github.com/Jonathan1010/CVE-2014-1203) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2014-1203.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2014-1203.svg)
 
 ## CVE-2014-0994
  Heap-based buffer overflow in the ReadDIB function in the Vcl.Graphics.TPicture.Bitmap implementation in the Visual Component Library (VCL) in Embarcadero Delphi XE6 20.0.15596.9843 and C++ Builder XE6 20.0.15596.9843 allows context-dependent attackers to execute arbitrary code via the BITMAPINFOHEADER.biClrUsed field in a BMP file.  NOTE: this vulnerability exists because of an incomplete fix for CVE-2014-0993.

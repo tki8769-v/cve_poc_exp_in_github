@@ -7,6 +7,8 @@
 
 - [https://github.com/shoucheng3/x-stream__xstream_CVE-2013-7285_1-4-6](https://github.com/shoucheng3/x-stream__xstream_CVE-2013-7285_1-4-6) : ![starts](https://img.shields.io/github/stars/shoucheng3/x-stream__xstream_CVE-2013-7285_1-4-6.svg) ![forks](https://img.shields.io/github/forks/shoucheng3/x-stream__xstream_CVE-2013-7285_1-4-6.svg)
 
+- [https://github.com/Jonathan1010/CVE-2013-7285](https://github.com/Jonathan1010/CVE-2013-7285) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2013-7285.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2013-7285.svg)
+
 ## CVE-2013-6987
  Multiple directory traversal vulnerabilities in the FileBrowser components in Synology DiskStation Manager (DSM) before 4.3-3810 Update 3 allow remote attackers to read, write, and delete arbitrary files via a .. (dot dot) in the (1) path parameter to file_delete.cgi or (2) folder_path parameter to file_share.cgi in webapi/FileStation/; (3) dlink parameter to fbdownload/; or unspecified parameters to (4) html5_upload.cgi, (5) file_download.cgi, (6) file_sharing.cgi, (7) file_MVCP.cgi, or (8) file_rename.cgi in webapi/FileStation/.
 
@@ -273,6 +275,8 @@ Exploitation of this vulnerability requires that a user or application run or in
 
 - [https://github.com/nth347/struts2-CVE-2013-2251](https://github.com/nth347/struts2-CVE-2013-2251) : ![starts](https://img.shields.io/github/stars/nth347/struts2-CVE-2013-2251.svg) ![forks](https://img.shields.io/github/forks/nth347/struts2-CVE-2013-2251.svg)
 
+- [https://github.com/Jonathan1010/CVE-2013-2251](https://github.com/Jonathan1010/CVE-2013-2251) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2013-2251.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2013-2251.svg)
+
 ## CVE-2013-2217
  cache.py in Suds 0.4, when tempdir is set to None, allows local users to redirect SOAP queries and possibly have other unspecified impact via a symlink attack on a cache file with a predictable name in /tmp/suds/.
 
@@ -354,6 +358,8 @@ Exploitation of this vulnerability requires that a user or application run or in
  Apache Struts Showcase App 2.0.0 through 2.3.13, as used in Struts 2 before 2.3.14.3, allows remote attackers to execute arbitrary OGNL code via a crafted parameter name that is not properly handled when invoking a redirect.
 
 - [https://github.com/cinno/CVE-2013-1965](https://github.com/cinno/CVE-2013-1965) : ![starts](https://img.shields.io/github/stars/cinno/CVE-2013-1965.svg) ![forks](https://img.shields.io/github/forks/cinno/CVE-2013-1965.svg)
+
+- [https://github.com/Jonathan1010/CVE-2013-1965](https://github.com/Jonathan1010/CVE-2013-1965) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2013-1965.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2013-1965.svg)
 
 ## CVE-2013-1814
  The users/get program in the User RPC API in Apache Rave 0.11 through 0.20 allows remote authenticated users to obtain sensitive information about all user accounts via the offset parameter, as demonstrated by discovering password hashes in the password field of a response.

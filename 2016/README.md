@@ -30,10 +30,16 @@
 
 - [https://github.com/arturo-b-cmu/cve-2016-20012](https://github.com/arturo-b-cmu/cve-2016-20012) : ![starts](https://img.shields.io/github/stars/arturo-b-cmu/cve-2016-20012.svg) ![forks](https://img.shields.io/github/forks/arturo-b-cmu/cve-2016-20012.svg)
 
+## CVE-2016-15043
+
+- [https://github.com/Jonathan1010/CVE-2016-15043](https://github.com/Jonathan1010/CVE-2016-15043) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2016-15043.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2016-15043.svg)
+
 ## CVE-2016-15042
  The Frontend File Manager (versions  4.0), N-Media Post Front-end Form (versions  1.1) plugins for WordPress are vulnerable to arbitrary file uploads due to missing file type validation via the `nm_filemanager_upload_file` and `nm_postfront_upload_file` AJAX actions. This makes it possible for unauthenticated attackers to upload arbitrary files on the affected sites server which may make remote code execution possible.
 
 - [https://github.com/ImBIOS/lab-cve-2016-15042](https://github.com/ImBIOS/lab-cve-2016-15042) : ![starts](https://img.shields.io/github/stars/ImBIOS/lab-cve-2016-15042.svg) ![forks](https://img.shields.io/github/forks/ImBIOS/lab-cve-2016-15042.svg)
+
+- [https://github.com/Jonathan1010/CVE-2016-15042](https://github.com/Jonathan1010/CVE-2016-15042) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2016-15042.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2016-15042.svg)
 
 ## CVE-2016-15041
  The MainWP Dashboard – The Private WordPress Manager for Multiple Website Maintenance plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the ‘mwp_setup_purchase_username’ parameter in versions up to, and including, 3.1.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page.
@@ -202,6 +208,8 @@
 
 - [https://github.com/googlesky/CVE-2016-10033](https://github.com/googlesky/CVE-2016-10033) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2016-10033.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2016-10033.svg)
 
+- [https://github.com/Jonathan1010/CVE-2016-10033](https://github.com/Jonathan1010/CVE-2016-10033) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2016-10033.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2016-10033.svg)
+
 ## CVE-2016-10006
  In OWASP AntiSamy before 1.5.5, by submitting a specially crafted input (a tag that supports style with active content), you could bypass the library protections and supply executable code. The impact is XSS.
 
@@ -296,6 +304,8 @@
 - [https://github.com/cved-sources/cve-2016-8869](https://github.com/cved-sources/cve-2016-8869) : ![starts](https://img.shields.io/github/stars/cved-sources/cve-2016-8869.svg) ![forks](https://img.shields.io/github/forks/cved-sources/cve-2016-8869.svg)
 
 - [https://github.com/zugetor/Joomla-3.4.4-3.6.4_CVE-2016-8869_and_CVE-2016-8870](https://github.com/zugetor/Joomla-3.4.4-3.6.4_CVE-2016-8869_and_CVE-2016-8870) : ![starts](https://img.shields.io/github/stars/zugetor/Joomla-3.4.4-3.6.4_CVE-2016-8869_and_CVE-2016-8870.svg) ![forks](https://img.shields.io/github/forks/zugetor/Joomla-3.4.4-3.6.4_CVE-2016-8869_and_CVE-2016-8870.svg)
+
+- [https://github.com/Jonathan1010/CVE-2016-8869](https://github.com/Jonathan1010/CVE-2016-8869) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2016-8869.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2016-8869.svg)
 
 ## CVE-2016-8863
  Heap-based buffer overflow in the create_url_list function in gena/gena_device.c in Portable UPnP SDK (aka libupnp) before 1.6.21 allows remote attackers to cause a denial of service (crash) or possibly execute arbitrary code via a valid URI followed by an invalid one in the CALLBACK header of an SUBSCRIBE request.
@@ -627,6 +637,8 @@
 
 - [https://github.com/HKirito/phpmyadmin4.4_cve-2016-5734](https://github.com/HKirito/phpmyadmin4.4_cve-2016-5734) : ![starts](https://img.shields.io/github/stars/HKirito/phpmyadmin4.4_cve-2016-5734.svg) ![forks](https://img.shields.io/github/forks/HKirito/phpmyadmin4.4_cve-2016-5734.svg)
 
+- [https://github.com/Jonathan1010/CVE-2016-5734](https://github.com/Jonathan1010/CVE-2016-5734) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2016-5734.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2016-5734.svg)
+
 ## CVE-2016-5725
  Directory traversal vulnerability in JCraft JSch before 0.1.54 on Windows, when the mode is ChannelSftp.OVERWRITE, allows remote SFTP servers to write to arbitrary files via a ..\ (dot dot backslash) in a response to a recursive GET command.
 
@@ -652,10 +664,16 @@
 
 - [https://github.com/unkaktus/grill](https://github.com/unkaktus/grill) : ![starts](https://img.shields.io/github/stars/unkaktus/grill.svg) ![forks](https://img.shields.io/github/forks/unkaktus/grill.svg)
 
+## CVE-2016-5674
+
+- [https://github.com/Jonathan1010/CVE-2016-5674](https://github.com/Jonathan1010/CVE-2016-5674) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2016-5674.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2016-5674.svg)
+
 ## CVE-2016-5649
  A vulnerability is in the 'BSW_cxttongr.htm' page of the Netgear DGN2200, version DGN2200-V1.0.0.50_7.0.50, and DGND3700, version DGND3700-V1.0.0.17_1.0.17, which can allow a remote attacker to access this page without any authentication. When processed, it exposes the admin password in clear text before it gets redirected to absw_vfysucc.cgia. An attacker can use this password to gain administrator access to the targeted router's web interface.
 
 - [https://github.com/lilloX/routerPWN](https://github.com/lilloX/routerPWN) : ![starts](https://img.shields.io/github/stars/lilloX/routerPWN.svg) ![forks](https://img.shields.io/github/forks/lilloX/routerPWN.svg)
+
+- [https://github.com/Jonathan1010/CVE-2016-5649](https://github.com/Jonathan1010/CVE-2016-5649) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2016-5649.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2016-5649.svg)
 
 ## CVE-2016-5640
  Directory traversal vulnerability in cgi-bin/rftest.cgi on Crestron AirMedia AM-100 devices with firmware before 1.4.0.13 allows remote attackers to execute arbitrary commands via a .. (dot dot) in the ATE_COMMAND parameter.
@@ -1162,6 +1180,8 @@
 
 - [https://github.com/CyberCTF/vulhub-activemq-cve-2016-3088](https://github.com/CyberCTF/vulhub-activemq-cve-2016-3088) : ![starts](https://img.shields.io/github/stars/CyberCTF/vulhub-activemq-cve-2016-3088.svg) ![forks](https://img.shields.io/github/forks/CyberCTF/vulhub-activemq-cve-2016-3088.svg)
 
+- [https://github.com/Jonathan1010/CVE-2016-3088](https://github.com/Jonathan1010/CVE-2016-3088) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2016-3088.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2016-3088.svg)
+
 ## CVE-2016-2783
  Avaya Fabric Connect Virtual Services Platform (VSP) Operating System Software (VOSS) before 4.2.3.0 and 5.x before 5.0.1.0 does not properly handle VLAN and I-SIS indexes, which allows remote attackers to obtain unauthorized access via crafted Ethernet frames.
 
@@ -1351,6 +1371,8 @@
  (1) boardData102.php, (2) boardData103.php, (3) boardDataJP.php, (4) boardDataNA.php, and (5) boardDataWW.php in Netgear WN604 before 3.3.3 and WN802Tv2, WNAP210v2, WNAP320, WNDAP350, WNDAP360, and WNDAP660 before 3.5.5.0 allow remote attackers to execute arbitrary commands.
 
 - [https://github.com/ide0x90/cve-2016-1555](https://github.com/ide0x90/cve-2016-1555) : ![starts](https://img.shields.io/github/stars/ide0x90/cve-2016-1555.svg) ![forks](https://img.shields.io/github/forks/ide0x90/cve-2016-1555.svg)
+
+- [https://github.com/Jonathan1010/CVE-2016-1555](https://github.com/Jonathan1010/CVE-2016-1555) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2016-1555.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2016-1555.svg)
 
 ## CVE-2016-1543
  The RPC API in the RSCD agent in BMC BladeLogic Server Automation (BSA) 8.2.x, 8.3.x, 8.5.x, 8.6.x, and 8.7.x on Linux and UNIX allows remote attackers to bypass authorization and reset arbitrary user passwords by sending an action packet to xmlrpc after an authorization failure.
