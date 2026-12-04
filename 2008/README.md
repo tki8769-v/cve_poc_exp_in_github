@@ -40,6 +40,10 @@
 
 - [https://github.com/twisted007/mantis_rce](https://github.com/twisted007/mantis_rce) : ![starts](https://img.shields.io/github/stars/twisted007/mantis_rce.svg) ![forks](https://img.shields.io/github/forks/twisted007/mantis_rce.svg)
 
+## CVE-2008-4668
+
+- [https://github.com/Jonathan1010/CVE-2008-4668](https://github.com/Jonathan1010/CVE-2008-4668) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2008-4668.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2008-4668.svg)
+
 ## CVE-2008-4654
  Stack-based buffer overflow in the parse_master function in the Ty demux plugin (modules/demux/ty.c) in VLC Media Player 0.9.0 through 0.9.4 allows remote attackers to execute arbitrary code via a TiVo TY media file with a header containing a crafted size value.
 

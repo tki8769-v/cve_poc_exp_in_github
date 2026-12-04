@@ -7535,6 +7535,10 @@ maximum length.
 
 - [https://github.com/nanabingies/cve-2025-38618](https://github.com/nanabingies/cve-2025-38618) : ![starts](https://img.shields.io/github/stars/nanabingies/cve-2025-38618.svg) ![forks](https://img.shields.io/github/forks/nanabingies/cve-2025-38618.svg)
 
+## CVE-2025-38616
+
+- [https://github.com/nanabingies/cve-2025-38616](https://github.com/nanabingies/cve-2025-38616) : ![starts](https://img.shields.io/github/stars/nanabingies/cve-2025-38616.svg) ![forks](https://img.shields.io/github/forks/nanabingies/cve-2025-38616.svg)
+
 ## CVE-2025-38561
  In the Linux kernel, the following vulnerability has been resolved:
 
@@ -9392,6 +9396,10 @@ Users are recommended to upgrade to version 1.15.1, which fixes the issue.
 
 - [https://github.com/gabrielchv/trabalho-seguranca-cve-2025-29927](https://github.com/gabrielchv/trabalho-seguranca-cve-2025-29927) : ![starts](https://img.shields.io/github/stars/gabrielchv/trabalho-seguranca-cve-2025-29927.svg) ![forks](https://img.shields.io/github/forks/gabrielchv/trabalho-seguranca-cve-2025-29927.svg)
 
+- [https://github.com/bruno-soares-meerkat/shield-canary](https://github.com/bruno-soares-meerkat/shield-canary) : ![starts](https://img.shields.io/github/stars/bruno-soares-meerkat/shield-canary.svg) ![forks](https://img.shields.io/github/forks/bruno-soares-meerkat/shield-canary.svg)
+
+- [https://github.com/dante2798/nextjs-cve-2025-29927-lab](https://github.com/dante2798/nextjs-cve-2025-29927-lab) : ![starts](https://img.shields.io/github/stars/dante2798/nextjs-cve-2025-29927-lab.svg) ![forks](https://img.shields.io/github/forks/dante2798/nextjs-cve-2025-29927-lab.svg)
+
 ## CVE-2025-29824
  Use after free in Windows Common Log File System Driver allows an authorized attacker to elevate privileges locally.
 
@@ -10912,6 +10920,8 @@ Thank you [lio346](https://hackerone.com/lio346) for reporting this!
 
 - [https://github.com/alinaclark672377250/CVE-2025-24016](https://github.com/alinaclark672377250/CVE-2025-24016) : ![starts](https://img.shields.io/github/stars/alinaclark672377250/CVE-2025-24016.svg) ![forks](https://img.shields.io/github/forks/alinaclark672377250/CVE-2025-24016.svg)
 
+- [https://github.com/Jonathan1010/CVE-2025-24016](https://github.com/Jonathan1010/CVE-2025-24016) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-24016.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-24016.svg)
+
 ## CVE-2025-24011
  Umbraco is a free and open source .NET content management system. Starting in version 14.0.0 and prior to versions 14.3.2 and 15.1.2, it's possible to determine whether an account exists based on an analysis of response codes and timing of Umbraco management API responses. Versions 14.3.2 and 15.1.2 contain a patch. No known workarounds are available.
 
@@ -11000,6 +11010,8 @@ cuobjdump.
  Tandoor Recipes is an application for managing recipes, planning meals, and building shopping lists. A Jinja2 SSTI vulnerability allows any user to execute commands on the server. In the case of the provided Docker Compose file as root. This vulnerability is fixed in 1.5.24.
 
 - [https://github.com/IIxoskeletonII/DataPrivacy-CVE-2025-23211](https://github.com/IIxoskeletonII/DataPrivacy-CVE-2025-23211) : ![starts](https://img.shields.io/github/stars/IIxoskeletonII/DataPrivacy-CVE-2025-23211.svg) ![forks](https://img.shields.io/github/forks/IIxoskeletonII/DataPrivacy-CVE-2025-23211.svg)
+
+- [https://github.com/Jonathan1010/CVE-2025-23211](https://github.com/Jonathan1010/CVE-2025-23211) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-23211.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-23211.svg)
 
 ## CVE-2025-23209
  Craft is a flexible, user-friendly CMS for creating custom digital experiences on the web and beyond. This is an remote code execution (RCE) vulnerability that affects Craft 4 and 5 installs where your security key has already been compromised. Anyone running an unpatched version of Craft with a compromised security key is affected. This vulnerability has been patched in Craft 5.5.8 and 4.13.8. Users who cannot update to a patched version, should rotate their security keys and ensure their privacy to help migitgate the issue.
@@ -11133,6 +11145,8 @@ CloudStack admins may also disallow listAnnotations and addAnnotation API access
 
 - [https://github.com/gduma-phData/patch-CVE-2025-22777](https://github.com/gduma-phData/patch-CVE-2025-22777) : ![starts](https://img.shields.io/github/stars/gduma-phData/patch-CVE-2025-22777.svg) ![forks](https://img.shields.io/github/forks/gduma-phData/patch-CVE-2025-22777.svg)
 
+- [https://github.com/Jonathan1010/CVE-2025-22777](https://github.com/Jonathan1010/CVE-2025-22777) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-22777.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-22777.svg)
+
 ## CVE-2025-22710
  Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in storeapps Smart Manager smart-manager-for-wp-e-commerce allows Blind SQL Injection.This issue affects Smart Manager: from n/a through = 8.52.0.
 
@@ -11172,6 +11186,8 @@ CloudStack admins may also disallow listAnnotations and addAnnotation API access
 - [https://github.com/benmevic/cve-2025-22457](https://github.com/benmevic/cve-2025-22457) : ![starts](https://img.shields.io/github/stars/benmevic/cve-2025-22457.svg) ![forks](https://img.shields.io/github/forks/benmevic/cve-2025-22457.svg)
 
 - [https://github.com/donofly/CVE-2025-22457-vulnserver-lab](https://github.com/donofly/CVE-2025-22457-vulnserver-lab) : ![starts](https://img.shields.io/github/stars/donofly/CVE-2025-22457-vulnserver-lab.svg) ![forks](https://img.shields.io/github/forks/donofly/CVE-2025-22457-vulnserver-lab.svg)
+
+- [https://github.com/Jonathan1010/CVE-2025-22457](https://github.com/Jonathan1010/CVE-2025-22457) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-22457.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-22457.svg)
 
 ## CVE-2025-22442
  In multiple functions of DevicePolicyManagerService.java, there is a possible way to install unauthorized applications into a newly created work profile due to a race condition. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.
@@ -11233,6 +11249,10 @@ You are not affected if you are not using @EnableMethodSecurity, or
 you do not have method security annotations on parameterized types or methods, or all method security annotations are attached to target methods
 
 - [https://github.com/1ucky7/cve-2025-22223-demo-1.0.0](https://github.com/1ucky7/cve-2025-22223-demo-1.0.0) : ![starts](https://img.shields.io/github/stars/1ucky7/cve-2025-22223-demo-1.0.0.svg) ![forks](https://img.shields.io/github/forks/1ucky7/cve-2025-22223-demo-1.0.0.svg)
+
+## CVE-2025-22214
+
+- [https://github.com/Jonathan1010/CVE-2025-22214](https://github.com/Jonathan1010/CVE-2025-22214) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-22214.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-22214.svg)
 
 ## CVE-2025-22131
  PhpSpreadsheet is a PHP library for reading and writing spreadsheet files. Cross-Site Scripting (XSS) vulnerability in the code which translates the XLSX file into a HTML representation and displays it in the response.
@@ -11612,6 +11632,8 @@ This vulnerability is due a lack of file validation checks that would prevent up
 
 - [https://github.com/skadevare/CiscoISE-CVE-2025-20282-POC](https://github.com/skadevare/CiscoISE-CVE-2025-20282-POC) : ![starts](https://img.shields.io/github/stars/skadevare/CiscoISE-CVE-2025-20282-POC.svg) ![forks](https://img.shields.io/github/forks/skadevare/CiscoISE-CVE-2025-20282-POC.svg)
 
+- [https://github.com/Jonathan1010/CVE-2025-20282](https://github.com/Jonathan1010/CVE-2025-20282) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-20282.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-20282.svg)
+
 ## CVE-2025-20281
  A vulnerability in a specific API of Cisco ISE and Cisco ISE-PIC could allow an unauthenticated, remote attacker to execute arbitrary code on the underlying operating system as root. The attacker does not require any valid credentials to exploit this vulnerability.
 
@@ -11622,6 +11644,8 @@ This vulnerability is due to insufficient validation of user-supplied input. An 
 - [https://github.com/grupooruss/CVE-2025-20281-Cisco](https://github.com/grupooruss/CVE-2025-20281-Cisco) : ![starts](https://img.shields.io/github/stars/grupooruss/CVE-2025-20281-Cisco.svg) ![forks](https://img.shields.io/github/forks/grupooruss/CVE-2025-20281-Cisco.svg)
 
 - [https://github.com/ill-deed/Cisco-CVE-2025-20281-illdeed](https://github.com/ill-deed/Cisco-CVE-2025-20281-illdeed) : ![starts](https://img.shields.io/github/stars/ill-deed/Cisco-CVE-2025-20281-illdeed.svg) ![forks](https://img.shields.io/github/forks/ill-deed/Cisco-CVE-2025-20281-illdeed.svg)
+
+- [https://github.com/Jonathan1010/CVE-2025-20281](https://github.com/Jonathan1010/CVE-2025-20281) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-20281.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-20281.svg)
 
 ## CVE-2025-20265
  A vulnerability in the RADIUS subsystem implementation of Cisco Secure Firewall Management Center (FMC) Software could allow an unauthenticated, remote attacker to inject arbitrary shell commands that are executed by the device.&nbsp;
@@ -11652,6 +11676,10 @@ This vulnerability exists because memory buffers are allocated incorrectly when 
  Note: The attacker must have privileges to enter configuration mode on the affected device. This is usually referred to as privilege level 15.
 
 - [https://github.com/KaraRyougi/CVE-2025-20197-POC](https://github.com/KaraRyougi/CVE-2025-20197-POC) : ![starts](https://img.shields.io/github/stars/KaraRyougi/CVE-2025-20197-POC.svg) ![forks](https://img.shields.io/github/forks/KaraRyougi/CVE-2025-20197-POC.svg)
+
+## CVE-2025-20188
+
+- [https://github.com/Jonathan1010/CVE-2025-20188](https://github.com/Jonathan1010/CVE-2025-20188) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-20188.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-20188.svg)
 
 ## CVE-2025-20115
  A vulnerability in confederation implementation for the Border Gateway Protocol (BGP)&nbsp;in Cisco IOS XR Software could allow an unauthenticated, remote attacker to cause a denial of service (DoS) condition.
@@ -11700,6 +11728,10 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
  The Academy LMS – WordPress LMS Plugin for Complete eLearning Solution plugin for WordPress is vulnerable to privilege escalation via account takeover in all versions up to, and including, 3.5.0. This is due to the plugin not properly validating a user's identity prior to updating their password and relying solely on a publicly-exposed nonce for authorization. This makes it possible for unauthenticated attackers to change arbitrary user's password, including administrators, and gain access to their account.
 
 - [https://github.com/Nxploited/CVE-2025-15521](https://github.com/Nxploited/CVE-2025-15521) : ![starts](https://img.shields.io/github/stars/Nxploited/CVE-2025-15521.svg) ![forks](https://img.shields.io/github/forks/Nxploited/CVE-2025-15521.svg)
+
+## CVE-2025-15503
+
+- [https://github.com/Jonathan1010/CVE-2025-15503](https://github.com/Jonathan1010/CVE-2025-15503) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-15503.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-15503.svg)
 
 ## CVE-2025-15495
  A vulnerability was found in BiggiDroid Simple PHP CMS 1.0. This impacts an unknown function of the file /admin/editsite.php. The manipulation of the argument image results in unrestricted upload. The attack can be launched remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.
@@ -12091,6 +12123,10 @@ This issue affects e-Fatura: before 1.2.15.
 
 - [https://github.com/meenakshisl/PoC-CVE-2025-13780](https://github.com/meenakshisl/PoC-CVE-2025-13780) : ![starts](https://img.shields.io/github/stars/meenakshisl/PoC-CVE-2025-13780.svg) ![forks](https://img.shields.io/github/forks/meenakshisl/PoC-CVE-2025-13780.svg)
 
+## CVE-2025-13773
+
+- [https://github.com/Jonathan1010/CVE-2025-13773](https://github.com/Jonathan1010/CVE-2025-13773) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-13773.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-13773.svg)
+
 ## CVE-2025-13673
  The Tutor LMS – eLearning and online course solution plugin for WordPress is vulnerable to SQL Injection via the 'coupon_code' parameter in all versions up to, and including, 3.9.6 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query.  This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. NOTE: This vulnerability was partially mitigated in versions 3.9.4 and 3.9.6.
 
@@ -12100,6 +12136,10 @@ This issue affects e-Fatura: before 1.2.15.
  The StreamTube Core plugin for WordPress is vulnerable to Arbitrary User Password Change in versions up to, and including, 4.78. This is due to the plugin providing user-controlled access to objects, letting a user bypass authorization and access system resources. This makes it possible for unauthenticated attackers to change user passwords and potentially take over administrator accounts. Note: This can only be exploited if the 'registration password fields' enabled in theme options.
 
 - [https://github.com/blossombutt4063/CVE-2025-13615](https://github.com/blossombutt4063/CVE-2025-13615) : ![starts](https://img.shields.io/github/stars/blossombutt4063/CVE-2025-13615.svg) ![forks](https://img.shields.io/github/forks/blossombutt4063/CVE-2025-13615.svg)
+
+## CVE-2025-13605
+
+- [https://github.com/lukasz-rybak/3onedata-cve](https://github.com/lukasz-rybak/3onedata-cve) : ![starts](https://img.shields.io/github/stars/lukasz-rybak/3onedata-cve.svg) ![forks](https://img.shields.io/github/forks/lukasz-rybak/3onedata-cve.svg)
 
 ## CVE-2025-13597
  The AI Feeds plugin for WordPress is vulnerable to arbitrary file uploads due to missing capability check in the 'actualizador_git.php' file in all versions up to, and including, 1.0.11. This makes it possible for unauthenticated attackers to download arbitrary GitHub repositories and overwrite plugin files on the affected site's server which may make remote code execution possible.
@@ -14585,6 +14625,8 @@ Cloud NGFW and Prisma® Access are not affected by this vulnerability.
 
 - [https://github.com/vobando0077/cve-2025-4609-mojo-poc](https://github.com/vobando0077/cve-2025-4609-mojo-poc) : ![starts](https://img.shields.io/github/stars/vobando0077/cve-2025-4609-mojo-poc.svg) ![forks](https://img.shields.io/github/forks/vobando0077/cve-2025-4609-mojo-poc.svg)
 
+- [https://github.com/alexlingerie/cve-2025-4609-mojo-poc](https://github.com/alexlingerie/cve-2025-4609-mojo-poc) : ![starts](https://img.shields.io/github/stars/alexlingerie/cve-2025-4609-mojo-poc.svg) ![forks](https://img.shields.io/github/forks/alexlingerie/cve-2025-4609-mojo-poc.svg)
+
 ## CVE-2025-4606
  The Sala - Startup & SaaS WordPress Theme theme for WordPress is vulnerable to privilege escalation via account takeover in all versions up to, and including, 1.1.4. This is due to the theme not properly validating a user's identity prior to updating their details like password. This makes it possible for unauthenticated attackers to change arbitrary user's passwords, including administrators, and leverage that to gain access to their account.
 
@@ -15421,6 +15463,8 @@ This issue affects Online Exam Registration: before 14.03.2025.
 
 - [https://github.com/fumioryoto/CVE-2025-2294-Kubio-2.5.1-LFi-Checker](https://github.com/fumioryoto/CVE-2025-2294-Kubio-2.5.1-LFi-Checker) : ![starts](https://img.shields.io/github/stars/fumioryoto/CVE-2025-2294-Kubio-2.5.1-LFi-Checker.svg) ![forks](https://img.shields.io/github/forks/fumioryoto/CVE-2025-2294-Kubio-2.5.1-LFi-Checker.svg)
 
+- [https://github.com/Jonathan1010/CVE-2025-2294](https://github.com/Jonathan1010/CVE-2025-2294) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-2294.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-2294.svg)
+
 ## CVE-2025-2266
  The Checkout Mestres do WP for WooCommerce plugin for WordPress is vulnerable to unauthorized modification of data that can lead to privilege escalation due to a missing capability check on the cwmpUpdateOptions() function in versions 8.6.5 to 8.7.5. This makes it possible for unauthenticated attackers to update arbitrary options on the WordPress site. This can be leveraged to update the default role for registration to administrator and enable user registration for attackers to gain administrative user access to a vulnerable site.
 
@@ -15460,6 +15504,10 @@ An authenticated remote attacker with web read-only privileges can exploit the v
 - [https://github.com/datagoboom/CVE-2025-2011](https://github.com/datagoboom/CVE-2025-2011) : ![starts](https://img.shields.io/github/stars/datagoboom/CVE-2025-2011.svg) ![forks](https://img.shields.io/github/forks/datagoboom/CVE-2025-2011.svg)
 
 - [https://github.com/zsy107u/CVE-2025-2011-poc](https://github.com/zsy107u/CVE-2025-2011-poc) : ![starts](https://img.shields.io/github/stars/zsy107u/CVE-2025-2011-poc.svg) ![forks](https://img.shields.io/github/forks/zsy107u/CVE-2025-2011-poc.svg)
+
+## CVE-2025-2010
+
+- [https://github.com/Jonathan1010/CVE-2025-2010](https://github.com/Jonathan1010/CVE-2025-2010) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-2010.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-2010.svg)
 
 ## CVE-2025-2005
  The Front End Users plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the file uploads field of the registration form in all versions up to, and including, 3.2.32. This makes it possible for unauthenticated attackers to upload arbitrary files on the affected site's server which may make remote code execution possible.
@@ -15529,6 +15577,8 @@ An authenticated remote attacker with web read-only privileges can exploit the v
 
 - [https://github.com/Ghost-Bx1/cve-2025-1974-ingress-nginx-rce](https://github.com/Ghost-Bx1/cve-2025-1974-ingress-nginx-rce) : ![starts](https://img.shields.io/github/stars/Ghost-Bx1/cve-2025-1974-ingress-nginx-rce.svg) ![forks](https://img.shields.io/github/forks/Ghost-Bx1/cve-2025-1974-ingress-nginx-rce.svg)
 
+- [https://github.com/Jonathan1010/CVE-2025-1974](https://github.com/Jonathan1010/CVE-2025-1974) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-1974.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-1974.svg)
+
 ## CVE-2025-1913
  The Product Import Export for WooCommerce – Import Export Product CSV Suite plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 2.5.0 via deserialization of untrusted input from the 'form_data' parameter This makes it possible for authenticated attackers, with Administrator-level access and above, to inject a PHP Object. No known POP chain is present in the vulnerable software, which means this vulnerability has no impact unless another plugin or theme containing a POP chain is installed on the site. If a POP chain is present via an additional plugin or theme installed on the target system, it may allow the attacker to perform actions like delete arbitrary files, retrieve sensitive data, or execute code depending on the POP chain present.
 
@@ -15591,6 +15641,8 @@ systems.
 - [https://github.com/shahwarshah/CVE-2025-1661](https://github.com/shahwarshah/CVE-2025-1661) : ![starts](https://img.shields.io/github/stars/shahwarshah/CVE-2025-1661.svg) ![forks](https://img.shields.io/github/forks/shahwarshah/CVE-2025-1661.svg)
 
 - [https://github.com/alinaclark672377250/CVE-2025-1661](https://github.com/alinaclark672377250/CVE-2025-1661) : ![starts](https://img.shields.io/github/stars/alinaclark672377250/CVE-2025-1661.svg) ![forks](https://img.shields.io/github/forks/alinaclark672377250/CVE-2025-1661.svg)
+
+- [https://github.com/Jonathan1010/CVE-2025-1661](https://github.com/Jonathan1010/CVE-2025-1661) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-1661.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-1661.svg)
 
 ## CVE-2025-1639
  The Animation Addons for Elementor Pro plugin for WordPress is vulnerable to unauthorized arbitrary plugin installation due to a missing capability check on the install_elementor_plugin_handler() function in all versions up to, and including, 1.6. This makes it possible for authenticated attackers, with Subscriber-level access and above, to install and activate arbitrary plugins which can be leveraged to further infect a victim when Elementor is not activated on a vulnerable site.

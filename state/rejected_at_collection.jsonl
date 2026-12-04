@@ -4558,3 +4558,7 @@
 {"cve_id": "CVE-2021-4034", "reason": "prefix_conflict_evidenced", "ts": "2026-12-02T23:24:55Z", "url": "https://github.com/alexOarga/CVE-2021-40346", "url_ids": ["CVE-2021-40346"]}
 {"cve_id": "CVE-2021-4034", "reason": "prefix_conflict_evidenced", "ts": "2026-12-02T23:24:55Z", "url": "https://github.com/jmg0929/CVE-2021-40346", "url_ids": ["CVE-2021-40346"]}
 {"cve_id": "CVE-2023-3640", "reason": "prefix_conflict_evidenced", "ts": "2026-12-02T23:42:55Z", "url": "https://github.com/pwndorei/CVE-2023-36407", "url_ids": ["CVE-2023-36407"]}
+{"cve_id": "CVE-2026-8793", "reason": "prefix_conflict_evidenced", "ts": "2026-12-04T02:14:18Z", "url": "https://github.com/winrarzipsexploit/CVE-2026-87930", "url_ids": ["CVE-2026-87930"]}
+{"cve_id": "CVE-2018-1263", "reason": "prefix_conflict_evidenced", "ts": "2026-12-04T02:15:18Z", "url": "https://github.com/nth347/CVE-2018-12636_exploit", "url_ids": ["CVE-2018-12636"]}
+{"cve_id": "CVE-2018-1263", "reason": "prefix_conflict_evidenced", "ts": "2026-12-04T02:15:18Z", "url": "https://github.com/wiliam227user/CVE-2018-12633-TPLink-Auth-Bypass", "url_ids": ["CVE-2018-12633"]}
+{"cve_id": "CVE-2023-2255", "reason": "prefix_conflict_evidenced", "ts": "2026-12-04T02:16:07Z", "url": "https://github.com/viswagb/CVE-2023-22551", "url_ids": ["CVE-2023-22551"]}
