@@ -383,6 +383,7 @@
 - [https://github.com/googlesky/CVE-2026-136139](https://github.com/googlesky/CVE-2026-136139) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-136139.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-136139.svg)
 
 ## CVE-2026-136134
+> A flaw has been found in mealie-recipes Mealie up to 3.29.0. Affected is the function get of the file mealie/pkgs/i18n/provider_factory.py of the component I18n Locale Provider. Executing a manipulation of the argument Accept-Language can lead to path traversal. It is possible to launch the attack remotely. The exploit has been published and may be used. Upgrading to version 3.30.0 is able to address this issue. This patch is called 4d074185d0dd1bb2dada7a4470bd04bd91227040. It is advisable to up
 
 - [https://github.com/googlesky/CVE-2026-136134](https://github.com/googlesky/CVE-2026-136134) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-136134.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-136134.svg)
 
@@ -407,6 +408,7 @@
 - [https://github.com/cveForge/CVE-2026-136120](https://github.com/cveForge/CVE-2026-136120) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-136120.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-136120.svg)
 
 ## CVE-2026-135818
+> A vulnerability was identified in Dispatcharr up to 0.32.0. Affected by this issue is the function get_permissions of the component VODLogoViewSet/M3UAccountViewSet. Such manipulation leads to incorrect authorization. The attack may be launched remotely. Upgrading to version 0.33.0 can resolve this issue. The name of the patch is ac7a23cc584761b88f8d87dd8ac3688426024ed8. It is recommended to upgrade the affected component.
 
 - [https://github.com/googlesky/CVE-2026-135818](https://github.com/googlesky/CVE-2026-135818) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135818.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135818.svg)
 
@@ -4966,6 +4968,8 @@ A remote unauthenticated attacker may crash an nginx worker process or corrupt i
 
 - [https://github.com/foxcornlab/lxd-scanner](https://github.com/foxcornlab/lxd-scanner) : ![starts](https://img.shields.io/github/stars/foxcornlab/lxd-scanner.svg) ![forks](https://img.shields.io/github/forks/foxcornlab/lxd-scanner.svg)
 
+- [https://github.com/joomo-enterprises/lxd-cve-2026-112816](https://github.com/joomo-enterprises/lxd-cve-2026-112816) : ![starts](https://img.shields.io/github/stars/joomo-enterprises/lxd-cve-2026-112816.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/lxd-cve-2026-112816.svg)
+
 ## CVE-2026-112706
 > A permissions issue was addressed with additional restrictions. This issue is fixed in iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, tvOS 27.2, visionOS 27.2, watchOS 27.2. An app may be able to access sensitive user data.
 
@@ -9114,6 +9118,8 @@ This vulnerability can lead to the exposu
 
 - [https://github.com/piecar21/CVE-2026-97629](https://github.com/piecar21/CVE-2026-97629) : ![starts](https://img.shields.io/github/stars/piecar21/CVE-2026-97629.svg) ![forks](https://img.shields.io/github/forks/piecar21/CVE-2026-97629.svg)
 
+- [https://github.com/joomo-enterprises/nginx-cve-2026-97629](https://github.com/joomo-enterprises/nginx-cve-2026-97629) : ![starts](https://img.shields.io/github/stars/joomo-enterprises/nginx-cve-2026-97629.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/nginx-cve-2026-97629.svg)
+
 ## CVE-2026-97555
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -9627,6 +9633,8 @@ This vulnerability allows an unauthenticated attacker to perform remot
 - [https://github.com/FurkanKAYAPINAR/CVE-2026-94127](https://github.com/FurkanKAYAPINAR/CVE-2026-94127) : ![starts](https://img.shields.io/github/stars/FurkanKAYAPINAR/CVE-2026-94127.svg) ![forks](https://img.shields.io/github/forks/FurkanKAYAPINAR/CVE-2026-94127.svg)
 
 - [https://github.com/watchtowrlabs/watchTowr-vs-f5-bigip-PreAuth-RCE-CVE-2026-94127](https://github.com/watchtowrlabs/watchTowr-vs-f5-bigip-PreAuth-RCE-CVE-2026-94127) : ![starts](https://img.shields.io/github/stars/watchtowrlabs/watchTowr-vs-f5-bigip-PreAuth-RCE-CVE-2026-94127.svg) ![forks](https://img.shields.io/github/forks/watchtowrlabs/watchTowr-vs-f5-bigip-PreAuth-RCE-CVE-2026-94127.svg)
+
+- [https://github.com/joomo-enterprises/f5-bigip-cve-2026-94127](https://github.com/joomo-enterprises/f5-bigip-cve-2026-94127) : ![starts](https://img.shields.io/github/stars/joomo-enterprises/f5-bigip-cve-2026-94127.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/f5-bigip-cve-2026-94127.svg)
 
 ## CVE-2026-94113
 
@@ -20978,6 +20986,8 @@ remove_waiter() to cure those problems.
 
 - [https://github.com/LuckyEnough-Z/NOH-AN00-temp-root-magisk](https://github.com/LuckyEnough-Z/NOH-AN00-temp-root-magisk) : ![starts](https://img.shields.io/github/stars/LuckyEnough-Z/NOH-AN00-temp-root-magisk.svg) ![forks](https://img.shields.io/github/forks/LuckyEnough-Z/NOH-AN00-temp-root-magisk.svg)
 
+- [https://github.com/ak47king/ghostlock](https://github.com/ak47king/ghostlock) : ![starts](https://img.shields.io/github/stars/ak47king/ghostlock.svg) ![forks](https://img.shields.io/github/forks/ak47king/ghostlock.svg)
+
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:
 
@@ -21613,6 +21623,8 @@ Users are recommended to upgrade to version 5.19.7 or 6.2.6, which fixes the iss
 - [https://github.com/0xBlackash/CVE-2026-42569](https://github.com/0xBlackash/CVE-2026-42569) : ![starts](https://img.shields.io/github/stars/0xBlackash/CVE-2026-42569.svg) ![forks](https://img.shields.io/github/forks/0xBlackash/CVE-2026-42569.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-42569](https://github.com/ashrafzaryouh/CVE-2026-42569) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-42569.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-42569.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-42569](https://github.com/achrafzaryouh/CVE-2026-42569) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-42569.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-42569.svg)
 
 ## CVE-2026-42568
  Yamcs is a mission control framework. Prior to versions 5.13.0 and 5.12.7, an LDAP injection vulnerability exists in `org.yamcs.security.LdapAuthModule` when constructing search filters. The username parameter is inserted directly into the LDAP filter without proper RFC 4515 escaping. Versions 5.13.0 and 5.12.7 patch the issue.
@@ -30574,6 +30586,9 @@ This issue affects pgAdmin 4: from 9.13 before 9.17.
 - [https://github.com/punksitr-sys/CVE-2026-16723](https://github.com/punksitr-sys/CVE-2026-16723) : ![starts](https://img.shields.io/github/stars/punksitr-sys/CVE-2026-16723.svg) ![forks](https://img.shields.io/github/forks/punksitr-sys/CVE-2026-16723.svg)
 
 ## CVE-2026-16668
+> The vendored zcbor decoder&#x27;s zcbor_any_skip() in boot/zcbor/src/zcbor_decode.c descends one C-stack frame per level of CBOR nesting. On a list or map it copies the decoder state (memcpy(&amp;state_copy, state, sizeof(zcbor_state_t))) and recurses once per member, with no depth cap: the skip path does not use zcbor&#x27;s backup stack, and ZCBOR_MAX_ELEM_COUNT is SIZE_MAX, so nothing bounds how deep the recursion goes.
+
+That function is reached on attacker-controlled bytes before any authentication. MCUbo
 
 - [https://github.com/googlesky/CVE-2026-16668](https://github.com/googlesky/CVE-2026-16668) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-16668.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-16668.svg)
 
@@ -33967,6 +33982,8 @@ Email us at security@mautic.org
 - [https://github.com/NetVanguard-cmd/CVE-2026-3055](https://github.com/NetVanguard-cmd/CVE-2026-3055) : ![starts](https://img.shields.io/github/stars/NetVanguard-cmd/CVE-2026-3055.svg) ![forks](https://img.shields.io/github/forks/NetVanguard-cmd/CVE-2026-3055.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-3055](https://github.com/ashrafzaryouh/CVE-2026-3055) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-3055.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-3055.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-3055](https://github.com/achrafzaryouh/CVE-2026-3055) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-3055.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-3055.svg)
 
 ## CVE-2026-3050
  A flaw has been found in horilla-opensource horilla up to 1.0.2. Impacted is an unknown function of the file static/assets/js/global.js of the component Leads Module. This manipulation of the argument Notes causes cross site scripting. The attack is possible to be carried out remotely. The exploit has been published and may be used. Upgrading to version 1.0.3 is recommended to address this issue. Patch name: fc5c8e55988e89273012491b5f097b762b474546. It is suggested to upgrade the affected component.
@@ -102146,6 +102163,8 @@ use after free.
  A privilege escalation vulnerability exists in SolarWinds Serv-U before 15.1.7 for Linux.
 
 - [https://github.com/mavlevin/CVE-2019-12181](https://github.com/mavlevin/CVE-2019-12181) : ![starts](https://img.shields.io/github/stars/mavlevin/CVE-2019-12181.svg) ![forks](https://img.shields.io/github/forks/mavlevin/CVE-2019-12181.svg)
+
+- [https://github.com/marinovharisan/CVE-2019-12181](https://github.com/marinovharisan/CVE-2019-12181) : ![starts](https://img.shields.io/github/stars/marinovharisan/CVE-2019-12181.svg) ![forks](https://img.shields.io/github/forks/marinovharisan/CVE-2019-12181.svg)
 
 ## CVE-2019-12180
  An issue was discovered in SmartBear ReadyAPI through 2.8.2 and 3.0.0 and SoapUI through 5.5. When opening a project, the Groovy "Load Script" is automatically executed. This allows an attacker to execute arbitrary Groovy Language code (Java scripting language) on the victim machine by inducing it to open a malicious Project. The same issue is present in the "Save Script" function, which is executed automatically when saving a project.

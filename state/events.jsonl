@@ -14148,3 +14148,20 @@
 {"cve_id": "CVE-2024-6387", "ts": "2026-12-04T14:53:08Z", "type": "new_poc", "url": "https://github.com/CKevens/CVE-2024-6387"}
 {"cve_id": "CVE-2026-25049", "ts": "2026-12-04T14:57:15Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-25049"}
 {"cve_id": "CVE-2026-22241", "ts": "2026-12-04T14:58:21Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-22241"}
+{"cve_id": "CVE-2026-12401", "ts": "2026-12-04T15:07:06Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-12403", "ts": "2026-12-04T15:07:08Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-12420", "ts": "2026-12-04T15:07:11Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-127044", "ts": "2026-12-04T15:07:33Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-57837", "ts": "2026-12-04T15:13:21Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-57838", "ts": "2026-12-04T15:13:22Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-57840", "ts": "2026-12-04T15:13:23Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-66417", "ts": "2026-12-04T15:13:55Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-66734", "ts": "2026-12-04T15:13:57Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-94441", "ts": "2026-12-04T15:15:10Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-04T15:21:38Z", "type": "new_poc", "url": "https://github.com/ak47king/ghostlock"}
+{"cve_id": "CVE-2019-12181", "ts": "2026-12-04T15:21:41Z", "type": "new_poc", "url": "https://github.com/marinovharisan/CVE-2019-12181"}
+{"cve_id": "CVE-2026-112816", "ts": "2026-12-04T15:21:44Z", "type": "new_poc", "url": "https://github.com/joomo-enterprises/lxd-cve-2026-112816"}
+{"cve_id": "CVE-2026-97629", "ts": "2026-12-04T15:21:44Z", "type": "new_poc", "url": "https://github.com/joomo-enterprises/nginx-cve-2026-97629"}
+{"cve_id": "CVE-2026-94127", "ts": "2026-12-04T15:21:45Z", "type": "new_poc", "url": "https://github.com/joomo-enterprises/f5-bigip-cve-2026-94127"}
+{"cve_id": "CVE-2026-42569", "ts": "2026-12-04T15:26:46Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-42569"}
+{"cve_id": "CVE-2026-3055", "ts": "2026-12-04T15:29:42Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-3055"}

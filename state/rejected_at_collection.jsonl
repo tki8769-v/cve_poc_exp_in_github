@@ -4590,3 +4590,5 @@
 {"cve_id": "CVE-2026-2394", "reason": "prefix_conflict_evidenced", "ts": "2026-12-04T14:27:30Z", "url": "https://github.com/boroeurnprach/CVE-2026-23947-PoC", "url_ids": ["CVE-2026-23947"]}
 {"cve_id": "CVE-2026-2674", "reason": "prefix_conflict_evidenced", "ts": "2026-12-04T14:28:44Z", "url": "https://github.com/lorenzobruno7/CVE-2026-26744", "url_ids": ["CVE-2026-26744"]}
 {"cve_id": "CVE-2025-6018", "reason": "prefix_conflict_evidenced", "ts": "2026-12-04T14:55:16Z", "url": "https://github.com/m4sh-wacker/CVE-2025-60188-Atarim-Plugin-Exploit", "url_ids": ["CVE-2025-60188"]}
+{"cve_id": "CVE-2018-1259", "reason": "prefix_conflict_evidenced", "ts": "2026-12-04T15:27:54Z", "url": "https://github.com/alt3kx/CVE-2018-12597", "url_ids": ["CVE-2018-12597"]}
+{"cve_id": "CVE-2018-1259", "reason": "prefix_conflict_evidenced", "ts": "2026-12-04T15:27:54Z", "url": "https://github.com/alt3kx/CVE-2018-12598", "url_ids": ["CVE-2018-12598"]}

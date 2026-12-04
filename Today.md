@@ -162,6 +162,10 @@
 
 - [https://github.com/Jonathan1010/CVE-2017-17733](https://github.com/Jonathan1010/CVE-2017-17733) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2017-17733.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2017-17733.svg)
 
+## CVE-2019-12181
+
+- [https://github.com/marinovharisan/CVE-2019-12181](https://github.com/marinovharisan/CVE-2019-12181) : ![starts](https://img.shields.io/github/stars/marinovharisan/CVE-2019-12181.svg) ![forks](https://img.shields.io/github/forks/marinovharisan/CVE-2019-12181.svg)
+
 ## CVE-2021-41773
 
 - [https://github.com/buonguquaaa/soc-home-lab](https://github.com/buonguquaaa/soc-home-lab) : ![starts](https://img.shields.io/github/stars/buonguquaaa/soc-home-lab.svg) ![forks](https://img.shields.io/github/forks/buonguquaaa/soc-home-lab.svg)
@@ -333,6 +337,11 @@ This issue affects Junos OS on MX Series:
 > Frappe ERPNext before 15.119.1 and 16.x before 16.32.0 contains a server-side template injection vulnerability because user-controlled message fields are not validated before template rendering, allowing expressions to run in an unrestricted context. Authenticated attackers holding a common operational role can inject template expressions to read and write arbitrary database data, delete documents, send outbound requests from the server, and send mail from the site.
 
 - [https://github.com/lukasz-rybak/erpnext-cve](https://github.com/lukasz-rybak/erpnext-cve) : ![starts](https://img.shields.io/github/stars/lukasz-rybak/erpnext-cve.svg) ![forks](https://img.shields.io/github/forks/lukasz-rybak/erpnext-cve.svg)
+
+## CVE-2026-112816
+> Improper certificate validation in the HTTPS listener in Canonical LXD 4.0.14, 5.0.10, 5.21.8, 6.9 before 4.0.15, 5.0.11, 5.21.9, 6.10.1 allows an unauthenticated attacker to authenticate as any trusted client and gain full access to the cluster and managed virtual machines via a crafted certificate chain.
+
+- [https://github.com/joomo-enterprises/lxd-cve-2026-112816](https://github.com/joomo-enterprises/lxd-cve-2026-112816) : ![starts](https://img.shields.io/github/stars/joomo-enterprises/lxd-cve-2026-112816.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/lxd-cve-2026-112816.svg)
 
 ## CVE-2026-114494
 > codebase-memory-mcp provides local code intelligence for developers and AI agents through a persistent graph and MCP tools. Prior to 0.9.0, the Cypher parser accepted an unbounded number of projection items in RETURN and WITH clauses while projection executors indexed fixed 32-element stack arrays using the parsed count. A query_graph query with more than 32 projection items could therefore write beyond those arrays, and a related result-column path could read uninitialized stack slots even when
@@ -570,6 +579,10 @@ The files session save handler, which is the default, writes updated session dat
 
 - [https://github.com/achrafzaryouh/CVE-2026-25049](https://github.com/achrafzaryouh/CVE-2026-25049) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-25049.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-25049.svg)
 
+## CVE-2026-3055
+
+- [https://github.com/achrafzaryouh/CVE-2026-3055](https://github.com/achrafzaryouh/CVE-2026-3055) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-3055.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-3055.svg)
+
 ## CVE-2026-33017
 
 - [https://github.com/K3ysTr0K3R/CVE-2026-33017](https://github.com/K3ysTr0K3R/CVE-2026-33017) : ![starts](https://img.shields.io/github/stars/K3ysTr0K3R/CVE-2026-33017.svg) ![forks](https://img.shields.io/github/forks/K3ysTr0K3R/CVE-2026-33017.svg)
@@ -577,6 +590,10 @@ The files session save handler, which is the default, writes updated session dat
 ## CVE-2026-42140
 
 - [https://github.com/lukasz-rybak/xwiki-cve](https://github.com/lukasz-rybak/xwiki-cve) : ![starts](https://img.shields.io/github/stars/lukasz-rybak/xwiki-cve.svg) ![forks](https://img.shields.io/github/forks/lukasz-rybak/xwiki-cve.svg)
+
+## CVE-2026-42569
+
+- [https://github.com/achrafzaryouh/CVE-2026-42569](https://github.com/achrafzaryouh/CVE-2026-42569) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-42569.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-42569.svg)
 
 ## CVE-2026-43284
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -610,6 +627,7 @@ problems:
   1) the rbtree dequeue happens without waiter::task::pi_l
 
 - [https://github.com/LuckyEnough-Z/NOH-AN00-temp-root-magisk](https://github.com/LuckyEnough-Z/NOH-AN00-temp-root-magisk) : ![starts](https://img.shields.io/github/stars/LuckyEnough-Z/NOH-AN00-temp-root-magisk.svg) ![forks](https://img.shields.io/github/forks/LuckyEnough-Z/NOH-AN00-temp-root-magisk.svg)
+- [https://github.com/ak47king/ghostlock](https://github.com/ak47king/ghostlock) : ![starts](https://img.shields.io/github/stars/ak47king/ghostlock.svg) ![forks](https://img.shields.io/github/forks/ak47king/ghostlock.svg)
 
 ## CVE-2026-45829
 
@@ -691,6 +709,31 @@ the actual write offset is known, and add overflow
 ## CVE-2026-85400
 
 - [https://github.com/googlesky/CVE-2026-85400](https://github.com/googlesky/CVE-2026-85400) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-85400.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-85400.svg)
+
+## CVE-2026-94127
+> When a BIG-IP APM access policy and an OAuth profile are configured on a virtual server, specific malicious traffic can lead to remote code execution (RCE). This vulnerability is only present when BIG-IP APM is configured as an OAuth Authorization Server. Deployments using APM strictly as an OAuth Client / Resource Server (without OAuth authorization server profiles configured) are not affected by this vulnerability.
+
+Impact:
+This vulnerability allows an unauthenticated attacker to perform remot
+
+- [https://github.com/joomo-enterprises/f5-bigip-cve-2026-94127](https://github.com/joomo-enterprises/f5-bigip-cve-2026-94127) : ![starts](https://img.shields.io/github/stars/joomo-enterprises/f5-bigip-cve-2026-94127.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/f5-bigip-cve-2026-94127.svg)
+
+## CVE-2026-97629
+> Description
+When NGINX Plus or NGINX Open Source is configured with ssl_session_cache 
+
+shared:name:size
+
+without an explicit ssl_session_ticket_key file directives to automatically rotate SSL session ticket keys, a remote unauthenticated attacker is able to forge client SSL sessions 
+
+in a non-deterministic manner that is beyond the attacker&#x27;s control. An attacker could leverage this vulnerability to bypass verification of client certificates.
+
+Impact
+
+
+This vulnerability can lead to the exposu
+
+- [https://github.com/joomo-enterprises/nginx-cve-2026-97629](https://github.com/joomo-enterprises/nginx-cve-2026-97629) : ![starts](https://img.shields.io/github/stars/joomo-enterprises/nginx-cve-2026-97629.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/nginx-cve-2026-97629.svg)
 
 ## CVE-2026-98232
 > In the Linux kernel, the following vulnerability has been resolved:
