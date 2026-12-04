@@ -14044,3 +14044,12 @@
 {"cve_id": "CVE-2026-46728", "ts": "2026-12-04T02:08:00Z", "type": "new_poc", "url": "https://github.com/ZarQ00/echo-dot-4-brownie"}
 {"cve_id": "CVE-2026-127148", "ts": "2026-12-04T02:09:13Z", "type": "new_poc", "url": "https://github.com/dinosn/cve-2026-127148-poc"}
 {"cve_id": "CVE-2025-4609", "ts": "2026-12-04T02:09:19Z", "type": "new_poc", "url": "https://github.com/alexlingerie/cve-2025-4609-mojo-poc"}
+{"cve_id": "CVE-2026-12401", "ts": "2026-12-04T02:22:11Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-12403", "ts": "2026-12-04T02:22:12Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-12420", "ts": "2026-12-04T02:22:13Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-127044", "ts": "2026-12-04T02:22:27Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-94441", "ts": "2026-12-04T02:27:18Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-46331", "ts": "2026-12-04T02:30:44Z", "type": "new_poc", "url": "https://github.com/zepilintraleet/pedit-cow"}
+{"cve_id": "CVE-2025-59528", "ts": "2026-12-04T02:31:38Z", "type": "new_poc", "url": "https://github.com/thatCharlotte/CVE-2025-59528"}
+{"cve_id": "CVE-2023-0264", "ts": "2026-12-04T02:31:50Z", "type": "new_poc", "url": "https://github.com/iam-s21-caece/PoC-CVE-2023-0264"}
+{"cve_id": "CVE-2026-7275", "ts": "2026-12-04T02:40:01Z", "type": "new_poc", "url": "https://github.com/ExDev994/CVE-2026-7275-moodle"}

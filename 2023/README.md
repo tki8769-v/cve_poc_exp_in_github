@@ -10837,6 +10837,8 @@ X509_V_FLAG_CRL_CHECK flag), this vulner
 
 - [https://github.com/ElianGonzi00/pocKeycloakCVE-2023-0264](https://github.com/ElianGonzi00/pocKeycloakCVE-2023-0264) : ![starts](https://img.shields.io/github/stars/ElianGonzi00/pocKeycloakCVE-2023-0264.svg) ![forks](https://img.shields.io/github/forks/ElianGonzi00/pocKeycloakCVE-2023-0264.svg)
 
+- [https://github.com/iam-s21-caece/PoC-CVE-2023-0264](https://github.com/iam-s21-caece/PoC-CVE-2023-0264) : ![starts](https://img.shields.io/github/stars/iam-s21-caece/PoC-CVE-2023-0264.svg) ![forks](https://img.shields.io/github/forks/iam-s21-caece/PoC-CVE-2023-0264.svg)
+
 ## CVE-2023-0214
  A cross-site scripting vulnerability in Skyhigh SWG in main releases 11.x prior to 11.2.6, 10.x prior to 10.2.17, and controlled release 12.x prior to 12.0.1 allows a remote attacker to craft SWG-specific internal requests with URL paths to any third-party website, causing arbitrary content to be injected into the response when accessed through SWG.
 

@@ -2618,6 +2618,8 @@ updates, or paid assisted support options, or online technical content updates.
 
 - [https://github.com/Amoru-Bek/CVE-2025-59528-Poc](https://github.com/Amoru-Bek/CVE-2025-59528-Poc) : ![starts](https://img.shields.io/github/stars/Amoru-Bek/CVE-2025-59528-Poc.svg) ![forks](https://img.shields.io/github/forks/Amoru-Bek/CVE-2025-59528-Poc.svg)
 
+- [https://github.com/thatCharlotte/CVE-2025-59528](https://github.com/thatCharlotte/CVE-2025-59528) : ![starts](https://img.shields.io/github/stars/thatCharlotte/CVE-2025-59528.svg) ![forks](https://img.shields.io/github/forks/thatCharlotte/CVE-2025-59528.svg)
+
 ## CVE-2025-59501
  Authentication bypass by spoofing in Microsoft Configuration Manager allows an authorized attacker to perform spoofing over an adjacent network.
 

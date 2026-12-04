@@ -4562,3 +4562,7 @@
 {"cve_id": "CVE-2018-1263", "reason": "prefix_conflict_evidenced", "ts": "2026-12-04T02:15:18Z", "url": "https://github.com/nth347/CVE-2018-12636_exploit", "url_ids": ["CVE-2018-12636"]}
 {"cve_id": "CVE-2018-1263", "reason": "prefix_conflict_evidenced", "ts": "2026-12-04T02:15:18Z", "url": "https://github.com/wiliam227user/CVE-2018-12633-TPLink-Auth-Bypass", "url_ids": ["CVE-2018-12633"]}
 {"cve_id": "CVE-2023-2255", "reason": "prefix_conflict_evidenced", "ts": "2026-12-04T02:16:07Z", "url": "https://github.com/viswagb/CVE-2023-22551", "url_ids": ["CVE-2023-22551"]}
+{"cve_id": "CVE-2026-5392", "reason": "prefix_conflict_evidenced", "ts": "2026-12-04T02:31:32Z", "url": "https://github.com/tc4dy/CVE-2026-53921-PoC-Exploit", "url_ids": ["CVE-2026-53921"]}
+{"cve_id": "CVE-2026-5392", "reason": "prefix_conflict_evidenced", "ts": "2026-12-04T02:31:32Z", "url": "https://github.com/achrafzaryouh/CVE-2026-53921", "url_ids": ["CVE-2026-53921"]}
+{"cve_id": "CVE-2022-1111", "reason": "prefix_conflict_evidenced", "ts": "2026-12-04T02:33:04Z", "url": "https://github.com/thelostworldFree/CVE-2022-111111", "url_ids": ["CVE-2022-111111"]}
+{"cve_id": "CVE-2025-3604", "reason": "prefix_conflict_evidenced", "ts": "2026-12-04T02:35:54Z", "url": "https://github.com/byteReaper77/CVE-2025-36041", "url_ids": ["CVE-2025-36041"]}

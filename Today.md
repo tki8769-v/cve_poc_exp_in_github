@@ -16,6 +16,10 @@
 
 - [https://github.com/buonguquaaa/soc-home-lab](https://github.com/buonguquaaa/soc-home-lab) : ![starts](https://img.shields.io/github/stars/buonguquaaa/soc-home-lab.svg) ![forks](https://img.shields.io/github/forks/buonguquaaa/soc-home-lab.svg)
 
+## CVE-2023-0264
+
+- [https://github.com/iam-s21-caece/PoC-CVE-2023-0264](https://github.com/iam-s21-caece/PoC-CVE-2023-0264) : ![starts](https://img.shields.io/github/stars/iam-s21-caece/PoC-CVE-2023-0264.svg) ![forks](https://img.shields.io/github/forks/iam-s21-caece/PoC-CVE-2023-0264.svg)
+
 ## CVE-2023-33107
 
 - [https://github.com/fenny-org/cve-2023-33107-pixel5-redfin](https://github.com/fenny-org/cve-2023-33107-pixel5-redfin) : ![starts](https://img.shields.io/github/stars/fenny-org/cve-2023-33107-pixel5-redfin.svg) ![forks](https://img.shields.io/github/forks/fenny-org/cve-2023-33107-pixel5-redfin.svg)
@@ -92,6 +96,10 @@
 ## CVE-2025-4609
 
 - [https://github.com/alexlingerie/cve-2025-4609-mojo-poc](https://github.com/alexlingerie/cve-2025-4609-mojo-poc) : ![starts](https://img.shields.io/github/stars/alexlingerie/cve-2025-4609-mojo-poc.svg) ![forks](https://img.shields.io/github/forks/alexlingerie/cve-2025-4609-mojo-poc.svg)
+
+## CVE-2025-59528
+
+- [https://github.com/thatCharlotte/CVE-2025-59528](https://github.com/thatCharlotte/CVE-2025-59528) : ![starts](https://img.shields.io/github/stars/thatCharlotte/CVE-2025-59528.svg) ![forks](https://img.shields.io/github/forks/thatCharlotte/CVE-2025-59528.svg)
 
 ## CVE-2026-10054
 
@@ -280,6 +288,21 @@
 
 - [https://github.com/lukasz-rybak/xwiki-cve](https://github.com/lukasz-rybak/xwiki-cve) : ![starts](https://img.shields.io/github/stars/lukasz-rybak/xwiki-cve.svg) ![forks](https://img.shields.io/github/forks/lukasz-rybak/xwiki-cve.svg)
 
+## CVE-2026-46331
+> In the Linux kernel, the following vulnerability has been resolved:
+
+net/sched: fix pedit partial COW leading to page cache corruption
+
+tcf_pedit_act() computes the COW range for skb_ensure_writable()
+once before the key loop using tcfp_off_max_hint, but the hint does
+not account for the runtime header offset added by typed keys. This
+can leave part of the write region un-COW&#x27;d.
+
+Fix by moving skb_ensure_writable() inside the per-key loop where
+the actual write offset is known, and add overflow 
+
+- [https://github.com/zepilintraleet/pedit-cow](https://github.com/zepilintraleet/pedit-cow) : ![starts](https://img.shields.io/github/stars/zepilintraleet/pedit-cow.svg) ![forks](https://img.shields.io/github/forks/zepilintraleet/pedit-cow.svg)
+
 ## CVE-2026-46728
 
 - [https://github.com/ZarQ00/echo-dot-4-brownie](https://github.com/ZarQ00/echo-dot-4-brownie) : ![starts](https://img.shields.io/github/stars/ZarQ00/echo-dot-4-brownie.svg) ![forks](https://img.shields.io/github/forks/ZarQ00/echo-dot-4-brownie.svg)
@@ -315,6 +338,10 @@
 ## CVE-2026-71851
 
 - [https://github.com/tasee1/weakrng-sweep](https://github.com/tasee1/weakrng-sweep) : ![starts](https://img.shields.io/github/stars/tasee1/weakrng-sweep.svg) ![forks](https://img.shields.io/github/forks/tasee1/weakrng-sweep.svg)
+
+## CVE-2026-7275
+
+- [https://github.com/ExDev994/CVE-2026-7275-moodle](https://github.com/ExDev994/CVE-2026-7275-moodle) : ![starts](https://img.shields.io/github/stars/ExDev994/CVE-2026-7275-moodle.svg) ![forks](https://img.shields.io/github/forks/ExDev994/CVE-2026-7275-moodle.svg)
 
 ## CVE-2026-7383
 
