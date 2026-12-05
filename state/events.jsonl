@@ -14254,3 +14254,5 @@
 {"cve_id": "CVE-2026-57516", "ts": "2026-12-05T18:03:19Z", "type": "new_poc", "url": "https://github.com/rahulreddykarne/CVE-2026-57516-ray"}
 {"cve_id": "CVE-2026-21858", "ts": "2026-12-05T18:03:20Z", "type": "new_poc", "url": "https://github.com/spleyapp/stackbay-mcp"}
 {"cve_id": "CVE-2026-123158", "ts": "2026-12-05T18:08:29Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-123158"}
+{"cve_id": "CVE-2026-109791", "ts": "2026-12-05T18:14:37Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-92367", "ts": "2026-12-05T18:19:41Z", "type": "cve_rejected"}
