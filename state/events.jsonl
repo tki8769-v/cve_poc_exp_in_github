@@ -14243,3 +14243,14 @@
 {"cve_id": "CVE-2026-116779", "ts": "2026-12-05T09:50:58Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-116779"}
 {"cve_id": "CVE-2026-73296", "ts": "2026-12-05T09:52:06Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-73296"}
 {"cve_id": "CVE-2026-41091", "ts": "2026-12-05T09:56:03Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-41091"}
+{"cve_id": "CVE-2026-109791", "ts": "2026-12-05T17:57:21Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-92367", "ts": "2026-12-05T18:01:34Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-144419", "ts": "2026-12-05T18:03:17Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-144419"}
+{"cve_id": "CVE-2026-105134", "ts": "2026-12-05T18:03:17Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-105134"}
+{"cve_id": "CVE-2026-145364", "ts": "2026-12-05T18:03:17Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-145364"}
+{"cve_id": "CVE-2026-144408", "ts": "2026-12-05T18:03:18Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-144408"}
+{"cve_id": "CVE-2026-144337", "ts": "2026-12-05T18:03:19Z", "type": "new_poc", "url": "https://github.com/rahulreddykarne/CVE-2026-144337-osticket"}
+{"cve_id": "CVE-2025-67494", "ts": "2026-12-05T18:03:19Z", "type": "new_poc", "url": "https://github.com/Augmaster/POC-CVE-2025-67494"}
+{"cve_id": "CVE-2026-57516", "ts": "2026-12-05T18:03:19Z", "type": "new_poc", "url": "https://github.com/rahulreddykarne/CVE-2026-57516-ray"}
+{"cve_id": "CVE-2026-21858", "ts": "2026-12-05T18:03:20Z", "type": "new_poc", "url": "https://github.com/spleyapp/stackbay-mcp"}
+{"cve_id": "CVE-2026-123158", "ts": "2026-12-05T18:08:29Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-123158"}

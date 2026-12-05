@@ -15,6 +15,10 @@
 
 - [https://github.com/syrex1013/CVE-2026-2031226](https://github.com/syrex1013/CVE-2026-2031226) : ![starts](https://img.shields.io/github/stars/syrex1013/CVE-2026-2031226.svg) ![forks](https://img.shields.io/github/forks/syrex1013/CVE-2026-2031226.svg)
 
+## CVE-2026-145364
+
+- [https://github.com/googlesky/CVE-2026-145364](https://github.com/googlesky/CVE-2026-145364) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-145364.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-145364.svg)
+
 ## CVE-2026-144944
 
 - [https://github.com/rahulreddykarne/CVE-2026-144944-dolibarr](https://github.com/rahulreddykarne/CVE-2026-144944-dolibarr) : ![starts](https://img.shields.io/github/stars/rahulreddykarne/CVE-2026-144944-dolibarr.svg) ![forks](https://img.shields.io/github/forks/rahulreddykarne/CVE-2026-144944-dolibarr.svg)
@@ -27,9 +31,21 @@
 
 - [https://github.com/D7EAD/CVE-2026-144437](https://github.com/D7EAD/CVE-2026-144437) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-144437.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-144437.svg)
 
+## CVE-2026-144419
+
+- [https://github.com/googlesky/CVE-2026-144419](https://github.com/googlesky/CVE-2026-144419) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-144419.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-144419.svg)
+
 ## CVE-2026-144409
 
 - [https://github.com/googlesky/CVE-2026-144409](https://github.com/googlesky/CVE-2026-144409) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-144409.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-144409.svg)
+
+## CVE-2026-144408
+
+- [https://github.com/googlesky/CVE-2026-144408](https://github.com/googlesky/CVE-2026-144408) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-144408.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-144408.svg)
+
+## CVE-2026-144337
+
+- [https://github.com/rahulreddykarne/CVE-2026-144337-osticket](https://github.com/rahulreddykarne/CVE-2026-144337-osticket) : ![starts](https://img.shields.io/github/stars/rahulreddykarne/CVE-2026-144337-osticket.svg) ![forks](https://img.shields.io/github/forks/rahulreddykarne/CVE-2026-144337-osticket.svg)
 
 ## CVE-2026-143961
 
@@ -1054,6 +1070,10 @@ This allowed a sync user belonging to one organisation to remove galaxy cluster 
 - [https://github.com/googlesky/CVE-2026-135154](https://github.com/googlesky/CVE-2026-135154) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135154.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135154.svg)
 
 ## CVE-2026-135150
+> In Eclipse Ditto versions 1.1.0 to 3.9.9, the nginx reverse proxy configurations shipped with Ditto (Helm chart, Docker Compose, Kubernetes and OpenShift deployment files) forward a client-supplied
+
+  `x-ditto-pre-authenticated` header to the Ditto gateway on locations that do not apply nginx authentication, such as `/api/2/connections`. nginx selects the location based on the normalized request URI
+  but forwards the raw URI, while the gateway does not treat an encoded slash (`%2f`) as a path s
 
 - [https://github.com/abraxas/cve-2026-135150-lab](https://github.com/abraxas/cve-2026-135150-lab) : ![starts](https://img.shields.io/github/stars/abraxas/cve-2026-135150-lab.svg) ![forks](https://img.shields.io/github/forks/abraxas/cve-2026-135150-lab.svg)
 
@@ -3260,6 +3280,8 @@ This vulnerability may allow remote attackers to cause a denial-of-service (D
 - [https://github.com/ch3m1cl/CVE-2026-123158](https://github.com/ch3m1cl/CVE-2026-123158) : ![starts](https://img.shields.io/github/stars/ch3m1cl/CVE-2026-123158.svg) ![forks](https://img.shields.io/github/forks/ch3m1cl/CVE-2026-123158.svg)
 
 - [https://github.com/hosun-hwang/CVE-2026-123158_PoC](https://github.com/hosun-hwang/CVE-2026-123158_PoC) : ![starts](https://img.shields.io/github/stars/hosun-hwang/CVE-2026-123158_PoC.svg) ![forks](https://img.shields.io/github/forks/hosun-hwang/CVE-2026-123158_PoC.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-123158](https://github.com/achrafzaryouh/CVE-2026-123158) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-123158.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-123158.svg)
 
 ## CVE-2026-123039
 > The Gaia OS DynamicCLI daemon runs as root and listens on a world-writable local socket (/tmp/dynamic_socket) without authenticating connecting processes. An authenticated local user can send a command to the socket and have it executed as root.
@@ -7292,6 +7314,8 @@ written severa
 > A flaw has been found in Ahsay AhsayCBS up to 10.3.2. This vulnerability affects unknown code of the file /rps/api/json/UpdateReceivers.do of the component Replication Receiver. Executing a manipulation of the argument random can lead to os command injection. It is possible to launch the attack remotely. The exploit has been published and may be used. Upgrading to version 10.3.4 is able to resolve this issue. Upgrading the affected component is advised.
 
 - [https://github.com/RayanAlmulhim/CVE-2026-105134-lab](https://github.com/RayanAlmulhim/CVE-2026-105134-lab) : ![starts](https://img.shields.io/github/stars/RayanAlmulhim/CVE-2026-105134-lab.svg) ![forks](https://img.shields.io/github/forks/RayanAlmulhim/CVE-2026-105134-lab.svg)
+
+- [https://github.com/Jonathan1010/CVE-2026-105134](https://github.com/Jonathan1010/CVE-2026-105134) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-105134.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-105134.svg)
 
 ## CVE-2026-105105
 > CWE-306: Missing Authentication for Critical Function in the ait.core.server telemetry and command broker (ait-server) in NASA-AMMOS AIT-Core through 3.1.1 allows an unauthenticated remote attacker with network access to the ZeroMQ message bus to inject spacecraft command data, exfiltrate command and telemetry traffic, inject forged telemetry, or disrupt the command and telemetry bus. The ait-server ZeroMQ broker binds its XSUB and XPUB sockets to all network interfaces by default without authen
@@ -16366,6 +16390,11 @@ Users are recommended to upgrade to version 2.57.0, which fixes the issue.
 - [https://github.com/shinthink/CVE-2026-57517](https://github.com/shinthink/CVE-2026-57517) : ![starts](https://img.shields.io/github/stars/shinthink/CVE-2026-57517.svg) ![forks](https://img.shields.io/github/forks/shinthink/CVE-2026-57517.svg)
 
 - [https://github.com/gagaltotal/CVE-2026-57517-CWP](https://github.com/gagaltotal/CVE-2026-57517-CWP) : ![starts](https://img.shields.io/github/stars/gagaltotal/CVE-2026-57517-CWP.svg) ![forks](https://img.shields.io/github/forks/gagaltotal/CVE-2026-57517-CWP.svg)
+
+## CVE-2026-57516
+> Ray prior to 2.56.0 contains an unsafe deserialization vulnerability in the WebDataset reader that allows attackers to achieve remote code execution by supplying a malicious tar archive to the read_webdataset() function. The _default_decoder() function in webdataset_datasource.py unconditionally calls pickle.loads() on tar entries with .pkl/.pickle extensions and torch.load() with weights_only=False on .pt/.pth entries, executing arbitrary code inside Ray remote workers on every worker that proc
+
+- [https://github.com/rahulreddykarne/CVE-2026-57516-ray](https://github.com/rahulreddykarne/CVE-2026-57516-ray) : ![starts](https://img.shields.io/github/stars/rahulreddykarne/CVE-2026-57516-ray.svg) ![forks](https://img.shields.io/github/forks/rahulreddykarne/CVE-2026-57516-ray.svg)
 
 ## CVE-2026-57239
  The user-controllable executable files will be directly executed by high-privilege processes, allowing low-privilege users to have the opportunity to elevate their privileges to NT AUTHORITY\SYSTEM.
@@ -29300,6 +29329,8 @@ This issue does not affect Junos OS.
 
 - [https://github.com/spleyapp/n8n-hardened-railway](https://github.com/spleyapp/n8n-hardened-railway) : ![starts](https://img.shields.io/github/stars/spleyapp/n8n-hardened-railway.svg) ![forks](https://img.shields.io/github/forks/spleyapp/n8n-hardened-railway.svg)
 
+- [https://github.com/spleyapp/stackbay-mcp](https://github.com/spleyapp/stackbay-mcp) : ![starts](https://img.shields.io/github/stars/spleyapp/stackbay-mcp.svg) ![forks](https://img.shields.io/github/forks/spleyapp/stackbay-mcp.svg)
+
 ## CVE-2026-21857
  REDAXO is a PHP-based content management system. Prior to version 5.20.2, authenticated users with backup permissions can read arbitrary files within the webroot via path traversal in the Backup addon's file export functionality. The Backup addon does not validate the `EXPDIR` POST parameter against the UI-generated allowlist of permitted directories. An attacker can supply relative paths containing `../` sequences (or even absolute paths inside the document root) to include any readable file in the generated `.tar.gz` archive. Version 5.20.2 fixes this issue.
 
@@ -36045,6 +36076,8 @@ As an alternative mitigation, the Socket Appender may be configured to use a pri
  ZITADEL is an open-source identity infrastructure tool. Versions 4.7.0 and below are vulnerable to an unauthenticated, full-read SSRF vulnerability. The ZITADEL Login UI (V2) treats the x-zitadel-forward-host header as a trusted fallback for all deployments, including self-hosted instances. This allows an unauthenticated attacker to force the server to make HTTP requests to arbitrary domains, such as internal addresses, and read the responses, enabling data exfiltration and bypassing network-segmentation controls. This issue is fixed in version 4.7.1.
 
 - [https://github.com/Chocapikk/CVE-2025-67494](https://github.com/Chocapikk/CVE-2025-67494) : ![starts](https://img.shields.io/github/stars/Chocapikk/CVE-2025-67494.svg) ![forks](https://img.shields.io/github/forks/Chocapikk/CVE-2025-67494.svg)
+
+- [https://github.com/Augmaster/POC-CVE-2025-67494](https://github.com/Augmaster/POC-CVE-2025-67494) : ![starts](https://img.shields.io/github/stars/Augmaster/POC-CVE-2025-67494.svg) ![forks](https://img.shields.io/github/forks/Augmaster/POC-CVE-2025-67494.svg)
 
 ## CVE-2025-67445
  TOTOLINK X5000R V9.1.0cu.2415_B20250515 contains a denial-of-service vulnerability in /cgi-bin/cstecgi.cgi. The CGI reads the CONTENT_LENGTH environment variable and allocates memory using malloc (CONTENT_LENGTH + 1) without sufficient bounds checking. When lighttpd s request size limit is not enforced, a crafted large POST request can cause memory exhaustion or a segmentation fault, leading to a crash of the management CGI and loss of availability of the web interface.

@@ -802,6 +802,8 @@ As an alternative mitigation, the Socket Appender may be configured to use a pri
 
 - [https://github.com/Chocapikk/CVE-2025-67494](https://github.com/Chocapikk/CVE-2025-67494) : ![starts](https://img.shields.io/github/stars/Chocapikk/CVE-2025-67494.svg) ![forks](https://img.shields.io/github/forks/Chocapikk/CVE-2025-67494.svg)
 
+- [https://github.com/Augmaster/POC-CVE-2025-67494](https://github.com/Augmaster/POC-CVE-2025-67494) : ![starts](https://img.shields.io/github/stars/Augmaster/POC-CVE-2025-67494.svg) ![forks](https://img.shields.io/github/forks/Augmaster/POC-CVE-2025-67494.svg)
+
 ## CVE-2025-67445
  TOTOLINK X5000R V9.1.0cu.2415_B20250515 contains a denial-of-service vulnerability in /cgi-bin/cstecgi.cgi. The CGI reads the CONTENT_LENGTH environment variable and allocates memory using malloc (CONTENT_LENGTH + 1) without sufficient bounds checking. When lighttpd s request size limit is not enforced, a crafted large POST request can cause memory exhaustion or a segmentation fault, leading to a crash of the management CGI and loss of availability of the web interface.
 
