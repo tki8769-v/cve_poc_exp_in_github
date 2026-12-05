@@ -14212,3 +14212,15 @@
 {"cve_id": "CVE-2026-92367", "ts": "2026-12-05T00:54:32Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-92367", "ts": "2026-12-05T00:57:28Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-0073", "ts": "2026-12-05T00:59:33Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-0073"}
+{"cve_id": "CVE-2026-92367", "ts": "2026-12-05T09:02:31Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-109791", "ts": "2026-12-05T09:03:28Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-92367", "ts": "2026-12-05T09:05:55Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-61500", "ts": "2026-12-05T09:06:49Z", "type": "new_poc", "url": "https://github.com/Nostraxiten/CVE-2026-61500"}
+{"cve_id": "CVE-2026-30772", "ts": "2026-12-05T09:06:49Z", "type": "new_poc", "url": "https://github.com/SangSenimanWartefak/CVE-2026-30772"}
+{"cve_id": "CVE-2026-18322", "ts": "2026-12-05T09:06:50Z", "type": "new_poc", "url": "https://github.com/SangSenimanWartefak/CVE-2026-18322"}
+{"cve_id": "CVE-2026-114432", "ts": "2026-12-05T09:06:50Z", "type": "new_poc", "url": "https://github.com/5ilver-bullet/cve-2026-114432-lab"}
+{"cve_id": "CVE-2026-21858", "ts": "2026-12-05T09:06:50Z", "type": "new_poc", "url": "https://github.com/spleyapp/n8n-hardened-railway"}
+{"cve_id": "CVE-2026-45321", "ts": "2026-12-05T09:07:01Z", "type": "new_poc", "url": "https://github.com/Lappy000/lockfile-lint"}
+{"cve_id": "CVE-2026-134935", "ts": "2026-12-05T09:09:02Z", "type": "new_poc", "url": "https://github.com/piratemoo/Arbitrary-File-Ownership-Change-via-Symlink-LPE"}
+{"cve_id": "CVE-2025-5777", "ts": "2026-12-05T09:17:13Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2025-5777"}
+{"cve_id": "CVE-2026-10520", "ts": "2026-12-05T09:17:20Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-10520"}

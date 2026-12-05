@@ -4599,3 +4599,15 @@
 {"cve_id": "CVE-2026-2441", "reason": "prefix_conflict_evidenced", "ts": "2026-12-05T01:01:23Z", "url": "https://github.com/lukasz-rybak/CVE-2026-24416", "url_ids": ["CVE-2026-24416"]}
 {"cve_id": "CVE-2026-2441", "reason": "prefix_conflict_evidenced", "ts": "2026-12-05T01:01:23Z", "url": "https://github.com/lukasz-rybak/CVE-2026-24419", "url_ids": ["CVE-2026-24419"]}
 {"cve_id": "CVE-2026-2441", "reason": "prefix_conflict_evidenced", "ts": "2026-12-05T01:01:23Z", "url": "https://github.com/lukasz-rybak/CVE-2026-24417", "url_ids": ["CVE-2026-24417"]}
+{"cve_id": "CVE-2026-6009", "reason": "prefix_conflict_evidenced", "ts": "2026-12-05T09:10:14Z", "url": "https://github.com/oscerd/CVE-2026-60093", "url_ids": ["CVE-2026-60093"]}
+{"cve_id": "CVE-2022-2725", "reason": "prefix_conflict_evidenced", "ts": "2026-12-05T09:13:18Z", "url": "https://github.com/nonamecoder/CVE-2022-27254", "url_ids": ["CVE-2022-27254"]}
+{"cve_id": "CVE-2022-2725", "reason": "prefix_conflict_evidenced", "ts": "2026-12-05T09:13:18Z", "url": "https://github.com/stryker-project/CVE-2022-27255-checker", "url_ids": ["CVE-2022-27255"]}
+{"cve_id": "CVE-2022-3000", "reason": "prefix_conflict_evidenced", "ts": "2026-12-05T09:14:05Z", "url": "https://github.com/ComparedArray/printix-CVE-2022-30006", "url_ids": ["CVE-2022-30006"]}
+{"cve_id": "CVE-2026-5549", "reason": "prefix_conflict_evidenced", "ts": "2026-12-05T09:16:21Z", "url": "https://github.com/4qu4r1um/tugtainer-1.30.2-CVE-2026-55494-and-CVE-2026-62308-to-RCE", "url_ids": ["CVE-2026-55494", "CVE-2026-62308"]}
+{"cve_id": "CVE-2023-3881", "reason": "prefix_conflict_evidenced", "ts": "2026-12-05T09:16:21Z", "url": "https://github.com/SecSecBurger/CVE-2023-38817", "url_ids": ["CVE-2023-38817"]}
+{"cve_id": "CVE-2026-1281", "reason": "prefix_conflict_evidenced", "ts": "2026-12-05T09:17:21Z", "url": "https://github.com/googlesky/CVE-2026-128138", "url_ids": ["CVE-2026-128138"]}
+{"cve_id": "CVE-2026-1281", "reason": "prefix_conflict_evidenced", "ts": "2026-12-05T09:17:21Z", "url": "https://github.com/googlesky/CVE-2026-128135", "url_ids": ["CVE-2026-128135"]}
+{"cve_id": "CVE-2026-1281", "reason": "prefix_conflict_evidenced", "ts": "2026-12-05T09:17:21Z", "url": "https://github.com/googlesky/CVE-2026-128137", "url_ids": ["CVE-2026-128137"]}
+{"cve_id": "CVE-2026-1281", "reason": "prefix_conflict_evidenced", "ts": "2026-12-05T09:17:21Z", "url": "https://github.com/googlesky/CVE-2026-128136", "url_ids": ["CVE-2026-128136"]}
+{"cve_id": "CVE-2026-1281", "reason": "prefix_conflict_evidenced", "ts": "2026-12-05T09:17:21Z", "url": "https://github.com/googlesky/CVE-2026-128140", "url_ids": ["CVE-2026-128140"]}
+{"cve_id": "CVE-2026-1281", "reason": "prefix_conflict_evidenced", "ts": "2026-12-05T09:17:21Z", "url": "https://github.com/googlesky/CVE-2026-128139", "url_ids": ["CVE-2026-128139"]}
