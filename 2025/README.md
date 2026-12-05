@@ -10231,6 +10231,8 @@ required additional sanitizing to prevent a stored XSS risk.
 
 - [https://github.com/GarethMSheldon/Fortinet-FortiWeb-Fabric-Connector-CVE-2025-25257-Detection](https://github.com/GarethMSheldon/Fortinet-FortiWeb-Fabric-Connector-CVE-2025-25257-Detection) : ![starts](https://img.shields.io/github/stars/GarethMSheldon/Fortinet-FortiWeb-Fabric-Connector-CVE-2025-25257-Detection.svg) ![forks](https://img.shields.io/github/forks/GarethMSheldon/Fortinet-FortiWeb-Fabric-Connector-CVE-2025-25257-Detection.svg)
 
+- [https://github.com/Jonathan1010/CVE-2025-25257](https://github.com/Jonathan1010/CVE-2025-25257) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-25257.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-25257.svg)
+
 ## CVE-2025-25256
  An improper neutralization of special elements used in an OS command ('OS Command Injection') vulnerability [CWE-78] vulnerability in Fortinet FortiSIEM 7.3.0 through 7.3.1, FortiSIEM 7.2.0 through 7.2.5, FortiSIEM 7.1.0 through 7.1.7, FortiSIEM 7.0.0 through 7.0.3, FortiSIEM 6.7.0 through 6.7.9, FortiSIEM 6.6 all versions, FortiSIEM 6.5 all versions, FortiSIEM 6.4 all versions, FortiSIEM 6.3 all versions, FortiSIEM 6.2 all versions, FortiSIEM 6.1 all versions, FortiSIEM 5.4 all versions, FortiSIEM 5.3 all versions, FortiSIEM 5.2 all versions, FortiSIEM 5.1 all versions, FortiSIEM 5.0 all versions, FortiSIEM 4.10 all versions, FortiSIEM 4.9 all versions, FortiSIEM 4.7 all versions allows an unauthenticated attacker to execute unauthorized code or commands via crafted CLI requests.
 
@@ -10286,6 +10288,11 @@ required additional sanitizing to prevent a stored XSS risk.
  An XSS issue was discovered in Backdrop CMS 1.28.x before 1.28.5 and 1.29.x before 1.29.3. It doesn't sufficiently isolate long text content when the CKEditor 5 rich text editor is used. This allows a potential attacker to craft specialized HTML and JavaScript that may be executed when an administrator attempts to edit a piece of content. This vulnerability is mitigated by the fact that an attacker must have the ability to create long text content (such as through the node or comment forms) and an administrator must edit (not view) the content that contains the malicious content. This problem only exists when using the CKEditor 5 module.
 
 - [https://github.com/rhburt/CVE-2025-25062](https://github.com/rhburt/CVE-2025-25062) : ![starts](https://img.shields.io/github/stars/rhburt/CVE-2025-25062.svg) ![forks](https://img.shields.io/github/forks/rhburt/CVE-2025-25062.svg)
+
+## CVE-2025-25034
+> A PHP object injection vulnerability exists in SugarCRM versions prior to 6.5.24, 6.7.13, 7.5.2.5, 7.6.2.2, and 7.7.1.0 due to improper validation of PHP serialized input in the SugarRestSerialize.php script. The vulnerable code fails to sanitize the rest_data parameter before passing it to the unserialize() function. This allows an unauthenticated attacker to submit crafted serialized data containing malicious object declarations, resulting in arbitrary code execution within the application con
+
+- [https://github.com/Jonathan1010/CVE-2025-25034](https://github.com/Jonathan1010/CVE-2025-25034) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-25034.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-25034.svg)
 
 ## CVE-2025-25014
  A Prototype pollution vulnerability in Kibana leads to arbitrary code execution via crafted HTTP requests to machine learning and reporting endpoints.
@@ -10427,6 +10434,8 @@ Microsoft recommends removing any existing dependencies on this hardware.
 - [https://github.com/anxs3c/editor_machine_writeup](https://github.com/anxs3c/editor_machine_writeup) : ![starts](https://img.shields.io/github/stars/anxs3c/editor_machine_writeup.svg) ![forks](https://img.shields.io/github/forks/anxs3c/editor_machine_writeup.svg)
 
 - [https://github.com/hitchy22/xwiki-exploit](https://github.com/hitchy22/xwiki-exploit) : ![starts](https://img.shields.io/github/stars/hitchy22/xwiki-exploit.svg) ![forks](https://img.shields.io/github/forks/hitchy22/xwiki-exploit.svg)
+
+- [https://github.com/Jonathan1010/CVE-2025-24893](https://github.com/Jonathan1010/CVE-2025-24893) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-24893.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-24893.svg)
 
 ## CVE-2025-24813
  Path Equivalence: 'file.Name' (Internal Dot) leading to Remote Code Execution and/or Information disclosure and/or malicious content added to uploaded files via write enabled Default Servlet in Apache Tomcat.
@@ -11068,6 +11077,8 @@ of the register mutex lock again.
 - [https://github.com/amikanev/CVE-2025-23061-LAB](https://github.com/amikanev/CVE-2025-23061-LAB) : ![starts](https://img.shields.io/github/stars/amikanev/CVE-2025-23061-LAB.svg) ![forks](https://img.shields.io/github/forks/amikanev/CVE-2025-23061-LAB.svg)
 
 - [https://github.com/avgustavo/cve-2025-23061-usp](https://github.com/avgustavo/cve-2025-23061-usp) : ![starts](https://img.shields.io/github/stars/avgustavo/cve-2025-23061-usp.svg) ![forks](https://img.shields.io/github/forks/avgustavo/cve-2025-23061-usp.svg)
+
+- [https://github.com/Jonathan1010/CVE-2025-23061](https://github.com/Jonathan1010/CVE-2025-23061) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-23061.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-23061.svg)
 
 ## CVE-2025-23048
  In some mod_ssl configurations on Apache HTTP Server 2.4.35 through to 2.4.63, an access control bypass by trusted clients is possible using TLS 1.3 session resumption.
@@ -15377,6 +15388,10 @@ This issue affects Ticket Sales Automation: before 03.04.2025 (DD.MM.YYYY).
  The File Away plugin for WordPress is vulnerable to arbitrary file uploads due to a missing capability check and missing file type validation in the upload() function in all versions up to, and including, 3.9.9.0.1. This makes it possible for unauthenticated attackers to upload arbitrary files on the affected site's server which may make remote code execution possible.
 
 - [https://github.com/whattheslime/file-away-exploit](https://github.com/whattheslime/file-away-exploit) : ![starts](https://img.shields.io/github/stars/whattheslime/file-away-exploit.svg) ![forks](https://img.shields.io/github/forks/whattheslime/file-away-exploit.svg)
+
+## CVE-2025-2505
+
+- [https://github.com/Jonathan1010/CVE-2025-2505](https://github.com/Jonathan1010/CVE-2025-2505) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-2505.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-2505.svg)
 
 ## CVE-2025-2502
  An improper default permissions vulnerability was reported in Lenovo PC Manager that could allow a local attacker to elevate privileges.

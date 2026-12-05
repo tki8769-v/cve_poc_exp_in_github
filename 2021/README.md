@@ -3083,6 +3083,8 @@
 
 - [https://github.com/buonguquaaa/soc-home-lab](https://github.com/buonguquaaa/soc-home-lab) : ![starts](https://img.shields.io/github/stars/buonguquaaa/soc-home-lab.svg) ![forks](https://img.shields.io/github/forks/buonguquaaa/soc-home-lab.svg)
 
+- [https://github.com/oubellaismail/CVE-2021-41773-Lab](https://github.com/oubellaismail/CVE-2021-41773-Lab) : ![starts](https://img.shields.io/github/stars/oubellaismail/CVE-2021-41773-Lab.svg) ![forks](https://img.shields.io/github/forks/oubellaismail/CVE-2021-41773-Lab.svg)
+
 ## CVE-2021-41753
  A denial-of-service attack in WPA2, and WPA3-SAE authentication methods in D-Link DIR-X1560, v1.04B04, and DIR-X6060, v1.11B04 allows a remote unauthenticated attacker to disconnect a wireless client via sending specific spoofed SAE authentication frames.
 
@@ -6881,6 +6883,8 @@ UPDATE August 10, 2021: Microsoft has completed the investigation and has releas
 - [https://github.com/letsr00t/-2021-LOCALROOT-CVE-2021-22555](https://github.com/letsr00t/-2021-LOCALROOT-CVE-2021-22555) : ![starts](https://img.shields.io/github/stars/letsr00t/-2021-LOCALROOT-CVE-2021-22555.svg) ![forks](https://img.shields.io/github/forks/letsr00t/-2021-LOCALROOT-CVE-2021-22555.svg)
 
 - [https://github.com/river-kris/CVE-2021-22555](https://github.com/river-kris/CVE-2021-22555) : ![starts](https://img.shields.io/github/stars/river-kris/CVE-2021-22555.svg) ![forks](https://img.shields.io/github/forks/river-kris/CVE-2021-22555.svg)
+
+- [https://github.com/coboliqcom/linux-kernel-9m-loc-codetruth-audit](https://github.com/coboliqcom/linux-kernel-9m-loc-codetruth-audit) : ![starts](https://img.shields.io/github/stars/coboliqcom/linux-kernel-9m-loc-codetruth-audit.svg) ![forks](https://img.shields.io/github/forks/coboliqcom/linux-kernel-9m-loc-codetruth-audit.svg)
 
 ## CVE-2021-22214
  When requests to the internal network for webhooks are enabled, a server-side request forgery vulnerability in GitLab CE/EE affecting all versions starting from 10.5 was possible to exploit for an unauthenticated attacker even on a GitLab instance where registration is limited

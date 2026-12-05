@@ -1234,6 +1234,8 @@ Users are recommended to upgrade to version 11.0.0, 10.1.31 or 9.0.96, which fix
 
 - [https://github.com/1mhr4b/CVE-2024-50848](https://github.com/1mhr4b/CVE-2024-50848) : ![starts](https://img.shields.io/github/stars/1mhr4b/CVE-2024-50848.svg) ![forks](https://img.shields.io/github/forks/1mhr4b/CVE-2024-50848.svg)
 
+- [https://github.com/SN4K3N/CVE-2024-50848](https://github.com/SN4K3N/CVE-2024-50848) : ![starts](https://img.shields.io/github/stars/SN4K3N/CVE-2024-50848.svg) ![forks](https://img.shields.io/github/forks/SN4K3N/CVE-2024-50848.svg)
+
 ## CVE-2024-50804
  Insecure Permissions vulnerability in Micro-star International MSI Center Pro 2.1.37.0 allows a local attacker to execute arbitrary code via the Device_DeviceID.dat.bak file within the C:\ProgramData\MSI\One Dragon Center\Data folder
 

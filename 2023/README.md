@@ -4680,6 +4680,8 @@ You are recommended to upgrade to version 1.22.0 or later which fixes this issue
 
 - [https://github.com/googlesky/CVE-2023-34362](https://github.com/googlesky/CVE-2023-34362) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2023-34362.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2023-34362.svg)
 
+- [https://github.com/tahmidhasnat22/isft-fortinet-moveit-case-study](https://github.com/tahmidhasnat22/isft-fortinet-moveit-case-study) : ![starts](https://img.shields.io/github/stars/tahmidhasnat22/isft-fortinet-moveit-case-study.svg) ![forks](https://img.shields.io/github/forks/tahmidhasnat22/isft-fortinet-moveit-case-study.svg)
+
 ## CVE-2023-34312
  In Tencent QQ through 9.7.8.29039 and TIM through 3.4.7.22084, QQProtect.exe and QQProtectEngine.dll do not validate pointers from inter-process communication, which leads to a write-what-where condition.
 

@@ -22,6 +22,10 @@
 
 - [https://github.com/D7EAD/CVE-2026-144437](https://github.com/D7EAD/CVE-2026-144437) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-144437.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-144437.svg)
 
+## CVE-2026-144409
+
+- [https://github.com/googlesky/CVE-2026-144409](https://github.com/googlesky/CVE-2026-144409) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-144409.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-144409.svg)
+
 ## CVE-2026-143961
 
 - [https://github.com/rxsklife/CVE-2026-143961](https://github.com/rxsklife/CVE-2026-143961) : ![starts](https://img.shields.io/github/stars/rxsklife/CVE-2026-143961.svg) ![forks](https://img.shields.io/github/forks/rxsklife/CVE-2026-143961.svg)
@@ -177,6 +181,8 @@
 - [https://github.com/coboliqcom/cve-2026-139281-ipv6-conntrack-safe-rust](https://github.com/coboliqcom/cve-2026-139281-ipv6-conntrack-safe-rust) : ![starts](https://img.shields.io/github/stars/coboliqcom/cve-2026-139281-ipv6-conntrack-safe-rust.svg) ![forks](https://img.shields.io/github/forks/coboliqcom/cve-2026-139281-ipv6-conntrack-safe-rust.svg)
 
 - [https://github.com/techdevfun/fraggate](https://github.com/techdevfun/fraggate) : ![starts](https://img.shields.io/github/stars/techdevfun/fraggate.svg) ![forks](https://img.shields.io/github/forks/techdevfun/fraggate.svg)
+
+- [https://github.com/inputloop/frag6-healer](https://github.com/inputloop/frag6-healer) : ![starts](https://img.shields.io/github/stars/inputloop/frag6-healer.svg) ![forks](https://img.shields.io/github/forks/inputloop/frag6-healer.svg)
 
 ## CVE-2026-138445
 
@@ -378,6 +384,7 @@
 - [https://github.com/rxsklife/CVE-2026-136351](https://github.com/rxsklife/CVE-2026-136351) : ![starts](https://img.shields.io/github/stars/rxsklife/CVE-2026-136351.svg) ![forks](https://img.shields.io/github/forks/rxsklife/CVE-2026-136351.svg)
 
 ## CVE-2026-136139
+> A vulnerability was determined in Zefan-Cai R-KV up to 6715468b9872442be72e5c97322e4d9c9a2abf55. This impacts the function _shard_files of the file FlashInfer/rkv/loader.py of the component FlashInfer weight loader. This manipulation of the argument weight_map causes path traversal. The attack can be initiated remotely. The exploit has been publicly disclosed and may be utilized. Continious delivery with rolling releases is used by this product. Therefore, no version details of affected nor upda
 
 - [https://github.com/googlesky/CVE-2026-136139](https://github.com/googlesky/CVE-2026-136139) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-136139.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-136139.svg)
 
@@ -2327,6 +2334,8 @@ A fatal error raised while modified INI settings are restored during request shu
 
 - [https://github.com/kanokwut/everest-forms-signature-delete-poc](https://github.com/kanokwut/everest-forms-signature-delete-poc) : ![starts](https://img.shields.io/github/stars/kanokwut/everest-forms-signature-delete-poc.svg) ![forks](https://img.shields.io/github/forks/kanokwut/everest-forms-signature-delete-poc.svg)
 
+- [https://github.com/kanokwut/CVE-2026-129024-poc](https://github.com/kanokwut/CVE-2026-129024-poc) : ![starts](https://img.shields.io/github/stars/kanokwut/CVE-2026-129024-poc.svg) ![forks](https://img.shields.io/github/forks/kanokwut/CVE-2026-129024-poc.svg)
+
 ## CVE-2026-128981
 > ** UNSUPPORTED WHEN ASSIGNED ** 
 
@@ -2459,6 +2468,8 @@ The HTTP and FTP stream wrappers recognise URL schemes case-insensitively, but e
 - [https://github.com/dinosn/cve-2026-127148-poc](https://github.com/dinosn/cve-2026-127148-poc) : ![starts](https://img.shields.io/github/stars/dinosn/cve-2026-127148-poc.svg) ![forks](https://img.shields.io/github/forks/dinosn/cve-2026-127148-poc.svg)
 
 - [https://github.com/Christbowel/CVE-2026-127148-POC](https://github.com/Christbowel/CVE-2026-127148-POC) : ![starts](https://img.shields.io/github/stars/Christbowel/CVE-2026-127148-POC.svg) ![forks](https://img.shields.io/github/forks/Christbowel/CVE-2026-127148-POC.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-127148](https://github.com/achrafzaryouh/CVE-2026-127148) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-127148.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-127148.svg)
 
 ## CVE-2026-127016
 > The MISP Modules website component exposes external tool management endpoints (add, delete, change status, and change configuration) that did not enforce the optional administrator authentication policy. When ADMIN_PASSWORD was configured in the application environment, the module configuration endpoints correctly required an authenticated administrator session, but the external tools management handlers processed requests from anonymous users without any authorization check. An unauthenticated 
@@ -2637,6 +2648,11 @@ The files session save handler, which is the default, writes updated session dat
 > A flaw was found in QEMU&#x27;s NBD block driver. A malicious NBD server can send an incomplete structured read reply marked as done, causing QEMU to return uninitialized host heap memory to the guest VM, resulting in host memory disclosure.
 
 - [https://github.com/googlesky/CVE-2026-126657](https://github.com/googlesky/CVE-2026-126657) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-126657.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-126657.svg)
+
+## CVE-2026-126542
+> WWBN AVideo 6.5 before 29.8.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in as any user via Hybridauth social login display names. Attackers can set their X, Facebook, Yahoo or LinkedIn display name to a victim&#x27;s username and withhold email, causing login.json.php or oauth2.php to log them in as that account, including administrators, without a password.
+
+- [https://github.com/im0xfay/CVE-2026-126542](https://github.com/im0xfay/CVE-2026-126542) : ![starts](https://img.shields.io/github/stars/im0xfay/CVE-2026-126542.svg) ![forks](https://img.shields.io/github/forks/im0xfay/CVE-2026-126542.svg)
 
 ## CVE-2026-126539
 > Directus before 12.1.0 contains an authorization bypass vulnerability that allows unauthenticated attackers to skip permission checks by sending a failed auth message on public-mode WebSocket connections. Attackers can send an invalid token so handleAuthRequest sets accountability to null, then read, create, update or delete records in any user-defined collection.
@@ -4703,6 +4719,8 @@ The bugfix is released with iceoryx2 version 0.10.1 and on main branch (commi
 - [https://github.com/Oviainc/java4shell-check-ovia-inc](https://github.com/Oviainc/java4shell-check-ovia-inc) : ![starts](https://img.shields.io/github/stars/Oviainc/java4shell-check-ovia-inc.svg) ![forks](https://img.shields.io/github/forks/Oviainc/java4shell-check-ovia-inc.svg)
 
 - [https://github.com/grgnes/PoC-CVE-2026-114938](https://github.com/grgnes/PoC-CVE-2026-114938) : ![starts](https://img.shields.io/github/stars/grgnes/PoC-CVE-2026-114938.svg) ![forks](https://img.shields.io/github/forks/grgnes/PoC-CVE-2026-114938.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-114938](https://github.com/achrafzaryouh/CVE-2026-114938) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-114938.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-114938.svg)
 
 ## CVE-2026-114820
 
@@ -7055,6 +7073,15 @@ When `zipEntry.modified` is read on an archive whose local header does not match
 
 - [https://github.com/CompleteTech-Security/node-cve-2026-106069-check](https://github.com/CompleteTech-Security/node-cve-2026-106069-check) : ![starts](https://img.shields.io/github/stars/CompleteTech-Security/node-cve-2026-106069-check.svg) ![forks](https://img.shields.io/github/forks/CompleteTech-Security/node-cve-2026-106069-check.svg)
 
+## CVE-2026-106023
+> NULL pointer dereference vulnerability in Apache HTTP Server&#x27;s mod_md during HTTP request processing.
+
+
+
+This issue affects Apache HTTP Server: from 2.4.30 through 2.4.69.
+
+- [https://github.com/Hakchandara/CVE-2026-106023-apache-http-server](https://github.com/Hakchandara/CVE-2026-106023-apache-http-server) : ![starts](https://img.shields.io/github/stars/Hakchandara/CVE-2026-106023-apache-http-server.svg) ![forks](https://img.shields.io/github/forks/Hakchandara/CVE-2026-106023-apache-http-server.svg)
+
 ## CVE-2026-105968
 
 - [https://github.com/oscerd/CVE-2026-105968](https://github.com/oscerd/CVE-2026-105968) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-105968.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-105968.svg)
@@ -8934,6 +8961,8 @@ but the node is still queued on tsk, which
 
 - [https://github.com/liangliangwenxian8-tech/cve-2026-98260-annibale](https://github.com/liangliangwenxian8-tech/cve-2026-98260-annibale) : ![starts](https://img.shields.io/github/stars/liangliangwenxian8-tech/cve-2026-98260-annibale.svg) ![forks](https://img.shields.io/github/forks/liangliangwenxian8-tech/cve-2026-98260-annibale.svg)
 
+- [https://github.com/aoxzh/cve-2026-98260-vivo-temproot](https://github.com/aoxzh/cve-2026-98260-vivo-temproot) : ![starts](https://img.shields.io/github/stars/aoxzh/cve-2026-98260-vivo-temproot.svg) ![forks](https://img.shields.io/github/forks/aoxzh/cve-2026-98260-vivo-temproot.svg)
+
 ## CVE-2026-98258
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -9002,6 +9031,8 @@ During automatic scan, enable is
 - [https://github.com/SanWRoot/USB2Shell-POC](https://github.com/SanWRoot/USB2Shell-POC) : ![starts](https://img.shields.io/github/stars/SanWRoot/USB2Shell-POC.svg) ![forks](https://img.shields.io/github/forks/SanWRoot/USB2Shell-POC.svg)
 
 - [https://github.com/3tternp/usb2shell-cve-2026-98232-check](https://github.com/3tternp/usb2shell-cve-2026-98232-check) : ![starts](https://img.shields.io/github/stars/3tternp/usb2shell-cve-2026-98232-check.svg) ![forks](https://img.shields.io/github/forks/3tternp/usb2shell-cve-2026-98232-check.svg)
+
+- [https://github.com/Quaerendir/cve-2026-98232-usb2shell-audit](https://github.com/Quaerendir/cve-2026-98232-usb2shell-audit) : ![starts](https://img.shields.io/github/stars/Quaerendir/cve-2026-98232-usb2shell-audit.svg) ![forks](https://img.shields.io/github/forks/Quaerendir/cve-2026-98232-usb2shell-audit.svg)
 
 ## CVE-2026-98180
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -9754,6 +9785,8 @@ The Unauthenticated Stored XSS vulnerability in the WordPress core can be reprod
 
 - [https://github.com/ashrafzaryouh/CVE-2026-93485](https://github.com/ashrafzaryouh/CVE-2026-93485) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-93485.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-93485.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-93485](https://github.com/achrafzaryouh/CVE-2026-93485) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-93485.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-93485.svg)
+
 ## CVE-2026-93479
 > A vulnerability exists in NGINX Plus and NGINX Open Source when a map directive uses regex matching and the root directive or access log format references the map&#x27;s regex capture variables before referencing the map output variable. Alternatively, the same result could be achieved by using a non-cacheable variable in a string expression under certain conditions. An unauthenticated attacker along with conditions beyond their control can exploit this vulnerability by sending crafted HTTP requests.
 
@@ -10153,6 +10186,8 @@ XQueryBuilder in camel-saxon, which evaluates expressions for the xquery languag
 - [https://github.com/evenomn/CVE-2026-90436](https://github.com/evenomn/CVE-2026-90436) : ![starts](https://img.shields.io/github/stars/evenomn/CVE-2026-90436.svg) ![forks](https://img.shields.io/github/forks/evenomn/CVE-2026-90436.svg)
 
 - [https://github.com/cveForge/CVE-2026-90436](https://github.com/cveForge/CVE-2026-90436) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-90436.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-90436.svg)
+
+- [https://github.com/mprunet/axis1.4-cve-2026-90436-backport](https://github.com/mprunet/axis1.4-cve-2026-90436-backport) : ![starts](https://img.shields.io/github/stars/mprunet/axis1.4-cve-2026-90436-backport.svg) ![forks](https://img.shields.io/github/forks/mprunet/axis1.4-cve-2026-90436-backport.svg)
 
 ## CVE-2026-89754
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -11942,6 +11977,11 @@ This issue affects Pardus LightDM Greeter: before 0.4.15.
 > GitPython before 3.1.59 fails to safely re-serialize multi-line git-config values during write operations, corrupting dormant quoted values into injected directives like core.hooksPath. Attackers can craft config files with embedded newlines that become live git directives after any unrelated GitPython config write, enabling arbitrary code execution via hook invocation.
 
 - [https://github.com/googlesky/CVE-2026-78676](https://github.com/googlesky/CVE-2026-78676) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-78676.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-78676.svg)
+
+## CVE-2026-78659
+> When &quot;Trailer&quot; headers are sent by a client, the HTTP server internally uses the header values to populate the Request.Trailer map passed to the server handler. Because Request.Trailer is a map, each entry incurs memory overhead. For HTTP/2 servers, a malicious client can exploit this by sending a &quot;Trailer&quot; header that declares a large number of fields, causing the server to allocate a disproportionate amount of memory while bypassing Server.MaxHeaderValueCount and Server.MaxHeaderBytes limits. 
+
+- [https://github.com/openshift-sustaining/arc-test-component-f](https://github.com/openshift-sustaining/arc-test-component-f) : ![starts](https://img.shields.io/github/stars/openshift-sustaining/arc-test-component-f.svg) ![forks](https://img.shields.io/github/forks/openshift-sustaining/arc-test-component-f.svg)
 
 ## CVE-2026-78329
  Improper input validation vulnerability in Apache Camel Undertow component.
@@ -20987,6 +21027,8 @@ remove_waiter() to cure those problems.
 
 - [https://github.com/ak47king/ghostlock](https://github.com/ak47king/ghostlock) : ![starts](https://img.shields.io/github/stars/ak47king/ghostlock.svg) ![forks](https://img.shields.io/github/forks/ak47king/ghostlock.svg)
 
+- [https://github.com/felix021/ghostlock](https://github.com/felix021/ghostlock) : ![starts](https://img.shields.io/github/stars/felix021/ghostlock.svg) ![forks](https://img.shields.io/github/forks/felix021/ghostlock.svg)
+
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:
 
@@ -21698,6 +21740,8 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 - [https://github.com/Udyz/CVE-2026-42530](https://github.com/Udyz/CVE-2026-42530) : ![starts](https://img.shields.io/github/stars/Udyz/CVE-2026-42530.svg) ![forks](https://img.shields.io/github/forks/Udyz/CVE-2026-42530.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-42530](https://github.com/ashrafzaryouh/CVE-2026-42530) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-42530.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-42530.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-42530](https://github.com/achrafzaryouh/CVE-2026-42530) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-42530.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-42530.svg)
 
 ## CVE-2026-42527
  Deserialization of Untrusted Data vulnerability in Apache Camel.
@@ -25822,6 +25866,11 @@ correct response on the original request.
  An issue in the codepickle/code protocol of Pyro v3.x allows attackers to execute arbitrary code via supplying a crafted pickled string message.
 
 - [https://github.com/Sif-0x01/security-advisories](https://github.com/Sif-0x01/security-advisories) : ![starts](https://img.shields.io/github/stars/Sif-0x01/security-advisories.svg) ![forks](https://img.shields.io/github/forks/Sif-0x01/security-advisories.svg)
+
+## CVE-2026-30971
+> ZoneMinder is a free, open source closed-circuit television software application. Prior to 1.39.2, 1.38.2, and 1.36.40, ZoneMinder interpolates an unvalidated monitor Device field into shell commands in PHP and Perl control paths when an authenticated user with monitor-create or monitor-edit permission saves a Local monitor whose Device Path contains shell metacharacters and the monitor control or startup path runs. In this attack mechanism, the stored Device value reaches Perl qx() and backtick
+
+- [https://github.com/3ch02/CVE-2026-30971-zoneminder-poc](https://github.com/3ch02/CVE-2026-30971-zoneminder-poc) : ![starts](https://img.shields.io/github/stars/3ch02/CVE-2026-30971-zoneminder-poc.svg) ![forks](https://img.shields.io/github/forks/3ch02/CVE-2026-30971-zoneminder-poc.svg)
 
 ## CVE-2026-30956
 
