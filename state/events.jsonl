@@ -14256,3 +14256,9 @@
 {"cve_id": "CVE-2026-123158", "ts": "2026-12-05T18:08:29Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-123158"}
 {"cve_id": "CVE-2026-109791", "ts": "2026-12-05T18:14:37Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-92367", "ts": "2026-12-05T18:19:41Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-109791", "ts": "2026-12-05T18:33:00Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-123265", "ts": "2026-12-05T18:33:29Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-92367", "ts": "2026-12-05T18:38:40Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2024-6387", "ts": "2026-12-05T18:40:54Z", "type": "new_poc", "url": "https://github.com/GabrieleDattile/CVE-2024-6387"}
+{"cve_id": "CVE-2026-125615", "ts": "2026-12-05T18:40:56Z", "type": "new_poc", "url": "https://github.com/Augmaster/POC-CVE-2026-125615"}
+{"cve_id": "CVE-2025-64512", "ts": "2026-12-05T18:40:57Z", "type": "new_poc", "url": "https://github.com/frexyy8989/CVE-2025-64512-Exploit-PoC"}

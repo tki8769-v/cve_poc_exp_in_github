@@ -2801,6 +2801,8 @@ This vulnerability was patched on 10 October 2026, and no customer action is nee
 
 - [https://github.com/foxcornlab/movabletype-scanner](https://github.com/foxcornlab/movabletype-scanner) : ![starts](https://img.shields.io/github/stars/foxcornlab/movabletype-scanner.svg) ![forks](https://img.shields.io/github/forks/foxcornlab/movabletype-scanner.svg)
 
+- [https://github.com/Augmaster/POC-CVE-2026-125615](https://github.com/Augmaster/POC-CVE-2026-125615) : ![starts](https://img.shields.io/github/stars/Augmaster/POC-CVE-2026-125615.svg) ![forks](https://img.shields.io/github/forks/Augmaster/POC-CVE-2026-125615.svg)
+
 ## CVE-2026-125440
 > Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Cristián Lávaque s2Member s2member allows Code Injection.This issue affects s2Member: from n/a through 261106.
 
@@ -11555,18 +11557,22 @@ This issue affects vSRM: from 14.08.1 before 14.08.3.
 - [https://github.com/virologi-info/papercut-toolkit](https://github.com/virologi-info/papercut-toolkit) : ![starts](https://img.shields.io/github/stars/virologi-info/papercut-toolkit.svg) ![forks](https://img.shields.io/github/forks/virologi-info/papercut-toolkit.svg)
 
 ## CVE-2026-81419
+> Nmap before 7.992 contains an infinite loop vulnerability in the LSUpdate.parse function of the NSE ospf.lua library, which does not advance when it reads an LSA header with a zero length. An attacker on the same layer 2 segment can send a single spoofed, unauthenticated OSPF LS Update packet, causing a permanent 100% CPU hang of the Nmap process as soon as broadcast-ospf2-discover.nse captures it.
 
 - [https://github.com/googlesky/CVE-2026-81419](https://github.com/googlesky/CVE-2026-81419) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-81419.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-81419.svg)
 
 ## CVE-2026-81418
+> Nmap before 7.992 contains an uncontrolled resource consumption vulnerability in the TLV.AUTH parser of the NSE eigrp.lua library, whose length arithmetic cancels out the running read position. An attacker on the same layer 2 segment can send a single crafted EIGRP Update of roughly 36 bytes over unauthenticated multicast, causing unbounded table growth that exhausts the memory of the Nmap process when broadcast-eigrp-discovery.nse is running.
 
 - [https://github.com/googlesky/CVE-2026-81418](https://github.com/googlesky/CVE-2026-81418) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-81418.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-81418.svg)
 
 ## CVE-2026-81417
+> Nmap before 7.992 contains an infinite loop vulnerability in the dispatcher of the NSE tftp.lua library, which removes completed coroutines but not ones that ended in an error, leaving a zero-yield spin. A malicious TFTP exchange reached by snmp-ios-config.nse after an SNMP write sequence can leave a dead coroutine that freezes the entire Nmap invocation, before port scanning begins for any target in the run; the hang is prevented when the script-timeout option is set.
 
 - [https://github.com/googlesky/CVE-2026-81417](https://github.com/googlesky/CVE-2026-81417) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-81417.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-81417.svg)
 
 ## CVE-2026-81416
+> Nmap before 7.992 contains an infinite loop vulnerability in the process_write function of the NSE tn3270.lua library, whose write loop does not advance when it processes a malformed Repeat to Address (RA) order. A malicious TN3270 server on a scanned host can embed a single 6-byte malformed RA order in an ordinary screen-write data stream after a normal negotiation, causing a permanent 100% CPU hang of the Nmap process when tn3270-screen.nse runs, which the script-timeout option does not interr
 
 - [https://github.com/googlesky/CVE-2026-81416](https://github.com/googlesky/CVE-2026-81416) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-81416.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-81416.svg)
 

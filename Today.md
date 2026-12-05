@@ -31,6 +31,11 @@
 
 - [https://github.com/SN4K3N/CVE-2024-50848](https://github.com/SN4K3N/CVE-2024-50848) : ![starts](https://img.shields.io/github/stars/SN4K3N/CVE-2024-50848.svg) ![forks](https://img.shields.io/github/forks/SN4K3N/CVE-2024-50848.svg)
 
+## CVE-2024-6387
+> A security regression (CVE-2006-5051) was discovered in OpenSSH&#x27;s server (sshd). There is a race condition which can lead sshd to handle some signals in an unsafe manner. An unauthenticated, remote attacker may be able to trigger it by failing to authenticate within a set time period.
+
+- [https://github.com/GabrieleDattile/CVE-2024-6387](https://github.com/GabrieleDattile/CVE-2024-6387) : ![starts](https://img.shields.io/github/stars/GabrieleDattile/CVE-2024-6387.svg) ![forks](https://img.shields.io/github/forks/GabrieleDattile/CVE-2024-6387.svg)
+
 ## CVE-2025-23061
 
 - [https://github.com/Jonathan1010/CVE-2025-23061](https://github.com/Jonathan1010/CVE-2025-23061) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-23061.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-23061.svg)
@@ -56,6 +61,10 @@
 > Insufficient input validation leading to memory overread when the NetScaler is configured as a Gateway (VPN virtual server, ICA Proxy, CVPN, RDP Proxy) OR AAA virtual server
 
 - [https://github.com/achrafzaryouh/CVE-2025-5777](https://github.com/achrafzaryouh/CVE-2025-5777) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2025-5777.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2025-5777.svg)
+
+## CVE-2025-64512
+
+- [https://github.com/frexyy8989/CVE-2025-64512-Exploit-PoC](https://github.com/frexyy8989/CVE-2025-64512-Exploit-PoC) : ![starts](https://img.shields.io/github/stars/frexyy8989/CVE-2025-64512-Exploit-PoC.svg) ![forks](https://img.shields.io/github/forks/frexyy8989/CVE-2025-64512-Exploit-PoC.svg)
 
 ## CVE-2025-67494
 
@@ -107,6 +116,10 @@ This issue affects Apache HTTP Server: from 2.4.30 through 2.4.69.
 > sshd in OpenSSH before 10.6p2 on Linux, when musl libc is used without PAM, lacks a workaround for a password authentication bypass (related to misinterpretation of whether a string is intended to be a password hash). For some configurations of accounts, any password between 256 and 1024 characters succeeds. An example of a platform using musl libc without PAM is Alpine Linux.
 
 - [https://github.com/achrafzaryouh/CVE-2026-123158](https://github.com/achrafzaryouh/CVE-2026-123158) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-123158.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-123158.svg)
+
+## CVE-2026-125615
+
+- [https://github.com/Augmaster/POC-CVE-2026-125615](https://github.com/Augmaster/POC-CVE-2026-125615) : ![starts](https://img.shields.io/github/stars/Augmaster/POC-CVE-2026-125615.svg) ![forks](https://img.shields.io/github/forks/Augmaster/POC-CVE-2026-125615.svg)
 
 ## CVE-2026-126542
 > WWBN AVideo 6.5 before 29.8.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in as any user via Hybridauth social login display names. Attackers can set their X, Facebook, Yahoo or LinkedIn display name to a victim&#x27;s username and withhold email, causing login.json.php or oauth2.php to log them in as that account, including administrators, without a password.

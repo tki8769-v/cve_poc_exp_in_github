@@ -4637,3 +4637,5 @@
 {"cve_id": "CVE-2025-4781", "reason": "prefix_conflict_evidenced", "ts": "2026-12-05T18:12:40Z", "url": "https://github.com/dkstar11q/Blackash-CVE-2025-47812", "url_ids": ["CVE-2025-47812"]}
 {"cve_id": "CVE-2025-4781", "reason": "prefix_conflict_evidenced", "ts": "2026-12-05T18:12:40Z", "url": "https://github.com/H3XploR/Exploit_CVE-2025-47812", "url_ids": ["CVE-2025-47812"]}
 {"cve_id": "CVE-2025-4781", "reason": "prefix_conflict_evidenced", "ts": "2026-12-05T18:12:40Z", "url": "https://github.com/ill-deed/WingFTP-CVE-2025-47812-illdeed", "url_ids": ["CVE-2025-47812"]}
+{"cve_id": "CVE-2025-4601", "reason": "prefix_conflict_evidenced", "ts": "2026-12-05T18:42:08Z", "url": "https://github.com/niranjangaire1995/CVE-2025-46018-CSC-Pay-Mobile-App-Payment-Authentication-Bypass", "url_ids": ["CVE-2025-46018"]}
+{"cve_id": "CVE-2025-6264", "reason": "prefix_conflict_evidenced", "ts": "2026-12-05T18:42:55Z", "url": "https://github.com/Al-Lord0x/CVE-2025-62641", "url_ids": ["CVE-2025-62641"]}
