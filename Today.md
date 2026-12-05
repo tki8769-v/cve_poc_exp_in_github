@@ -19,6 +19,10 @@
 
 - [https://github.com/oubellaismail/CVE-2021-41773-Lab](https://github.com/oubellaismail/CVE-2021-41773-Lab) : ![starts](https://img.shields.io/github/stars/oubellaismail/CVE-2021-41773-Lab.svg) ![forks](https://img.shields.io/github/forks/oubellaismail/CVE-2021-41773-Lab.svg)
 
+## CVE-2022-22947
+
+- [https://github.com/windshock/spring-actuator-attack-lab](https://github.com/windshock/spring-actuator-attack-lab) : ![starts](https://img.shields.io/github/stars/windshock/spring-actuator-attack-lab.svg) ![forks](https://img.shields.io/github/forks/windshock/spring-actuator-attack-lab.svg)
+
 ## CVE-2023-34362
 
 - [https://github.com/tahmidhasnat22/isft-fortinet-moveit-case-study](https://github.com/tahmidhasnat22/isft-fortinet-moveit-case-study) : ![starts](https://img.shields.io/github/stars/tahmidhasnat22/isft-fortinet-moveit-case-study.svg) ![forks](https://img.shields.io/github/forks/tahmidhasnat22/isft-fortinet-moveit-case-study.svg)
@@ -83,6 +87,15 @@ This issue affects Apache HTTP Server: from 2.4.30 through 2.4.69.
 
 - [https://github.com/googlesky/CVE-2026-144409](https://github.com/googlesky/CVE-2026-144409) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-144409.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-144409.svg)
 
+## CVE-2026-21589
+> This is a vulnerability in Bitbucket Data Center, Confluence Data Center, Jira Service Management Data Center, Jira Software Data Center, Bamboo Data Center. Crowd Data Center, Crucible and Fisheye. This Arbitrary File Access vulnerability allows an unauthenticated attacker to access specific files within the web application root directory in affected versions. Exploitation requires prior knowledge of the target file&#x27;s exact name and path; this vulnerability does not allow attackers to enumerate
+
+- [https://github.com/achrafzaryouh/CVE-2026-21589](https://github.com/achrafzaryouh/CVE-2026-21589) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-21589.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-21589.svg)
+
+## CVE-2026-21858
+
+- [https://github.com/achrafzaryouh/CVE-2026-21858](https://github.com/achrafzaryouh/CVE-2026-21858) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-21858.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-21858.svg)
+
 ## CVE-2026-30971
 > ZoneMinder is a free, open source closed-circuit television software application. Prior to 1.39.2, 1.38.2, and 1.36.40, ZoneMinder interpolates an unvalidated monitor Device field into shell commands in PHP and Perl control paths when an authenticated user with monitor-create or monitor-edit permission saves a Local monitor whose Device Path contains shell metacharacters and the monitor control or startup path runs. In this attack mechanism, the stored Device value reaches Perl qx() and backtick
 
@@ -108,6 +121,27 @@ problems:
   1) the rbtree dequeue happens without waiter::task::pi_l
 
 - [https://github.com/felix021/ghostlock](https://github.com/felix021/ghostlock) : ![starts](https://img.shields.io/github/stars/felix021/ghostlock.svg) ![forks](https://img.shields.io/github/forks/felix021/ghostlock.svg)
+
+## CVE-2026-46300
+> In the Linux kernel, the following vulnerability has been resolved:
+
+net: skbuff: preserve shared-frag marker during coalescing
+
+skb_try_coalesce() can attach paged frags from @from to @to.  If @from
+has SKBFL_SHARED_FRAG set, the resulting @to skb can contain the same
+externally-owned or page-cache-backed frags, but the shared-frag marker
+is currently lost.
+
+That breaks the invariant relied on by later in-place writers.  In
+particular, ESP input checks skb_has_shared_frag() before deciding
+whet
+
+- [https://github.com/achrafzaryouh/CVE-2026-46300](https://github.com/achrafzaryouh/CVE-2026-46300) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-46300.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-46300.svg)
+
+## CVE-2026-53921
+> odhcpd is the DHCPv6, DHCPv4, and router-advertisement server used by OpenWrt. Prior to version 25.12, odhcpd&#x27;s DHCPv6 IA response handler writes past the end of a fixed 512-byte stack buffer (pdbuf) when a single DHCPv6 REQUEST carries enough IA options to nearly exhaust the reply space. Two independent overflow sites exist in the same call chain, both reachable from the network via a single unauthenticated UDP packet. odhcpd runs as root on OpenWrt; embedded targets often lack stack canaries a
+
+- [https://github.com/achrafzaryouh/CVE-2026-53921](https://github.com/achrafzaryouh/CVE-2026-53921) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-53921.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-53921.svg)
 
 ## CVE-2026-78659
 > When &quot;Trailer&quot; headers are sent by a client, the HTTP server internally uses the header values to populate the Request.Trailer map passed to the server handler. Because Request.Trailer is a map, each entry incurs memory overhead. For HTTP/2 servers, a malicious client can exploit this by sending a &quot;Trailer&quot; header that declares a large number of fields, causing the server to allocate a disproportionate amount of memory while bypassing Server.MaxHeaderValueCount and Server.MaxHeaderBytes limits. 
@@ -153,3 +187,4 @@ that PID. pid_task(timer-&gt;it.cpu.pid, PIDTYPE_PID) then returns NULL,
 but the node is still queued on tsk, which
 
 - [https://github.com/aoxzh/cve-2026-98260-vivo-temproot](https://github.com/aoxzh/cve-2026-98260-vivo-temproot) : ![starts](https://img.shields.io/github/stars/aoxzh/cve-2026-98260-vivo-temproot.svg) ![forks](https://img.shields.io/github/forks/aoxzh/cve-2026-98260-vivo-temproot.svg)
+- [https://github.com/lovelisy/CVE-2026-98260-GhostKeyNext](https://github.com/lovelisy/CVE-2026-98260-GhostKeyNext) : ![starts](https://img.shields.io/github/stars/lovelisy/CVE-2026-98260-GhostKeyNext.svg) ![forks](https://img.shields.io/github/forks/lovelisy/CVE-2026-98260-GhostKeyNext.svg)

@@ -4593,3 +4593,4 @@
 {"cve_id": "CVE-2018-1259", "reason": "prefix_conflict_evidenced", "ts": "2026-12-04T15:27:54Z", "url": "https://github.com/alt3kx/CVE-2018-12597", "url_ids": ["CVE-2018-12597"]}
 {"cve_id": "CVE-2018-1259", "reason": "prefix_conflict_evidenced", "ts": "2026-12-04T15:27:54Z", "url": "https://github.com/alt3kx/CVE-2018-12598", "url_ids": ["CVE-2018-12598"]}
 {"cve_id": "CVE-2026-11837", "reason": "prefix_conflict_evidenced", "ts": "2026-12-05T00:23:24Z", "url": "https://github.com/squeeze440/CVE-2026-118378-tabularis-PoC", "url_ids": ["CVE-2026-118378"]}
+{"cve_id": "CVE-2025-4396", "reason": "prefix_conflict_evidenced", "ts": "2026-12-05T00:44:24Z", "url": "https://github.com/far00t01/CVE-2025-43960", "url_ids": ["CVE-2025-43960"]}

@@ -14202,3 +14202,9 @@
 {"cve_id": "CVE-2016-5195", "ts": "2026-12-05T00:27:34Z", "type": "new_poc", "url": "https://github.com/im-mohammad-hosseini/dirtycow-lab"}
 {"cve_id": "CVE-2024-50848", "ts": "2026-12-05T00:29:33Z", "type": "new_poc", "url": "https://github.com/SN4K3N/CVE-2024-50848"}
 {"cve_id": "CVE-2026-93485", "ts": "2026-12-05T00:30:20Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-93485"}
+{"cve_id": "CVE-2022-22947", "ts": "2026-12-05T00:38:28Z", "type": "new_poc", "url": "https://github.com/windshock/spring-actuator-attack-lab"}
+{"cve_id": "CVE-2026-98260", "ts": "2026-12-05T00:39:13Z", "type": "new_poc", "url": "https://github.com/lovelisy/CVE-2026-98260-GhostKeyNext"}
+{"cve_id": "CVE-2026-21589", "ts": "2026-12-05T00:40:06Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-21589"}
+{"cve_id": "CVE-2026-21858", "ts": "2026-12-05T00:41:14Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-21858"}
+{"cve_id": "CVE-2026-46300", "ts": "2026-12-05T00:44:10Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-46300"}
+{"cve_id": "CVE-2026-53921", "ts": "2026-12-05T00:46:12Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-53921"}
