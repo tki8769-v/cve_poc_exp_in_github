@@ -35128,6 +35128,8 @@ Panorama and Cloud NGFW are not impacted by these issues.
 
 - [https://github.com/ashrafzaryouh/CVE-2026-0073](https://github.com/ashrafzaryouh/CVE-2026-0073) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-0073.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-0073.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-0073](https://github.com/achrafzaryouh/CVE-2026-0073) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-0073.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-0073.svg)
+
 ## CVE-2026-0059
  In multiple functions of sdp_discovery.cc, there is a possible way to achieve code execution due to a heap buffer overflow. This could lead to remote (proximal/adjacent) code execution with no additional execution privileges needed. User interaction is not needed for exploitation.
 

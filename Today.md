@@ -52,6 +52,10 @@
 
 - [https://github.com/Jonathan1010/CVE-2025-25257](https://github.com/Jonathan1010/CVE-2025-25257) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-25257.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-25257.svg)
 
+## CVE-2026-0073
+
+- [https://github.com/achrafzaryouh/CVE-2026-0073](https://github.com/achrafzaryouh/CVE-2026-0073) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-0073.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-0073.svg)
+
 ## CVE-2026-106023
 > NULL pointer dereference vulnerability in Apache HTTP Server&#x27;s mod_md during HTTP request processing.
 
