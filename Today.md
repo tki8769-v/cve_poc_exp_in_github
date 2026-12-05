@@ -75,6 +75,11 @@ This issue affects Apache HTTP Server: from 2.4.30 through 2.4.69.
 
 - [https://github.com/Hakchandara/CVE-2026-106023-apache-http-server](https://github.com/Hakchandara/CVE-2026-106023-apache-http-server) : ![starts](https://img.shields.io/github/stars/Hakchandara/CVE-2026-106023-apache-http-server.svg) ![forks](https://img.shields.io/github/forks/Hakchandara/CVE-2026-106023-apache-http-server.svg)
 
+## CVE-2026-106173
+> A improper limitation of a pathname to a restricted directory (&#x27;path traversal&#x27;) vulnerability in Fortinet FortiSIEM 7.5.0, FortiSIEM 7.4 all versions, FortiSIEM 7.3 all versions, FortiSIEM 7.2 all versions, FortiSIEM 7.1 all versions, FortiSIEM 7.0 all versions may allow attacker to execute unauthorized code or commands via specially crafted packets.
+
+- [https://github.com/achrafzaryouh/CVE-2026-106173](https://github.com/achrafzaryouh/CVE-2026-106173) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-106173.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-106173.svg)
+
 ## CVE-2026-114432
 > The Contact Form 7 WordPress plugin before 6.2.4 does not validate the type or extension of files uploaded through a form file field, and a flaw in its temporary-file cleanup leaves the uploaded file on disk, allowing unauthenticated users to upload arbitrary files to the site. On a stock Debian or Ubuntu Apache configuration, which lists directory contents and maps .phar to the PHP handler, the stored file can be located and executed, leading to Remote Code Execution. On other configurations, i
 
@@ -175,15 +180,30 @@ whet
 
 - [https://github.com/achrafzaryouh/CVE-2026-46300](https://github.com/achrafzaryouh/CVE-2026-46300) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-46300.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-46300.svg)
 
+## CVE-2026-48908
+> A vulnerability in SP Page Builder for Joomla allows unauthenticated users to upload arbitrary files, ultimately resulting in the upload and execution of PHP code.
+
+- [https://github.com/achrafzaryouh/CVE-2026-48908](https://github.com/achrafzaryouh/CVE-2026-48908) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-48908.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-48908.svg)
+
 ## CVE-2026-53921
 > odhcpd is the DHCPv6, DHCPv4, and router-advertisement server used by OpenWrt. Prior to version 25.12, odhcpd&#x27;s DHCPv6 IA response handler writes past the end of a fixed 512-byte stack buffer (pdbuf) when a single DHCPv6 REQUEST carries enough IA options to nearly exhaust the reply space. Two independent overflow sites exist in the same call chain, both reachable from the network via a single unauthenticated UDP packet. odhcpd runs as root on OpenWrt; embedded targets often lack stack canaries a
 
 - [https://github.com/achrafzaryouh/CVE-2026-53921](https://github.com/achrafzaryouh/CVE-2026-53921) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-53921.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-53921.svg)
 
+## CVE-2026-55450
+
+- [https://github.com/achrafzaryouh/CVE-2026-55450](https://github.com/achrafzaryouh/CVE-2026-55450) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-55450.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-55450.svg)
+
 ## CVE-2026-61500
 > Rejetto HFS 3.0.0 through 3.2.0 derives its session-cookie signing key from the non-cryptographic Math.random() generator and discloses outputs of the same generator to unauthenticated clients during login. A remote attacker can collect a small number of login responses, reconstruct the generator&#x27;s state, recover the signing key, and forge a valid administrator session cookie, leading to full administrative access and remote code execution via the server_code configuration feature.
 
 - [https://github.com/Nostraxiten/CVE-2026-61500](https://github.com/Nostraxiten/CVE-2026-61500) : ![starts](https://img.shields.io/github/stars/Nostraxiten/CVE-2026-61500.svg) ![forks](https://img.shields.io/github/forks/Nostraxiten/CVE-2026-61500.svg)
+
+## CVE-2026-63030
+> WordPress 6.9.x before 6.9.5 and 7.0.x before 7.0.2 is affected by a REST API batch endpoint route confusion issue which, combined with the author__not_in WP_Query SQL Injection (CVE-2026-60137), could allow an attacker to perform SQL Injection and achieve Remote Code Execution.
+
+- [https://github.com/QGQ123-qwq/CVE-2026-63030-poc](https://github.com/QGQ123-qwq/CVE-2026-63030-poc) : ![starts](https://img.shields.io/github/stars/QGQ123-qwq/CVE-2026-63030-poc.svg) ![forks](https://img.shields.io/github/forks/QGQ123-qwq/CVE-2026-63030-poc.svg)
+- [https://github.com/achrafzaryouh/CVE-2026-63030](https://github.com/achrafzaryouh/CVE-2026-63030) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-63030.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-63030.svg)
 
 ## CVE-2026-78659
 > When &quot;Trailer&quot; headers are sent by a client, the HTTP server internally uses the header values to populate the Request.Trailer map passed to the server handler. Because Request.Trailer is a map, each entry incurs memory overhead. For HTTP/2 servers, a malicious client can exploit this by sending a &quot;Trailer&quot; header that declares a large number of fields, causing the server to allocate a disproportionate amount of memory while bypassing Server.MaxHeaderValueCount and Server.MaxHeaderBytes limits. 
@@ -194,6 +214,13 @@ whet
 > ** UNSUPPORTED WHEN ASSIGNED ** Deserialization of an inbound SOAP fault in Apache Axis 1.x allows unauthenticated remote class instantiation. When a SOAP &lt;Fault&gt; carries a &lt;detail&gt;&lt;exceptionName&gt; element, Axis loads the named class and, if a String &lt;data&gt; element is also present, instantiates it through its String constructor before checking that it is an AxisFault. Loading alone runs the class&#x27;s static initializer. With a suitable class on the application&#x27;s classpath this leads to remote code 
 
 - [https://github.com/mprunet/axis1.4-cve-2026-90436-backport](https://github.com/mprunet/axis1.4-cve-2026-90436-backport) : ![starts](https://img.shields.io/github/stars/mprunet/axis1.4-cve-2026-90436-backport.svg) ![forks](https://img.shields.io/github/forks/mprunet/axis1.4-cve-2026-90436-backport.svg)
+
+## CVE-2026-9082
+> Improper Neutralization of Special Elements used in an SQL Command (&#x27;SQL Injection&#x27;) vulnerability in Drupal Drupal core allows SQL Injection.
+
+This issue affects Drupal core: from 8.9.0 before 10.4.10, from 10.5.0 before 10.5.10, from 10.6.0 before 10.6.9, from 11.0.0 before 11.1.10, from 11.2.0 before 11.2.12, from 11.3.0 before 11.3.10.
+
+- [https://github.com/achrafzaryouh/CVE-2026-9082](https://github.com/achrafzaryouh/CVE-2026-9082) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-9082.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-9082.svg)
 
 ## CVE-2026-93485
 > Improper Neutralization of Input During Web Page Generation (&#x27;Cross-site Scripting&#x27;) vulnerability in Automattic WordPress wordpress allows DOM-Based XSS.This issue affects WordPress: from n/a through 7.1.

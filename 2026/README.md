@@ -2740,6 +2740,7 @@ This vulnerability was patched on 10 October 2026, and no customer action is nee
 - [https://github.com/im0xfay/CVE-2026-125855](https://github.com/im0xfay/CVE-2026-125855) : ![starts](https://img.shields.io/github/stars/im0xfay/CVE-2026-125855.svg) ![forks](https://img.shields.io/github/forks/im0xfay/CVE-2026-125855.svg)
 
 ## CVE-2026-125812
+> Improper Limitation of a Pathname to a Restricted Directory (&#x27;Path Traversal&#x27;) vulnerability in WP Media WP Rocket wp-rocket allows Path Traversal.This issue affects WP Rocket: from n/a before 3.24.2.
 
 - [https://github.com/joshuavanderpoll/CVE-2026-125812](https://github.com/joshuavanderpoll/CVE-2026-125812) : ![starts](https://img.shields.io/github/stars/joshuavanderpoll/CVE-2026-125812.svg) ![forks](https://img.shields.io/github/forks/joshuavanderpoll/CVE-2026-125812.svg)
 
@@ -7002,6 +7003,8 @@ NetScaler ADC or NetScaler Gateway must be configured as a SAML SP or SAML IdP, 
 - [https://github.com/aduli198/CVE-2026-106173](https://github.com/aduli198/CVE-2026-106173) : ![starts](https://img.shields.io/github/stars/aduli198/CVE-2026-106173.svg) ![forks](https://img.shields.io/github/forks/aduli198/CVE-2026-106173.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-106173](https://github.com/ashrafzaryouh/CVE-2026-106173) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-106173.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-106173.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-106173](https://github.com/achrafzaryouh/CVE-2026-106173) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-106173.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-106173.svg)
 
 ## CVE-2026-106152
 > In Progress® Telerik® Report Server prior to version 12.3.26.1110, an external control of a system configuration setting vulnerability allows an unauthenticated remote attacker to influence the server address used by Report Server when generating links and notifications. With user interaction, this can lead to disclosure of sensitive information and account takeover.
@@ -15362,6 +15365,10 @@ Users are advised to upgrade to Apache InLong's  2.4.0 or cherry-pick [1] to sol
 
 - [https://github.com/ashrafzaryouh/CVE-2026-63030](https://github.com/ashrafzaryouh/CVE-2026-63030) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-63030.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-63030.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-63030](https://github.com/achrafzaryouh/CVE-2026-63030) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-63030.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-63030.svg)
+
+- [https://github.com/QGQ123-qwq/CVE-2026-63030-poc](https://github.com/QGQ123-qwq/CVE-2026-63030-poc) : ![starts](https://img.shields.io/github/stars/QGQ123-qwq/CVE-2026-63030-poc.svg) ![forks](https://img.shields.io/github/forks/QGQ123-qwq/CVE-2026-63030-poc.svg)
+
 ## CVE-2026-63012
 > baserCMS is a website development framework. Prior to 5.3.0, getAuthenticationService permits an Api/Admin session authentication fallback based on the Referer header, although operator accounts have an Admin auth prefix and cannot obtain an Api/Admin JWT. An authenticated operator can therefore access /baser/api/admin/ endpoints whose permission.php entries have auth =&gt; true, including /baser/api/admin/baser-core/site_configs/view.json, even when the corresponding administrative functionality i
 
@@ -16669,6 +16676,8 @@ Users are recommended to upgrade to version 11.0.5, 10.1.37 or 9.0.101, which fi
 - [https://github.com/0xBlackash/CVE-2026-55450](https://github.com/0xBlackash/CVE-2026-55450) : ![starts](https://img.shields.io/github/stars/0xBlackash/CVE-2026-55450.svg) ![forks](https://img.shields.io/github/forks/0xBlackash/CVE-2026-55450.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-55450](https://github.com/ashrafzaryouh/CVE-2026-55450) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-55450.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-55450.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-55450](https://github.com/achrafzaryouh/CVE-2026-55450) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-55450.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-55450.svg)
 
 ## CVE-2026-55276
  Always-Incorrect Control Flow Implementation vulnerability in Apache Tomcat meant that special roles and empty authorisation constraints were not included when the effective web.xml was logged.
@@ -18488,6 +18497,8 @@ Arbitrary Perl in the output glob executes at the calling process's privilege.
 - [https://github.com/ashrafzaryouh/CVE-2026-48908](https://github.com/ashrafzaryouh/CVE-2026-48908) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-48908.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-48908.svg)
 
 - [https://github.com/xksd/CVE-2026-48908](https://github.com/xksd/CVE-2026-48908) : ![starts](https://img.shields.io/github/stars/xksd/CVE-2026-48908.svg) ![forks](https://img.shields.io/github/forks/xksd/CVE-2026-48908.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-48908](https://github.com/achrafzaryouh/CVE-2026-48908) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-48908.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-48908.svg)
 
 ## CVE-2026-48907
  A vulnerability in the JCE editor extension for Joomla allows the creation of new editor profiles for unauthenticated users, ultimately resulting in PHP code upload and execution.
@@ -32141,6 +32152,8 @@ This issue affects Drupal core: from 8.9.0 before 10.4.10, from 10.5.0 before 10
 - [https://github.com/ashrafzaryouh/CVE-2026-9082](https://github.com/ashrafzaryouh/CVE-2026-9082) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-9082.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-9082.svg)
 
 - [https://github.com/begimher/calix-cve-2026-9082-recovery](https://github.com/begimher/calix-cve-2026-9082-recovery) : ![starts](https://img.shields.io/github/stars/begimher/calix-cve-2026-9082-recovery.svg) ![forks](https://img.shields.io/github/forks/begimher/calix-cve-2026-9082-recovery.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-9082](https://github.com/achrafzaryouh/CVE-2026-9082) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-9082.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-9082.svg)
 
 ## CVE-2026-9067
  The Schema & Structured Data for WP & AMP WordPress plugin before 1.60 does not check user capabilities on its frontend AJAX file-upload handlers and does not validate the actual content of uploaded files against the endpoint's intended media type, allowing unauthenticated users to upload any file type accepted by WordPress's media library through endpoints that should only accept images or videos.

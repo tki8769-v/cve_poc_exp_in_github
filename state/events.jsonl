@@ -14224,3 +14224,13 @@
 {"cve_id": "CVE-2026-134935", "ts": "2026-12-05T09:09:02Z", "type": "new_poc", "url": "https://github.com/piratemoo/Arbitrary-File-Ownership-Change-via-Symlink-LPE"}
 {"cve_id": "CVE-2025-5777", "ts": "2026-12-05T09:17:13Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2025-5777"}
 {"cve_id": "CVE-2026-10520", "ts": "2026-12-05T09:17:20Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-10520"}
+{"cve_id": "CVE-2026-109791", "ts": "2026-12-05T09:18:05Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-92367", "ts": "2026-12-05T09:20:42Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-109791", "ts": "2026-12-05T09:21:49Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-92367", "ts": "2026-12-05T09:24:35Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-63030", "ts": "2026-12-05T09:26:42Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-63030"}
+{"cve_id": "CVE-2026-63030", "ts": "2026-12-05T09:26:42Z", "type": "new_poc", "url": "https://github.com/QGQ123-qwq/CVE-2026-63030-poc"}
+{"cve_id": "CVE-2026-9082", "ts": "2026-12-05T09:26:56Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-9082"}
+{"cve_id": "CVE-2026-106173", "ts": "2026-12-05T09:27:02Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-106173"}
+{"cve_id": "CVE-2026-55450", "ts": "2026-12-05T09:27:59Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-55450"}
+{"cve_id": "CVE-2026-48908", "ts": "2026-12-05T09:35:48Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-48908"}
