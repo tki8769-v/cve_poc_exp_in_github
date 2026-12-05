@@ -14,6 +14,10 @@
 
 - [https://github.com/syrex1013/CVE-2026-2031226](https://github.com/syrex1013/CVE-2026-2031226) : ![starts](https://img.shields.io/github/stars/syrex1013/CVE-2026-2031226.svg) ![forks](https://img.shields.io/github/forks/syrex1013/CVE-2026-2031226.svg)
 
+## CVE-2026-144944
+
+- [https://github.com/rahulreddykarne/CVE-2026-144944-dolibarr](https://github.com/rahulreddykarne/CVE-2026-144944-dolibarr) : ![starts](https://img.shields.io/github/stars/rahulreddykarne/CVE-2026-144944-dolibarr.svg) ![forks](https://img.shields.io/github/forks/rahulreddykarne/CVE-2026-144944-dolibarr.svg)
+
 ## CVE-2026-144438
 
 - [https://github.com/D7EAD/CVE-2026-144438](https://github.com/D7EAD/CVE-2026-144438) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-144438.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-144438.svg)
@@ -1462,6 +1466,7 @@ Upgrading to a secure version of pip should be done either by first upgrading Py
 - [https://github.com/googlesky/CVE-2026-133780](https://github.com/googlesky/CVE-2026-133780) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-133780.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-133780.svg)
 
 ## CVE-2026-133742
+> Incorrect permission assignment for critical resource in the media management functionality of Progress Software Sitefinity versions before 14.4.8154, from 15.0.8200 before 15.0.8236, from 15.1.8300 before 15.1.8337, from 15.2.8400 before 15.2.8444, from 15.3.8500 before 15.3.8533, and from 15.4.8600 before 15.4.8642 allows unauthorized modification of media library content under certain configurations.
 
 - [https://github.com/tryformy/CVE-2026-133742](https://github.com/tryformy/CVE-2026-133742) : ![starts](https://img.shields.io/github/stars/tryformy/CVE-2026-133742.svg) ![forks](https://img.shields.io/github/forks/tryformy/CVE-2026-133742.svg)
 
@@ -4161,6 +4166,8 @@ Note: Tomcat 11.0.28 was not released
 - [https://github.com/pentestershell/CVE-2026-116779](https://github.com/pentestershell/CVE-2026-116779) : ![starts](https://img.shields.io/github/stars/pentestershell/CVE-2026-116779.svg) ![forks](https://img.shields.io/github/forks/pentestershell/CVE-2026-116779.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-116779](https://github.com/ashrafzaryouh/CVE-2026-116779) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-116779.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-116779.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-116779](https://github.com/achrafzaryouh/CVE-2026-116779) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-116779.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-116779.svg)
 
 ## CVE-2026-116692
 > MLflow is an open source AI engineering platform for agents, large language models, and machine learning models. From 3.12.0rc0 until 3.17.0, third-party scorer deserialization in mlflow/genai/scorers/base.py accepts request-selected descendants of THIRD_PARTY_SCORER_ALLOWED_MODULES rather than requiring an exact allowed module. A caller can use MLflow artifact endpoints to place a Python module beneath a writable allowed package and submit its module and class through /ajax-api/3.0/mlflow/score
@@ -12202,6 +12209,8 @@ CVE-2025-32907 addressed memory amplification when a client repeated the same ra
 
 - [https://github.com/piecar21/CVE-2026-77647](https://github.com/piecar21/CVE-2026-77647) : ![starts](https://img.shields.io/github/stars/piecar21/CVE-2026-77647.svg) ![forks](https://img.shields.io/github/forks/piecar21/CVE-2026-77647.svg)
 
+- [https://github.com/SangSenimanWartefak/CVE-2026-77647](https://github.com/SangSenimanWartefak/CVE-2026-77647) : ![starts](https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-77647.svg) ![forks](https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-77647.svg)
+
 ## CVE-2026-77635
  CakePHP is a rapid development framework for PHP. Prior to versions 5.1.10, 5.2.15, and 5.3.7 on their respective release lines, FunctionsBuilder::jsonValue() with PostgresDriver is vulnerable to SQL injection when user-controlled data is supplied to the jsonPath parameter. This issue is fixed in versions 5.1.10, 5.2.15, and 5.3.7.
 
@@ -13023,6 +13032,8 @@ Users are recommended to upgrade to version 6.11.0 or 7.3.0, which fixes the iss
 - [https://github.com/0xBlackash/CVE-2026-73296](https://github.com/0xBlackash/CVE-2026-73296) : ![starts](https://img.shields.io/github/stars/0xBlackash/CVE-2026-73296.svg) ![forks](https://img.shields.io/github/forks/0xBlackash/CVE-2026-73296.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-73296](https://github.com/ashrafzaryouh/CVE-2026-73296) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-73296.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-73296.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-73296](https://github.com/achrafzaryouh/CVE-2026-73296) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-73296.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-73296.svg)
 
 ## CVE-2026-73292
  Semaphore UI is a web interface for managing DevOps tools. Prior to 2.18.21, the /api/users/{id}/password endpoint accepts a cross-site request using the authenticated user's semaphore session cookie without CSRF protection or current-password confirmation, allowing an unauthenticated attacker to change an administrator's or another user's password after user interaction. This issue is fixed in version 2.18.21.
@@ -22398,6 +22409,8 @@ Users are recommended to upgrade to version [FIXED_VERSION], which fixes the iss
 - [https://github.com/ridhinva/defender-privilege-escalation-scanner](https://github.com/ridhinva/defender-privilege-escalation-scanner) : ![starts](https://img.shields.io/github/stars/ridhinva/defender-privilege-escalation-scanner.svg) ![forks](https://img.shields.io/github/forks/ridhinva/defender-privilege-escalation-scanner.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-41091](https://github.com/ashrafzaryouh/CVE-2026-41091) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-41091.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-41091.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-41091](https://github.com/achrafzaryouh/CVE-2026-41091) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-41091.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-41091.svg)
 
 ## CVE-2026-41089
  Stack-based buffer overflow in Windows Netlogon allows an unauthorized attacker to execute code over a network.

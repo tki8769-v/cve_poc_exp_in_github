@@ -89,6 +89,11 @@ This issue affects Apache HTTP Server: from 2.4.30 through 2.4.69.
 
 - [https://github.com/achrafzaryouh/CVE-2026-114938](https://github.com/achrafzaryouh/CVE-2026-114938) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-114938.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-114938.svg)
 
+## CVE-2026-116779
+> FreeSWITCH is a Software Defined Telecom Stack enabling the digital transformation from proprietary telecom switches to a software implementation that runs on any commodity hardware. Prior to 1.11.3, sofia_presence_handle_sip_i_message() split the To user of an inbound SIP MESSAGE on a plus sign and treated the left side as a chat protocol selector. Selecting the api chat proto reached switch_api_execute(), allowing a peer whose MESSAGE was accepted to run FreeSWITCH API commands, including oper
+
+- [https://github.com/achrafzaryouh/CVE-2026-116779](https://github.com/achrafzaryouh/CVE-2026-116779) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-116779.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-116779.svg)
+
 ## CVE-2026-126542
 > WWBN AVideo 6.5 before 29.8.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in as any user via Hybridauth social login display names. Attackers can set their X, Facebook, Yahoo or LinkedIn display name to a victim&#x27;s username and withhold email, causing login.json.php or oauth2.php to log them in as that account, including administrators, without a password.
 
@@ -116,6 +121,10 @@ This issue affects Apache HTTP Server: from 2.4.30 through 2.4.69.
 
 - [https://github.com/googlesky/CVE-2026-144409](https://github.com/googlesky/CVE-2026-144409) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-144409.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-144409.svg)
 
+## CVE-2026-144944
+
+- [https://github.com/rahulreddykarne/CVE-2026-144944-dolibarr](https://github.com/rahulreddykarne/CVE-2026-144944-dolibarr) : ![starts](https://img.shields.io/github/stars/rahulreddykarne/CVE-2026-144944-dolibarr.svg) ![forks](https://img.shields.io/github/forks/rahulreddykarne/CVE-2026-144944-dolibarr.svg)
+
 ## CVE-2026-18322
 
 - [https://github.com/SangSenimanWartefak/CVE-2026-18322](https://github.com/SangSenimanWartefak/CVE-2026-18322) : ![starts](https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-18322.svg) ![forks](https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-18322.svg)
@@ -138,6 +147,10 @@ This issue affects Apache HTTP Server: from 2.4.30 through 2.4.69.
 > ZoneMinder is a free, open source closed-circuit television software application. Prior to 1.39.2, 1.38.2, and 1.36.40, ZoneMinder interpolates an unvalidated monitor Device field into shell commands in PHP and Perl control paths when an authenticated user with monitor-create or monitor-edit permission saves a Local monitor whose Device Path contains shell metacharacters and the monitor control or startup path runs. In this attack mechanism, the stored Device value reaches Perl qx() and backtick
 
 - [https://github.com/3ch02/CVE-2026-30971-zoneminder-poc](https://github.com/3ch02/CVE-2026-30971-zoneminder-poc) : ![starts](https://img.shields.io/github/stars/3ch02/CVE-2026-30971-zoneminder-poc.svg) ![forks](https://img.shields.io/github/forks/3ch02/CVE-2026-30971-zoneminder-poc.svg)
+
+## CVE-2026-41091
+
+- [https://github.com/achrafzaryouh/CVE-2026-41091](https://github.com/achrafzaryouh/CVE-2026-41091) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-41091.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-41091.svg)
 
 ## CVE-2026-42530
 
@@ -204,6 +217,14 @@ whet
 
 - [https://github.com/QGQ123-qwq/CVE-2026-63030-poc](https://github.com/QGQ123-qwq/CVE-2026-63030-poc) : ![starts](https://img.shields.io/github/stars/QGQ123-qwq/CVE-2026-63030-poc.svg) ![forks](https://img.shields.io/github/forks/QGQ123-qwq/CVE-2026-63030-poc.svg)
 - [https://github.com/achrafzaryouh/CVE-2026-63030](https://github.com/achrafzaryouh/CVE-2026-63030) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-63030.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-63030.svg)
+
+## CVE-2026-73296
+
+- [https://github.com/achrafzaryouh/CVE-2026-73296](https://github.com/achrafzaryouh/CVE-2026-73296) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-73296.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-73296.svg)
+
+## CVE-2026-77647
+
+- [https://github.com/SangSenimanWartefak/CVE-2026-77647](https://github.com/SangSenimanWartefak/CVE-2026-77647) : ![starts](https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-77647.svg) ![forks](https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-77647.svg)
 
 ## CVE-2026-78659
 > When &quot;Trailer&quot; headers are sent by a client, the HTTP server internally uses the header values to populate the Request.Trailer map passed to the server handler. Because Request.Trailer is a map, each entry incurs memory overhead. For HTTP/2 servers, a malicious client can exploit this by sending a &quot;Trailer&quot; header that declares a large number of fields, causing the server to allocate a disproportionate amount of memory while bypassing Server.MaxHeaderValueCount and Server.MaxHeaderBytes limits. 

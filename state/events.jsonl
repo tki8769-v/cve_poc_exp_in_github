@@ -14234,3 +14234,12 @@
 {"cve_id": "CVE-2026-106173", "ts": "2026-12-05T09:27:02Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-106173"}
 {"cve_id": "CVE-2026-55450", "ts": "2026-12-05T09:27:59Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-55450"}
 {"cve_id": "CVE-2026-48908", "ts": "2026-12-05T09:35:48Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-48908"}
+{"cve_id": "CVE-2026-109791", "ts": "2026-12-05T09:36:40Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-92367", "ts": "2026-12-05T09:39:33Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-109791", "ts": "2026-12-05T09:41:01Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-92367", "ts": "2026-12-05T09:44:30Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-77647", "ts": "2026-12-05T09:45:51Z", "type": "new_poc", "url": "https://github.com/SangSenimanWartefak/CVE-2026-77647"}
+{"cve_id": "CVE-2026-144944", "ts": "2026-12-05T09:45:52Z", "type": "new_poc", "url": "https://github.com/rahulreddykarne/CVE-2026-144944-dolibarr"}
+{"cve_id": "CVE-2026-116779", "ts": "2026-12-05T09:50:58Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-116779"}
+{"cve_id": "CVE-2026-73296", "ts": "2026-12-05T09:52:06Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-73296"}
+{"cve_id": "CVE-2026-41091", "ts": "2026-12-05T09:56:03Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-41091"}
