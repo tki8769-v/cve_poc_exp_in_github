@@ -1,4 +1,8 @@
 # Update 2026-12-06
+## CVE-2014-0160
+
+- [https://github.com/achrafzaryouh/CVE-2014-0160](https://github.com/achrafzaryouh/CVE-2014-0160) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2014-0160.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2014-0160.svg)
+
 ## CVE-2021-22205
 
 - [https://github.com/sedstef/CVE-2021-22205-GitLab-RCE](https://github.com/sedstef/CVE-2021-22205-GitLab-RCE) : ![starts](https://img.shields.io/github/stars/sedstef/CVE-2021-22205-GitLab-RCE.svg) ![forks](https://img.shields.io/github/forks/sedstef/CVE-2021-22205-GitLab-RCE.svg)
@@ -50,6 +54,11 @@ principle, memory corruption. Malformed PEM data can make the read fail,
 b
 
 - [https://github.com/suominen/CVE-2026-107493](https://github.com/suominen/CVE-2026-107493) : ![starts](https://img.shields.io/github/stars/suominen/CVE-2026-107493.svg) ![forks](https://img.shields.io/github/forks/suominen/CVE-2026-107493.svg)
+
+## CVE-2026-119977
+> WordPress Core is vulnerable to Remote Code Execution in versions 4.7 through 7.1.3. This is due to predictable, web-accessible staging paths used during full-package core upgrades. This makes it possible for unauthenticated attackers to execute code on the server during the upgrade window.
+
+- [https://github.com/cyberdesserts/nuclei-detections](https://github.com/cyberdesserts/nuclei-detections) : ![starts](https://img.shields.io/github/stars/cyberdesserts/nuclei-detections.svg) ![forks](https://img.shields.io/github/forks/cyberdesserts/nuclei-detections.svg)
 
 ## CVE-2026-138480
 
@@ -113,6 +122,35 @@ When a LOCK operation is denied due to a con
 
 - [https://github.com/wangp0tato/POC_CVE-2026-42880](https://github.com/wangp0tato/POC_CVE-2026-42880) : ![starts](https://img.shields.io/github/stars/wangp0tato/POC_CVE-2026-42880.svg) ![forks](https://img.shields.io/github/forks/wangp0tato/POC_CVE-2026-42880.svg)
 
+## CVE-2026-43074
+> In the Linux kernel, the following vulnerability has been resolved:
+
+eventpoll: defer struct eventpoll free to RCU grace period
+
+In certain situations, ep_free() in eventpoll.c will kfree the epi-&gt;ep
+eventpoll struct while it still being used by another concurrent thread.
+Defer the kfree() to an RCU callback to prevent UAF.
+
+- [https://github.com/ngtuonghung/CVE-2026-43074](https://github.com/ngtuonghung/CVE-2026-43074) : ![starts](https://img.shields.io/github/stars/ngtuonghung/CVE-2026-43074.svg) ![forks](https://img.shields.io/github/forks/ngtuonghung/CVE-2026-43074.svg)
+
+## CVE-2026-43494
+> In the Linux kernel, the following vulnerability has been resolved:
+
+net/rds: reset op_nents when zerocopy page pin fails
+
+When iov_iter_get_pages2() fails in rds_message_zcopy_from_user(),
+the pinned pages are released with put_page(), and
+rm-&gt;data.op_mmp_znotifier is cleared.  But we fail to properly
+clear rm-&gt;data.op_nents.
+
+Later when rds_message_purge() is called from rds_sendmsg() the
+cleanup loop iterates over the incorrectly non zero number of
+op_nents and frees them again.
+
+Fix this by 
+
+- [https://github.com/achrafzaryouh/CVE-2026-43494](https://github.com/achrafzaryouh/CVE-2026-43494) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-43494.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-43494.svg)
+
 ## CVE-2026-43499
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -128,7 +166,15 @@ problems:
 
   1) the rbtree dequeue happens without waiter::task::pi_l
 
+- [https://github.com/MaheshSharan/CVE-2026-43499-T3_Ultra](https://github.com/MaheshSharan/CVE-2026-43499-T3_Ultra) : ![starts](https://img.shields.io/github/stars/MaheshSharan/CVE-2026-43499-T3_Ultra.svg) ![forks](https://img.shields.io/github/forks/MaheshSharan/CVE-2026-43499-T3_Ultra.svg)
+- [https://github.com/Misaka-Zhao/CVE-2026-43499-ALN](https://github.com/Misaka-Zhao/CVE-2026-43499-ALN) : ![starts](https://img.shields.io/github/stars/Misaka-Zhao/CVE-2026-43499-ALN.svg) ![forks](https://img.shields.io/github/forks/Misaka-Zhao/CVE-2026-43499-ALN.svg)
 - [https://github.com/Misaka-Zhao/CVE-2026-43499-NOP](https://github.com/Misaka-Zhao/CVE-2026-43499-NOP) : ![starts](https://img.shields.io/github/stars/Misaka-Zhao/CVE-2026-43499-NOP.svg) ![forks](https://img.shields.io/github/forks/Misaka-Zhao/CVE-2026-43499-NOP.svg)
+- [https://github.com/achrafzaryouh/CVE-2026-43499](https://github.com/achrafzaryouh/CVE-2026-43499) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-43499.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-43499.svg)
+- [https://github.com/iamcuteclaw/cve-2026-43499](https://github.com/iamcuteclaw/cve-2026-43499) : ![starts](https://img.shields.io/github/stars/iamcuteclaw/cve-2026-43499.svg) ![forks](https://img.shields.io/github/forks/iamcuteclaw/cve-2026-43499.svg)
+
+## CVE-2026-47729
+
+- [https://github.com/achrafzaryouh/CVE-2026-47729](https://github.com/achrafzaryouh/CVE-2026-47729) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-47729.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-47729.svg)
 
 ## CVE-2026-99235
 > In the Linux kernel, the following vulnerability has been resolved:
