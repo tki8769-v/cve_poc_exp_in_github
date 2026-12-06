@@ -14262,3 +14262,25 @@
 {"cve_id": "CVE-2024-6387", "ts": "2026-12-05T18:40:54Z", "type": "new_poc", "url": "https://github.com/GabrieleDattile/CVE-2024-6387"}
 {"cve_id": "CVE-2026-125615", "ts": "2026-12-05T18:40:56Z", "type": "new_poc", "url": "https://github.com/Augmaster/POC-CVE-2026-125615"}
 {"cve_id": "CVE-2025-64512", "ts": "2026-12-05T18:40:57Z", "type": "new_poc", "url": "https://github.com/frexyy8989/CVE-2025-64512-Exploit-PoC"}
+{"cve_id": "CVE-2026-109791", "ts": "2026-12-06T02:19:42Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-123265", "ts": "2026-12-06T02:20:05Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-92367", "ts": "2026-12-06T02:24:32Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-97547", "ts": "2026-12-06T02:24:42Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98447", "ts": "2026-12-06T02:24:43Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-1562", "ts": "2026-12-06T02:26:34Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2025-1562"}
+{"cve_id": "CVE-2026-141047", "ts": "2026-12-06T02:26:35Z", "type": "new_poc", "url": "https://github.com/rxsklife/CVE-2026-141047"}
+{"cve_id": "CVE-2026-107493", "ts": "2026-12-06T02:26:35Z", "type": "new_poc", "url": "https://github.com/suominen/CVE-2026-107493"}
+{"cve_id": "CVE-2026-138480", "ts": "2026-12-06T02:26:35Z", "type": "new_poc", "url": "https://github.com/rxsklife/CVE-2026-138480"}
+{"cve_id": "CVE-2026-19900", "ts": "2026-12-06T02:26:36Z", "type": "new_poc", "url": "https://github.com/K3ysTr0K3R/CVE-2026-19900"}
+{"cve_id": "CVE-2026-142698", "ts": "2026-12-06T02:26:36Z", "type": "new_poc", "url": "https://github.com/vaibhav1466/CVE-2026-142698"}
+{"cve_id": "CVE-2025-25570", "ts": "2026-12-06T02:26:36Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2025-25570"}
+{"cve_id": "CVE-2026-142700", "ts": "2026-12-06T02:26:36Z", "type": "new_poc", "url": "https://github.com/vaibhav1466/CVE-2026-142700"}
+{"cve_id": "CVE-2026-140229", "ts": "2026-12-06T02:26:37Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-140229"}
+{"cve_id": "CVE-2026-142699", "ts": "2026-12-06T02:26:37Z", "type": "new_poc", "url": "https://github.com/vaibhav1466/CVE-2026-142699"}
+{"cve_id": "CVE-2023-4911", "ts": "2026-12-06T02:26:39Z", "type": "new_poc", "url": "https://github.com/LuciaSantibanez/Looney-Tunables-Security-Lab"}
+{"cve_id": "CVE-2025-24813", "ts": "2026-12-06T02:26:40Z", "type": "new_poc", "url": "https://github.com/wazuhuserwazuh-afk/CVE-2025-24813"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-06T02:26:40Z", "type": "new_poc", "url": "https://github.com/Misaka-Zhao/CVE-2026-43499-NOP"}
+{"cve_id": "CVE-2023-6931", "ts": "2026-12-06T02:26:40Z", "type": "new_poc", "url": "https://github.com/salvere002/sony-tv-root"}
+{"cve_id": "CVE-2026-99235", "ts": "2026-12-06T02:27:00Z", "type": "new_poc", "url": "https://github.com/Aoki-Shinshi/CVE-2026-99235"}
+{"cve_id": "CVE-2026-42880", "ts": "2026-12-06T02:30:39Z", "type": "new_poc", "url": "https://github.com/wangp0tato/POC_CVE-2026-42880"}
+{"cve_id": "CVE-2026-23111", "ts": "2026-12-06T02:33:41Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-23111"}

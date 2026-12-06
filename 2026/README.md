@@ -50,6 +50,18 @@
 
 - [https://github.com/rxsklife/CVE-2026-143961](https://github.com/rxsklife/CVE-2026-143961) : ![starts](https://img.shields.io/github/stars/rxsklife/CVE-2026-143961.svg) ![forks](https://img.shields.io/github/forks/rxsklife/CVE-2026-143961.svg)
 
+## CVE-2026-142700
+
+- [https://github.com/vaibhav1466/CVE-2026-142700](https://github.com/vaibhav1466/CVE-2026-142700) : ![starts](https://img.shields.io/github/stars/vaibhav1466/CVE-2026-142700.svg) ![forks](https://img.shields.io/github/forks/vaibhav1466/CVE-2026-142700.svg)
+
+## CVE-2026-142699
+
+- [https://github.com/vaibhav1466/CVE-2026-142699](https://github.com/vaibhav1466/CVE-2026-142699) : ![starts](https://img.shields.io/github/stars/vaibhav1466/CVE-2026-142699.svg) ![forks](https://img.shields.io/github/forks/vaibhav1466/CVE-2026-142699.svg)
+
+## CVE-2026-142698
+
+- [https://github.com/vaibhav1466/CVE-2026-142698](https://github.com/vaibhav1466/CVE-2026-142698) : ![starts](https://img.shields.io/github/stars/vaibhav1466/CVE-2026-142698.svg) ![forks](https://img.shields.io/github/forks/vaibhav1466/CVE-2026-142698.svg)
+
 ## CVE-2026-142652
 
 - [https://github.com/googlesky/CVE-2026-142652](https://github.com/googlesky/CVE-2026-142652) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-142652.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-142652.svg)
@@ -98,6 +110,10 @@
 
 - [https://github.com/L3V3C0/Scan_CVE-2026-141380](https://github.com/L3V3C0/Scan_CVE-2026-141380) : ![starts](https://img.shields.io/github/stars/L3V3C0/Scan_CVE-2026-141380.svg) ![forks](https://img.shields.io/github/forks/L3V3C0/Scan_CVE-2026-141380.svg)
 
+## CVE-2026-141047
+
+- [https://github.com/rxsklife/CVE-2026-141047](https://github.com/rxsklife/CVE-2026-141047) : ![starts](https://img.shields.io/github/stars/rxsklife/CVE-2026-141047.svg) ![forks](https://img.shields.io/github/forks/rxsklife/CVE-2026-141047.svg)
+
 ## CVE-2026-140252
 
 - [https://github.com/googlesky/CVE-2026-140252](https://github.com/googlesky/CVE-2026-140252) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-140252.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-140252.svg)
@@ -137,6 +153,10 @@
 ## CVE-2026-140235
 
 - [https://github.com/googlesky/CVE-2026-140235](https://github.com/googlesky/CVE-2026-140235) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-140235.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-140235.svg)
+
+## CVE-2026-140229
+
+- [https://github.com/googlesky/CVE-2026-140229](https://github.com/googlesky/CVE-2026-140229) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-140229.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-140229.svg)
 
 ## CVE-2026-140123
 
@@ -203,6 +223,10 @@
 - [https://github.com/techdevfun/fraggate](https://github.com/techdevfun/fraggate) : ![starts](https://img.shields.io/github/stars/techdevfun/fraggate.svg) ![forks](https://img.shields.io/github/forks/techdevfun/fraggate.svg)
 
 - [https://github.com/inputloop/frag6-healer](https://github.com/inputloop/frag6-healer) : ![starts](https://img.shields.io/github/stars/inputloop/frag6-healer.svg) ![forks](https://img.shields.io/github/forks/inputloop/frag6-healer.svg)
+
+## CVE-2026-138480
+
+- [https://github.com/rxsklife/CVE-2026-138480](https://github.com/rxsklife/CVE-2026-138480) : ![starts](https://img.shields.io/github/stars/rxsklife/CVE-2026-138480.svg) ![forks](https://img.shields.io/github/forks/rxsklife/CVE-2026-138480.svg)
 
 ## CVE-2026-138445
 
@@ -6860,6 +6884,20 @@ privileges. Exploitation requir
 
 - [https://github.com/cveForge/CVE-2026-107654](https://github.com/cveForge/CVE-2026-107654) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-107654.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-107654.svg)
 
+## CVE-2026-107493
+> Issue summary: When an application passes a stack to
+PEM_X509_INFO_read_bio_ex() to add entries to, and reading fails,
+OpenSSL frees every entry in the stack, both the old ones and any new
+ones, but leaves them in the stack.
+
+Impact summary: An application that passes an existing stack to
+PEM_X509_INFO_read_bio_ex() and keeps using it after a failed read may
+use memory that was already freed. This can cause a crash or, in
+principle, memory corruption. Malformed PEM data can make the read fail,
+b
+
+- [https://github.com/suominen/CVE-2026-107493](https://github.com/suominen/CVE-2026-107493) : ![starts](https://img.shields.io/github/stars/suominen/CVE-2026-107493.svg) ![forks](https://img.shields.io/github/forks/suominen/CVE-2026-107493.svg)
+
 ## CVE-2026-107441
 > An out-of-bounds write vulnerability in the CGI program of Zyxel GS1900-24E firmware versions through 2.90(AAHK.2)C0 could allow an unauthenticated adjacent attacker  to exploit the flaw and potentially execute OS commands via a crafted HTTP request.
 
@@ -8461,6 +8499,24 @@ and sizeof(struct smb2_file_stream_info) + 7 * 2 for the trailing
 buffer, the terminator 
 
 - [https://github.com/googlesky/CVE-2026-99273](https://github.com/googlesky/CVE-2026-99273) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-99273.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-99273.svg)
+
+## CVE-2026-99235
+> In the Linux kernel, the following vulnerability has been resolved:
+
+tracing: Save the event file instead of the compatible histogram
+
+create_field_var_hist() creates a histogram on the matched event to
+supply a field variable, and records it on the target so it can be torn
+down later:
+
+	hist_data = find_compatible_hist(target_hist_data, file);
+	...
+	/* Save the compatible histogram information */
+	var_hist-&gt;hist_data = hist_data;
+
+hist_data is not the histogram it creates. It is one that was al
+
+- [https://github.com/Aoki-Shinshi/CVE-2026-99235](https://github.com/Aoki-Shinshi/CVE-2026-99235) : ![starts](https://img.shields.io/github/stars/Aoki-Shinshi/CVE-2026-99235.svg) ![forks](https://img.shields.io/github/forks/Aoki-Shinshi/CVE-2026-99235.svg)
 
 ## CVE-2026-99233
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -12413,6 +12469,7 @@ CVE-2025-32907 addressed memory amplification when a client repeated the same ra
 - [https://github.com/romain-deperne/CVE-2026-77262](https://github.com/romain-deperne/CVE-2026-77262) : ![starts](https://img.shields.io/github/stars/romain-deperne/CVE-2026-77262.svg) ![forks](https://img.shields.io/github/forks/romain-deperne/CVE-2026-77262.svg)
 
 ## CVE-2026-77230
+> Camunda 8.8.0 before 8.8.47, 8.9.0 before 8.9.29, 8.10.0 before 8.10.10, and 8.11.0-alpha1 contain an insecure deserialization vulnerability in the persistent web session feature, which stores session attributes as Java-serialized data in secondary storage and deserializes them via an ObjectInputStream without an ObjectInputFilter. Attackers with write access to the web session index, such as an unauthenticated Elasticsearch cluster deployed via Camunda&#x27;s docker-compose files, can plant a crafte
 
 - [https://github.com/googlesky/CVE-2026-77230](https://github.com/googlesky/CVE-2026-77230) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-77230.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-77230.svg)
 
@@ -21103,6 +21160,8 @@ remove_waiter() to cure those problems.
 
 - [https://github.com/felix021/ghostlock](https://github.com/felix021/ghostlock) : ![starts](https://img.shields.io/github/stars/felix021/ghostlock.svg) ![forks](https://img.shields.io/github/forks/felix021/ghostlock.svg)
 
+- [https://github.com/Misaka-Zhao/CVE-2026-43499-NOP](https://github.com/Misaka-Zhao/CVE-2026-43499-NOP) : ![starts](https://img.shields.io/github/stars/Misaka-Zhao/CVE-2026-43499-NOP.svg) ![forks](https://img.shields.io/github/forks/Misaka-Zhao/CVE-2026-43499-NOP.svg)
+
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:
 
@@ -21563,6 +21622,8 @@ Defer the kfree() to an RCU callback to prevent UAF.
  Argo CD is a declarative, GitOps continuous delivery tool for Kubernetes. From versions 3.2.0 to before 3.2.11 and 3.3.0 to before 3.3.9, there is a missing authorization and data-masking gap in Argo CD's ServerSideDiff endpoint that allows an attacker with read-only access to extract plaintext Kubernetes Secret data from etcd via the Kubernetes API server's Server-Side Apply dry-run mechanism. This issue has been patched in versions 3.2.11 and 3.3.9.
 
 - [https://github.com/HAERIN-L/POC_CVE-2026-42880](https://github.com/HAERIN-L/POC_CVE-2026-42880) : ![starts](https://img.shields.io/github/stars/HAERIN-L/POC_CVE-2026-42880.svg) ![forks](https://img.shields.io/github/forks/HAERIN-L/POC_CVE-2026-42880.svg)
+
+- [https://github.com/wangp0tato/POC_CVE-2026-42880](https://github.com/wangp0tato/POC_CVE-2026-42880) : ![starts](https://img.shields.io/github/stars/wangp0tato/POC_CVE-2026-42880.svg) ![forks](https://img.shields.io/github/forks/wangp0tato/POC_CVE-2026-42880.svg)
 
 ## CVE-2026-42879
  FacturaScripts is an open source accounting and invoicing software. In 2025.81 and earlier, an authenticated unrestricted file upload vulnerability exists in FacturaScripts' product image upload functionality. An attacker with valid credentials can upload a PHP file disguised as a GIF image (using a GIF89a header), bypassing MIME type validation. The file is stored with its original extension, including executable extensions such as .php. The vulnerability exists the addImageAction() method of Core/Lib/ExtendedController/ProductImagesTrait.php.
@@ -28365,6 +28426,8 @@ skip active elements, process inactive ones.
 
 - [https://github.com/ashrafzaryouh/CVE-2026-23111](https://github.com/ashrafzaryouh/CVE-2026-23111) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-23111.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-23111.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-23111](https://github.com/achrafzaryouh/CVE-2026-23111) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-23111.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-23111.svg)
+
 ## CVE-2026-23010
  In the Linux kernel, the following vulnerability has been resolved:
 
@@ -30142,6 +30205,8 @@ Note: Cisco has assigned this security advisory a Security Impact Rating (SIR) o
  A vulnerability was identified in LB-LINK X-PRO 1.0.22-20231206. The impacted element is an unknown function of the file /etc/shadow. The manipulation leads to hard-coded credentials. It is possible to initiate the attack remotely. A high degree of complexity is needed for the attack. The exploitability is regarded as difficult. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.
 
 - [https://github.com/on3sk-0x1/cve-2026-19900-PoC](https://github.com/on3sk-0x1/cve-2026-19900-PoC) : ![starts](https://img.shields.io/github/stars/on3sk-0x1/cve-2026-19900-PoC.svg) ![forks](https://img.shields.io/github/forks/on3sk-0x1/cve-2026-19900-PoC.svg)
+
+- [https://github.com/K3ysTr0K3R/CVE-2026-19900](https://github.com/K3ysTr0K3R/CVE-2026-19900) : ![starts](https://img.shields.io/github/stars/K3ysTr0K3R/CVE-2026-19900.svg) ![forks](https://img.shields.io/github/forks/K3ysTr0K3R/CVE-2026-19900.svg)
 
 ## CVE-2026-19874
  A heap-based buffer overflow vulnerability exists in Konami's Metal Gear Online 3, originating from improper validation of lobby data fields related to kicked players. The affected function processes a list of kicked player identifiers using the lobby data key "kick_num" to determine the number of entries, and individual kicked player IDs supplied via keys in the format "kicked_id_%i". The function does not validate that "kick_num" falls within the expected bounds. The game design limits matches to a maximum of 16 players, and the corresponding buffer for storing kicked player IDs is sized accordingly. If "kick_num" exceeds this limit, the function continues writing the provided player IDs past the end of the intended buffer and into adjacent memory regions. These adjacent regions contain Steam callback handler structures responsible for processing lobby data updates, lobby messages, and other related events. By supplying an oversized "kick_num" value and appropriate "kicked_id_%i" fields, an attacker can overwrite fields within the callback handler structures, including function pointers and callback argument values. Successful exploitation may enable control-flow hijacking, potentially allowing arbitrary code execution within the game process.

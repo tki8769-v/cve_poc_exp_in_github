@@ -10179,6 +10179,10 @@ required additional sanitizing to prevent a stored XSS risk.
 
 - [https://github.com/secmuzz/CVE-2025-25612](https://github.com/secmuzz/CVE-2025-25612) : ![starts](https://img.shields.io/github/stars/secmuzz/CVE-2025-25612.svg) ![forks](https://img.shields.io/github/forks/secmuzz/CVE-2025-25612.svg)
 
+## CVE-2025-25570
+
+- [https://github.com/Jonathan1010/CVE-2025-25570](https://github.com/Jonathan1010/CVE-2025-25570) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-25570.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-25570.svg)
+
 ## CVE-2025-25461
  A Stored Cross-Site Scripting (XSS) vulnerability exists in SeedDMS 6.0.29. A user or rogue admin with the "Add Category" permission can inject a malicious XSS payload into the category name field. When a document is subsequently associated with this category, the payload is stored on the server and rendered without proper sanitization or output encoding. This results in the XSS payload executing in the browser of any user who views the document.
 
@@ -10596,6 +10600,8 @@ Users are recommended to upgrade to version 11.0.3, 10.1.35 or 9.0.99, which fix
 - [https://github.com/alinaclark672377250/CVE-2025-24813](https://github.com/alinaclark672377250/CVE-2025-24813) : ![starts](https://img.shields.io/github/stars/alinaclark672377250/CVE-2025-24813.svg) ![forks](https://img.shields.io/github/forks/alinaclark672377250/CVE-2025-24813.svg)
 
 - [https://github.com/johnyProDev/CVE-2025-24813-PoC](https://github.com/johnyProDev/CVE-2025-24813-PoC) : ![starts](https://img.shields.io/github/stars/johnyProDev/CVE-2025-24813-PoC.svg) ![forks](https://img.shields.io/github/forks/johnyProDev/CVE-2025-24813-PoC.svg)
+
+- [https://github.com/wazuhuserwazuh-afk/CVE-2025-24813](https://github.com/wazuhuserwazuh-afk/CVE-2025-24813) : ![starts](https://img.shields.io/github/stars/wazuhuserwazuh-afk/CVE-2025-24813.svg) ![forks](https://img.shields.io/github/forks/wazuhuserwazuh-afk/CVE-2025-24813.svg)
 
 ## CVE-2025-24801
  GLPI is a free asset and IT management software package. An authenticated user can upload and force the execution of *.php files located on the GLPI server. This vulnerability is fixed in 10.0.18.
@@ -15678,6 +15684,8 @@ systems.
  The Recover WooCommerce Cart Abandonment, Newsletter, Email Marketing, Marketing Automation By FunnelKit plugin for WordPress is vulnerable to unauthorized arbitrary plugin installation due to a missing capability check on the install_or_activate_addon_plugins() function and a weak nonce hash in all versions up to, and including, 3.5.3. This makes it possible for unauthenticated attackers to install arbitrary plugins on the site that can be leveraged to further infect a vulnerable site.
 
 - [https://github.com/gmh5225/CVE-2025-1562](https://github.com/gmh5225/CVE-2025-1562) : ![starts](https://img.shields.io/github/stars/gmh5225/CVE-2025-1562.svg) ![forks](https://img.shields.io/github/forks/gmh5225/CVE-2025-1562.svg)
+
+- [https://github.com/Jonathan1010/CVE-2025-1562](https://github.com/Jonathan1010/CVE-2025-1562) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-1562.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-1562.svg)
 
 ## CVE-2025-1550
  The Keras Model.load_model function permits arbitrary code execution, even with safe_mode=True, through a manually constructed, malicious .keras archive. By altering the config.json file within the archive, an attacker can specify arbitrary Python modules and functions, along with their arguments, to be loaded and executed during model loading.
