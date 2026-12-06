@@ -14365,3 +14365,13 @@
 {"cve_id": "CVE-2026-136858", "ts": "2026-12-06T14:35:47Z", "type": "new_poc", "url": "https://github.com/foxcornlab/teamcity-scanner"}
 {"cve_id": "CVE-2026-46333", "ts": "2026-12-06T14:40:36Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-46333"}
 {"cve_id": "CVE-2026-46242", "ts": "2026-12-06T14:40:43Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-46242"}
+{"cve_id": "CVE-2026-104943", "ts": "2026-12-06T14:47:03Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-109791", "ts": "2026-12-06T14:47:14Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-123265", "ts": "2026-12-06T14:47:56Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135153", "ts": "2026-12-06T14:51:11Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-69698", "ts": "2026-12-06T14:54:42Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-92367", "ts": "2026-12-06T14:55:48Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-97547", "ts": "2026-12-06T14:56:05Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98447", "ts": "2026-12-06T14:56:07Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-44578", "ts": "2026-12-06T15:05:39Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-44578"}
+{"cve_id": "CVE-2026-53361", "ts": "2026-12-06T15:05:46Z", "type": "new_poc", "url": "https://github.com/fvhfn-ai/CVE-2026-53361"}

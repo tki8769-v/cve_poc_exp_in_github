@@ -391,6 +391,10 @@ problems:
 - [https://github.com/achrafzaryouh/CVE-2026-43499](https://github.com/achrafzaryouh/CVE-2026-43499) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-43499.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-43499.svg)
 - [https://github.com/iamcuteclaw/cve-2026-43499](https://github.com/iamcuteclaw/cve-2026-43499) : ![starts](https://img.shields.io/github/stars/iamcuteclaw/cve-2026-43499.svg) ![forks](https://img.shields.io/github/forks/iamcuteclaw/cve-2026-43499.svg)
 
+## CVE-2026-44578
+
+- [https://github.com/achrafzaryouh/CVE-2026-44578](https://github.com/achrafzaryouh/CVE-2026-44578) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-44578.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-44578.svg)
+
 ## CVE-2026-46242
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -425,6 +429,22 @@ check various other thi
 ## CVE-2026-47729
 
 - [https://github.com/achrafzaryouh/CVE-2026-47729](https://github.com/achrafzaryouh/CVE-2026-47729) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-47729.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-47729.svg)
+
+## CVE-2026-53361
+> In the Linux kernel, the following vulnerability has been resolved:
+
+af_unix: Set gc_in_progress to true in unix_gc().
+
+Igor Ushakov reported that unix_gc() could run with gc_in_progress
+being false if the work is scheduled while running:
+
+  Thread 1         Thread 2                     Thread 3
+  --------         --------                     --------
+                   unix_schedule_gc()           unix_schedule_gc()
+                   `- if (!gc_in_progress)      `- if (!gc_in_progress)
+       
+
+- [https://github.com/fvhfn-ai/CVE-2026-53361](https://github.com/fvhfn-ai/CVE-2026-53361) : ![starts](https://img.shields.io/github/stars/fvhfn-ai/CVE-2026-53361.svg) ![forks](https://img.shields.io/github/forks/fvhfn-ai/CVE-2026-53361.svg)
 
 ## CVE-2026-58882
 > In decodeWapPdu of WapPushOverSms.java, there is a possible out of bounds read due to an integer overflow. This could lead to a remote denial of service with no additional execution privileges needed. User interaction is not needed for exploitation.

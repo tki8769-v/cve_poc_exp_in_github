@@ -17465,6 +17465,8 @@ Let's set gc_in_progress to true in unix_gc().
 
 - [https://github.com/woshigenm/CVE-2026-53361](https://github.com/woshigenm/CVE-2026-53361) : ![starts](https://img.shields.io/github/stars/woshigenm/CVE-2026-53361.svg) ![forks](https://img.shields.io/github/forks/woshigenm/CVE-2026-53361.svg)
 
+- [https://github.com/fvhfn-ai/CVE-2026-53361](https://github.com/fvhfn-ai/CVE-2026-53361) : ![starts](https://img.shields.io/github/stars/fvhfn-ai/CVE-2026-53361.svg) ![forks](https://img.shields.io/github/forks/fvhfn-ai/CVE-2026-53361.svg)
+
 ## CVE-2026-53360
  In the Linux kernel, the following vulnerability has been resolved:
 
@@ -20215,6 +20217,8 @@ Not affected:
 - [https://github.com/panchocosil/verify-ghsa-c4j6-fc7j-m34r](https://github.com/panchocosil/verify-ghsa-c4j6-fc7j-m34r) : ![starts](https://img.shields.io/github/stars/panchocosil/verify-ghsa-c4j6-fc7j-m34r.svg) ![forks](https://img.shields.io/github/forks/panchocosil/verify-ghsa-c4j6-fc7j-m34r.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-44578](https://github.com/ashrafzaryouh/CVE-2026-44578) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-44578.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-44578.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-44578](https://github.com/achrafzaryouh/CVE-2026-44578) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-44578.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-44578.svg)
 
 ## CVE-2026-44577
  Next.js is a React framework for building full-stack web applications. From 10.0.0 to before 15.5.16 and 16.2.5, when self-hosting Next.js with the default image loader, the Image Optimization API fetches local images entirely into memory without enforcing a maximum size limit. An attacker could cause out-of-memory conditions by requesting large local assets from the /_next/image endpoint that match the images.localPatterns configuration (by default, all patterns are allowed). This vulnerability is fixed in 15.5.16 and 16.2.5.
