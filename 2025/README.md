@@ -12789,6 +12789,8 @@ The specific flaw exists within the handling of symbolic links in ZIP files. Cra
 
 - [https://github.com/OkBruh/erratum4193794-ounce](https://github.com/OkBruh/erratum4193794-ounce) : ![starts](https://img.shields.io/github/stars/OkBruh/erratum4193794-ounce.svg) ![forks](https://img.shields.io/github/forks/OkBruh/erratum4193794-ounce.svg)
 
+- [https://github.com/SiteRegionTRfreeServer/HUKOYEN](https://github.com/SiteRegionTRfreeServer/HUKOYEN) : ![starts](https://img.shields.io/github/stars/SiteRegionTRfreeServer/HUKOYEN.svg) ![forks](https://img.shields.io/github/forks/SiteRegionTRfreeServer/HUKOYEN.svg)
+
 ## CVE-2025-10230
  A flaw was found in Samba, in the front-end WINS hook handling: NetBIOS names from registration packets are passed to a shell without proper validation or escaping. Unsanitized NetBIOS name data from WINS registration packets are inserted into a shell command and executed by the Samba Active Directory Domain Controller’s wins hook, allowing an unauthenticated network attacker to achieve remote command execution as the Samba process.
 

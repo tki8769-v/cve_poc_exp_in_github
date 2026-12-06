@@ -1750,6 +1750,10 @@
 
 - [https://github.com/johnyProDev/CVE-2021-44228-Study](https://github.com/johnyProDev/CVE-2021-44228-Study) : ![starts](https://img.shields.io/github/stars/johnyProDev/CVE-2021-44228-Study.svg) ![forks](https://img.shields.io/github/forks/johnyProDev/CVE-2021-44228-Study.svg)
 
+- [https://github.com/Sardrji/HTB-Threat-Hunting-DNS](https://github.com/Sardrji/HTB-Threat-Hunting-DNS) : ![starts](https://img.shields.io/github/stars/Sardrji/HTB-Threat-Hunting-DNS.svg) ![forks](https://img.shields.io/github/forks/Sardrji/HTB-Threat-Hunting-DNS.svg)
+
+- [https://github.com/shenmi-666/load-kernel-module](https://github.com/shenmi-666/load-kernel-module) : ![starts](https://img.shields.io/github/stars/shenmi-666/load-kernel-module.svg) ![forks](https://img.shields.io/github/forks/shenmi-666/load-kernel-module.svg)
+
 ## CVE-2021-44217
  In Ericsson CodeChecker through 6.18.0, a Stored Cross-site scripting (XSS) vulnerability in the comments component of the reports viewer allows remote attackers to inject arbitrary web script or HTML via the POST JSON data of the /CodeCheckerService API.
 

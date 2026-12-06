@@ -2688,6 +2688,10 @@ The vulnerability is limited to the ROOT (default) web application.
 
 - [https://github.com/Zone1-Z/CVE-2023-40989](https://github.com/Zone1-Z/CVE-2023-40989) : ![starts](https://img.shields.io/github/stars/Zone1-Z/CVE-2023-40989.svg) ![forks](https://img.shields.io/github/forks/Zone1-Z/CVE-2023-40989.svg)
 
+## CVE-2023-40949
+
+- [https://github.com/u84u/smsofdeath](https://github.com/u84u/smsofdeath) : ![starts](https://img.shields.io/github/stars/u84u/smsofdeath.svg) ![forks](https://img.shields.io/github/forks/u84u/smsofdeath.svg)
+
 ## CVE-2023-40933
  A SQL injection vulnerability in Nagios XI v5.11.1 and below allows authenticated attackers with announcement banner configuration privileges to execute arbitrary SQL commands via the ID parameter sent to the update_banner_message() function.
 
@@ -10513,6 +10517,10 @@ Improper file stream access in /desktop_app/file.ajax.php?action=uploadfile in B
 - [https://github.com/thedarknessdied/WAGO-CVE-2023-1698](https://github.com/thedarknessdied/WAGO-CVE-2023-1698) : ![starts](https://img.shields.io/github/stars/thedarknessdied/WAGO-CVE-2023-1698.svg) ![forks](https://img.shields.io/github/forks/thedarknessdied/WAGO-CVE-2023-1698.svg)
 
 - [https://github.com/deIndra/CVE-2023-1698](https://github.com/deIndra/CVE-2023-1698) : ![starts](https://img.shields.io/github/stars/deIndra/CVE-2023-1698.svg) ![forks](https://img.shields.io/github/forks/deIndra/CVE-2023-1698.svg)
+
+## CVE-2023-1679
+
+- [https://github.com/gabgab1209/FanControl.ThinkPadECPlugin](https://github.com/gabgab1209/FanControl.ThinkPadECPlugin) : ![starts](https://img.shields.io/github/stars/gabgab1209/FanControl.ThinkPadECPlugin.svg) ![forks](https://img.shields.io/github/forks/gabgab1209/FanControl.ThinkPadECPlugin.svg)
 
 ## CVE-2023-1671
  A pre-auth command injection vulnerability in the warn-proceed handler of Sophos Web Appliance older than version 4.3.10.4 allows execution of arbitrary code.
