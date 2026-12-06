@@ -15,6 +15,14 @@
 
 - [https://github.com/syrex1013/CVE-2026-2031226](https://github.com/syrex1013/CVE-2026-2031226) : ![starts](https://img.shields.io/github/stars/syrex1013/CVE-2026-2031226.svg) ![forks](https://img.shields.io/github/forks/syrex1013/CVE-2026-2031226.svg)
 
+## CVE-2026-145801
+
+- [https://github.com/D7EAD/CVE-2026-145801](https://github.com/D7EAD/CVE-2026-145801) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-145801.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-145801.svg)
+
+## CVE-2026-145800
+
+- [https://github.com/D7EAD/CVE-2026-145800](https://github.com/D7EAD/CVE-2026-145800) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-145800.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-145800.svg)
+
 ## CVE-2026-145364
 
 - [https://github.com/googlesky/CVE-2026-145364](https://github.com/googlesky/CVE-2026-145364) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-145364.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-145364.svg)
@@ -12702,6 +12710,8 @@ This vulnerability is due to the use of persistent cookies. Additionally, there 
 - [https://github.com/foxcornlab/cisco-expressway-scanner](https://github.com/foxcornlab/cisco-expressway-scanner) : ![starts](https://img.shields.io/github/stars/foxcornlab/cisco-expressway-scanner.svg) ![forks](https://img.shields.io/github/forks/foxcornlab/cisco-expressway-scanner.svg)
 
 - [https://github.com/cveForge/CVE-2026-76466](https://github.com/cveForge/CVE-2026-76466) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-76466.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-76466.svg)
+
+- [https://github.com/dinosn/cve-2026-76466](https://github.com/dinosn/cve-2026-76466) : ![starts](https://img.shields.io/github/stars/dinosn/cve-2026-76466.svg) ![forks](https://img.shields.io/github/forks/dinosn/cve-2026-76466.svg)
 
 ## CVE-2026-76461
  A vulnerability in the email parsing of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to execute arbitrary commands with root privileges on the underlying operating system.
@@ -27595,6 +27605,8 @@ This issue was fixed in 3.18.4.
  MarkUs is a web application for the submission and grading of student assignments. Prior to 2.9.1, instructors are able to upload a zip file to create an assignment from an exported configuration (courses/:course_id/assignments/upload_config_files). The uploaded zip file entry names are used to create paths to write files to disk without checking these paths. This vulnerability is fixed in 2.9.1.
 
 - [https://github.com/ustr/CVE-2026-25057](https://github.com/ustr/CVE-2026-25057) : ![starts](https://img.shields.io/github/stars/ustr/CVE-2026-25057.svg) ![forks](https://img.shields.io/github/forks/ustr/CVE-2026-25057.svg)
+
+- [https://github.com/rizfol/CVE-2026-25057](https://github.com/rizfol/CVE-2026-25057) : ![starts](https://img.shields.io/github/stars/rizfol/CVE-2026-25057.svg) ![forks](https://img.shields.io/github/forks/rizfol/CVE-2026-25057.svg)
 
 ## CVE-2026-25053
  n8n is an open source workflow automation platform. Prior to versions 1.123.10 and 2.5.0, vulnerabilities in the Git node allowed authenticated users with permission to create or modify workflows to execute arbitrary system commands or read arbitrary files on the n8n host. This issue has been patched in versions 1.123.10 and 2.5.0.
@@ -92853,6 +92865,8 @@ UPDATE August 10, 2021: Microsoft has completed the investigation and has releas
 - [https://github.com/HanaBouikni/Volatility3-Forensics-Incident-Response](https://github.com/HanaBouikni/Volatility3-Forensics-Incident-Response) : ![starts](https://img.shields.io/github/stars/HanaBouikni/Volatility3-Forensics-Incident-Response.svg) ![forks](https://img.shields.io/github/forks/HanaBouikni/Volatility3-Forensics-Incident-Response.svg)
 
 - [https://github.com/googlesky/CVE-2021-3156](https://github.com/googlesky/CVE-2021-3156) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2021-3156.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2021-3156.svg)
+
+- [https://github.com/Tkien207/CVE-2021-3156](https://github.com/Tkien207/CVE-2021-3156) : ![starts](https://img.shields.io/github/stars/Tkien207/CVE-2021-3156.svg) ![forks](https://img.shields.io/github/forks/Tkien207/CVE-2021-3156.svg)
 
 ## CVE-2021-3138
  In Discourse 2.7.0 through beta1, a rate-limit bypass leads to a bypass of the 2FA requirement for certain forms.

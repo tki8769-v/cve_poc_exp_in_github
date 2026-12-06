@@ -7,6 +7,10 @@
 
 - [https://github.com/sedstef/CVE-2021-22205-GitLab-RCE](https://github.com/sedstef/CVE-2021-22205-GitLab-RCE) : ![starts](https://img.shields.io/github/stars/sedstef/CVE-2021-22205-GitLab-RCE.svg) ![forks](https://img.shields.io/github/forks/sedstef/CVE-2021-22205-GitLab-RCE.svg)
 
+## CVE-2021-3156
+
+- [https://github.com/Tkien207/CVE-2021-3156](https://github.com/Tkien207/CVE-2021-3156) : ![starts](https://img.shields.io/github/stars/Tkien207/CVE-2021-3156.svg) ![forks](https://img.shields.io/github/forks/Tkien207/CVE-2021-3156.svg)
+
 ## CVE-2021-44228
 
 - [https://github.com/Sardrji/HTB-Threat-Hunting-DNS](https://github.com/Sardrji/HTB-Threat-Hunting-DNS) : ![starts](https://img.shields.io/github/stars/Sardrji/HTB-Threat-Hunting-DNS.svg) ![forks](https://img.shields.io/github/forks/Sardrji/HTB-Threat-Hunting-DNS.svg)
@@ -293,6 +297,14 @@ In non-thread-safe builds, a diagnostic written to a file-based error_log during
 
 - [https://github.com/vaibhav1466/CVE-2026-142700](https://github.com/vaibhav1466/CVE-2026-142700) : ![starts](https://img.shields.io/github/stars/vaibhav1466/CVE-2026-142700.svg) ![forks](https://img.shields.io/github/forks/vaibhav1466/CVE-2026-142700.svg)
 
+## CVE-2026-145800
+
+- [https://github.com/D7EAD/CVE-2026-145800](https://github.com/D7EAD/CVE-2026-145800) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-145800.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-145800.svg)
+
+## CVE-2026-145801
+
+- [https://github.com/D7EAD/CVE-2026-145801](https://github.com/D7EAD/CVE-2026-145801) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-145801.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-145801.svg)
+
 ## CVE-2026-1492
 
 - [https://github.com/Jonathan1010/CVE-2026-1492](https://github.com/Jonathan1010/CVE-2026-1492) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-1492.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-1492.svg)
@@ -320,6 +332,10 @@ catchall map elements that were deactivated during a failed transaction.
 It should skip elements that
 
 - [https://github.com/achrafzaryouh/CVE-2026-23111](https://github.com/achrafzaryouh/CVE-2026-23111) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-23111.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-23111.svg)
+
+## CVE-2026-25057
+
+- [https://github.com/rizfol/CVE-2026-25057](https://github.com/rizfol/CVE-2026-25057) : ![starts](https://img.shields.io/github/stars/rizfol/CVE-2026-25057.svg) ![forks](https://img.shields.io/github/forks/rizfol/CVE-2026-25057.svg)
 
 ## CVE-2026-31402
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -454,6 +470,13 @@ being false if the work is scheduled while running:
 ## CVE-2026-64883
 
 - [https://github.com/Oramkz/CVE-2026-64883](https://github.com/Oramkz/CVE-2026-64883) : ![starts](https://img.shields.io/github/stars/Oramkz/CVE-2026-64883.svg) ![forks](https://img.shields.io/github/forks/Oramkz/CVE-2026-64883.svg)
+
+## CVE-2026-76466
+> A vulnerability in the database service feature of Cisco Expressway Series could allow an unauthenticated, remote attacker with network access to a Cisco Expressway device to execute arbitrary operating system commands as&amp;nbsp;root.
+
+This vulnerability is due to the use of persistent cookies. Additionally, there is insufficient validation of client certificates when the TLS Verify Mode is set to Enabled for clustering, which means that client certificates are not validated. An attacker with po
+
+- [https://github.com/dinosn/cve-2026-76466](https://github.com/dinosn/cve-2026-76466) : ![starts](https://img.shields.io/github/stars/dinosn/cve-2026-76466.svg) ![forks](https://img.shields.io/github/forks/dinosn/cve-2026-76466.svg)
 
 ## CVE-2026-99235
 > In the Linux kernel, the following vulnerability has been resolved:
