@@ -4683,6 +4683,10 @@ use after free.
 
 - [https://github.com/IOActive/AOSP-DownloadProviderDbDumperSQLiLimit](https://github.com/IOActive/AOSP-DownloadProviderDbDumperSQLiLimit) : ![starts](https://img.shields.io/github/stars/IOActive/AOSP-DownloadProviderDbDumperSQLiLimit.svg) ![forks](https://img.shields.io/github/forks/IOActive/AOSP-DownloadProviderDbDumperSQLiLimit.svg)
 
+## CVE-2019-2181
+
+- [https://github.com/R0rt1z2/CVE-2019-2181-FireOS](https://github.com/R0rt1z2/CVE-2019-2181-FireOS) : ![starts](https://img.shields.io/github/stars/R0rt1z2/CVE-2019-2181-FireOS.svg) ![forks](https://img.shields.io/github/forks/R0rt1z2/CVE-2019-2181-FireOS.svg)
+
 ## CVE-2019-2107
  In ihevcd_parse_pps of ihevcd_parse_headers.c, there is a possible out of bounds write due to a missing bounds check. This could lead to remote code execution with no additional execution privileges needed. User interaction is needed for exploitation. Product: Android. Versions: Android-7.0 Android-7.1.1 Android-7.1.2 Android-8.0 Android-8.1 Android-9. Android ID: A-130024844.
 

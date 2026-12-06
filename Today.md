@@ -3,6 +3,10 @@
 
 - [https://github.com/achrafzaryouh/CVE-2014-0160](https://github.com/achrafzaryouh/CVE-2014-0160) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2014-0160.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2014-0160.svg)
 
+## CVE-2019-2181
+
+- [https://github.com/R0rt1z2/CVE-2019-2181-FireOS](https://github.com/R0rt1z2/CVE-2019-2181-FireOS) : ![starts](https://img.shields.io/github/stars/R0rt1z2/CVE-2019-2181-FireOS.svg) ![forks](https://img.shields.io/github/forks/R0rt1z2/CVE-2019-2181-FireOS.svg)
+
 ## CVE-2021-22205
 
 - [https://github.com/sedstef/CVE-2021-22205-GitLab-RCE](https://github.com/sedstef/CVE-2021-22205-GitLab-RCE) : ![starts](https://img.shields.io/github/stars/sedstef/CVE-2021-22205-GitLab-RCE.svg) ![forks](https://img.shields.io/github/forks/sedstef/CVE-2021-22205-GitLab-RCE.svg)
@@ -11,10 +15,18 @@
 
 - [https://github.com/Tkien207/CVE-2021-3156](https://github.com/Tkien207/CVE-2021-3156) : ![starts](https://img.shields.io/github/stars/Tkien207/CVE-2021-3156.svg) ![forks](https://img.shields.io/github/forks/Tkien207/CVE-2021-3156.svg)
 
+## CVE-2021-40346
+
+- [https://github.com/Lumyos/CVE-2021-40346](https://github.com/Lumyos/CVE-2021-40346) : ![starts](https://img.shields.io/github/stars/Lumyos/CVE-2021-40346.svg) ![forks](https://img.shields.io/github/forks/Lumyos/CVE-2021-40346.svg)
+
 ## CVE-2021-44228
 
 - [https://github.com/Sardrji/HTB-Threat-Hunting-DNS](https://github.com/Sardrji/HTB-Threat-Hunting-DNS) : ![starts](https://img.shields.io/github/stars/Sardrji/HTB-Threat-Hunting-DNS.svg) ![forks](https://img.shields.io/github/forks/Sardrji/HTB-Threat-Hunting-DNS.svg)
 - [https://github.com/shenmi-666/load-kernel-module](https://github.com/shenmi-666/load-kernel-module) : ![starts](https://img.shields.io/github/stars/shenmi-666/load-kernel-module.svg) ![forks](https://img.shields.io/github/forks/shenmi-666/load-kernel-module.svg)
+
+## CVE-2022-22706
+
+- [https://github.com/color88/CVE-2022-22706-CVE-2026-43499-y70t-app](https://github.com/color88/CVE-2022-22706-CVE-2026-43499-y70t-app) : ![starts](https://img.shields.io/github/stars/color88/CVE-2022-22706-CVE-2026-43499-y70t-app.svg) ![forks](https://img.shields.io/github/forks/color88/CVE-2022-22706-CVE-2026-43499-y70t-app.svg)
 
 ## CVE-2023-1679
 
@@ -76,6 +88,11 @@ We recommend upgrading past commit 382c27f4ed28f803b1f1473ac2d8db0afc795a1b.
 > GPUStack is an open-source GPU cluster manager for AI model serving and GPU instance provisioning. Prior to 2.2.0, get_current_user in gpustack/api/auth.py treated a loopback request source as the built-in administrator when force_auth_localhost was false, which was the default. A remote request could appear to originate from 127.0.0.1 because client_ip_getter accepted a same-host reverse proxy peer or a client-supplied X-GPUStack-Real-IP loopback value. The bypass allowed unauthenticated admini
 
 - [https://github.com/Jonathan1010/CVE-2026-102895](https://github.com/Jonathan1010/CVE-2026-102895) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-102895.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-102895.svg)
+
+## CVE-2026-103085
+> Improper Access Control vulnerability in WP User Manager WP User Manager wp-user-manager allows Privilege Abuse.This issue affects WP User Manager: from n/a through 2.9.20.
+
+- [https://github.com/pjdelgadov/CVE-2026-103085-WP-User-Manager](https://github.com/pjdelgadov/CVE-2026-103085-WP-User-Manager) : ![starts](https://img.shields.io/github/stars/pjdelgadov/CVE-2026-103085-WP-User-Manager.svg) ![forks](https://img.shields.io/github/forks/pjdelgadov/CVE-2026-103085-WP-User-Manager.svg)
 
 ## CVE-2026-103956
 > Missing authentication for critical function in the authentication dependency in Loom for AWS before 1.6.1 allowed remote actors to obtain super-admin authority over the agent control plane, including registering tool servers, reading stored integration credentials, and rewriting the IAM role policies attached to managed agent roles, via any request to the application API in a deployment where no identity provider is configured.
@@ -252,6 +269,15 @@ In non-thread-safe builds, a diagnostic written to a file-based error_log during
 
 - [https://github.com/Hakchandara/CVE-2026-129496-PHP](https://github.com/Hakchandara/CVE-2026-129496-PHP) : ![starts](https://img.shields.io/github/stars/Hakchandara/CVE-2026-129496-PHP.svg) ![forks](https://img.shields.io/github/forks/Hakchandara/CVE-2026-129496-PHP.svg)
 
+## CVE-2026-133199
+> Incorrect privilege assignment in the user and group reconciliation logic in AWS ssosync before 2.9.5 might allow an authenticated remote user who is assigned a reused Google Workspace e-mail address or group name to inherit the IAM Identity Center group memberships and permission set assignments of a previously synchronized, unrelated identity, via automatic synchronization of that Google Workspace account or group.
+
+
+
+To remediate this issue, users should upgrade to version 2.9.5 or later.
+
+- [https://github.com/sarath-krishna-prasad/ssosync-reuse-audit](https://github.com/sarath-krishna-prasad/ssosync-reuse-audit) : ![starts](https://img.shields.io/github/stars/sarath-krishna-prasad/ssosync-reuse-audit.svg) ![forks](https://img.shields.io/github/forks/sarath-krishna-prasad/ssosync-reuse-audit.svg)
+
 ## CVE-2026-133968
 > monailabel (aka MONAI Label) before 0.8.6 allows directory traversal, with resultant remote code execution, via the image parameter to the PUT /datastore/image endpoint, as exploited in the wild starting in September 2026.
 
@@ -297,6 +323,14 @@ In non-thread-safe builds, a diagnostic written to a file-based error_log during
 
 - [https://github.com/vaibhav1466/CVE-2026-142700](https://github.com/vaibhav1466/CVE-2026-142700) : ![starts](https://img.shields.io/github/stars/vaibhav1466/CVE-2026-142700.svg) ![forks](https://img.shields.io/github/forks/vaibhav1466/CVE-2026-142700.svg)
 
+## CVE-2026-145240
+
+- [https://github.com/googlesky/CVE-2026-145240](https://github.com/googlesky/CVE-2026-145240) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-145240.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-145240.svg)
+
+## CVE-2026-145366
+
+- [https://github.com/googlesky/CVE-2026-145366](https://github.com/googlesky/CVE-2026-145366) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-145366.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-145366.svg)
+
 ## CVE-2026-145800
 
 - [https://github.com/D7EAD/CVE-2026-145800](https://github.com/D7EAD/CVE-2026-145800) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-145800.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-145800.svg)
@@ -304,6 +338,18 @@ In non-thread-safe builds, a diagnostic written to a file-based error_log during
 ## CVE-2026-145801
 
 - [https://github.com/D7EAD/CVE-2026-145801](https://github.com/D7EAD/CVE-2026-145801) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-145801.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-145801.svg)
+
+## CVE-2026-145822
+
+- [https://github.com/D7EAD/CVE-2026-145822](https://github.com/D7EAD/CVE-2026-145822) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-145822.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-145822.svg)
+
+## CVE-2026-145823
+
+- [https://github.com/D7EAD/CVE-2026-145823](https://github.com/D7EAD/CVE-2026-145823) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-145823.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-145823.svg)
+
+## CVE-2026-145824
+
+- [https://github.com/D7EAD/CVE-2026-145824](https://github.com/D7EAD/CVE-2026-145824) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-145824.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-145824.svg)
 
 ## CVE-2026-1492
 
@@ -317,6 +363,10 @@ In non-thread-safe builds, a diagnostic written to a file-based error_log during
 ## CVE-2026-19900
 
 - [https://github.com/K3ysTr0K3R/CVE-2026-19900](https://github.com/K3ysTr0K3R/CVE-2026-19900) : ![starts](https://img.shields.io/github/stars/K3ysTr0K3R/CVE-2026-19900.svg) ![forks](https://img.shields.io/github/forks/K3ysTr0K3R/CVE-2026-19900.svg)
+
+## CVE-2026-20127
+
+- [https://github.com/achrafzaryouh/CVE-2026-20127](https://github.com/achrafzaryouh/CVE-2026-20127) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-20127.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-20127.svg)
 
 ## CVE-2026-23111
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -355,6 +405,10 @@ When a LOCK operation is denied due to a con
 ## CVE-2026-42880
 
 - [https://github.com/wangp0tato/POC_CVE-2026-42880](https://github.com/wangp0tato/POC_CVE-2026-42880) : ![starts](https://img.shields.io/github/stars/wangp0tato/POC_CVE-2026-42880.svg) ![forks](https://img.shields.io/github/forks/wangp0tato/POC_CVE-2026-42880.svg)
+
+## CVE-2026-42945
+
+- [https://github.com/Piacado/csis4450-nginx-rift](https://github.com/Piacado/csis4450-nginx-rift) : ![starts](https://img.shields.io/github/stars/Piacado/csis4450-nginx-rift.svg) ![forks](https://img.shields.io/github/forks/Piacado/csis4450-nginx-rift.svg)
 
 ## CVE-2026-43074
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -405,6 +459,7 @@ problems:
 - [https://github.com/Misaka-Zhao/CVE-2026-43499-ALN](https://github.com/Misaka-Zhao/CVE-2026-43499-ALN) : ![starts](https://img.shields.io/github/stars/Misaka-Zhao/CVE-2026-43499-ALN.svg) ![forks](https://img.shields.io/github/forks/Misaka-Zhao/CVE-2026-43499-ALN.svg)
 - [https://github.com/Misaka-Zhao/CVE-2026-43499-NOP](https://github.com/Misaka-Zhao/CVE-2026-43499-NOP) : ![starts](https://img.shields.io/github/stars/Misaka-Zhao/CVE-2026-43499-NOP.svg) ![forks](https://img.shields.io/github/forks/Misaka-Zhao/CVE-2026-43499-NOP.svg)
 - [https://github.com/achrafzaryouh/CVE-2026-43499](https://github.com/achrafzaryouh/CVE-2026-43499) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-43499.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-43499.svg)
+- [https://github.com/color88/CVE-2022-22706-CVE-2026-43499-y70t-app](https://github.com/color88/CVE-2022-22706-CVE-2026-43499-y70t-app) : ![starts](https://img.shields.io/github/stars/color88/CVE-2022-22706-CVE-2026-43499-y70t-app.svg) ![forks](https://img.shields.io/github/forks/color88/CVE-2022-22706-CVE-2026-43499-y70t-app.svg)
 - [https://github.com/iamcuteclaw/cve-2026-43499](https://github.com/iamcuteclaw/cve-2026-43499) : ![starts](https://img.shields.io/github/stars/iamcuteclaw/cve-2026-43499.svg) ![forks](https://img.shields.io/github/forks/iamcuteclaw/cve-2026-43499.svg)
 
 ## CVE-2026-44578
@@ -467,9 +522,54 @@ being false if the work is scheduled while running:
 
 - [https://github.com/mm1389m/sms-of-death](https://github.com/mm1389m/sms-of-death) : ![starts](https://img.shields.io/github/stars/mm1389m/sms-of-death.svg) ![forks](https://img.shields.io/github/forks/mm1389m/sms-of-death.svg)
 
+## CVE-2026-64531
+> In the Linux kernel, the following vulnerability has been resolved:
+
+net: openvswitch: reject oversized nested action attrs
+
+Open vSwitch stores generated flow actions as nlattrs, whose nla_len
+field is u16. Commit a1e64addf3ff (&quot;net: openvswitch: remove
+misbehaving actions length check&quot;) allowed the total sw_flow_actions
+stream to grow beyond 64 KiB, which is valid, but also removed the last
+guard preventing a generated nested action attribute from exceeding
+U16_MAX.
+
+An oversized generated con
+
+- [https://github.com/achrafzaryouh/CVE-2026-64531](https://github.com/achrafzaryouh/CVE-2026-64531) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-64531.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-64531.svg)
+
+## CVE-2026-64600
+> In the Linux kernel, the following vulnerability has been resolved:
+
+xfs: resample the data fork mapping after cycling ILOCK
+
+xfs_reflink_fill_{cow_hole,delalloc} are both presented with an inode,
+a data fork mapping, and a cow fork mapping.  Unfortunately, these two
+helpers cycle the ILOCK to grab a transaction, which means that the
+mappings are stale as soon as we reacquire the ILOCK.  Currently we
+refresh the cow fork mapping by re-calling xfs_find_trim_cow_extent, but
+we don&#x27;t refresh the da
+
+- [https://github.com/achrafzaryouh/CVE-2026-64600](https://github.com/achrafzaryouh/CVE-2026-64600) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-64600.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-64600.svg)
+
 ## CVE-2026-64883
 
 - [https://github.com/Oramkz/CVE-2026-64883](https://github.com/Oramkz/CVE-2026-64883) : ![starts](https://img.shields.io/github/stars/Oramkz/CVE-2026-64883.svg) ![forks](https://img.shields.io/github/forks/Oramkz/CVE-2026-64883.svg)
+
+## CVE-2026-68121
+> In the Linux kernel, the following vulnerability has been resolved:
+
+pppoe: reload header pointer after dev_hard_header()
+
+pppoe_sendmsg() saves a pointer to the PPPoE header before calling
+dev_hard_header(). Device header callbacks are allowed to reallocate the
+skb head, invalidating pointers into it.
+
+This can happen when a send is blocked in copy_from_user() while the first
+non-Ethernet port is added to an empty team device. The team&#x27;s delegated
+GRE header callback then expands the skb head. 
+
+- [https://github.com/achrafzaryouh/CVE-2026-68121](https://github.com/achrafzaryouh/CVE-2026-68121) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-68121.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-68121.svg)
 
 ## CVE-2026-76466
 > A vulnerability in the database service feature of Cisco Expressway Series could allow an unauthenticated, remote attacker with network access to a Cisco Expressway device to execute arbitrary operating system commands as&amp;nbsp;root.
@@ -477,6 +577,27 @@ being false if the work is scheduled while running:
 This vulnerability is due to the use of persistent cookies. Additionally, there is insufficient validation of client certificates when the TLS Verify Mode is set to Enabled for clustering, which means that client certificates are not validated. An attacker with po
 
 - [https://github.com/dinosn/cve-2026-76466](https://github.com/dinosn/cve-2026-76466) : ![starts](https://img.shields.io/github/stars/dinosn/cve-2026-76466.svg) ![forks](https://img.shields.io/github/forks/dinosn/cve-2026-76466.svg)
+
+## CVE-2026-82270
+> Portkey AI Gateway through 1.15.2 contains a server-side request forgery vulnerability in the /v1/proxy/* route that lacks requestValidator middleware. Attackers can set the x-portkey-custom-host header to internal addresses and forward requests with Authorization headers to reach internal services and exfiltrate provider API keys.
+
+- [https://github.com/Teycir/portkey-gateway-cve](https://github.com/Teycir/portkey-gateway-cve) : ![starts](https://img.shields.io/github/stars/Teycir/portkey-gateway-cve.svg) ![forks](https://img.shields.io/github/forks/Teycir/portkey-gateway-cve.svg)
+
+## CVE-2026-98260
+> In the Linux kernel, the following vulnerability has been resolved:
+
+exec: Cleanup POSIX timers right after de_thread()
+
+A per-thread CPU timer holds a reference to the PID of the thread it is
+attached to and, while it is armed, its node is queued in that thread&#x27;s
+posix_cputimers. The task is looked up by that PID.
+
+When a non-leader thread exec()s, de_thread() changes which task owns
+that PID. pid_task(timer-&gt;it.cpu.pid, PIDTYPE_PID) then returns NULL,
+but the node is still queued on tsk, which
+
+- [https://github.com/faithfultester1/CVE-2026-98260-timer-exploit](https://github.com/faithfultester1/CVE-2026-98260-timer-exploit) : ![starts](https://img.shields.io/github/stars/faithfultester1/CVE-2026-98260-timer-exploit.svg) ![forks](https://img.shields.io/github/forks/faithfultester1/CVE-2026-98260-timer-exploit.svg)
+- [https://github.com/mlsplays/ROOTBEER-Lantern](https://github.com/mlsplays/ROOTBEER-Lantern) : ![starts](https://img.shields.io/github/stars/mlsplays/ROOTBEER-Lantern.svg) ![forks](https://img.shields.io/github/forks/mlsplays/ROOTBEER-Lantern.svg)
 
 ## CVE-2026-99235
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -496,6 +617,7 @@ hist_data is not the histogram it creates. It is one that was al
 
 - [https://github.com/Aoki-Shinshi/CVE-2026-99235](https://github.com/Aoki-Shinshi/CVE-2026-99235) : ![starts](https://img.shields.io/github/stars/Aoki-Shinshi/CVE-2026-99235.svg) ![forks](https://img.shields.io/github/forks/Aoki-Shinshi/CVE-2026-99235.svg)
 - [https://github.com/FatBrother1/CVE-2026-99235-f171](https://github.com/FatBrother1/CVE-2026-99235-f171) : ![starts](https://img.shields.io/github/stars/FatBrother1/CVE-2026-99235-f171.svg) ![forks](https://img.shields.io/github/forks/FatBrother1/CVE-2026-99235-f171.svg)
+- [https://github.com/Subtle-profound/CVE-2026-99235](https://github.com/Subtle-profound/CVE-2026-99235) : ![starts](https://img.shields.io/github/stars/Subtle-profound/CVE-2026-99235.svg) ![forks](https://img.shields.io/github/forks/Subtle-profound/CVE-2026-99235.svg)
 
 ## CVE-2026-99491
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -509,4 +631,5 @@ outside any lock, creating a Time-of-Check to Time-of-Use (TOCTOU)
 race condition where a preempted reader in interrupt context
 dereferences the freed pointer, leading to a Use-Afte
 
+- [https://github.com/Denisboi/CVE-2026-99491-PD2403-port](https://github.com/Denisboi/CVE-2026-99491-PD2403-port) : ![starts](https://img.shields.io/github/stars/Denisboi/CVE-2026-99491-PD2403-port.svg) ![forks](https://img.shields.io/github/forks/Denisboi/CVE-2026-99491-PD2403-port.svg)
 - [https://github.com/Shiho-Patch/cve-2026-99491-kernel-elevate](https://github.com/Shiho-Patch/cve-2026-99491-kernel-elevate) : ![starts](https://img.shields.io/github/stars/Shiho-Patch/cve-2026-99491-kernel-elevate.svg) ![forks](https://img.shields.io/github/forks/Shiho-Patch/cve-2026-99491-kernel-elevate.svg)

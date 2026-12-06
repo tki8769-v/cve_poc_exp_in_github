@@ -3688,6 +3688,8 @@ UPDATE September 14, 2021: Microsoft has released security updates to address th
 
 - [https://github.com/alexOarga/CVE-2021-40346](https://github.com/alexOarga/CVE-2021-40346) : ![starts](https://img.shields.io/github/stars/alexOarga/CVE-2021-40346.svg) ![forks](https://img.shields.io/github/forks/alexOarga/CVE-2021-40346.svg)
 
+- [https://github.com/Lumyos/CVE-2021-40346](https://github.com/Lumyos/CVE-2021-40346) : ![starts](https://img.shields.io/github/stars/Lumyos/CVE-2021-40346.svg) ![forks](https://img.shields.io/github/forks/Lumyos/CVE-2021-40346.svg)
+
 ## CVE-2021-40345
  An issue was discovered in Nagios XI 5.8.5. In the Manage Dashlets section of the Admin panel, an administrator can upload ZIP files. A command injection (within the name of the first file in the archive) allows an attacker to execute system commands.
 

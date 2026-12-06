@@ -15,6 +15,18 @@
 
 - [https://github.com/syrex1013/CVE-2026-2031226](https://github.com/syrex1013/CVE-2026-2031226) : ![starts](https://img.shields.io/github/stars/syrex1013/CVE-2026-2031226.svg) ![forks](https://img.shields.io/github/forks/syrex1013/CVE-2026-2031226.svg)
 
+## CVE-2026-145824
+
+- [https://github.com/D7EAD/CVE-2026-145824](https://github.com/D7EAD/CVE-2026-145824) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-145824.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-145824.svg)
+
+## CVE-2026-145823
+
+- [https://github.com/D7EAD/CVE-2026-145823](https://github.com/D7EAD/CVE-2026-145823) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-145823.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-145823.svg)
+
+## CVE-2026-145822
+
+- [https://github.com/D7EAD/CVE-2026-145822](https://github.com/D7EAD/CVE-2026-145822) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-145822.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-145822.svg)
+
 ## CVE-2026-145801
 
 - [https://github.com/D7EAD/CVE-2026-145801](https://github.com/D7EAD/CVE-2026-145801) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-145801.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-145801.svg)
@@ -23,9 +35,17 @@
 
 - [https://github.com/D7EAD/CVE-2026-145800](https://github.com/D7EAD/CVE-2026-145800) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-145800.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-145800.svg)
 
+## CVE-2026-145366
+
+- [https://github.com/googlesky/CVE-2026-145366](https://github.com/googlesky/CVE-2026-145366) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-145366.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-145366.svg)
+
 ## CVE-2026-145364
 
 - [https://github.com/googlesky/CVE-2026-145364](https://github.com/googlesky/CVE-2026-145364) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-145364.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-145364.svg)
+
+## CVE-2026-145240
+
+- [https://github.com/googlesky/CVE-2026-145240](https://github.com/googlesky/CVE-2026-145240) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-145240.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-145240.svg)
 
 ## CVE-2026-144944
 
@@ -302,26 +322,32 @@
 - [https://github.com/rxsklife/CVE-2026-137328](https://github.com/rxsklife/CVE-2026-137328) : ![starts](https://img.shields.io/github/stars/rxsklife/CVE-2026-137328.svg) ![forks](https://img.shields.io/github/forks/rxsklife/CVE-2026-137328.svg)
 
 ## CVE-2026-137327
+> GNU mtools through 4.0.50 contains a divide-by-zero vulnerability that allows attackers to crash mtools commands by supplying a FAT image with a zero sectors-per-cluster byte. Attackers can craft a FAT image that, when opened with mdir, minfo or mtype, triggers a SIGFPE in calc_num_clus() on x86, causing denial of service.
 
 - [https://github.com/googlesky/CVE-2026-137327](https://github.com/googlesky/CVE-2026-137327) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-137327.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-137327.svg)
 
 ## CVE-2026-137309
+> Friendica through 2026.05-1 contains an incorrect authorization vulnerability in item_edit() that allows authenticated local users to edit other authors&#x27; posts by submitting their own stored copy&#x27;s post_id. Attackers can POST to /item to delete attachments and overwrite the shared body, title and content warning, which is shown under the original author&#x27;s name.
 
 - [https://github.com/googlesky/CVE-2026-137309](https://github.com/googlesky/CVE-2026-137309) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-137309.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-137309.svg)
 
 ## CVE-2026-137308
+> markdownify-mcp before 1.2.0 contains a server-side request forgery vulnerability that allows attackers to bypass URL validation by supplying DNS names, bracketed IPv6 literals, or IPv4-mapped IPv6 addresses. Attackers can influence URLs passed to webpage-to-markdown or git-repo-to-markdown through prompt injection to fetch loopback services, internal hosts, and cloud metadata endpoints.
 
 - [https://github.com/googlesky/CVE-2026-137308](https://github.com/googlesky/CVE-2026-137308) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-137308.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-137308.svg)
 
 ## CVE-2026-137307
+> wpa_supplicant 2.7 through 2.12 with the wolfSSL backend contains an EAP-FAST server authentication bypass in tls_sess_sec_cb() that skips master secret derivation for oversized PAC-Opaque tickets. Adjacent attackers running a rogue authenticator can complete the handshake with an all-zero master secret to capture MS-CHAPv2 responses for offline cracking and replace the stored PAC.
 
 - [https://github.com/googlesky/CVE-2026-137307](https://github.com/googlesky/CVE-2026-137307) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-137307.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-137307.svg)
 
 ## CVE-2026-137306
+> Grav Admin plugin before 1.10.65 contains a password reset poisoning vulnerability in LoginController::taskForgot() that ignores the Require Trusted Host setting when building reset links. Unauthenticated attackers who know an administrator&#x27;s username can submit the forgot-password form with a forged Host header, capturing the reset token when clicked to take over accounts.
 
 - [https://github.com/googlesky/CVE-2026-137306](https://github.com/googlesky/CVE-2026-137306) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-137306.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-137306.svg)
 
 ## CVE-2026-137305
+> Grav Form plugin before 9.2.4 contains a code injection vulnerability that allows page authors to write uploads into Twig template folders by setting an unchecked file field destination in Form::uploadFiles(). Attackers can upload .txt or .svg files containing Twig and have them rendered as trusted templates outside the sandbox, executing code as the web server user.
 
 - [https://github.com/googlesky/CVE-2026-137305](https://github.com/googlesky/CVE-2026-137305) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-137305.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-137305.svg)
 
@@ -394,6 +420,7 @@
 - [https://github.com/googlesky/CVE-2026-137057](https://github.com/googlesky/CVE-2026-137057) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-137057.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-137057.svg)
 
 ## CVE-2026-137043
+> A security vulnerability has been detected in TOTOLINK N350RT 9.3.5u.6468_B20250827/9.3.5u.6466_B20250825. The affected element is the function setLanguageCfg of the file /cgi-bin/cstecgi.cgi. Such manipulation of the argument lang leads to authorization bypass. The attack can be executed remotely. The exploit has been disclosed publicly and may be used.
 
 - [https://github.com/googlesky/CVE-2026-137043](https://github.com/googlesky/CVE-2026-137043) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-137043.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-137043.svg)
 
@@ -412,6 +439,7 @@
 - [https://github.com/makpromak/agent-doctor](https://github.com/makpromak/agent-doctor) : ![starts](https://img.shields.io/github/stars/makpromak/agent-doctor.svg) ![forks](https://img.shields.io/github/forks/makpromak/agent-doctor.svg)
 
 ## CVE-2026-136991
+> A weakness has been identified in Spotweb up to 1.5.8. This issue affects the function redirect of the file lib/SpotTemplateHelper.php of the component Login. Executing a manipulation of the argument http_referer can lead to open redirect. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks. This patch is called 0853d646d615225b35f466a960976d1492b786a9. Applying a patch is advised to resolve this issue.
 
 - [https://github.com/googlesky/CVE-2026-136991](https://github.com/googlesky/CVE-2026-136991) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-136991.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-136991.svg)
 
@@ -420,6 +448,7 @@
 - [https://github.com/im0xfay/CVE-2026-136988](https://github.com/im0xfay/CVE-2026-136988) : ![starts](https://img.shields.io/github/stars/im0xfay/CVE-2026-136988.svg) ![forks](https://img.shields.io/github/forks/im0xfay/CVE-2026-136988.svg)
 
 ## CVE-2026-136950
+> A security vulnerability has been detected in Ghostty up to 1.3.1. The impacted element is an unknown function of the component macOS OSC 8 Hyperlink Handler. Such manipulation leads to injection. The attack can be launched remotely. Upgrading to version 1.4.0 is sufficient to resolve this issue. The name of the patch is 54fe8e188552977249a084db687e75aee6bf12e9. Upgrading the affected component is advised.
 
 - [https://github.com/googlesky/CVE-2026-136950](https://github.com/googlesky/CVE-2026-136950) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-136950.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-136950.svg)
 
@@ -428,6 +457,7 @@
 - [https://github.com/foxcornlab/teamcity-scanner](https://github.com/foxcornlab/teamcity-scanner) : ![starts](https://img.shields.io/github/stars/foxcornlab/teamcity-scanner.svg) ![forks](https://img.shields.io/github/forks/foxcornlab/teamcity-scanner.svg)
 
 ## CVE-2026-136716
+> Improper Check for Unusual or Exceptional Conditions vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.23, from 11.0.0 to 11.3.23, from 11.4.0 to 11.4.14.
 
 - [https://github.com/googlesky/CVE-2026-136716](https://github.com/googlesky/CVE-2026-136716) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-136716.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-136716.svg)
 
@@ -1713,44 +1743,63 @@ Users are recommended to switch to TLS 1.2 and PLDS-PSK or upgrade to version 11
 - [https://github.com/cveForge/CVE-2026-133234](https://github.com/cveForge/CVE-2026-133234) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-133234.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-133234.svg)
 
 ## CVE-2026-133211
+> In Revive Adserver through 6.0.9, the ct0 request parameter of the delivery scripts is only required to start with http:// or https:// and is prepended unescaped to banner click URLs. An unauthenticated attacker can craft a delivery URL that executes JavaScript in the delivery origin when a visitor follows it. An active banner using the raw {clickurl} macro is required.
 
 - [https://github.com/googlesky/CVE-2026-133211](https://github.com/googlesky/CVE-2026-133211) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-133211.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-133211.svg)
 
 ## CVE-2026-133210
+> In Revive Adserver through 6.0.9, the zone banner-linking page (zone-include.php) does not cast the keys of the includebanner request array to integers. An authenticated manager, or a trafficker with the zone-linking permission, who owns the submitted website and zone can place SQL in an array key, which is concatenated unquoted into the banner-lookup query, resulting in time-based blind SQL injection bounded by the privileges of the application&#x27;s database account.
 
 - [https://github.com/googlesky/CVE-2026-133210](https://github.com/googlesky/CVE-2026-133210) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-133210.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-133210.svg)
 
 ## CVE-2026-133209
+> In Revive Adserver through 6.0.9, deleting an agency, advertiser, or publisher through affected API paths can leave the associated account and user session active because the deletion path does not load the entity&#x27;s account identifier before cleanup. A user whose entity has been deleted can continue accessing pages of the orphaned account. Access to data belonging to another agency was not demonstrated.
 
 - [https://github.com/googlesky/CVE-2026-133209](https://github.com/googlesky/CVE-2026-133209) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-133209.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-133209.svg)
 
 ## CVE-2026-133208
+> In Revive Adserver through 6.0.9, unauthenticated request parameters in ad delivery can cause reflected cross-site scripting. A crafted delivery URL places a macro token in the source or target parameter and malicious markup in the referer parameter. Macro replacement after initial input encoding can insert the unescaped markup into generated banner output, causing JavaScript execution in the delivery origin when a visitor follows the URL. An active banner is required.
 
 - [https://github.com/googlesky/CVE-2026-133208](https://github.com/googlesky/CVE-2026-133208) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-133208.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-133208.svg)
 
 ## CVE-2026-133207
+> In Revive Adserver through 6.0.9, user-controlled entity names in XLS report exports can be interpreted as spreadsheet formulas. A user with permission to rename a zone can place a formula in the zone name, which is then included in another user&#x27;s Conversion Tracking report. Opening the affected spreadsheet can evaluate the formula and alter displayed report contents.
 
 - [https://github.com/googlesky/CVE-2026-133207](https://github.com/googlesky/CVE-2026-133207) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-133207.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-133207.svg)
 
 ## CVE-2026-133206
+> In Revive Adserver through 6.0.9, an advertiser can put XML syntax in fields of its own video creative. Unescaped MediaFile attributes and CDATA terminators allow the advertiser to inject elements into VAST responses served for a publisher&#x27;s zone. A crafted TrackingEvents block can suppress the ad server&#x27;s video playback event records and redirect tracking requests to an attacker-controlled endpoint.
 
 - [https://github.com/googlesky/CVE-2026-133206](https://github.com/googlesky/CVE-2026-133206) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-133206.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-133206.svg)
 
 ## CVE-2026-133205
+> In Revive Adserver through 6.0.9, an authenticated manager can supply another agency&#x27;s advertiser or website identifier as a report scope and obtain that entity&#x27;s name in an XLS report header. Submitted scope identifiers are not checked against the manager&#x27;s permitted selections. The demonstrated disclosure is limited to entity names.
 
 - [https://github.com/googlesky/CVE-2026-133205](https://github.com/googlesky/CVE-2026-133205) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-133205.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-133205.svg)
 
 ## CVE-2026-133204
+> In Revive Adserver through 6.0.9, the zone-linking page can disclose campaign and banner names and identifiers belonging to another agency. An authenticated manager, or a website user with permission to link banners to zones, can supply another agency&#x27;s advertiser and campaign identifiers because the selection lists are not restricted to the agency owning the zone.
 
 - [https://github.com/googlesky/CVE-2026-133204](https://github.com/googlesky/CVE-2026-133204) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-133204.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-133204.svg)
 
 ## CVE-2026-133203
+> In Revive Adserver through 6.0.9, the public conversion-variable endpoint does not verify that a caller-supplied conversion belongs to the supplied tracker. An unauthenticated attacker can submit a unique variable for a different tracker&#x27;s conversion, causing that conversion to be classified as a duplicate and excluded from conversion reports.
 
 - [https://github.com/googlesky/CVE-2026-133203](https://github.com/googlesky/CVE-2026-133203) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-133203.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-133203.svg)
 
 ## CVE-2026-133202
+> In Revive Adserver through 6.0.9, an authenticated manager with access to two advertisers can associate a conversion tracker owned by one advertiser with a campaign owned by the other. The tracker-campaign page checks access to each object but does not verify that their actual owners match. The resulting association can expose the first advertiser&#x27;s tracker name and identifier in the second advertiser&#x27;s restricted conversion report.
 
 - [https://github.com/googlesky/CVE-2026-133202](https://github.com/googlesky/CVE-2026-133202) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-133202.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-133202.svg)
+
+## CVE-2026-133199
+> Incorrect privilege assignment in the user and group reconciliation logic in AWS ssosync before 2.9.5 might allow an authenticated remote user who is assigned a reused Google Workspace e-mail address or group name to inherit the IAM Identity Center group memberships and permission set assignments of a previously synchronized, unrelated identity, via automatic synchronization of that Google Workspace account or group.
+
+
+
+To remediate this issue, users should upgrade to version 2.9.5 or later.
+
+- [https://github.com/sarath-krishna-prasad/ssosync-reuse-audit](https://github.com/sarath-krishna-prasad/ssosync-reuse-audit) : ![starts](https://img.shields.io/github/stars/sarath-krishna-prasad/ssosync-reuse-audit.svg) ![forks](https://img.shields.io/github/forks/sarath-krishna-prasad/ssosync-reuse-audit.svg)
 
 ## CVE-2026-133185
 > Goproxy before 1.9.4 contains a weak key generation vulnerability in NewCounterEncryptorRandFromKey that derives RSA and Ed25519 leaf certificate private keys from public data due to misuse of hash.Sum. Attackers with the CA certificate and one observed leaf certificate can regenerate that host&#x27;s leaf private key and impersonate the host to clients trusting the proxy CA.
@@ -1911,6 +1960,7 @@ System performance can degrade until the NGINX worker process is either forced t
 - [https://github.com/capivara-research/CVE-2026-132252](https://github.com/capivara-research/CVE-2026-132252) : ![starts](https://img.shields.io/github/stars/capivara-research/CVE-2026-132252.svg) ![forks](https://img.shields.io/github/forks/capivara-research/CVE-2026-132252.svg)
 
 ## CVE-2026-132165
+> Missing Authentication for Critical Function vulnerability in Drupal Drupal core allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Drupal core versions: from 0.0.0 to 10.6.22, from 11.0.0 to 11.3.22, from 11.4.0 to 11.4.13.
 
 - [https://github.com/abraxas/drupal-install-takeover](https://github.com/abraxas/drupal-install-takeover) : ![starts](https://img.shields.io/github/stars/abraxas/drupal-install-takeover.svg) ![forks](https://img.shields.io/github/forks/abraxas/drupal-install-takeover.svg)
 
@@ -2629,78 +2679,97 @@ The specific flaw exists within the FileStorageController class. The issue resul
 - [https://github.com/googlesky/CVE-2026-126837](https://github.com/googlesky/CVE-2026-126837) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-126837.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-126837.svg)
 
 ## CVE-2026-126747
+> Missing Authorization vulnerability in Drupal File Resumable Upload allows Forceful Browsing. This issue affects File Resumable Upload versions: from 0.0.0 to 2.0.6.
 
 - [https://github.com/googlesky/CVE-2026-126747](https://github.com/googlesky/CVE-2026-126747) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-126747.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-126747.svg)
 
 ## CVE-2026-126746
+> Incorrect Authorization vulnerability in Drupal S3 File System CORS Upload allows Forceful Browsing. This issue affects S3 File System CORS Upload versions: from 0.0.0 to 1.4.0.
 
 - [https://github.com/googlesky/CVE-2026-126746](https://github.com/googlesky/CVE-2026-126746) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-126746.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-126746.svg)
 
 ## CVE-2026-126745
+> Improper Neutralization of Special Elements Used in a Template Engine vulnerability in Drupal Real Name allows Code Injection. This issue affects Real Name versions: from 0.0.0 to 2.0.1.
 
 - [https://github.com/googlesky/CVE-2026-126745](https://github.com/googlesky/CVE-2026-126745) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-126745.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-126745.svg)
 
 ## CVE-2026-126744
+> Improper Neutralization of Input During Web Page Generation (&quot;Cross-site Scripting&quot;) vulnerability in Drupal Layout Builder iFrame Modal allows Cross-Site Scripting (XSS). This issue affects Layout Builder iFrame Modal versions: from 0.0.0 to 1.3.9.
 
 - [https://github.com/googlesky/CVE-2026-126744](https://github.com/googlesky/CVE-2026-126744) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-126744.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-126744.svg)
 
 ## CVE-2026-126742
+> Incorrect Authorization vulnerability in Drupal Commerce sermepa allows Forceful Browsing. This issue affects Commerce sermepa versions: from 0.0.0 to 2.5.0.
 
 - [https://github.com/googlesky/CVE-2026-126742](https://github.com/googlesky/CVE-2026-126742) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-126742.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-126742.svg)
 
 ## CVE-2026-126740
+> Missing Authorization vulnerability in Drupal Download Count allows Forceful Browsing. This issue affects Download Count versions: from 0.0.0 to 2.2.5, from 3.0.0 to 3.0.2.
 
 - [https://github.com/googlesky/CVE-2026-126740](https://github.com/googlesky/CVE-2026-126740) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-126740.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-126740.svg)
 
 ## CVE-2026-126739
+> Cross-Site Request Forgery (CSRF) vulnerability in Drupal Page Manager allows Cross Site Request Forgery. This issue affects Page Manager versions: from 0.0.0 to 4.1.0.
 
 - [https://github.com/googlesky/CVE-2026-126739](https://github.com/googlesky/CVE-2026-126739) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-126739.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-126739.svg)
 
 ## CVE-2026-126738
+> Insertion of Sensitive Information Into Sent Data vulnerability in Drupal Mollie for Drupal allows Forceful Browsing. This issue affects Mollie for Drupal versions: from 0.0.0 to 2.3.2.
 
 - [https://github.com/googlesky/CVE-2026-126738](https://github.com/googlesky/CVE-2026-126738) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-126738.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-126738.svg)
 
 ## CVE-2026-126737
+> Incorrect Authorization vulnerability in Drupal Mollie for Drupal allows Forceful Browsing. This issue affects Mollie for Drupal versions: from 0.0.0 to 2.3.2.
 
 - [https://github.com/googlesky/CVE-2026-126737](https://github.com/googlesky/CVE-2026-126737) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-126737.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-126737.svg)
 
 ## CVE-2026-126736
+> Insertion of Sensitive Information Into Sent Data vulnerability in Drupal Entity Print allows Forceful Browsing. This issue affects Entity Print versions: from 0.0.0 to 2.20.0.
 
 - [https://github.com/googlesky/CVE-2026-126736](https://github.com/googlesky/CVE-2026-126736) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-126736.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-126736.svg)
 
 ## CVE-2026-126735
+> Cross-Site Request Forgery (CSRF) vulnerability in Drupal Campaign Monitor allows Cross Site Request Forgery. This issue affects Campaign Monitor versions: from 0.0.0 to 3.0.3.
 
 - [https://github.com/googlesky/CVE-2026-126735](https://github.com/googlesky/CVE-2026-126735) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-126735.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-126735.svg)
 
 ## CVE-2026-126733
+> Incorrect Authorization vulnerability in Drupal Commerce License allows Forceful Browsing. This issue affects Commerce License versions: from 0.0.0 to 3.1.2.
 
 - [https://github.com/googlesky/CVE-2026-126733](https://github.com/googlesky/CVE-2026-126733) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-126733.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-126733.svg)
 
 ## CVE-2026-126732
+> Incorrect Authorization vulnerability in Drupal Commerce License allows Forceful Browsing. This issue affects Commerce License versions: from 0.0.0 to 3.1.2.
 
 - [https://github.com/googlesky/CVE-2026-126732](https://github.com/googlesky/CVE-2026-126732) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-126732.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-126732.svg)
 
 ## CVE-2026-126731
+> Authentication Bypass Using an Alternate Path or Channel vulnerability in Drupal Authenticator Login Plus (2FA) allows Authentication Bypass. This issue affects Authenticator Login Plus (2FA) versions: from 0.0.0 to 1.0.3.
 
 - [https://github.com/googlesky/CVE-2026-126731](https://github.com/googlesky/CVE-2026-126731) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-126731.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-126731.svg)
 
 ## CVE-2026-126730
+> Authentication Bypass Using an Alternate Path or Channel vulnerability in Drupal Authenticator Login Plus (2FA) allows Authentication Bypass. This issue affects Authenticator Login Plus (2FA) versions: from 0.0.0 to 1.0.3.
 
 - [https://github.com/googlesky/CVE-2026-126730](https://github.com/googlesky/CVE-2026-126730) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-126730.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-126730.svg)
 
 ## CVE-2026-126729
+> Authentication Bypass Using an Alternate Path or Channel vulnerability in Drupal Authenticator Login Plus (2FA) allows Authentication Bypass. This issue affects Authenticator Login Plus (2FA) versions: from 0.0.0 to 1.0.3.
 
 - [https://github.com/googlesky/CVE-2026-126729](https://github.com/googlesky/CVE-2026-126729) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-126729.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-126729.svg)
 
 ## CVE-2026-126728
+> Cross-Site Request Forgery (CSRF) vulnerability in Drupal Texts: key-based strings and translations allows Cross Site Request Forgery. This issue affects Texts: key-based strings and translations versions: from 1.0.13 to 1.0.17.
 
 - [https://github.com/googlesky/CVE-2026-126728](https://github.com/googlesky/CVE-2026-126728) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-126728.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-126728.svg)
 
 ## CVE-2026-126726
+> Missing Authorization vulnerability in Drupal Paragraphs Edit allows Forceful Browsing. This issue affects Paragraphs Edit versions: from 0.0.0 to 3.0.2.
 
 - [https://github.com/googlesky/CVE-2026-126726](https://github.com/googlesky/CVE-2026-126726) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-126726.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-126726.svg)
 
 ## CVE-2026-126725
+> Incorrect Authorization vulnerability in Drupal GraphQL Core Schema allows Forceful Browsing. This issue affects GraphQL Core Schema versions: from 0.0.0 to 1.0.29.
 
 - [https://github.com/googlesky/CVE-2026-126725](https://github.com/googlesky/CVE-2026-126725) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-126725.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-126725.svg)
 
@@ -3482,62 +3551,77 @@ Impact: An attacker could leverage this vulnerability to crash t
 - [https://github.com/capivara-research/CVE-2026-122158](https://github.com/capivara-research/CVE-2026-122158) : ![starts](https://img.shields.io/github/stars/capivara-research/CVE-2026-122158.svg) ![forks](https://img.shields.io/github/forks/capivara-research/CVE-2026-122158.svg)
 
 ## CVE-2026-122083
+> Privilege Defined With Unsafe Actions vulnerability in Drupal AdobeAnalytics allows Stored XSS. This issue affects AdobeAnalytics versions: from 0.0.0 to 1.1.0.
 
 - [https://github.com/googlesky/CVE-2026-122083](https://github.com/googlesky/CVE-2026-122083) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-122083.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-122083.svg)
 
 ## CVE-2026-122082
+> Insertion of Sensitive Information Into Sent Data vulnerability in Drupal Mime Mail allows Forceful Browsing. This issue affects Mime Mail versions: from 0.0.0 to 2.0.4.
 
 - [https://github.com/googlesky/CVE-2026-122082](https://github.com/googlesky/CVE-2026-122082) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-122082.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-122082.svg)
 
 ## CVE-2026-122081
+> Incorrect Authorization vulnerability in Drupal Islandora  allows Forceful Browsing. This issue affects Islandora  versions: from 0.0.0 to 2.19.1.
 
 - [https://github.com/googlesky/CVE-2026-122081](https://github.com/googlesky/CVE-2026-122081) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-122081.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-122081.svg)
 
 ## CVE-2026-122077
+> Incorrect Authorization vulnerability in Drupal Allowed Languages allows Forceful Browsing. This issue affects Allowed Languages versions: from 0.0.0 to 2.0.3.
 
 - [https://github.com/googlesky/CVE-2026-122077](https://github.com/googlesky/CVE-2026-122077) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-122077.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-122077.svg)
 
 ## CVE-2026-122076
+> Unverified Password Change vulnerability in Drupal Password Separate Form allows Functionality Bypass. This issue affects Password Separate Form versions: from 0.0.0 to 2.0.3.
 
 - [https://github.com/googlesky/CVE-2026-122076](https://github.com/googlesky/CVE-2026-122076) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-122076.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-122076.svg)
 
 ## CVE-2026-122075
+> Incorrect Authorization vulnerability in Drupal Scheduler allows Forceful Browsing. This issue affects Scheduler versions: from 0.0.0 to 1.7.0, from 2.2.0 to 2.2.3, from 0.0.0 to 2.0.*, from 0.0.0 to 2.1.*, from 2.3.0 to 2.3.1.
 
 - [https://github.com/googlesky/CVE-2026-122075](https://github.com/googlesky/CVE-2026-122075) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-122075.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-122075.svg)
 
 ## CVE-2026-122074
+> Incorrect Authorization vulnerability in Drupal Reset Password Email/SMS OTP allows Forceful Browsing. This issue affects Reset Password Email/SMS OTP versions: from 0.0.0 to 1.0.5.
 
 - [https://github.com/googlesky/CVE-2026-122074](https://github.com/googlesky/CVE-2026-122074) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-122074.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-122074.svg)
 
 ## CVE-2026-122072
+> Incorrect Authorization vulnerability in Drupal Forum Access allows Forceful Browsing. This issue affects Forum Access versions: from 0.0.0 to 2.0.3.
 
 - [https://github.com/googlesky/CVE-2026-122072](https://github.com/googlesky/CVE-2026-122072) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-122072.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-122072.svg)
 
 ## CVE-2026-122071
+> Improper Verification of Cryptographic Signature vulnerability in Drupal Commerce Escrow allows Signature Spoof. This issue affects Commerce Escrow versions: from 0.0.0 to 1.1.0.
 
 - [https://github.com/googlesky/CVE-2026-122071](https://github.com/googlesky/CVE-2026-122071) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-122071.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-122071.svg)
 
 ## CVE-2026-122070
+> Missing Authorization vulnerability in Drupal Commerce Product Alternative allows Forceful Browsing. This issue affects Commerce Product Alternative versions: from 0.0.0 to 1.0.1.
 
 - [https://github.com/googlesky/CVE-2026-122070](https://github.com/googlesky/CVE-2026-122070) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-122070.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-122070.svg)
 
 ## CVE-2026-122069
+> Improper Verification of Cryptographic Signature vulnerability in Drupal AlternativeCommerce PayPal Checkout allows Signature Spoof. This issue affects AlternativeCommerce PayPal Checkout versions: from 0.0.0 to 1.1.1.
 
 - [https://github.com/googlesky/CVE-2026-122069](https://github.com/googlesky/CVE-2026-122069) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-122069.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-122069.svg)
 
 ## CVE-2026-122067
+> Authentication Bypass Using an Alternate Path or Channel vulnerability in Drupal REST &amp; JSON API Authentication for Drupal allows Authentication Bypass. This issue affects REST &amp; JSON API Authentication for Drupal versions: from 0.0.0 to 3.2.1.
 
 - [https://github.com/googlesky/CVE-2026-122067](https://github.com/googlesky/CVE-2026-122067) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-122067.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-122067.svg)
 
 ## CVE-2026-122066
+> Missing Authorization vulnerability in Drupal Workflow Notifications allows Forceful Browsing. This issue affects Workflow Notifications versions: from 0.0.0 to 3.0.3.
 
 - [https://github.com/googlesky/CVE-2026-122066](https://github.com/googlesky/CVE-2026-122066) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-122066.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-122066.svg)
 
 ## CVE-2026-122058
+> Incorrect Authorization vulnerability in Drupal Simple OAuth (OAuth2) &amp; OpenID Connect allows Forceful Browsing. This issue affects Simple OAuth (OAuth2) &amp; OpenID Connect versions: from 0.0.0 to 5.2.6, from 6.0.0 to 6.0.10, from 6.1.0 to 6.1.4.
 
 - [https://github.com/googlesky/CVE-2026-122058](https://github.com/googlesky/CVE-2026-122058) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-122058.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-122058.svg)
 
 ## CVE-2026-122057
+> Missing Authorization vulnerability in Drupal S3 File System CORS Upload allows Forceful Browsing. This issue affects S3 File System CORS Upload versions: from 0.0.0 to 1.3.0.
 
 - [https://github.com/googlesky/CVE-2026-122057](https://github.com/googlesky/CVE-2026-122057) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-122057.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-122057.svg)
 
@@ -4043,6 +4127,7 @@ Impact: This vulnerability allows a remote, unauthenticated att
 - [https://github.com/yuwkaaa/CVE-2026-118569](https://github.com/yuwkaaa/CVE-2026-118569) : ![starts](https://img.shields.io/github/stars/yuwkaaa/CVE-2026-118569.svg) ![forks](https://img.shields.io/github/forks/yuwkaaa/CVE-2026-118569.svg)
 
 ## CVE-2026-118547
+> Deserialization of Untrusted Data vulnerability in Drupal Content Synchronizer allows Object Injection. This issue affects Content Synchronizer versions: from 0.0.0 to 4.1.1.
 
 - [https://github.com/googlesky/CVE-2026-118547](https://github.com/googlesky/CVE-2026-118547) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-118547.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-118547.svg)
 
@@ -7895,6 +7980,11 @@ Note that this vulnerability can only be exploited prior to the device being onb
 
 - [https://github.com/Hassham1/CVE-2026-103355-unlimited-elements-sqli-poc](https://github.com/Hassham1/CVE-2026-103355-unlimited-elements-sqli-poc) : ![starts](https://img.shields.io/github/stars/Hassham1/CVE-2026-103355-unlimited-elements-sqli-poc.svg) ![forks](https://img.shields.io/github/forks/Hassham1/CVE-2026-103355-unlimited-elements-sqli-poc.svg)
 
+## CVE-2026-103085
+> Improper Access Control vulnerability in WP User Manager WP User Manager wp-user-manager allows Privilege Abuse.This issue affects WP User Manager: from n/a through 2.9.20.
+
+- [https://github.com/pjdelgadov/CVE-2026-103085-WP-User-Manager](https://github.com/pjdelgadov/CVE-2026-103085-WP-User-Manager) : ![starts](https://img.shields.io/github/stars/pjdelgadov/CVE-2026-103085-WP-User-Manager.svg) ![forks](https://img.shields.io/github/forks/pjdelgadov/CVE-2026-103085-WP-User-Manager.svg)
+
 ## CVE-2026-103056
 > AiSOC versions 7.2.0 before 12.0.0 contain a command injection vulnerability in the actions service that builds CrowdStrike Real Time Response command strings by interpolating unescaped action parameters in crowdstrike_rtr.py and endpoint.py. Authenticated users can inject single quotes into file_path, path, script_name, or script_args parameters to break out of quoted arguments and execute arbitrary commands on managed endpoints with SYSTEM or root privileges.
 
@@ -8436,6 +8526,8 @@ dereferences the freed pointer, leading to a Use-Afte
 
 - [https://github.com/Shiho-Patch/cve-2026-99491-kernel-elevate](https://github.com/Shiho-Patch/cve-2026-99491-kernel-elevate) : ![starts](https://img.shields.io/github/stars/Shiho-Patch/cve-2026-99491-kernel-elevate.svg) ![forks](https://img.shields.io/github/forks/Shiho-Patch/cve-2026-99491-kernel-elevate.svg)
 
+- [https://github.com/Denisboi/CVE-2026-99491-PD2403-port](https://github.com/Denisboi/CVE-2026-99491-PD2403-port) : ![starts](https://img.shields.io/github/stars/Denisboi/CVE-2026-99491-PD2403-port.svg) ![forks](https://img.shields.io/github/forks/Denisboi/CVE-2026-99491-PD2403-port.svg)
+
 ## CVE-2026-99490
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -8623,6 +8715,8 @@ hist_data is not the histogram it creates. It is one that was al
 - [https://github.com/Aoki-Shinshi/CVE-2026-99235](https://github.com/Aoki-Shinshi/CVE-2026-99235) : ![starts](https://img.shields.io/github/stars/Aoki-Shinshi/CVE-2026-99235.svg) ![forks](https://img.shields.io/github/forks/Aoki-Shinshi/CVE-2026-99235.svg)
 
 - [https://github.com/FatBrother1/CVE-2026-99235-f171](https://github.com/FatBrother1/CVE-2026-99235-f171) : ![starts](https://img.shields.io/github/stars/FatBrother1/CVE-2026-99235-f171.svg) ![forks](https://img.shields.io/github/forks/FatBrother1/CVE-2026-99235-f171.svg)
+
+- [https://github.com/Subtle-profound/CVE-2026-99235](https://github.com/Subtle-profound/CVE-2026-99235) : ![starts](https://img.shields.io/github/stars/Subtle-profound/CVE-2026-99235.svg) ![forks](https://img.shields.io/github/forks/Subtle-profound/CVE-2026-99235.svg)
 
 ## CVE-2026-99233
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -9169,6 +9263,10 @@ but the node is still queued on tsk, which
 - [https://github.com/aoxzh/cve-2026-98260-vivo-temproot](https://github.com/aoxzh/cve-2026-98260-vivo-temproot) : ![starts](https://img.shields.io/github/stars/aoxzh/cve-2026-98260-vivo-temproot.svg) ![forks](https://img.shields.io/github/forks/aoxzh/cve-2026-98260-vivo-temproot.svg)
 
 - [https://github.com/lovelisy/CVE-2026-98260-GhostKeyNext](https://github.com/lovelisy/CVE-2026-98260-GhostKeyNext) : ![starts](https://img.shields.io/github/stars/lovelisy/CVE-2026-98260-GhostKeyNext.svg) ![forks](https://img.shields.io/github/forks/lovelisy/CVE-2026-98260-GhostKeyNext.svg)
+
+- [https://github.com/mlsplays/ROOTBEER-Lantern](https://github.com/mlsplays/ROOTBEER-Lantern) : ![starts](https://img.shields.io/github/stars/mlsplays/ROOTBEER-Lantern.svg) ![forks](https://img.shields.io/github/forks/mlsplays/ROOTBEER-Lantern.svg)
+
+- [https://github.com/faithfultester1/CVE-2026-98260-timer-exploit](https://github.com/faithfultester1/CVE-2026-98260-timer-exploit) : ![starts](https://img.shields.io/github/stars/faithfultester1/CVE-2026-98260-timer-exploit.svg) ![forks](https://img.shields.io/github/forks/faithfultester1/CVE-2026-98260-timer-exploit.svg)
 
 ## CVE-2026-98258
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -11630,6 +11728,11 @@ The dynamic-router-control endpoint, introduced in 4.4.0, lets routing participa
 
 - [https://github.com/BiiTts/CVE-2026-82286-gpt-crawler-Arbitrary-File-Write](https://github.com/BiiTts/CVE-2026-82286-gpt-crawler-Arbitrary-File-Write) : ![starts](https://img.shields.io/github/stars/BiiTts/CVE-2026-82286-gpt-crawler-Arbitrary-File-Write.svg) ![forks](https://img.shields.io/github/forks/BiiTts/CVE-2026-82286-gpt-crawler-Arbitrary-File-Write.svg)
 
+## CVE-2026-82270
+> Portkey AI Gateway through 1.15.2 contains a server-side request forgery vulnerability in the /v1/proxy/* route that lacks requestValidator middleware. Attackers can set the x-portkey-custom-host header to internal addresses and forward requests with Authorization headers to reach internal services and exfiltrate provider API keys.
+
+- [https://github.com/Teycir/portkey-gateway-cve](https://github.com/Teycir/portkey-gateway-cve) : ![starts](https://img.shields.io/github/stars/Teycir/portkey-gateway-cve.svg) ![forks](https://img.shields.io/github/forks/Teycir/portkey-gateway-cve.svg)
+
 ## CVE-2026-82226
  Unauthenticated PHP Object Injection in Tickera = 3.6.0.2 versions.
 
@@ -13959,6 +14062,8 @@ relocates the head.
 
 - [https://github.com/ashrafzaryouh/CVE-2026-68121](https://github.com/ashrafzaryouh/CVE-2026-68121) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-68121.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-68121.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-68121](https://github.com/achrafzaryouh/CVE-2026-68121) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-68121.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-68121.svg)
+
 ## CVE-2026-68083
  In the Linux kernel, the following vulnerability has been resolved:
 
@@ -14749,6 +14854,8 @@ sequence counter changes across the ILOCK cycle.
 
 - [https://github.com/ashrafzaryouh/CVE-2026-64600](https://github.com/ashrafzaryouh/CVE-2026-64600) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-64600.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-64600.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-64600](https://github.com/achrafzaryouh/CVE-2026-64600) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-64600.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-64600.svg)
+
 ## CVE-2026-64564
  In the Linux kernel, the following vulnerability has been resolved:
 
@@ -15064,6 +15171,8 @@ ownership and truncates on close failure.
 - [https://github.com/suominen/ovswrap](https://github.com/suominen/ovswrap) : ![starts](https://img.shields.io/github/stars/suominen/ovswrap.svg) ![forks](https://img.shields.io/github/forks/suominen/ovswrap.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-64531](https://github.com/ashrafzaryouh/CVE-2026-64531) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-64531.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-64531.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-64531](https://github.com/achrafzaryouh/CVE-2026-64531) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-64531.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-64531.svg)
 
 ## CVE-2026-64507
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -21296,6 +21405,8 @@ remove_waiter() to cure those problems.
 
 - [https://github.com/Dytchem/honor-pad-v8pro-gms](https://github.com/Dytchem/honor-pad-v8pro-gms) : ![starts](https://img.shields.io/github/stars/Dytchem/honor-pad-v8pro-gms.svg) ![forks](https://img.shields.io/github/forks/Dytchem/honor-pad-v8pro-gms.svg)
 
+- [https://github.com/color88/CVE-2022-22706-CVE-2026-43499-y70t-app](https://github.com/color88/CVE-2022-22706-CVE-2026-43499-y70t-app) : ![starts](https://img.shields.io/github/stars/color88/CVE-2022-22706-CVE-2026-43499-y70t-app.svg) ![forks](https://img.shields.io/github/forks/color88/CVE-2022-22706-CVE-2026-43499-y70t-app.svg)
+
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:
 
@@ -21738,6 +21849,8 @@ Defer the kfree() to an RCU callback to prevent UAF.
 - [https://github.com/ashrafzaryouh/CVE-2026-42945](https://github.com/ashrafzaryouh/CVE-2026-42945) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-42945.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-42945.svg)
 
 - [https://github.com/cveForge/CVE-2026-42945](https://github.com/cveForge/CVE-2026-42945) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-42945.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-42945.svg)
+
+- [https://github.com/Piacado/csis4450-nginx-rift](https://github.com/Piacado/csis4450-nginx-rift) : ![starts](https://img.shields.io/github/stars/Piacado/csis4450-nginx-rift.svg) ![forks](https://img.shields.io/github/forks/Piacado/csis4450-nginx-rift.svg)
 
 ## CVE-2026-42926
  When NGINX Open Source is configured to proxy HTTP/2 traffic by setting proxy_http_version to 2, and also uses proxy_set_body, an attacker may be able to inject frame headers and payload bytes to the upstream peer.  Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.
@@ -30284,6 +30397,8 @@ This vulnerability exists because the peering authentication mechanism in an aff
 
 - [https://github.com/ashrafzaryouh/CVE-2026-20127](https://github.com/ashrafzaryouh/CVE-2026-20127) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-20127.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-20127.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-20127](https://github.com/achrafzaryouh/CVE-2026-20127) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-20127.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-20127.svg)
+
 ## CVE-2026-20079
  A vulnerability in the web interface of Cisco Secure Firewall Management Center (FMC) Software could allow an unauthenticated, remote attacker to bypass authentication and execute script files on an affected device to obtain root access to the underlying operating system.&nbsp;
 
@@ -30867,6 +30982,7 @@ This issue affects pgAdmin 4: from 9.13 before 9.17.
 - [https://github.com/Hunt-Benito/pgadmin-ai-assistant-sql-injection-cve-2026-17351-lexer-differential-bypass](https://github.com/Hunt-Benito/pgadmin-ai-assistant-sql-injection-cve-2026-17351-lexer-differential-bypass) : ![starts](https://img.shields.io/github/stars/Hunt-Benito/pgadmin-ai-assistant-sql-injection-cve-2026-17351-lexer-differential-bypass.svg) ![forks](https://img.shields.io/github/forks/Hunt-Benito/pgadmin-ai-assistant-sql-injection-cve-2026-17351-lexer-differential-bypass.svg)
 
 ## CVE-2026-17194
+> GitLab has remediated an issue in GitLab CE/EE affecting all versions from 16.7.0 before 19.4.11, 19.5 before 19.5.9, and 19.6 before 19.6.2 that under certain conditions could have allowed an authenticated user with developer-role permissions to merge code changes into protected branches without triggering approval resets due to the use of a weak hash function in the merge request approval change detection mechanism.
 
 - [https://github.com/googlesky/CVE-2026-17194](https://github.com/googlesky/CVE-2026-17194) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-17194.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-17194.svg)
 
@@ -81772,6 +81888,8 @@ The ping process runs in a capability mode sandbox on all affected versions of 
 
 - [https://github.com/color88/CVE-2022-22706-CVE-2026-43499-y70t](https://github.com/color88/CVE-2022-22706-CVE-2026-43499-y70t) : ![starts](https://img.shields.io/github/stars/color88/CVE-2022-22706-CVE-2026-43499-y70t.svg) ![forks](https://img.shields.io/github/forks/color88/CVE-2022-22706-CVE-2026-43499-y70t.svg)
 
+- [https://github.com/color88/CVE-2022-22706-CVE-2026-43499-y70t-app](https://github.com/color88/CVE-2022-22706-CVE-2026-43499-y70t-app) : ![starts](https://img.shields.io/github/stars/color88/CVE-2022-22706-CVE-2026-43499-y70t-app.svg) ![forks](https://img.shields.io/github/forks/color88/CVE-2022-22706-CVE-2026-43499-y70t-app.svg)
+
 ## CVE-2022-22659
  A logic issue was addressed with improved state management. This issue is fixed in iOS 15.4 and iPadOS 15.4. An attacker in a privileged network position may be able to leak sensitive user information.
 
@@ -87664,6 +87782,8 @@ UPDATE September 14, 2021: Microsoft has released security updates to address th
 - [https://github.com/BoianEduard/CVE-2021-40346](https://github.com/BoianEduard/CVE-2021-40346) : ![starts](https://img.shields.io/github/stars/BoianEduard/CVE-2021-40346.svg) ![forks](https://img.shields.io/github/forks/BoianEduard/CVE-2021-40346.svg)
 
 - [https://github.com/alexOarga/CVE-2021-40346](https://github.com/alexOarga/CVE-2021-40346) : ![starts](https://img.shields.io/github/stars/alexOarga/CVE-2021-40346.svg) ![forks](https://img.shields.io/github/forks/alexOarga/CVE-2021-40346.svg)
+
+- [https://github.com/Lumyos/CVE-2021-40346](https://github.com/Lumyos/CVE-2021-40346) : ![starts](https://img.shields.io/github/stars/Lumyos/CVE-2021-40346.svg) ![forks](https://img.shields.io/github/forks/Lumyos/CVE-2021-40346.svg)
 
 ## CVE-2021-40345
  An issue was discovered in Nagios XI 5.8.5. In the Manage Dashlets section of the Admin panel, an administrator can upload ZIP files. A command injection (within the name of the first file in the archive) allows an attacker to execute system commands.
@@ -104981,6 +105101,10 @@ use after free.
  In Download Provider, there is possible SQL injection. This could lead to local information disclosure with no additional execution privileges needed. User interaction is not needed for exploitation.Product: AndroidVersions: Android-8.0 Android-8.1 Android-9 Android-10Android ID: A-135269143
 
 - [https://github.com/IOActive/AOSP-DownloadProviderDbDumperSQLiLimit](https://github.com/IOActive/AOSP-DownloadProviderDbDumperSQLiLimit) : ![starts](https://img.shields.io/github/stars/IOActive/AOSP-DownloadProviderDbDumperSQLiLimit.svg) ![forks](https://img.shields.io/github/forks/IOActive/AOSP-DownloadProviderDbDumperSQLiLimit.svg)
+
+## CVE-2019-2181
+
+- [https://github.com/R0rt1z2/CVE-2019-2181-FireOS](https://github.com/R0rt1z2/CVE-2019-2181-FireOS) : ![starts](https://img.shields.io/github/stars/R0rt1z2/CVE-2019-2181-FireOS.svg) ![forks](https://img.shields.io/github/forks/R0rt1z2/CVE-2019-2181-FireOS.svg)
 
 ## CVE-2019-2107
  In ihevcd_parse_pps of ihevcd_parse_headers.c, there is a possible out of bounds write due to a missing bounds check. This could lead to remote code execution with no additional execution privileges needed. User interaction is needed for exploitation. Product: Android. Versions: Android-7.0 Android-7.1.1 Android-7.1.2 Android-8.0 Android-8.1 Android-9. Android ID: A-130024844.

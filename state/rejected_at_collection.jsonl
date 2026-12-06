@@ -4789,3 +4789,8 @@
 {"cve_id": "CVE-2026-5782", "reason": "prefix_conflict_evidenced", "ts": "2026-12-06T15:27:51Z", "url": "https://github.com/tc4dy/CVE-2026-57821-PoC-Exploit", "url_ids": ["CVE-2026-57821"]}
 {"cve_id": "CVE-2026-5782", "reason": "prefix_conflict_evidenced", "ts": "2026-12-06T15:27:51Z", "url": "https://github.com/jjkk123123/CVE-2026-57827", "url_ids": ["CVE-2026-57827"]}
 {"cve_id": "CVE-2026-5782", "reason": "prefix_conflict_evidenced", "ts": "2026-12-06T15:27:51Z", "url": "https://github.com/Candisexterior171/CVE-2026-57827", "url_ids": ["CVE-2026-57827"]}
+{"cve_id": "CVE-2018-1058", "reason": "prefix_conflict_evidenced", "ts": "2026-12-06T23:31:48Z", "url": "https://github.com/MrTaherAmine/CVE-2018-10583", "url_ids": ["CVE-2018-10583"]}
+{"cve_id": "CVE-2018-1058", "reason": "prefix_conflict_evidenced", "ts": "2026-12-06T23:31:48Z", "url": "https://github.com/octodi/CVE-2018-10583", "url_ids": ["CVE-2018-10583"]}
+{"cve_id": "CVE-2026-7867", "reason": "prefix_conflict_evidenced", "ts": "2026-12-06T23:33:53Z", "url": "https://github.com/googlesky/CVE-2026-78676", "url_ids": ["CVE-2026-78676"]}
+{"cve_id": "CVE-2023-4281", "reason": "prefix_conflict_evidenced", "ts": "2026-12-06T23:33:56Z", "url": "https://github.com/C1ph3rX13/CVE-2023-42819", "url_ids": ["CVE-2023-42819"]}
+{"cve_id": "CVE-2019-1749", "reason": "prefix_conflict_evidenced", "ts": "2026-12-06T23:37:55Z", "url": "https://github.com/JM-Lemmi/cve-2019-17497", "url_ids": ["CVE-2019-17497"]}

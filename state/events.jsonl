@@ -14388,3 +14388,25 @@
 {"cve_id": "CVE-2021-3156", "ts": "2026-12-06T15:26:44Z", "type": "new_poc", "url": "https://github.com/Tkien207/CVE-2021-3156"}
 {"cve_id": "CVE-2026-25057", "ts": "2026-12-06T15:27:35Z", "type": "new_poc", "url": "https://github.com/rizfol/CVE-2026-25057"}
 {"cve_id": "CVE-2026-76466", "ts": "2026-12-06T15:31:50Z", "type": "new_poc", "url": "https://github.com/dinosn/cve-2026-76466"}
+{"cve_id": "CVE-2026-135106", "ts": "2026-12-06T23:26:32Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-145823", "ts": "2026-12-06T23:27:36Z", "type": "new_poc", "url": "https://github.com/D7EAD/CVE-2026-145823"}
+{"cve_id": "CVE-2026-145824", "ts": "2026-12-06T23:27:36Z", "type": "new_poc", "url": "https://github.com/D7EAD/CVE-2026-145824"}
+{"cve_id": "CVE-2026-145822", "ts": "2026-12-06T23:27:37Z", "type": "new_poc", "url": "https://github.com/D7EAD/CVE-2026-145822"}
+{"cve_id": "CVE-2019-2181", "ts": "2026-12-06T23:27:37Z", "type": "new_poc", "url": "https://github.com/R0rt1z2/CVE-2019-2181-FireOS"}
+{"cve_id": "CVE-2022-22706", "ts": "2026-12-06T23:27:37Z", "type": "new_poc", "url": "https://github.com/color88/CVE-2022-22706-CVE-2026-43499-y70t-app"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-06T23:27:38Z", "type": "new_poc", "url": "https://github.com/color88/CVE-2022-22706-CVE-2026-43499-y70t-app"}
+{"cve_id": "CVE-2026-99235", "ts": "2026-12-06T23:27:41Z", "type": "new_poc", "url": "https://github.com/Subtle-profound/CVE-2026-99235"}
+{"cve_id": "CVE-2026-145366", "ts": "2026-12-06T23:27:43Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-145366"}
+{"cve_id": "CVE-2021-40346", "ts": "2026-12-06T23:27:43Z", "type": "new_poc", "url": "https://github.com/Lumyos/CVE-2021-40346"}
+{"cve_id": "CVE-2026-82270", "ts": "2026-12-06T23:27:45Z", "type": "new_poc", "url": "https://github.com/Teycir/portkey-gateway-cve"}
+{"cve_id": "CVE-2026-145240", "ts": "2026-12-06T23:27:46Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-145240"}
+{"cve_id": "CVE-2026-98260", "ts": "2026-12-06T23:27:49Z", "type": "new_poc", "url": "https://github.com/faithfultester1/CVE-2026-98260-timer-exploit"}
+{"cve_id": "CVE-2026-103085", "ts": "2026-12-06T23:27:49Z", "type": "new_poc", "url": "https://github.com/pjdelgadov/CVE-2026-103085-WP-User-Manager"}
+{"cve_id": "CVE-2026-99491", "ts": "2026-12-06T23:27:49Z", "type": "new_poc", "url": "https://github.com/Denisboi/CVE-2026-99491-PD2403-port"}
+{"cve_id": "CVE-2026-133199", "ts": "2026-12-06T23:27:50Z", "type": "new_poc", "url": "https://github.com/sarath-krishna-prasad/ssosync-reuse-audit"}
+{"cve_id": "CVE-2026-98260", "ts": "2026-12-06T23:28:09Z", "type": "new_poc", "url": "https://github.com/mlsplays/ROOTBEER-Lantern"}
+{"cve_id": "CVE-2026-42945", "ts": "2026-12-06T23:28:14Z", "type": "new_poc", "url": "https://github.com/Piacado/csis4450-nginx-rift"}
+{"cve_id": "CVE-2026-64531", "ts": "2026-12-06T23:31:55Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-64531"}
+{"cve_id": "CVE-2026-20127", "ts": "2026-12-06T23:32:50Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-20127"}
+{"cve_id": "CVE-2026-64600", "ts": "2026-12-06T23:34:52Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-64600"}
+{"cve_id": "CVE-2026-68121", "ts": "2026-12-06T23:37:00Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-68121"}
