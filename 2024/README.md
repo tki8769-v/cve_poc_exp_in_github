@@ -1229,6 +1229,8 @@ Users are recommended to upgrade to version 11.0.0, 10.1.31 or 9.0.96, which fix
 
 - [https://github.com/1mhr4b/CVE-2024-50849](https://github.com/1mhr4b/CVE-2024-50849) : ![starts](https://img.shields.io/github/stars/1mhr4b/CVE-2024-50849.svg) ![forks](https://img.shields.io/github/forks/1mhr4b/CVE-2024-50849.svg)
 
+- [https://github.com/SN4K3N/CVE-2024-50849](https://github.com/SN4K3N/CVE-2024-50849) : ![starts](https://img.shields.io/github/stars/SN4K3N/CVE-2024-50849.svg) ![forks](https://img.shields.io/github/forks/SN4K3N/CVE-2024-50849.svg)
+
 ## CVE-2024-50848
  An XML External Entity (XXE) vulnerability in the Import object and Translation Memory import functionalities of WorldServer v11.8.2 to access sensitive information and execute arbitrary commands via supplying a crafted .tmx file.
 

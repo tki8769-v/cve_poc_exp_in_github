@@ -346,34 +346,42 @@
 - [https://github.com/googlesky/CVE-2026-137181](https://github.com/googlesky/CVE-2026-137181) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-137181.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-137181.svg)
 
 ## CVE-2026-137084
+> NodeBB 4.12.0 before 4.16.4 contains an execution after redirect vulnerability in the Intents.create controller that allows unauthenticated attackers to trigger ActivityPub note ingestion. Attackers can send GET requests to /intents/create with a remote note URI in the toPid parameter to inject federated content as local topics and posts.
 
 - [https://github.com/googlesky/CVE-2026-137084](https://github.com/googlesky/CVE-2026-137084) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-137084.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-137084.svg)
 
 ## CVE-2026-137080
+> libical 4.0.0 before 4.0.7 contains an infinite loop vulnerability in icalrecur_iterator_set_range() that allows attackers to cause denial of service by supplying crafted recurrence rules. Attackers can provide a calendar whose recurrence rule is iterated over a reverse range, causing the loop to never terminate and spin the calling thread at full CPU indefinitely.
 
 - [https://github.com/googlesky/CVE-2026-137080](https://github.com/googlesky/CVE-2026-137080) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-137080.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-137080.svg)
 
 ## CVE-2026-137077
+> FreeRDP before 3.33.0 contains a heap out-of-bounds write in h264_context_reset() in libfreerdp/codec/h264.c, which stores new dimensions before the YUV planes are reallocated. Remote peers can trigger surface height increases so avc420_compress() writes taller frames past undersized luma and chroma planes, corrupting heap memory or crashing the process.
 
 - [https://github.com/googlesky/CVE-2026-137077](https://github.com/googlesky/CVE-2026-137077) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-137077.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-137077.svg)
 
 ## CVE-2026-137070
+> GEOS 3.13.0 before 3.15.1 contains an uncontrolled recursion vulnerability in RectangleContains::isContainedInBoundary that recurses indefinitely on curved geometries returned by getGeometryN. Attackers can supply crafted WKT or WKB CircularString, CompoundCurve, or CurvePolygon geometries tested via PreparedGeometry::contains or GEOSPreparedContains against a prepared rectangle to crash the process with a stack overflow.
 
 - [https://github.com/googlesky/CVE-2026-137070](https://github.com/googlesky/CVE-2026-137070) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-137070.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-137070.svg)
 
 ## CVE-2026-137065
+> Chatwoot before 4.20.0 contains an authorization bypass vulnerability that allows account administrators to attach integration hooks to other accounts&#x27; inboxes by supplying a foreign inbox_id. Attackers can create a Dialogflow hook referencing a victim inbox, leaving its new conversations stuck as pending awaiting a bot, and enumerate inbox IDs to disclose inbox names.
 
 - [https://github.com/googlesky/CVE-2026-137065](https://github.com/googlesky/CVE-2026-137065) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-137065.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-137065.svg)
 
 ## CVE-2026-137064
+> Chatwoot before 4.20.0 contains a missing authentication vulnerability in the Bandwidth SMS webhook endpoint POST /webhooks/sms/:phone_number that allows unauthenticated attackers to submit forged SMS events. Attackers who know an inbox phone number can set the &#x27;to&#x27; field to inject inbound messages with forged sender numbers or forge delivery status updates.
 
 - [https://github.com/googlesky/CVE-2026-137064](https://github.com/googlesky/CVE-2026-137064) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-137064.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-137064.svg)
 
 ## CVE-2026-137062
+> BookStack before 26.09.3 contains an incorrect authorization vulnerability that allows authenticated Editors to permanently delete recycle bin content by converting chapters to books or books to shelves. Attackers can trigger TrashCan::destroyEntity() through the conversion actions to force-delete soft-deleted children, revisions and attachments, including content deleted by other users, preventing restoration.
 
 - [https://github.com/googlesky/CVE-2026-137062](https://github.com/googlesky/CVE-2026-137062) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-137062.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-137062.svg)
 
 ## CVE-2026-137057
+> llama.cpp from b7118 before b12604 contains an integer underflow vulnerability in llama_grammar_parser::parse_sequence() that allows unauthenticated remote attackers to cause denial of service by supplying GBNF repetitions with max lower than min. Attackers can send a grammar like {5,2} in the grammar field of a llama-server /completion request, wrapping n_opt to generate endless repetition rules that hang the process and exhaust memory.
 
 - [https://github.com/googlesky/CVE-2026-137057](https://github.com/googlesky/CVE-2026-137057) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-137057.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-137057.svg)
 
@@ -25954,6 +25962,8 @@ correct response on the original request.
 - [https://github.com/0xBlackash/CVE-2026-31402](https://github.com/0xBlackash/CVE-2026-31402) : ![starts](https://img.shields.io/github/stars/0xBlackash/CVE-2026-31402.svg) ![forks](https://img.shields.io/github/forks/0xBlackash/CVE-2026-31402.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-31402](https://github.com/ashrafzaryouh/CVE-2026-31402) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-31402.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-31402.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-31402](https://github.com/achrafzaryouh/CVE-2026-31402) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-31402.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-31402.svg)
 
 ## CVE-2026-31309
  Improper authorization in the /tequilapi/config/user endpoint of Mysterium Node from v1.21.1-rc0 before v1.36.0 allows an unauthenticated attacker to arbitrarily overwrite the node's configuration and achieve a full node takeover via a crafted POST request.
@@ -52632,6 +52642,8 @@ Users are recommended to upgrade to version 11.0.0, 10.1.31 or 9.0.96, which fix
  A Stored Cross-Site Scripting (XSS) vulnerability in the "Rules" functionality of WorldServer v11.8.2 allows a remote authenticated attacker to execute arbitrary JavaScript code.
 
 - [https://github.com/1mhr4b/CVE-2024-50849](https://github.com/1mhr4b/CVE-2024-50849) : ![starts](https://img.shields.io/github/stars/1mhr4b/CVE-2024-50849.svg) ![forks](https://img.shields.io/github/forks/1mhr4b/CVE-2024-50849.svg)
+
+- [https://github.com/SN4K3N/CVE-2024-50849](https://github.com/SN4K3N/CVE-2024-50849) : ![starts](https://img.shields.io/github/stars/SN4K3N/CVE-2024-50849.svg) ![forks](https://img.shields.io/github/forks/SN4K3N/CVE-2024-50849.svg)
 
 ## CVE-2024-50848
  An XML External Entity (XXE) vulnerability in the Import object and Translation Memory import functionalities of WorldServer v11.8.2 to access sensitive information and execute arbitrary commands via supplying a crafted .tmx file.
@@ -90779,6 +90791,8 @@ UPDATE August 10, 2021: Microsoft has completed the investigation and has releas
 - [https://github.com/CyberCTF/vulhub-gitlab-cve-2021-22205](https://github.com/CyberCTF/vulhub-gitlab-cve-2021-22205) : ![starts](https://img.shields.io/github/stars/CyberCTF/vulhub-gitlab-cve-2021-22205.svg) ![forks](https://img.shields.io/github/forks/CyberCTF/vulhub-gitlab-cve-2021-22205.svg)
 
 - [https://github.com/d4ytox/CVE-2021-22205](https://github.com/d4ytox/CVE-2021-22205) : ![starts](https://img.shields.io/github/stars/d4ytox/CVE-2021-22205.svg) ![forks](https://img.shields.io/github/forks/d4ytox/CVE-2021-22205.svg)
+
+- [https://github.com/sedstef/CVE-2021-22205-GitLab-RCE](https://github.com/sedstef/CVE-2021-22205-GitLab-RCE) : ![starts](https://img.shields.io/github/stars/sedstef/CVE-2021-22205-GitLab-RCE.svg) ![forks](https://img.shields.io/github/forks/sedstef/CVE-2021-22205-GitLab-RCE.svg)
 
 ## CVE-2021-22204
  Improper neutralization of user data in the DjVu file format in ExifTool versions 7.44 and up allows arbitrary code execution when parsing the malicious image

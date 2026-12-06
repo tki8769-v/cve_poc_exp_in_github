@@ -1,4 +1,8 @@
 # Update 2026-12-06
+## CVE-2021-22205
+
+- [https://github.com/sedstef/CVE-2021-22205-GitLab-RCE](https://github.com/sedstef/CVE-2021-22205-GitLab-RCE) : ![starts](https://img.shields.io/github/stars/sedstef/CVE-2021-22205-GitLab-RCE.svg) ![forks](https://img.shields.io/github/forks/sedstef/CVE-2021-22205-GitLab-RCE.svg)
+
 ## CVE-2023-4911
 > A buffer overflow was discovered in the GNU C Library&#x27;s dynamic loader ld.so while processing the GLIBC_TUNABLES environment variable. This issue could allow a local attacker to use maliciously crafted GLIBC_TUNABLES environment variables when launching binaries with SUID permission to execute code with elevated privileges.
 
@@ -16,6 +20,10 @@ A perf_event&#x27;s read_size can overflow, leading to an heap out-of-bounds inc
 We recommend upgrading past commit 382c27f4ed28f803b1f1473ac2d8db0afc795a1b.
 
 - [https://github.com/salvere002/sony-tv-root](https://github.com/salvere002/sony-tv-root) : ![starts](https://img.shields.io/github/stars/salvere002/sony-tv-root.svg) ![forks](https://img.shields.io/github/forks/salvere002/sony-tv-root.svg)
+
+## CVE-2024-50849
+
+- [https://github.com/SN4K3N/CVE-2024-50849](https://github.com/SN4K3N/CVE-2024-50849) : ![starts](https://img.shields.io/github/stars/SN4K3N/CVE-2024-50849.svg) ![forks](https://img.shields.io/github/forks/SN4K3N/CVE-2024-50849.svg)
 
 ## CVE-2025-1562
 
@@ -85,6 +93,21 @@ catchall map elements that were deactivated during a failed transaction.
 It should skip elements that
 
 - [https://github.com/achrafzaryouh/CVE-2026-23111](https://github.com/achrafzaryouh/CVE-2026-23111) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-23111.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-23111.svg)
+
+## CVE-2026-31402
+> In the Linux kernel, the following vulnerability has been resolved:
+
+nfsd: fix heap overflow in NFSv4.0 LOCK replay cache
+
+The NFSv4.0 replay cache uses a fixed 112-byte inline buffer
+(rp_ibuf[NFSD4_REPLAY_ISIZE]) to store encoded operation responses.
+This size was calculated based on OPEN responses and does not account
+for LOCK denied responses, which include the conflicting lock owner as
+a variable-length field up to 1024 bytes (NFS4_OPAQUE_LIMIT).
+
+When a LOCK operation is denied due to a con
+
+- [https://github.com/achrafzaryouh/CVE-2026-31402](https://github.com/achrafzaryouh/CVE-2026-31402) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-31402.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-31402.svg)
 
 ## CVE-2026-42880
 

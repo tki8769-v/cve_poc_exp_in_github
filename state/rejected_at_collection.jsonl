@@ -4781,3 +4781,4 @@
 {"cve_id": "CVE-2024-4050", "reason": "prefix_conflict_evidenced", "ts": "2026-12-06T02:34:57Z", "url": "https://github.com/Jansen-C-Moreira/CVE-2024-40506", "url_ids": ["CVE-2024-40506"]}
 {"cve_id": "CVE-2024-4050", "reason": "prefix_conflict_evidenced", "ts": "2026-12-06T02:34:57Z", "url": "https://github.com/Jansen-C-Moreira/CVE-2024-40508", "url_ids": ["CVE-2024-40508"]}
 {"cve_id": "CVE-2022-4140", "reason": "prefix_conflict_evidenced", "ts": "2026-12-06T02:35:45Z", "url": "https://github.com/fdjy1234/CVE-2022-41404-DoS-Protection", "url_ids": ["CVE-2022-41404"]}
+{"cve_id": "CVE-2025-2304", "reason": "prefix_conflict_evidenced", "ts": "2026-12-06T02:54:58Z", "url": "https://github.com/GabrieleDattile/CVE-2025-23040", "url_ids": ["CVE-2025-23040"]}
