@@ -14410,3 +14410,6 @@
 {"cve_id": "CVE-2026-20127", "ts": "2026-12-06T23:32:50Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-20127"}
 {"cve_id": "CVE-2026-64600", "ts": "2026-12-06T23:34:52Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-64600"}
 {"cve_id": "CVE-2026-68121", "ts": "2026-12-06T23:37:00Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-68121"}
+{"cve_id": "CVE-2026-135106", "ts": "2026-12-06T23:39:33Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135106", "ts": "2026-12-06T23:41:44Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135106", "ts": "2026-12-06T23:44:07Z", "type": "cve_rejected"}

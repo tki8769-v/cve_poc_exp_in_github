@@ -4794,3 +4794,5 @@
 {"cve_id": "CVE-2026-7867", "reason": "prefix_conflict_evidenced", "ts": "2026-12-06T23:33:53Z", "url": "https://github.com/googlesky/CVE-2026-78676", "url_ids": ["CVE-2026-78676"]}
 {"cve_id": "CVE-2023-4281", "reason": "prefix_conflict_evidenced", "ts": "2026-12-06T23:33:56Z", "url": "https://github.com/C1ph3rX13/CVE-2023-42819", "url_ids": ["CVE-2023-42819"]}
 {"cve_id": "CVE-2019-1749", "reason": "prefix_conflict_evidenced", "ts": "2026-12-06T23:37:55Z", "url": "https://github.com/JM-Lemmi/cve-2019-17497", "url_ids": ["CVE-2019-17497"]}
+{"cve_id": "CVE-2026-5281", "reason": "prefix_conflict_evidenced", "ts": "2026-12-06T23:48:37Z", "url": "https://github.com/iqx6889/CVE-2026-52813-Gogs-RCE", "url_ids": ["CVE-2026-52813"]}
+{"cve_id": "CVE-2026-5281", "reason": "prefix_conflict_evidenced", "ts": "2026-12-06T23:48:37Z", "url": "https://github.com/HORKimhab/CVE-2026-52810", "url_ids": ["CVE-2026-52810"]}

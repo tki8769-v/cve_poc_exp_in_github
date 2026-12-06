@@ -302,10 +302,12 @@
 - [https://github.com/googlesky/CVE-2026-137907](https://github.com/googlesky/CVE-2026-137907) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-137907.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-137907.svg)
 
 ## CVE-2026-137390
+> Mail2000 developed by Openfind has an OS Command Injection vulnerability.Authenticated remote attackers can inject arbitrary OS commands and execute them on the server.
 
 - [https://github.com/googlesky/CVE-2026-137390](https://github.com/googlesky/CVE-2026-137390) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-137390.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-137390.svg)
 
 ## CVE-2026-137389
+> MailGates/MailAudit developed by Openfind has a Command Injection vulnerability.Authenticated remote attackers can inject commands and execute them on the server.
 
 - [https://github.com/googlesky/CVE-2026-137389](https://github.com/googlesky/CVE-2026-137389) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-137389.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-137389.svg)
 
@@ -425,10 +427,12 @@
 - [https://github.com/googlesky/CVE-2026-137043](https://github.com/googlesky/CVE-2026-137043) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-137043.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-137043.svg)
 
 ## CVE-2026-137036
+> A flaw was found in bootc. On a sealed composefs boot, a failed bootc-root-setup.service does not fail initrd-root-fs.target, so the initramfs can switch root into the unverified physical root under the original signed UKI.
 
 - [https://github.com/googlesky/CVE-2026-137036](https://github.com/googlesky/CVE-2026-137036) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-137036.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-137036.svg)
 
 ## CVE-2026-137035
+> A flaw was found in bootc. On a sealed composefs boot with a strict composefs digest on the kernel command line, the initramfs derives fs-verity enforcement from unsigned repository metadata and can mount an image under images/refs without measuring it against that digest. An attacker with offline write access to the root filesystem can boot a modified root under a legitimately signed UKI.
 
 - [https://github.com/googlesky/CVE-2026-137035](https://github.com/googlesky/CVE-2026-137035) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-137035.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-137035.svg)
 
@@ -1618,6 +1622,7 @@ Th
 - [https://github.com/drbloop2000/BeamNG-Drive-RCE](https://github.com/drbloop2000/BeamNG-Drive-RCE) : ![starts](https://img.shields.io/github/stars/drbloop2000/BeamNG-Drive-RCE.svg) ![forks](https://img.shields.io/github/forks/drbloop2000/BeamNG-Drive-RCE.svg)
 
 ## CVE-2026-133525
+> Deserialization of Untrusted Data vulnerability in ThemeFusion Fusion Builder fusion-builder allows Object Injection.This issue affects Fusion Builder: from n/a before 3.17.1.
 
 - [https://github.com/googlesky/CVE-2026-133525](https://github.com/googlesky/CVE-2026-133525) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-133525.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-133525.svg)
 
@@ -1664,26 +1669,32 @@ Th
 - [https://github.com/joshuavanderpoll/CVE-2026-133347](https://github.com/joshuavanderpoll/CVE-2026-133347) : ![starts](https://img.shields.io/github/stars/joshuavanderpoll/CVE-2026-133347.svg) ![forks](https://img.shields.io/github/forks/joshuavanderpoll/CVE-2026-133347.svg)
 
 ## CVE-2026-133341
+> Joomla Extension - vi-solutions - Missing SQL statement permission check in Maxsubmissions plugin in Visforms extension 1.0.0-5.6.5, 6.0.0-6.2.2 - The SQL statement permission was not enforced when saving, importing or batch copying forms with Maxsubmissions plugin settings, allowing backend users without this permission to store arbitrary SQL statements.
 
 - [https://github.com/googlesky/CVE-2026-133341](https://github.com/googlesky/CVE-2026-133341) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-133341.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-133341.svg)
 
 ## CVE-2026-133340
+> Joomla Extension - vi-solutions - Missing data export permission check in administrative form export in Visforms extension 1.0.0-5.6.5, 6.0.0-6.2.2 - The administrative form export did not check the data export permission when copying form data, allowing backend users without this permission to export submitted form data.
 
 - [https://github.com/googlesky/CVE-2026-133340](https://github.com/googlesky/CVE-2026-133340) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-133340.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-133340.svg)
 
 ## CVE-2026-133339
+> Joomla Extension - vi-solutions - SQL injection via form IDs in administrative form export in Visforms extension 1.0.0-5.6.5, 6.0.0-6.2.2 - Form IDs passed to the administrative form export were not cast to integers before being added to SQL queries, allowing SQL injection by backend users.
 
 - [https://github.com/googlesky/CVE-2026-133339](https://github.com/googlesky/CVE-2026-133339) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-133339.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-133339.svg)
 
 ## CVE-2026-133338
+> Joomla Extension - chronoengine.com - Unauthenticated stored XSS in DB Table cells in ChronoForms extension 8.0.0-8.0.53 - Values rendered in the cells of the DB Table widget are not escaped, allowing unauthenticated users to store JavaScript through form submissions that is executed when the listing is viewed. Fixed in 8.0.54.
 
 - [https://github.com/googlesky/CVE-2026-133338](https://github.com/googlesky/CVE-2026-133338) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-133338.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-133338.svg)
 
 ## CVE-2026-133337
+> Joomla Extension - chronoengine.com - Unauthenticated SQL injection in table sorting in ChronoForms extension 8.0.0-8.0.53 - The order_by request parameter used for sorting DB Table and Read Data listings is insufficiently sanitized before being added to the ORDER BY clause, allowing unauthenticated users to inject SQL expressions. Fixed in 8.0.54.
 
 - [https://github.com/googlesky/CVE-2026-133337](https://github.com/googlesky/CVE-2026-133337) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-133337.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-133337.svg)
 
 ## CVE-2026-133336
+> Joomla Extension - chronoengine.com - Unauthenticated arbitrary file upload in ChronoForms extension 8.0.0-8.0.53 - When the Filename Provider option of a file field is used, the file extension check is performed against the original client filename instead of the final stored filename, allowing unauthenticated users to upload files with dangerous extensions. Fixed in 8.0.54.
 
 - [https://github.com/googlesky/CVE-2026-133336](https://github.com/googlesky/CVE-2026-133336) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-133336.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-133336.svg)
 
@@ -1997,6 +2008,7 @@ Users are recommended to u
 - [https://github.com/kristupasp/CVE-2026-131924](https://github.com/kristupasp/CVE-2026-131924) : ![starts](https://img.shields.io/github/stars/kristupasp/CVE-2026-131924.svg) ![forks](https://img.shields.io/github/forks/kristupasp/CVE-2026-131924.svg)
 
 ## CVE-2026-131916
+> GENAI Web provided by Digital Agency contains a server-side request forgery (SSRF) vulnerability. An attacker may be able to obtain information about which ports are open on devices located on the same network as the affected product.
 
 - [https://github.com/googlesky/CVE-2026-131916](https://github.com/googlesky/CVE-2026-131916) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-131916.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-131916.svg)
 
@@ -7972,6 +7984,7 @@ Note that this vulnerability can only be exploited prior to the device being onb
 - [https://github.com/Frostmoon39206/CVE-2026-103406-PoC](https://github.com/Frostmoon39206/CVE-2026-103406-PoC) : ![starts](https://img.shields.io/github/stars/Frostmoon39206/CVE-2026-103406-PoC.svg) ![forks](https://img.shields.io/github/forks/Frostmoon39206/CVE-2026-103406-PoC.svg)
 
 ## CVE-2026-103383
+> In Eclipse MWE &lt;= 2.27.0 if you debug mwe workflows a remote attacker can cause arbitrary classes with an zero arg constructor from your mwe classpath to be instantiated in a timed attack
 
 - [https://github.com/googlesky/CVE-2026-103383](https://github.com/googlesky/CVE-2026-103383) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-103383.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-103383.svg)
 
@@ -110693,6 +110706,7 @@ There is a vulnerability in 21.328.01.00.00 version of the E5573Cs-322. Remote a
 - [https://github.com/smythtech/DWF-CVE-2017-1000000](https://github.com/smythtech/DWF-CVE-2017-1000000) : ![starts](https://img.shields.io/github/stars/smythtech/DWF-CVE-2017-1000000.svg) ![forks](https://img.shields.io/github/forks/smythtech/DWF-CVE-2017-1000000.svg)
 
 ## CVE-2017-20291
+> An XML External Entity (XXE) injection vulnerability in the Federation Web Services component (/affwebservices/router/session) of Broadcom SiteMinder (CA Single Sign-On) Secure Proxy Server / Access Gateway R12.52 SP1 prior to R12.52 SP1 CR6 allows a remote attacker to submit crafted SOAP requests to the exposed Apache-SOAP RPC Router servlet (org.apache.soap.server.http.RPCRouterServlet). Successful exploitation could result in unauthorized disclosure of local files or sensitive data, server-si
 
 - [https://github.com/googlesky/CVE-2017-20291](https://github.com/googlesky/CVE-2017-20291) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2017-20291.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2017-20291.svg)
 
