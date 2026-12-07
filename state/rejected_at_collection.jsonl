@@ -4805,3 +4805,7 @@
 {"cve_id": "CVE-2026-4253", "reason": "prefix_conflict_evidenced", "ts": "2026-12-07T00:05:22Z", "url": "https://github.com/suominen/CVE-2026-42533", "url_ids": ["CVE-2026-42533"]}
 {"cve_id": "CVE-2026-4253", "reason": "prefix_conflict_evidenced", "ts": "2026-12-07T00:05:22Z", "url": "https://github.com/Udyz/CVE-2026-42530", "url_ids": ["CVE-2026-42530"]}
 {"cve_id": "CVE-2026-4253", "reason": "prefix_conflict_evidenced", "ts": "2026-12-07T00:05:22Z", "url": "https://github.com/gagaltotal/CVE-2026-42533-nginx", "url_ids": ["CVE-2026-42533"]}
+{"cve_id": "CVE-2024-4157", "reason": "prefix_conflict_evidenced", "ts": "2026-12-07T09:58:19Z", "url": "https://github.com/0k1dok1/havoc-CVE-2024-41570", "url_ids": ["CVE-2024-41570"]}
+{"cve_id": "CVE-2026-9335", "reason": "prefix_conflict_evidenced", "ts": "2026-12-07T10:02:11Z", "url": "https://github.com/InertFluid/cve-2026-93355-lab", "url_ids": ["CVE-2026-93355"]}
+{"cve_id": "CVE-2025-4330", "reason": "prefix_conflict_evidenced", "ts": "2026-12-07T10:08:05Z", "url": "https://github.com/hunters-sec/CVE-2025-43300", "url_ids": ["CVE-2025-43300"]}
+{"cve_id": "CVE-2025-4330", "reason": "prefix_conflict_evidenced", "ts": "2026-12-07T10:08:05Z", "url": "https://github.com/PwnToday/CVE-2025-43300", "url_ids": ["CVE-2025-43300"]}

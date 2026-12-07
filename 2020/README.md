@@ -6161,6 +6161,8 @@ pThe security update addresses the vulnerability by resolving the conditions whe
 
 - [https://github.com/ShaikUsaf/external_libexif_AOSP10_CVE-2020-0452](https://github.com/ShaikUsaf/external_libexif_AOSP10_CVE-2020-0452) : ![starts](https://img.shields.io/github/stars/ShaikUsaf/external_libexif_AOSP10_CVE-2020-0452.svg) ![forks](https://img.shields.io/github/forks/ShaikUsaf/external_libexif_AOSP10_CVE-2020-0452.svg)
 
+- [https://github.com/Saral-09/cve-2020-0452-libexif-analysis](https://github.com/Saral-09/cve-2020-0452-libexif-analysis) : ![starts](https://img.shields.io/github/stars/Saral-09/cve-2020-0452-libexif-analysis.svg) ![forks](https://img.shields.io/github/forks/Saral-09/cve-2020-0452-libexif-analysis.svg)
+
 ## CVE-2020-0451
  In sbrDecoder_AssignQmfChannels2SbrChannels of sbrdecoder.cpp, there is a possible out of bounds write due to a heap buffer overflow. This could lead to remote code execution with no additional execution privileges needed. User interaction is needed for exploitation.Product: AndroidVersions: Android-10 Android-11 Android-9 Android-8.0 Android-8.1Android ID: A-158762825
 

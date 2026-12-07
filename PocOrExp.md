@@ -35,6 +35,10 @@
 
 - [https://github.com/D7EAD/CVE-2026-145800](https://github.com/D7EAD/CVE-2026-145800) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-145800.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-145800.svg)
 
+## CVE-2026-145693
+
+- [https://github.com/AmesianX/CVE-2026-145693-poc](https://github.com/AmesianX/CVE-2026-145693-poc) : ![starts](https://img.shields.io/github/stars/AmesianX/CVE-2026-145693-poc.svg) ![forks](https://img.shields.io/github/forks/AmesianX/CVE-2026-145693-poc.svg)
+
 ## CVE-2026-145366
 
 - [https://github.com/googlesky/CVE-2026-145366](https://github.com/googlesky/CVE-2026-145366) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-145366.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-145366.svg)
@@ -238,6 +242,10 @@
 ## CVE-2026-139995
 
 - [https://github.com/googlesky/CVE-2026-139995](https://github.com/googlesky/CVE-2026-139995) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-139995.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-139995.svg)
+
+## CVE-2026-139978
+
+- [https://github.com/capivara-research/CVE-2026-139978](https://github.com/capivara-research/CVE-2026-139978) : ![starts](https://img.shields.io/github/stars/capivara-research/CVE-2026-139978.svg) ![forks](https://img.shields.io/github/forks/capivara-research/CVE-2026-139978.svg)
 
 ## CVE-2026-139877
 
@@ -9033,6 +9041,8 @@ under rcu_read_lock() only, and ip_build_and_send_pkt() a
 
 - [https://github.com/cveForge/CVE-2026-98432](https://github.com/cveForge/CVE-2026-98432) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-98432.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-98432.svg)
 
+- [https://github.com/CaptainAI-Labs/CaptainAILAbs-LPE-CVE-2026-98432](https://github.com/CaptainAI-Labs/CaptainAILAbs-LPE-CVE-2026-98432) : ![starts](https://img.shields.io/github/stars/CaptainAI-Labs/CaptainAILAbs-LPE-CVE-2026-98432.svg) ![forks](https://img.shields.io/github/forks/CaptainAI-Labs/CaptainAILAbs-LPE-CVE-2026-98432.svg)
+
 ## CVE-2026-98385
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -9293,6 +9303,8 @@ but the node is still queued on tsk, which
 - [https://github.com/mlsplays/ROOTBEER-Lantern](https://github.com/mlsplays/ROOTBEER-Lantern) : ![starts](https://img.shields.io/github/stars/mlsplays/ROOTBEER-Lantern.svg) ![forks](https://img.shields.io/github/forks/mlsplays/ROOTBEER-Lantern.svg)
 
 - [https://github.com/faithfultester1/CVE-2026-98260-timer-exploit](https://github.com/faithfultester1/CVE-2026-98260-timer-exploit) : ![starts](https://img.shields.io/github/stars/faithfultester1/CVE-2026-98260-timer-exploit.svg) ![forks](https://img.shields.io/github/forks/faithfultester1/CVE-2026-98260-timer-exploit.svg)
+
+- [https://github.com/Subtle-profound/ExtractKit](https://github.com/Subtle-profound/ExtractKit) : ![starts](https://img.shields.io/github/stars/Subtle-profound/ExtractKit.svg) ![forks](https://img.shields.io/github/forks/Subtle-profound/ExtractKit.svg)
 
 ## CVE-2026-98258
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -11905,6 +11917,8 @@ other allocation paths.
 
 - [https://github.com/ashrafzaryouh/CVE-2026-81000](https://github.com/ashrafzaryouh/CVE-2026-81000) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-81000.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-81000.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-81000](https://github.com/achrafzaryouh/CVE-2026-81000) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-81000.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-81000.svg)
+
 ## CVE-2026-80914
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -13563,6 +13577,8 @@ an OOB write past the allocated kernel buffer.  Add
 
 - [https://github.com/tasee1/weakrng-sweep](https://github.com/tasee1/weakrng-sweep) : ![starts](https://img.shields.io/github/stars/tasee1/weakrng-sweep.svg) ![forks](https://img.shields.io/github/forks/tasee1/weakrng-sweep.svg)
 
+- [https://github.com/nftboy07/illbloom-hunt](https://github.com/nftboy07/illbloom-hunt) : ![starts](https://img.shields.io/github/stars/nftboy07/illbloom-hunt.svg) ![forks](https://img.shields.io/github/forks/nftboy07/illbloom-hunt.svg)
+
 ## CVE-2026-71569
 > Server-Side Request Forgery (SSRF) vulnerability in Apache Camel A2A component.
 
@@ -13921,6 +13937,11 @@ This issue affects html_sanitize_ex: from 0.3.1 before 1.4.5 and from 1.5.0-rc.0
 ## CVE-2026-68582
 
 - [https://github.com/comradezephyr/CVE-2026-68582-PoC](https://github.com/comradezephyr/CVE-2026-68582-PoC) : ![starts](https://img.shields.io/github/stars/comradezephyr/CVE-2026-68582-PoC.svg) ![forks](https://img.shields.io/github/forks/comradezephyr/CVE-2026-68582-PoC.svg)
+
+## CVE-2026-68548
+> Algernon is a small self-contained pure-Go web server. Prior to version 1.17.10, Algernon&#x27;s URL-prefix authorization gate matches its protected prefixes (/admin, /repo, /data) with case-sensitive strings.HasPrefix, while the exact same raw req.URL.Path is later resolved against the filesystem. On case-insensitive filesystems (Windows NTFS — always; macOS APFS/HFS+ — default), a request for /Admin/secret.lua evades every protected-prefix check, falls through to the public-prefix accept branch, an
+
+- [https://github.com/googlesky/CVE-2026-68548](https://github.com/googlesky/CVE-2026-68548) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-68548.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-68548.svg)
 
 ## CVE-2026-68524
 > An unauthenticated attacker can exploit temporary-file handling, access an open file descriptor, and inject a &quot;file:&quot; URI to cause OFBiz to load an attacker-controlled Screen definition.
@@ -17572,6 +17593,8 @@ case, remove the MSG_SPLICE_PAGES exception from the negative copy check.
 - [https://github.com/suominen/ipv6_frag_escape](https://github.com/suominen/ipv6_frag_escape) : ![starts](https://img.shields.io/github/stars/suominen/ipv6_frag_escape.svg) ![forks](https://img.shields.io/github/forks/suominen/ipv6_frag_escape.svg)
 
 - [https://github.com/sol4ce503/cve-2026-53362-ipv6-frag-escape](https://github.com/sol4ce503/cve-2026-53362-ipv6-frag-escape) : ![starts](https://img.shields.io/github/stars/sol4ce503/cve-2026-53362-ipv6-frag-escape.svg) ![forks](https://img.shields.io/github/forks/sol4ce503/cve-2026-53362-ipv6-frag-escape.svg)
+
+- [https://github.com/fax77829yz/CVE-2026-53362_ipv6_frag_escape](https://github.com/fax77829yz/CVE-2026-53362_ipv6_frag_escape) : ![starts](https://img.shields.io/github/stars/fax77829yz/CVE-2026-53362_ipv6_frag_escape.svg) ![forks](https://img.shields.io/github/forks/fax77829yz/CVE-2026-53362_ipv6_frag_escape.svg)
 
 ## CVE-2026-53361
  In the Linux kernel, the following vulnerability has been resolved:
@@ -21435,6 +21458,8 @@ remove_waiter() to cure those problems.
 
 - [https://github.com/color88/CVE-2022-22706-CVE-2026-43499-y70t-app](https://github.com/color88/CVE-2022-22706-CVE-2026-43499-y70t-app) : ![starts](https://img.shields.io/github/stars/color88/CVE-2022-22706-CVE-2026-43499-y70t-app.svg) ![forks](https://img.shields.io/github/forks/color88/CVE-2022-22706-CVE-2026-43499-y70t-app.svg)
 
+- [https://github.com/LeslieChou7/GhostLock-umi-mi10](https://github.com/LeslieChou7/GhostLock-umi-mi10) : ![starts](https://img.shields.io/github/stars/LeslieChou7/GhostLock-umi-mi10.svg) ![forks](https://img.shields.io/github/forks/LeslieChou7/GhostLock-umi-mi10.svg)
+
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:
 
@@ -23897,6 +23922,10 @@ Users are recommended to upgrade to version 4.20.0, which fixes the issue. If us
  immich is a high performance self-hosted photo and video management solution. Prior to 2.7.0, sStored Cross-Site Scripting (XSS) in the 360° panorama viewer allows any authenticated user to execute arbitrary JavaScript in the browser of any other user who views the malicious panorama with the OCR overlay enabled. The attacker uploads an equirectangular image containing crafted text; OCR extracts it, and the panorama viewer renders it via innerHTML without sanitization. This enables session hijacking (via persistent API key creation), private photo exfiltration, and access to GPS location history and face biometric data. This vulnerability is fixed in 2.7.0.
 
 - [https://github.com/emanuelepns/immich-exfiltration-demo](https://github.com/emanuelepns/immich-exfiltration-demo) : ![starts](https://img.shields.io/github/stars/emanuelepns/immich-exfiltration-demo.svg) ![forks](https://img.shields.io/github/forks/emanuelepns/immich-exfiltration-demo.svg)
+
+## CVE-2026-35418
+
+- [https://github.com/0xUnd3adBeef/CVE-2026-35418-rePOC](https://github.com/0xUnd3adBeef/CVE-2026-35418-rePOC) : ![starts](https://img.shields.io/github/stars/0xUnd3adBeef/CVE-2026-35418-rePOC.svg) ![forks](https://img.shields.io/github/forks/0xUnd3adBeef/CVE-2026-35418-rePOC.svg)
 
 ## CVE-2026-35414
  OpenSSH before 10.3 mishandles the authorized_keys principals option in uncommon scenarios involving a principals list in conjunction with a Certificate Authority that makes certain use of comma characters.
@@ -100082,6 +100111,8 @@ pThe security update addresses the vulnerability by resolving the conditions whe
  In exif_entry_get_value of exif-entry.c, there is a possible out of bounds write due to an integer overflow. This could lead to remote code execution if a third party app used this library to process remote image data with no additional execution privileges needed. User interaction is not needed for exploitation.Product: AndroidVersions: Android-8.1 Android-9 Android-10 Android-11 Android-8.0Android ID: A-159625731
 
 - [https://github.com/ShaikUsaf/external_libexif_AOSP10_CVE-2020-0452](https://github.com/ShaikUsaf/external_libexif_AOSP10_CVE-2020-0452) : ![starts](https://img.shields.io/github/stars/ShaikUsaf/external_libexif_AOSP10_CVE-2020-0452.svg) ![forks](https://img.shields.io/github/forks/ShaikUsaf/external_libexif_AOSP10_CVE-2020-0452.svg)
+
+- [https://github.com/Saral-09/cve-2020-0452-libexif-analysis](https://github.com/Saral-09/cve-2020-0452-libexif-analysis) : ![starts](https://img.shields.io/github/stars/Saral-09/cve-2020-0452-libexif-analysis.svg) ![forks](https://img.shields.io/github/forks/Saral-09/cve-2020-0452-libexif-analysis.svg)
 
 ## CVE-2020-0451
  In sbrDecoder_AssignQmfChannels2SbrChannels of sbrdecoder.cpp, there is a possible out of bounds write due to a heap buffer overflow. This could lead to remote code execution with no additional execution privileges needed. User interaction is needed for exploitation.Product: AndroidVersions: Android-10 Android-11 Android-9 Android-8.0 Android-8.1Android ID: A-158762825

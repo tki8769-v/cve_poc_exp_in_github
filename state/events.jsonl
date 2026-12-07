@@ -14416,3 +14416,16 @@
 {"cve_id": "CVE-2026-135106", "ts": "2026-12-06T23:57:40Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-135106", "ts": "2026-12-07T00:00:40Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-83844", "ts": "2026-12-07T00:07:35Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-83844"}
+{"cve_id": "CVE-2026-135106", "ts": "2026-12-07T09:50:50Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135106", "ts": "2026-12-07T09:54:45Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-07T09:56:49Z", "type": "new_poc", "url": "https://github.com/LeslieChou7/GhostLock-umi-mi10"}
+{"cve_id": "CVE-2026-68548", "ts": "2026-12-07T09:56:49Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-68548"}
+{"cve_id": "CVE-2026-145693", "ts": "2026-12-07T09:56:50Z", "type": "new_poc", "url": "https://github.com/AmesianX/CVE-2026-145693-poc"}
+{"cve_id": "CVE-2026-35418", "ts": "2026-12-07T09:56:50Z", "type": "new_poc", "url": "https://github.com/0xUnd3adBeef/CVE-2026-35418-rePOC"}
+{"cve_id": "CVE-2020-0452", "ts": "2026-12-07T09:56:50Z", "type": "new_poc", "url": "https://github.com/Saral-09/cve-2020-0452-libexif-analysis"}
+{"cve_id": "CVE-2026-98432", "ts": "2026-12-07T09:56:51Z", "type": "new_poc", "url": "https://github.com/CaptainAI-Labs/CaptainAILAbs-LPE-CVE-2026-98432"}
+{"cve_id": "CVE-2026-53362", "ts": "2026-12-07T09:56:51Z", "type": "new_poc", "url": "https://github.com/fax77829yz/CVE-2026-53362_ipv6_frag_escape"}
+{"cve_id": "CVE-2026-71851", "ts": "2026-12-07T09:56:51Z", "type": "new_poc", "url": "https://github.com/nftboy07/illbloom-hunt"}
+{"cve_id": "CVE-2026-98260", "ts": "2026-12-07T09:57:22Z", "type": "new_poc", "url": "https://github.com/Subtle-profound/ExtractKit"}
+{"cve_id": "CVE-2026-139978", "ts": "2026-12-07T09:57:28Z", "type": "new_poc", "url": "https://github.com/capivara-research/CVE-2026-139978"}
+{"cve_id": "CVE-2026-81000", "ts": "2026-12-07T10:00:09Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-81000"}
