@@ -10171,6 +10171,11 @@ The Unauthenticated Stored XSS vulnerability in the WordPress core can be reprod
 
 - [https://github.com/Datxzzz/CVE-2026-93300](https://github.com/Datxzzz/CVE-2026-93300) : ![starts](https://img.shields.io/github/stars/Datxzzz/CVE-2026-93300.svg) ![forks](https://img.shields.io/github/forks/Datxzzz/CVE-2026-93300.svg)
 
+## CVE-2026-93295
+> MISP contains a vulnerability in its background job dispatch mechanism that allows remote code execution as the web user. Background job arguments are passed directly as the argv of the CakePHP console process. CakePHP&#x27;s ShellDispatcher::_parsePaths() scans the entire argv for path switches (-app, --app, -working, --working, -root, --root, -webroot, --webroot) and uses the following element as the application root. The events/contact endpoint passes user-controlled fields (message and person) in
+
+- [https://github.com/CXu0630/CVE-2026-93295_MISP_RCE_Proof-of-Concept](https://github.com/CXu0630/CVE-2026-93295_MISP_RCE_Proof-of-Concept) : ![starts](https://img.shields.io/github/stars/CXu0630/CVE-2026-93295_MISP_RCE_Proof-of-Concept.svg) ![forks](https://img.shields.io/github/forks/CXu0630/CVE-2026-93295_MISP_RCE_Proof-of-Concept.svg)
+
 ## CVE-2026-92966
 > The The Appointment Booking Plugin – LatePoint | Calendar &amp; Scheduling for WordPress plugin for WordPress is vulnerable to arbitrary shortcode execution in all versions up to, and including, 5.7.0. This is due to the software allowing users to execute an action that does not properly validate a value before running do_shortcode. This makes it possible for unauthenticated attackers to execute arbitrary shortcodes. The payload is planted during the unauthenticated booking flow and triggered when t
 
@@ -24114,6 +24119,8 @@ This can be used to target internal services (e.g. cloud metadata endpoints or i
 - [https://github.com/0xBlackash/CVE-2026-34724](https://github.com/0xBlackash/CVE-2026-34724) : ![starts](https://img.shields.io/github/stars/0xBlackash/CVE-2026-34724.svg) ![forks](https://img.shields.io/github/forks/0xBlackash/CVE-2026-34724.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-34724](https://github.com/ashrafzaryouh/CVE-2026-34724) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-34724.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-34724.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-34724](https://github.com/achrafzaryouh/CVE-2026-34724) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-34724.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-34724.svg)
 
 ## CVE-2026-34717
 
@@ -45089,6 +45096,8 @@ Users are recommended to upgrade to version 1.15.1, which fixes the issue.
 - [https://github.com/bruno-soares-meerkat/shield-canary](https://github.com/bruno-soares-meerkat/shield-canary) : ![starts](https://img.shields.io/github/stars/bruno-soares-meerkat/shield-canary.svg) ![forks](https://img.shields.io/github/forks/bruno-soares-meerkat/shield-canary.svg)
 
 - [https://github.com/dante2798/nextjs-cve-2025-29927-lab](https://github.com/dante2798/nextjs-cve-2025-29927-lab) : ![starts](https://img.shields.io/github/stars/dante2798/nextjs-cve-2025-29927-lab.svg) ![forks](https://img.shields.io/github/forks/dante2798/nextjs-cve-2025-29927-lab.svg)
+
+- [https://github.com/Tw0side/cve-2025-29927-lab](https://github.com/Tw0side/cve-2025-29927-lab) : ![starts](https://img.shields.io/github/stars/Tw0side/cve-2025-29927-lab.svg) ![forks](https://img.shields.io/github/forks/Tw0side/cve-2025-29927-lab.svg)
 
 ## CVE-2025-29824
  Use after free in Windows Common Log File System Driver allows an authorized attacker to elevate privileges locally.

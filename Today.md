@@ -3,6 +3,10 @@
 
 - [https://github.com/Saral-09/cve-2020-0452-libexif-analysis](https://github.com/Saral-09/cve-2020-0452-libexif-analysis) : ![starts](https://img.shields.io/github/stars/Saral-09/cve-2020-0452-libexif-analysis.svg) ![forks](https://img.shields.io/github/forks/Saral-09/cve-2020-0452-libexif-analysis.svg)
 
+## CVE-2025-29927
+
+- [https://github.com/Tw0side/cve-2025-29927-lab](https://github.com/Tw0side/cve-2025-29927-lab) : ![starts](https://img.shields.io/github/stars/Tw0side/cve-2025-29927-lab.svg) ![forks](https://img.shields.io/github/forks/Tw0side/cve-2025-29927-lab.svg)
+
 ## CVE-2026-139978
 
 - [https://github.com/capivara-research/CVE-2026-139978](https://github.com/capivara-research/CVE-2026-139978) : ![starts](https://img.shields.io/github/stars/capivara-research/CVE-2026-139978.svg) ![forks](https://img.shields.io/github/forks/capivara-research/CVE-2026-139978.svg)
@@ -10,6 +14,10 @@
 ## CVE-2026-145693
 
 - [https://github.com/AmesianX/CVE-2026-145693-poc](https://github.com/AmesianX/CVE-2026-145693-poc) : ![starts](https://img.shields.io/github/stars/AmesianX/CVE-2026-145693-poc.svg) ![forks](https://img.shields.io/github/forks/AmesianX/CVE-2026-145693-poc.svg)
+
+## CVE-2026-34724
+
+- [https://github.com/achrafzaryouh/CVE-2026-34724](https://github.com/achrafzaryouh/CVE-2026-34724) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-34724.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-34724.svg)
 
 ## CVE-2026-35418
 
@@ -77,6 +85,11 @@ in good_linear. That value later wraps when assigned to the size_t
 ## CVE-2026-83844
 
 - [https://github.com/achrafzaryouh/CVE-2026-83844](https://github.com/achrafzaryouh/CVE-2026-83844) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-83844.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-83844.svg)
+
+## CVE-2026-93295
+> MISP contains a vulnerability in its background job dispatch mechanism that allows remote code execution as the web user. Background job arguments are passed directly as the argv of the CakePHP console process. CakePHP&#x27;s ShellDispatcher::_parsePaths() scans the entire argv for path switches (-app, --app, -working, --working, -root, --root, -webroot, --webroot) and uses the following element as the application root. The events/contact endpoint passes user-controlled fields (message and person) in
+
+- [https://github.com/CXu0630/CVE-2026-93295_MISP_RCE_Proof-of-Concept](https://github.com/CXu0630/CVE-2026-93295_MISP_RCE_Proof-of-Concept) : ![starts](https://img.shields.io/github/stars/CXu0630/CVE-2026-93295_MISP_RCE_Proof-of-Concept.svg) ![forks](https://img.shields.io/github/forks/CXu0630/CVE-2026-93295_MISP_RCE_Proof-of-Concept.svg)
 
 ## CVE-2026-98260
 > In the Linux kernel, the following vulnerability has been resolved:

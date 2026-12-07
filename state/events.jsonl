@@ -14431,3 +14431,7 @@
 {"cve_id": "CVE-2026-81000", "ts": "2026-12-07T10:00:09Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-81000"}
 {"cve_id": "CVE-2026-135106", "ts": "2026-12-07T10:11:27Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-135106", "ts": "2026-12-07T10:17:21Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135106", "ts": "2026-12-07T10:34:59Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-29927", "ts": "2026-12-07T10:40:42Z", "type": "new_poc", "url": "https://github.com/Tw0side/cve-2025-29927-lab"}
+{"cve_id": "CVE-2026-34724", "ts": "2026-12-07T10:44:44Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-34724"}
+{"cve_id": "CVE-2026-93295", "ts": "2026-12-07T10:50:06Z", "type": "new_poc", "url": "https://github.com/CXu0630/CVE-2026-93295_MISP_RCE_Proof-of-Concept"}
