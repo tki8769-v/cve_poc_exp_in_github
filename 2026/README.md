@@ -3134,10 +3134,23 @@ When converting from UCS-4, these encoders may encounter a combining base such a
 - [https://github.com/fixedbyreboot/CVE-2026-124002-POC](https://github.com/fixedbyreboot/CVE-2026-124002-POC) : ![starts](https://img.shields.io/github/stars/fixedbyreboot/CVE-2026-124002-POC.svg) ![forks](https://img.shields.io/github/forks/fixedbyreboot/CVE-2026-124002-POC.svg)
 
 ## CVE-2026-123918
+> VMware Tools contains a denial-of-service vulnerability in VGAuth service. Broadcom has evaluated the severity of this issue to be in the Moderate severity range with a maximum CVSSv3 base score of 5.5.
+Affected versions:
+VMware Tools 13.x.x.x: fixed in 13.1.10.0
+VMware Tools 12.x.x: fixed in 12.5.6.0
+VMware Tools 11.x.x: fixed in 12.5.6.0
 
 - [https://github.com/DEVILvenusxD/CVE-2026-123918](https://github.com/DEVILvenusxD/CVE-2026-123918) : ![starts](https://img.shields.io/github/stars/DEVILvenusxD/CVE-2026-123918.svg) ![forks](https://img.shields.io/github/forks/DEVILvenusxD/CVE-2026-123918.svg)
 
 ## CVE-2026-123903
+> VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8.
+Affected versions:
+VMware vCenter Server 9.1.x.x: fixed in 9.1.2
+VMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300
+VMware vCenter Server 8.0: fixed in 8.0 U3m
+VMware Cloud Foundation 5.x: fixed in 5.2.5
+VMware Telco Cloud Platform 3.0: fixed in KB463501
+VMware Telco Cloud Pl
 
 - [https://github.com/dinosn/CVE-2026-123903](https://github.com/dinosn/CVE-2026-123903) : ![starts](https://img.shields.io/github/stars/dinosn/CVE-2026-123903.svg) ![forks](https://img.shields.io/github/forks/dinosn/CVE-2026-123903.svg)
 
@@ -11602,6 +11615,8 @@ createCorsHandler() set Access-Control-Allow-Credentials: true outside the origi
 - [https://github.com/ashrafzaryouh/CVE-2026-83844](https://github.com/ashrafzaryouh/CVE-2026-83844) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-83844.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-83844.svg)
 
 - [https://github.com/zake1god/CVE-2026-83844](https://github.com/zake1god/CVE-2026-83844) : ![starts](https://img.shields.io/github/stars/zake1god/CVE-2026-83844.svg) ![forks](https://img.shields.io/github/forks/zake1god/CVE-2026-83844.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-83844](https://github.com/achrafzaryouh/CVE-2026-83844) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-83844.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-83844.svg)
 
 ## CVE-2026-83834
 
