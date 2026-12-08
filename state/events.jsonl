@@ -14650,3 +14650,5 @@
 {"cve_id": "CVE-2026-17633", "ts": "2026-12-08T17:05:40Z", "type": "new_poc", "url": "https://github.com/joaovicdev/EXPLOIT-CVE-2026-17633"}
 {"cve_id": "CVE-2018-7600", "ts": "2026-12-08T17:07:42Z", "type": "new_poc", "url": "https://github.com/Abdullah-Racip/detection-lab"}
 {"cve_id": "CVE-2025-60709", "ts": "2026-12-08T17:11:29Z", "type": "new_poc", "url": "https://github.com/PRODEVCORP/CVE-2025-60709"}
+{"cve_id": "CVE-2026-135106", "ts": "2026-12-08T17:17:52Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98260", "ts": "2026-12-08T17:22:22Z", "type": "new_poc", "url": "https://github.com/AlingQ/Meizu-Note16Pro-TempRoot"}

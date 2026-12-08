@@ -4832,3 +4832,17 @@
 {"cve_id": "CVE-2026-13345", "reason": "prefix_conflict_evidenced", "ts": "2026-12-08T17:12:37Z", "url": "https://github.com/googlesky/CVE-2026-133455", "url_ids": ["CVE-2026-133455"]}
 {"cve_id": "CVE-2026-14265", "reason": "prefix_conflict_evidenced", "ts": "2026-12-08T17:12:43Z", "url": "https://github.com/googlesky/CVE-2026-142651", "url_ids": ["CVE-2026-142651"]}
 {"cve_id": "CVE-2026-14265", "reason": "prefix_conflict_evidenced", "ts": "2026-12-08T17:12:43Z", "url": "https://github.com/googlesky/CVE-2026-142652", "url_ids": ["CVE-2026-142652"]}
+{"cve_id": "CVE-2021-3163", "reason": "prefix_conflict_evidenced", "ts": "2026-12-08T17:22:38Z", "url": "https://github.com/Hunt3r0x/CVE-2021-31630-HTB", "url_ids": ["CVE-2021-31630"]}
+{"cve_id": "CVE-2021-3163", "reason": "prefix_conflict_evidenced", "ts": "2026-12-08T17:22:38Z", "url": "https://github.com/adibna/cve-2021-31630", "url_ids": ["CVE-2021-31630"]}
+{"cve_id": "CVE-2021-3163", "reason": "prefix_conflict_evidenced", "ts": "2026-12-08T17:22:38Z", "url": "https://github.com/junnythemarksman/CVE-2021-31630", "url_ids": ["CVE-2021-31630"]}
+{"cve_id": "CVE-2021-3163", "reason": "prefix_conflict_evidenced", "ts": "2026-12-08T17:22:38Z", "url": "https://github.com/FlojBoj/CVE-2021-31630", "url_ids": ["CVE-2021-31630"]}
+{"cve_id": "CVE-2025-1023", "reason": "prefix_conflict_evidenced", "ts": "2026-12-08T17:22:39Z", "url": "https://github.com/dptsec/CVE-2025-10230", "url_ids": ["CVE-2025-10230"]}
+{"cve_id": "CVE-2025-1023", "reason": "prefix_conflict_evidenced", "ts": "2026-12-08T17:22:39Z", "url": "https://github.com/nehkark/CVE-2025-10230", "url_ids": ["CVE-2025-10230"]}
+{"cve_id": "CVE-2026-12168", "reason": "prefix_conflict_evidenced", "ts": "2026-12-08T17:23:16Z", "url": "https://github.com/im0xfay/CVE-2026-121684", "url_ids": ["CVE-2026-121684"]}
+{"cve_id": "CVE-2024-2236", "reason": "prefix_conflict_evidenced", "ts": "2026-12-08T17:29:26Z", "url": "https://github.com/oscerd/CVE-2024-22369", "url_ids": ["CVE-2024-22369"]}
+{"cve_id": "CVE-2024-2905", "reason": "prefix_conflict_evidenced", "ts": "2026-12-08T17:29:28Z", "url": "https://github.com/Akrachli/CVE-2024-29050", "url_ids": ["CVE-2024-29050"]}
+{"cve_id": "CVE-2024-5148", "reason": "prefix_conflict_evidenced", "ts": "2026-12-08T17:30:35Z", "url": "https://github.com/plur1bu5/CVE-2024-51482-PoC", "url_ids": ["CVE-2024-51482"]}
+{"cve_id": "CVE-2024-5148", "reason": "prefix_conflict_evidenced", "ts": "2026-12-08T17:30:35Z", "url": "https://github.com/0xDaeras/CVE-2024-51482-POC", "url_ids": ["CVE-2024-51482"]}
+{"cve_id": "CVE-2024-5148", "reason": "prefix_conflict_evidenced", "ts": "2026-12-08T17:30:35Z", "url": "https://github.com/BwithE/CVE-2024-51482", "url_ids": ["CVE-2024-51482"]}
+{"cve_id": "CVE-2024-5148", "reason": "prefix_conflict_evidenced", "ts": "2026-12-08T17:30:35Z", "url": "https://github.com/lnn0v4/sqli-hunter-CVE-2024-51482-PoC", "url_ids": ["CVE-2024-51482"]}
+{"cve_id": "CVE-2024-5148", "reason": "prefix_conflict_evidenced", "ts": "2026-12-08T17:30:35Z", "url": "https://github.com/Ravi-lk/CVE-2024-51482-ZoneMinder-SQL-Injection-POC", "url_ids": ["CVE-2024-51482"]}
