@@ -9410,6 +9410,8 @@ Users are recommended to upgrade to version 1.15.1, which fixes the issue.
 
 - [https://github.com/Tw0side/cve-2025-29927-lab](https://github.com/Tw0side/cve-2025-29927-lab) : ![starts](https://img.shields.io/github/stars/Tw0side/cve-2025-29927-lab.svg) ![forks](https://img.shields.io/github/forks/Tw0side/cve-2025-29927-lab.svg)
 
+- [https://github.com/Hacck3y/CVE-2025-29927-POC](https://github.com/Hacck3y/CVE-2025-29927-POC) : ![starts](https://img.shields.io/github/stars/Hacck3y/CVE-2025-29927-POC.svg) ![forks](https://img.shields.io/github/forks/Hacck3y/CVE-2025-29927-POC.svg)
+
 ## CVE-2025-29824
  Use after free in Windows Common Log File System Driver allows an authorized attacker to elevate privileges locally.
 
@@ -10604,6 +10606,8 @@ Users are recommended to upgrade to version 11.0.3, 10.1.35 or 9.0.99, which fix
 - [https://github.com/johnyProDev/CVE-2025-24813-PoC](https://github.com/johnyProDev/CVE-2025-24813-PoC) : ![starts](https://img.shields.io/github/stars/johnyProDev/CVE-2025-24813-PoC.svg) ![forks](https://img.shields.io/github/forks/johnyProDev/CVE-2025-24813-PoC.svg)
 
 - [https://github.com/wazuhuserwazuh-afk/CVE-2025-24813](https://github.com/wazuhuserwazuh-afk/CVE-2025-24813) : ![starts](https://img.shields.io/github/stars/wazuhuserwazuh-afk/CVE-2025-24813.svg) ![forks](https://img.shields.io/github/forks/wazuhuserwazuh-afk/CVE-2025-24813.svg)
+
+- [https://github.com/Jonathan1010/CVE-2025-24813](https://github.com/Jonathan1010/CVE-2025-24813) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-24813.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-24813.svg)
 
 ## CVE-2025-24801
  GLPI is a free asset and IT management software package. An authenticated user can upload and force the execution of *.php files located on the GLPI server. This vulnerability is fixed in 10.0.18.
@@ -15332,6 +15336,16 @@ This issue affects Ticket Sales Automation: before 03.04.2025 (DD.MM.YYYY).
 
 - [https://github.com/Otsmane-Ahmed/CVE-2025-2620-poc](https://github.com/Otsmane-Ahmed/CVE-2025-2620-poc) : ![starts](https://img.shields.io/github/stars/Otsmane-Ahmed/CVE-2025-2620-poc.svg) ![forks](https://img.shields.io/github/forks/Otsmane-Ahmed/CVE-2025-2620-poc.svg)
 
+## CVE-2025-2611
+> The ICTBroadcast application unsafely passes session cookie data to shell processing, allowing an attacker to inject shell commands into a session cookie that get executed on the server. This results in unauthenticated remote code execution in the session handling.
+
+
+
+
+Versions 7.4 and below are known to be vulnerable.
+
+- [https://github.com/Jonathan1010/CVE-2025-2611](https://github.com/Jonathan1010/CVE-2025-2611) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-2611.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-2611.svg)
+
 ## CVE-2025-2598
  When the AWS Cloud Development Kit (AWS CDK) Command Line Interface (AWS CDK CLI) is used with a credential plugin which returns an expiration property with the retrieved AWS credentials, the credentials are printed to the console output. To mitigate this issue, users should upgrade to version 2.178.2 or later and ensure any forked or derivative code is patched to incorporate the new fixes.
 
@@ -15366,6 +15380,8 @@ This issue affects Ticket Sales Automation: before 03.04.2025 (DD.MM.YYYY).
 - [https://github.com/ubaydev/CVE-2025-2563](https://github.com/ubaydev/CVE-2025-2563) : ![starts](https://img.shields.io/github/stars/ubaydev/CVE-2025-2563.svg) ![forks](https://img.shields.io/github/forks/ubaydev/CVE-2025-2563.svg)
 
 - [https://github.com/0axz-tools/CVE-2025-2563-POC](https://github.com/0axz-tools/CVE-2025-2563-POC) : ![starts](https://img.shields.io/github/stars/0axz-tools/CVE-2025-2563-POC.svg) ![forks](https://img.shields.io/github/forks/0axz-tools/CVE-2025-2563-POC.svg)
+
+- [https://github.com/Jonathan1010/CVE-2025-2563](https://github.com/Jonathan1010/CVE-2025-2563) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-2563.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-2563.svg)
 
 ## CVE-2025-2539
  The File Away plugin for WordPress is vulnerable to unauthorized access of data due to a missing capability check on the ajax() function in all versions up to, and including, 3.9.9.0.1. This makes it possible for unauthenticated attackers, leveraging the use of a reversible weak algorithm,  to read the contents of arbitrary files on the server, which can contain sensitive information.

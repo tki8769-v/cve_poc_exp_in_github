@@ -6070,6 +6070,10 @@ Users are recommended to upgrade to version 0.95.0, which fixes the issue.
 
 - [https://github.com/0xilis/CVE-2024-27876](https://github.com/0xilis/CVE-2024-27876) : ![starts](https://img.shields.io/github/stars/0xilis/CVE-2024-27876.svg) ![forks](https://img.shields.io/github/forks/0xilis/CVE-2024-27876.svg)
 
+## CVE-2024-27840
+
+- [https://github.com/marianJeez/CVE-2024-27840](https://github.com/marianJeez/CVE-2024-27840) : ![starts](https://img.shields.io/github/stars/marianJeez/CVE-2024-27840.svg) ![forks](https://img.shields.io/github/forks/marianJeez/CVE-2024-27840.svg)
+
 ## CVE-2024-27821
  A path handling issue was addressed with improved validation. This issue is fixed in iOS 17.5 and iPadOS 17.5, macOS Sonoma 14.5, watchOS 10.5. A shortcut may output sensitive user data without consent.
 
