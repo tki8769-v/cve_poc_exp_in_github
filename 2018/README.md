@@ -2881,6 +2881,8 @@ There is a vulnerability in 21.328.01.00.00 version of the E5573Cs-322. Remote a
 
 - [https://github.com/Alexnpc18/Drupalgeddon2-python](https://github.com/Alexnpc18/Drupalgeddon2-python) : ![starts](https://img.shields.io/github/stars/Alexnpc18/Drupalgeddon2-python.svg) ![forks](https://img.shields.io/github/forks/Alexnpc18/Drupalgeddon2-python.svg)
 
+- [https://github.com/Abdullah-Racip/detection-lab](https://github.com/Abdullah-Racip/detection-lab) : ![starts](https://img.shields.io/github/stars/Abdullah-Racip/detection-lab.svg) ![forks](https://img.shields.io/github/forks/Abdullah-Racip/detection-lab.svg)
+
 ## CVE-2018-7560
  index.js in the Anton Myshenin aws-lambda-multipart-parser NPM package before 0.1.2 has a Regular Expression Denial of Service (ReDoS) issue via a crafted multipart/form-data boundary string.
 

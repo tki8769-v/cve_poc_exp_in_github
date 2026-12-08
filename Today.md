@@ -11,6 +11,10 @@
 
 - [https://github.com/Bossveryboy/CVE-2018-17057](https://github.com/Bossveryboy/CVE-2018-17057) : ![starts](https://img.shields.io/github/stars/Bossveryboy/CVE-2018-17057.svg) ![forks](https://img.shields.io/github/forks/Bossveryboy/CVE-2018-17057.svg)
 
+## CVE-2018-7600
+
+- [https://github.com/Abdullah-Racip/detection-lab](https://github.com/Abdullah-Racip/detection-lab) : ![starts](https://img.shields.io/github/stars/Abdullah-Racip/detection-lab.svg) ![forks](https://img.shields.io/github/forks/Abdullah-Racip/detection-lab.svg)
+
 ## CVE-2019-0567
 
 - [https://github.com/00xAuto/MSEdge-CVE-2019-0567-Type-Confusion](https://github.com/00xAuto/MSEdge-CVE-2019-0567-Type-Confusion) : ![starts](https://img.shields.io/github/stars/00xAuto/MSEdge-CVE-2019-0567-Type-Confusion.svg) ![forks](https://img.shields.io/github/forks/00xAuto/MSEdge-CVE-2019-0567-Type-Confusion.svg)
@@ -72,6 +76,10 @@ Versions 7.4 and below are known to be vulnerable.
 ## CVE-2025-30066
 
 - [https://github.com/oriancy/runnerproof](https://github.com/oriancy/runnerproof) : ![starts](https://img.shields.io/github/stars/oriancy/runnerproof.svg) ![forks](https://img.shields.io/github/forks/oriancy/runnerproof.svg)
+
+## CVE-2025-60709
+
+- [https://github.com/PRODEVCORP/CVE-2025-60709](https://github.com/PRODEVCORP/CVE-2025-60709) : ![starts](https://img.shields.io/github/stars/PRODEVCORP/CVE-2025-60709.svg) ![forks](https://img.shields.io/github/forks/PRODEVCORP/CVE-2025-60709.svg)
 
 ## CVE-2026-100397
 > Rucio is a scientific data management framework. From 1.14.0 until 35.9.1, 38.6.1, 40.4.2, and 41.1.1, validate_auth_token in lib/rucio/core/authentication.py does not distinguish short-lived SSH challenge nonces from authentication tokens stored in the same token table. An unauthenticated attacker can request /auth/ssh_challenge_token for an arbitrary account by supplying X-Rucio-Account, then present the returned X-Rucio-SSH-Challenge-Token as X-Rucio-Auth-Token to authenticate to other API en
@@ -297,9 +305,26 @@ This issue was fixed in v
 
 - [https://github.com/mbanyamer/CVE-2026-147017-MISP-Protected-Event-Integrity-Bypass-via-Feed](https://github.com/mbanyamer/CVE-2026-147017-MISP-Protected-Event-Integrity-Bypass-via-Feed) : ![starts](https://img.shields.io/github/stars/mbanyamer/CVE-2026-147017-MISP-Protected-Event-Integrity-Bypass-via-Feed.svg) ![forks](https://img.shields.io/github/forks/mbanyamer/CVE-2026-147017-MISP-Protected-Event-Integrity-Bypass-via-Feed.svg)
 
+## CVE-2026-17633
+
+- [https://github.com/joaovicdev/EXPLOIT-CVE-2026-17633](https://github.com/joaovicdev/EXPLOIT-CVE-2026-17633) : ![starts](https://img.shields.io/github/stars/joaovicdev/EXPLOIT-CVE-2026-17633.svg) ![forks](https://img.shields.io/github/forks/joaovicdev/EXPLOIT-CVE-2026-17633.svg)
+
+## CVE-2026-35273
+
+- [https://github.com/achrafzaryouh/CVE-2026-35273](https://github.com/achrafzaryouh/CVE-2026-35273) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-35273.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-35273.svg)
+
 ## CVE-2026-41651
 
 - [https://github.com/achrafzaryouh/CVE-2026-41651](https://github.com/achrafzaryouh/CVE-2026-41651) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-41651.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-41651.svg)
+
+## CVE-2026-41948
+> Dify version 1.14.1 and prior contain a path traversal vulnerability that allows authenticated users to manipulate requests forwarded to the Plugin Daemon&#x27;s internal REST API by exploiting insufficient URL path sanitization. Attackers can traverse out of their authorized tenant path using unencoded dot sequences in task identifiers or manipulated filename parameters to access internal endpoints such as debug interfaces, requiring only knowledge of the victim tenant&#x27;s UUID. NOTE: Dify Cloud allow
+
+- [https://github.com/Jonathan1010/CVE-2026-41948](https://github.com/Jonathan1010/CVE-2026-41948) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-41948.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-41948.svg)
+
+## CVE-2026-42208
+
+- [https://github.com/Jonathan1010/CVE-2026-42208](https://github.com/Jonathan1010/CVE-2026-42208) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-42208.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-42208.svg)
 
 ## CVE-2026-42271
 
@@ -728,6 +753,10 @@ This vulnerability is due to insufficient authentication control on an API endpo
 ## CVE-2026-81578
 
 - [https://github.com/Jonathan1010/CVE-2026-81578](https://github.com/Jonathan1010/CVE-2026-81578) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-81578.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-81578.svg)
+
+## CVE-2026-82067
+
+- [https://github.com/marcosRMH/POC_VULNERABILIDAD_CVE-2026-82067](https://github.com/marcosRMH/POC_VULNERABILIDAD_CVE-2026-82067) : ![starts](https://img.shields.io/github/stars/marcosRMH/POC_VULNERABILIDAD_CVE-2026-82067.svg) ![forks](https://img.shields.io/github/forks/marcosRMH/POC_VULNERABILIDAD_CVE-2026-82067.svg)
 
 ## CVE-2026-82222
 

@@ -2395,6 +2395,8 @@ Users are recommended to upgrade to pyfory version 0.12.3 or later, which has re
 
 - [https://github.com/KONDORDEVSECURITYCORP/CVE-2025-60709](https://github.com/KONDORDEVSECURITYCORP/CVE-2025-60709) : ![starts](https://img.shields.io/github/stars/KONDORDEVSECURITYCORP/CVE-2025-60709.svg) ![forks](https://img.shields.io/github/forks/KONDORDEVSECURITYCORP/CVE-2025-60709.svg)
 
+- [https://github.com/PRODEVCORP/CVE-2025-60709](https://github.com/PRODEVCORP/CVE-2025-60709) : ![starts](https://img.shields.io/github/stars/PRODEVCORP/CVE-2025-60709.svg) ![forks](https://img.shields.io/github/forks/PRODEVCORP/CVE-2025-60709.svg)
+
 ## CVE-2025-60690
  A stack-based buffer overflow exists in the get_merge_ipaddr function of the httpd binary on Linksys E1200 v2 routers (Firmware E1200_v2.0.11.001_us.tar.gz). The function concatenates up to four user-supplied CGI parameters matching parameter_0~3 into a fixed-size buffer (a2) without bounds checking. Remote attackers can exploit this vulnerability via specially crafted HTTP requests to execute arbitrary code or cause denial of service without authentication.
 

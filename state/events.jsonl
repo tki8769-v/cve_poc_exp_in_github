@@ -14642,3 +14642,11 @@
 {"cve_id": "CVE-2026-99491", "ts": "2026-12-08T16:50:12Z", "type": "new_poc", "url": "https://github.com/Aoki-Shinshi/CVE-2026-99491-FANXIAOCHAO"}
 {"cve_id": "CVE-2026-99567", "ts": "2026-12-08T16:53:20Z", "type": "new_poc", "url": "https://github.com/Rat5ak/CVE-2026-99567-ASSOC_ARRAY_SHORTCUT-CHAIN-EoP"}
 {"cve_id": "CVE-2026-116111", "ts": "2026-12-08T16:55:11Z", "type": "new_poc", "url": "https://github.com/drbloop2000/Sid-Meier-s-Civilization-V-RCE"}
+{"cve_id": "CVE-2026-135106", "ts": "2026-12-08T17:00:21Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-41948", "ts": "2026-12-08T17:04:27Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-41948"}
+{"cve_id": "CVE-2026-42208", "ts": "2026-12-08T17:04:28Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-42208"}
+{"cve_id": "CVE-2026-82067", "ts": "2026-12-08T17:04:29Z", "type": "new_poc", "url": "https://github.com/marcosRMH/POC_VULNERABILIDAD_CVE-2026-82067"}
+{"cve_id": "CVE-2026-35273", "ts": "2026-12-08T17:05:13Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-35273"}
+{"cve_id": "CVE-2026-17633", "ts": "2026-12-08T17:05:40Z", "type": "new_poc", "url": "https://github.com/joaovicdev/EXPLOIT-CVE-2026-17633"}
+{"cve_id": "CVE-2018-7600", "ts": "2026-12-08T17:07:42Z", "type": "new_poc", "url": "https://github.com/Abdullah-Racip/detection-lab"}
+{"cve_id": "CVE-2025-60709", "ts": "2026-12-08T17:11:29Z", "type": "new_poc", "url": "https://github.com/PRODEVCORP/CVE-2025-60709"}
