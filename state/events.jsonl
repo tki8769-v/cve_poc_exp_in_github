@@ -14566,3 +14566,9 @@
 {"cve_id": "CVE-2026-124286", "ts": "2026-12-08T03:05:21Z", "type": "new_poc", "url": "https://github.com/Quaerendir/cve-2026-124286-erlang-audit"}
 {"cve_id": "CVE-2019-0567", "ts": "2026-12-08T03:06:20Z", "type": "new_poc", "url": "https://github.com/00xAuto/MSEdge-CVE-2019-0567-Type-Confusion"}
 {"cve_id": "CVE-2025-29927", "ts": "2026-12-08T03:06:42Z", "type": "new_poc", "url": "https://github.com/Hacck3y/CVE-2025-29927-POC"}
+{"cve_id": "CVE-2026-135106", "ts": "2026-12-08T03:19:36Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-52715", "ts": "2026-12-08T03:23:57Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-52715"}
+{"cve_id": "CVE-2026-144509", "ts": "2026-12-08T03:24:11Z", "type": "new_poc", "url": "https://github.com/QiLiLab/wpdm-premium-packages-unauthenticated-subscription-activation"}
+{"cve_id": "CVE-2025-30066", "ts": "2026-12-08T03:25:14Z", "type": "new_poc", "url": "https://github.com/oriancy/runnerproof"}
+{"cve_id": "CVE-2026-97798", "ts": "2026-12-08T03:31:22Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-97798"}
+{"cve_id": "CVE-2026-60206", "ts": "2026-12-08T03:34:13Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-60206"}

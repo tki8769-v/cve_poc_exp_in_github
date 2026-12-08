@@ -81,6 +81,10 @@
 
 - [https://github.com/rahulreddykarne/CVE-2026-144944-dolibarr](https://github.com/rahulreddykarne/CVE-2026-144944-dolibarr) : ![starts](https://img.shields.io/github/stars/rahulreddykarne/CVE-2026-144944-dolibarr.svg) ![forks](https://img.shields.io/github/forks/rahulreddykarne/CVE-2026-144944-dolibarr.svg)
 
+## CVE-2026-144509
+
+- [https://github.com/QiLiLab/wpdm-premium-packages-unauthenticated-subscription-activation](https://github.com/QiLiLab/wpdm-premium-packages-unauthenticated-subscription-activation) : ![starts](https://img.shields.io/github/stars/QiLiLab/wpdm-premium-packages-unauthenticated-subscription-activation.svg) ![forks](https://img.shields.io/github/forks/QiLiLab/wpdm-premium-packages-unauthenticated-subscription-activation.svg)
+
 ## CVE-2026-144503
 
 - [https://github.com/pjdelgadov/CVE-2026-144503-Jirafeau](https://github.com/pjdelgadov/CVE-2026-144503-Jirafeau) : ![starts](https://img.shields.io/github/stars/pjdelgadov/CVE-2026-144503-Jirafeau.svg) ![forks](https://img.shields.io/github/forks/pjdelgadov/CVE-2026-144503-Jirafeau.svg)
@@ -9569,6 +9573,8 @@ allocated an object f
 
 - [https://github.com/noname2kz/LPE_CVE-2026-97798_Research](https://github.com/noname2kz/LPE_CVE-2026-97798_Research) : ![starts](https://img.shields.io/github/stars/noname2kz/LPE_CVE-2026-97798_Research.svg) ![forks](https://img.shields.io/github/forks/noname2kz/LPE_CVE-2026-97798_Research.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-97798](https://github.com/achrafzaryouh/CVE-2026-97798) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-97798.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-97798.svg)
+
 ## CVE-2026-97793
 
 - [https://github.com/yo-yo-yo-jbo/intro_to_com](https://github.com/yo-yo-yo-jbo/intro_to_com) : ![starts](https://img.shields.io/github/stars/yo-yo-yo-jbo/intro_to_com.svg) ![forks](https://img.shields.io/github/forks/yo-yo-yo-jbo/intro_to_com.svg)
@@ -16285,6 +16291,8 @@ This issue affects Elementor Website Builder: from n/a through 4.3.1.
 
 - [https://github.com/ashrafzaryouh/CVE-2026-60206](https://github.com/ashrafzaryouh/CVE-2026-60206) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-60206.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-60206.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-60206](https://github.com/achrafzaryouh/CVE-2026-60206) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-60206.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-60206.svg)
+
 ## CVE-2026-60137
  WordPress 6.8.x before 6.8.6, 6.9.x before 6.9.5, and 7.0.x before 7.0.2 does not properly sanitise the author__not_in parameter of WP_Query, which could allow SQL Injection when a plugin or theme passes untrusted input to the parameter.
 
@@ -18566,6 +18574,8 @@ R10: 0000000000000000 R11:
  Unauthenticated SQL Injection in GEO my WordPress = 4.5.5 versions.
 
 - [https://github.com/686f6c61/POC-GeoLeak-CVE-2026-52715](https://github.com/686f6c61/POC-GeoLeak-CVE-2026-52715) : ![starts](https://img.shields.io/github/stars/686f6c61/POC-GeoLeak-CVE-2026-52715.svg) ![forks](https://img.shields.io/github/forks/686f6c61/POC-GeoLeak-CVE-2026-52715.svg)
+
+- [https://github.com/Jonathan1010/CVE-2026-52715](https://github.com/Jonathan1010/CVE-2026-52715) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-52715.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-52715.svg)
 
 ## CVE-2026-52680
  Apache Kyuubi REST batch multipart upload handling uses the client-supplied multipart filename when creating a temporary uploaded resource. A remote attacker who can access the REST batch upload endpoint can provide path traversal sequences in the filename and cause the Kyuubi server process to write controlled content outside the intended upload directory, subject to filesystem permissions.
@@ -45139,6 +45149,8 @@ Users are recommended to upgrade to version 9.0.104, 10.1.40 or 11.0.6 which fix
 - [https://github.com/Super-Vulnerable-Org/compromised-action](https://github.com/Super-Vulnerable-Org/compromised-action) : ![starts](https://img.shields.io/github/stars/Super-Vulnerable-Org/compromised-action.svg) ![forks](https://img.shields.io/github/forks/Super-Vulnerable-Org/compromised-action.svg)
 
 - [https://github.com/Seif-Abdelhamid/actions-compromise-scoper](https://github.com/Seif-Abdelhamid/actions-compromise-scoper) : ![starts](https://img.shields.io/github/stars/Seif-Abdelhamid/actions-compromise-scoper.svg) ![forks](https://img.shields.io/github/forks/Seif-Abdelhamid/actions-compromise-scoper.svg)
+
+- [https://github.com/oriancy/runnerproof](https://github.com/oriancy/runnerproof) : ![starts](https://img.shields.io/github/stars/oriancy/runnerproof.svg) ![forks](https://img.shields.io/github/forks/oriancy/runnerproof.svg)
 
 ## CVE-2025-30065
  Schema parsing in the parquet-avro module of Apache Parquet 1.15.0 and previous versions allows bad actors to execute arbitrary code

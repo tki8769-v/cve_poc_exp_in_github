@@ -37,6 +37,10 @@ Versions 7.4 and below are known to be vulnerable.
 
 - [https://github.com/Hacck3y/CVE-2025-29927-POC](https://github.com/Hacck3y/CVE-2025-29927-POC) : ![starts](https://img.shields.io/github/stars/Hacck3y/CVE-2025-29927-POC.svg) ![forks](https://img.shields.io/github/forks/Hacck3y/CVE-2025-29927-POC.svg)
 
+## CVE-2025-30066
+
+- [https://github.com/oriancy/runnerproof](https://github.com/oriancy/runnerproof) : ![starts](https://img.shields.io/github/stars/oriancy/runnerproof.svg) ![forks](https://img.shields.io/github/forks/oriancy/runnerproof.svg)
+
 ## CVE-2026-100397
 > Rucio is a scientific data management framework. From 1.14.0 until 35.9.1, 38.6.1, 40.4.2, and 41.1.1, validate_auth_token in lib/rucio/core/authentication.py does not distinguish short-lived SSH challenge nonces from authentication tokens stored in the same token table. An unauthenticated attacker can request /auth/ssh_challenge_token for an arbitrary account by supplying X-Rucio-Account, then present the returned X-Rucio-SSH-Challenge-Token as X-Rucio-Auth-Token to authenticate to other API en
 
@@ -190,6 +194,10 @@ This issue was fixed in v
 
 - [https://github.com/pjdelgadov/CVE-2026-144503-Jirafeau](https://github.com/pjdelgadov/CVE-2026-144503-Jirafeau) : ![starts](https://img.shields.io/github/stars/pjdelgadov/CVE-2026-144503-Jirafeau.svg) ![forks](https://img.shields.io/github/forks/pjdelgadov/CVE-2026-144503-Jirafeau.svg)
 
+## CVE-2026-144509
+
+- [https://github.com/QiLiLab/wpdm-premium-packages-unauthenticated-subscription-activation](https://github.com/QiLiLab/wpdm-premium-packages-unauthenticated-subscription-activation) : ![starts](https://img.shields.io/github/stars/QiLiLab/wpdm-premium-packages-unauthenticated-subscription-activation.svg) ![forks](https://img.shields.io/github/forks/QiLiLab/wpdm-premium-packages-unauthenticated-subscription-activation.svg)
+
 ## CVE-2026-145650
 
 - [https://github.com/markmini1234/CVE-2026-145650-poc](https://github.com/markmini1234/CVE-2026-145650-poc) : ![starts](https://img.shields.io/github/stars/markmini1234/CVE-2026-145650-poc.svg) ![forks](https://img.shields.io/github/forks/markmini1234/CVE-2026-145650-poc.svg)
@@ -225,6 +233,10 @@ This issue was fixed in v
 ## CVE-2026-490949
 
 - [https://github.com/SangSenimanWartefak/CVE-2026-490949](https://github.com/SangSenimanWartefak/CVE-2026-490949) : ![starts](https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-490949.svg) ![forks](https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-490949.svg)
+
+## CVE-2026-52715
+
+- [https://github.com/Jonathan1010/CVE-2026-52715](https://github.com/Jonathan1010/CVE-2026-52715) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-52715.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-52715.svg)
 
 ## CVE-2026-52806
 
@@ -345,6 +357,10 @@ This issue was fixed in v
 ## CVE-2026-60004
 
 - [https://github.com/Jonathan1010/CVE-2026-60004](https://github.com/Jonathan1010/CVE-2026-60004) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-60004.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-60004.svg)
+
+## CVE-2026-60206
+
+- [https://github.com/achrafzaryouh/CVE-2026-60206](https://github.com/achrafzaryouh/CVE-2026-60206) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-60206.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-60206.svg)
 
 ## CVE-2026-61500
 > Rejetto HFS 3.0.0 through 3.2.0 derives its session-cookie signing key from the non-cryptographic Math.random() generator and discloses outputs of the same generator to unauthenticated clients during login. A remote attacker can collect a small number of login responses, reconstruct the generator&#x27;s state, recover the signing key, and forge a valid administrator session cookie, leading to full administrative access and remote code execution via the server_code configuration feature.
@@ -585,6 +601,10 @@ This issue affects ADC: before 14.1-73.37, before 13.1-64.23, before 14.1-73.37 
 > HFS2 version 2.4.0 and earlier contains a template injection vulnerability in the multipart upload handler that allows unauthenticated attackers to achieve remote code execution by embedding malicious template syntax in a filename. Attackers can craft a filename containing a closing template quoting sequence followed by an exec macro, which bypasses the authorization check in the dispatcher to execute arbitrary commands on the underlying host system.
 
 - [https://github.com/Jonathan1010/CVE-2026-97359](https://github.com/Jonathan1010/CVE-2026-97359) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-97359.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-97359.svg)
+
+## CVE-2026-97798
+
+- [https://github.com/achrafzaryouh/CVE-2026-97798](https://github.com/achrafzaryouh/CVE-2026-97798) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-97798.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-97798.svg)
 
 ## CVE-2026-98260
 > In the Linux kernel, the following vulnerability has been resolved:
