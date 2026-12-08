@@ -14572,3 +14572,9 @@
 {"cve_id": "CVE-2025-30066", "ts": "2026-12-08T03:25:14Z", "type": "new_poc", "url": "https://github.com/oriancy/runnerproof"}
 {"cve_id": "CVE-2026-97798", "ts": "2026-12-08T03:31:22Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-97798"}
 {"cve_id": "CVE-2026-60206", "ts": "2026-12-08T03:34:13Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-60206"}
+{"cve_id": "CVE-2026-135106", "ts": "2026-12-08T03:38:41Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-50522", "ts": "2026-12-08T03:43:01Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-50522"}
+{"cve_id": "CVE-2026-98260", "ts": "2026-12-08T03:43:31Z", "type": "new_poc", "url": "https://github.com/mrlihx/galaxy-s24-e1q-dzj3-temp-root"}
+{"cve_id": "CVE-2026-98260", "ts": "2026-12-08T03:43:33Z", "type": "new_poc", "url": "https://github.com/AwesomeHyper/HyperBreak-App"}
+{"cve_id": "CVE-2026-99362", "ts": "2026-12-08T03:51:11Z", "type": "new_poc", "url": "https://github.com/dinosn/CVE-2026-99362"}
+{"cve_id": "CVE-2026-99362", "ts": "2026-12-08T03:51:11Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-99362"}

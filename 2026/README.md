@@ -8782,6 +8782,10 @@ SEQUENCE opcode but not the status word that foll
 
 - [https://github.com/Jonathan1010/CVE-2026-99362](https://github.com/Jonathan1010/CVE-2026-99362) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-99362.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-99362.svg)
 
+- [https://github.com/dinosn/CVE-2026-99362](https://github.com/dinosn/CVE-2026-99362) : ![starts](https://img.shields.io/github/stars/dinosn/CVE-2026-99362.svg) ![forks](https://img.shields.io/github/forks/dinosn/CVE-2026-99362.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-99362](https://github.com/achrafzaryouh/CVE-2026-99362) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-99362.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-99362.svg)
+
 ## CVE-2026-99320
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -9446,6 +9450,10 @@ but the node is still queued on tsk, which
 - [https://github.com/Subtle-profound/ExtractKit](https://github.com/Subtle-profound/ExtractKit) : ![starts](https://img.shields.io/github/stars/Subtle-profound/ExtractKit.svg) ![forks](https://img.shields.io/github/forks/Subtle-profound/ExtractKit.svg)
 
 - [https://github.com/ch1y1z1/cve-2026-98260-timer-build](https://github.com/ch1y1z1/cve-2026-98260-timer-build) : ![starts](https://img.shields.io/github/stars/ch1y1z1/cve-2026-98260-timer-build.svg) ![forks](https://img.shields.io/github/forks/ch1y1z1/cve-2026-98260-timer-build.svg)
+
+- [https://github.com/mrlihx/galaxy-s24-e1q-dzj3-temp-root](https://github.com/mrlihx/galaxy-s24-e1q-dzj3-temp-root) : ![starts](https://img.shields.io/github/stars/mrlihx/galaxy-s24-e1q-dzj3-temp-root.svg) ![forks](https://img.shields.io/github/forks/mrlihx/galaxy-s24-e1q-dzj3-temp-root.svg)
+
+- [https://github.com/AwesomeHyper/HyperBreak-App](https://github.com/AwesomeHyper/HyperBreak-App) : ![starts](https://img.shields.io/github/stars/AwesomeHyper/HyperBreak-App.svg) ![forks](https://img.shields.io/github/forks/AwesomeHyper/HyperBreak-App.svg)
 
 ## CVE-2026-98258
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -18800,6 +18808,8 @@ Users are recommended to upgrade to version 1.12.0, which fixes the issue.
 - [https://github.com/darses/CVE-2026-50522](https://github.com/darses/CVE-2026-50522) : ![starts](https://img.shields.io/github/stars/darses/CVE-2026-50522.svg) ![forks](https://img.shields.io/github/forks/darses/CVE-2026-50522.svg)
 
 - [https://github.com/ChPratik/CVE-2026-50522](https://github.com/ChPratik/CVE-2026-50522) : ![starts](https://img.shields.io/github/stars/ChPratik/CVE-2026-50522.svg) ![forks](https://img.shields.io/github/forks/ChPratik/CVE-2026-50522.svg)
+
+- [https://github.com/Jonathan1010/CVE-2026-50522](https://github.com/Jonathan1010/CVE-2026-50522) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-50522.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-50522.svg)
 
 ## CVE-2026-50507
  Missing authentication for critical function in Windows BitLocker allows an unauthorized attacker to bypass a security feature with a physical attack.

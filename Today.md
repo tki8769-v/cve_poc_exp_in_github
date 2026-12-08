@@ -234,6 +234,10 @@ This issue was fixed in v
 
 - [https://github.com/SangSenimanWartefak/CVE-2026-490949](https://github.com/SangSenimanWartefak/CVE-2026-490949) : ![starts](https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-490949.svg) ![forks](https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-490949.svg)
 
+## CVE-2026-50522
+
+- [https://github.com/Jonathan1010/CVE-2026-50522](https://github.com/Jonathan1010/CVE-2026-50522) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-50522.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-50522.svg)
+
 ## CVE-2026-52715
 
 - [https://github.com/Jonathan1010/CVE-2026-52715](https://github.com/Jonathan1010/CVE-2026-52715) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-52715.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-52715.svg)
@@ -619,7 +623,9 @@ When a non-leader thread exec()s, de_thread() changes which task owns
 that PID. pid_task(timer-&gt;it.cpu.pid, PIDTYPE_PID) then returns NULL,
 but the node is still queued on tsk, which
 
+- [https://github.com/AwesomeHyper/HyperBreak-App](https://github.com/AwesomeHyper/HyperBreak-App) : ![starts](https://img.shields.io/github/stars/AwesomeHyper/HyperBreak-App.svg) ![forks](https://img.shields.io/github/forks/AwesomeHyper/HyperBreak-App.svg)
 - [https://github.com/ch1y1z1/cve-2026-98260-timer-build](https://github.com/ch1y1z1/cve-2026-98260-timer-build) : ![starts](https://img.shields.io/github/stars/ch1y1z1/cve-2026-98260-timer-build.svg) ![forks](https://img.shields.io/github/forks/ch1y1z1/cve-2026-98260-timer-build.svg)
+- [https://github.com/mrlihx/galaxy-s24-e1q-dzj3-temp-root](https://github.com/mrlihx/galaxy-s24-e1q-dzj3-temp-root) : ![starts](https://img.shields.io/github/stars/mrlihx/galaxy-s24-e1q-dzj3-temp-root.svg) ![forks](https://img.shields.io/github/forks/mrlihx/galaxy-s24-e1q-dzj3-temp-root.svg)
 
 ## CVE-2026-99362
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -634,3 +640,5 @@ COMPOUND tag can fill that narrowed buffer until it holds the
 SEQUENCE opcode but not the status word that foll
 
 - [https://github.com/Jonathan1010/CVE-2026-99362](https://github.com/Jonathan1010/CVE-2026-99362) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-99362.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-99362.svg)
+- [https://github.com/achrafzaryouh/CVE-2026-99362](https://github.com/achrafzaryouh/CVE-2026-99362) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-99362.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-99362.svg)
+- [https://github.com/dinosn/CVE-2026-99362](https://github.com/dinosn/CVE-2026-99362) : ![starts](https://img.shields.io/github/stars/dinosn/CVE-2026-99362.svg) ![forks](https://img.shields.io/github/forks/dinosn/CVE-2026-99362.svg)
