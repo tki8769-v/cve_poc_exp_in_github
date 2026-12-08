@@ -6427,6 +6427,8 @@ and `MINIO_ROOT_PASSWORD`, resulting in information disclosure. All users of dis
 
 - [https://github.com/Joe1sn/CVE_2023_28252](https://github.com/Joe1sn/CVE_2023_28252) : ![starts](https://img.shields.io/github/stars/Joe1sn/CVE_2023_28252.svg) ![forks](https://img.shields.io/github/forks/Joe1sn/CVE_2023_28252.svg)
 
+- [https://github.com/twseptian/clfs-lpe](https://github.com/twseptian/clfs-lpe) : ![starts](https://img.shields.io/github/stars/twseptian/clfs-lpe.svg) ![forks](https://img.shields.io/github/forks/twseptian/clfs-lpe.svg)
+
 ## CVE-2023-28249
  Windows Boot Manager Security Feature Bypass Vulnerability
 

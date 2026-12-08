@@ -2611,6 +2611,8 @@ Only traffic directed to the affected system can be used to exploit this vulnera
 
 - [https://github.com/DLL00P/CVE-2017-5941](https://github.com/DLL00P/CVE-2017-5941) : ![starts](https://img.shields.io/github/stars/DLL00P/CVE-2017-5941.svg) ![forks](https://img.shields.io/github/forks/DLL00P/CVE-2017-5941.svg)
 
+- [https://github.com/f4dee-backup/CVE-2017-5941](https://github.com/f4dee-backup/CVE-2017-5941) : ![starts](https://img.shields.io/github/stars/f4dee-backup/CVE-2017-5941.svg) ![forks](https://img.shields.io/github/forks/f4dee-backup/CVE-2017-5941.svg)
+
 ## CVE-2017-5871
  Odoo Version = 8.0-20160726 and Version 9 is affected by: CWE-601: Open redirection. The impact is: obtain sensitive information (remote).
 

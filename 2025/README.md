@@ -11551,6 +11551,8 @@ index an Out-Of-Bound class in ets_class_from_arg() when passed clid of
 
 - [https://github.com/mohamedbrek/SOC336-CVE-2025-21298-Investigation](https://github.com/mohamedbrek/SOC336-CVE-2025-21298-Investigation) : ![starts](https://img.shields.io/github/stars/mohamedbrek/SOC336-CVE-2025-21298-Investigation.svg) ![forks](https://img.shields.io/github/forks/mohamedbrek/SOC336-CVE-2025-21298-Investigation.svg)
 
+- [https://github.com/madhavmaharia1/apex-hr-pentest-and-soc-detection](https://github.com/madhavmaharia1/apex-hr-pentest-and-soc-detection) : ![starts](https://img.shields.io/github/stars/madhavmaharia1/apex-hr-pentest-and-soc-detection.svg) ![forks](https://img.shields.io/github/forks/madhavmaharia1/apex-hr-pentest-and-soc-detection.svg)
+
 ## CVE-2025-21293
  Active Directory Domain Services Elevation of Privilege Vulnerability
 

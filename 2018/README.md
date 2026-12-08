@@ -812,6 +812,10 @@
 
 - [https://github.com/himanshurahi1996/e107_2.1.9_CSRF_POC](https://github.com/himanshurahi1996/e107_2.1.9_CSRF_POC) : ![starts](https://img.shields.io/github/stars/himanshurahi1996/e107_2.1.9_CSRF_POC.svg) ![forks](https://img.shields.io/github/forks/himanshurahi1996/e107_2.1.9_CSRF_POC.svg)
 
+## CVE-2018-17057
+
+- [https://github.com/Bossveryboy/CVE-2018-17057](https://github.com/Bossveryboy/CVE-2018-17057) : ![starts](https://img.shields.io/github/stars/Bossveryboy/CVE-2018-17057.svg) ![forks](https://img.shields.io/github/forks/Bossveryboy/CVE-2018-17057.svg)
+
 ## CVE-2018-16987
  Squash TM through 1.18.0 presents the cleartext passwords of external services in the administration panel, as demonstrated by a ta-server-password field in the HTML source code.
 

@@ -5251,6 +5251,8 @@ Please see the MSRC Blog Entry for important information about steps you can ta
 
 - [https://github.com/manuelz120/CVE-2022-23940](https://github.com/manuelz120/CVE-2022-23940) : ![starts](https://img.shields.io/github/stars/manuelz120/CVE-2022-23940.svg) ![forks](https://img.shields.io/github/forks/manuelz120/CVE-2022-23940.svg)
 
+- [https://github.com/1toraboyevv-boop/Crane-OPSEC-Write-up](https://github.com/1toraboyevv-boop/Crane-OPSEC-Write-up) : ![starts](https://img.shields.io/github/stars/1toraboyevv-boop/Crane-OPSEC-Write-up.svg) ![forks](https://img.shields.io/github/forks/1toraboyevv-boop/Crane-OPSEC-Write-up.svg)
+
 ## CVE-2022-23935
  lib/Image/ExifTool.pm in ExifTool before 12.38 mishandles a $file =~ /\|$/ check, leading to command injection.
 
@@ -6408,6 +6410,8 @@ The ping process runs in a capability mode sandbox on all affected versions of 
 - [https://github.com/EzoomE/CVE-2022-21907-RCE](https://github.com/EzoomE/CVE-2022-21907-RCE) : ![starts](https://img.shields.io/github/stars/EzoomE/CVE-2022-21907-RCE.svg) ![forks](https://img.shields.io/github/forks/EzoomE/CVE-2022-21907-RCE.svg)
 
 - [https://github.com/siboy17/CVE-2022-21907-http.sys](https://github.com/siboy17/CVE-2022-21907-http.sys) : ![starts](https://img.shields.io/github/stars/siboy17/CVE-2022-21907-http.sys.svg) ![forks](https://img.shields.io/github/forks/siboy17/CVE-2022-21907-http.sys.svg)
+
+- [https://github.com/k0wk0w/CVE-2022-21907](https://github.com/k0wk0w/CVE-2022-21907) : ![starts](https://img.shields.io/github/stars/k0wk0w/CVE-2022-21907.svg) ![forks](https://img.shields.io/github/forks/k0wk0w/CVE-2022-21907.svg)
 
 ## CVE-2022-21894
  Secure Boot Security Feature Bypass Vulnerability
