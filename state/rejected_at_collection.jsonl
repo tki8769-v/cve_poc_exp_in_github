@@ -4847,3 +4847,5 @@
 {"cve_id": "CVE-2024-5148", "reason": "prefix_conflict_evidenced", "ts": "2026-12-08T17:30:35Z", "url": "https://github.com/lnn0v4/sqli-hunter-CVE-2024-51482-PoC", "url_ids": ["CVE-2024-51482"]}
 {"cve_id": "CVE-2024-5148", "reason": "prefix_conflict_evidenced", "ts": "2026-12-08T17:30:35Z", "url": "https://github.com/Ravi-lk/CVE-2024-51482-ZoneMinder-SQL-Injection-POC", "url_ids": ["CVE-2024-51482"]}
 {"cve_id": "CVE-2025-6035", "reason": "prefix_conflict_evidenced", "ts": "2026-12-09T02:47:59Z", "url": "https://github.com/Nullbyte3117/CVE-2025-60357", "url_ids": ["CVE-2025-60357"]}
+{"cve_id": "CVE-2026-1232", "reason": "prefix_conflict_evidenced", "ts": "2026-12-09T03:21:55Z", "url": "https://github.com/Jonathan1010/CVE-2026-123270", "url_ids": ["CVE-2026-123270"]}
+{"cve_id": "CVE-2026-10765", "reason": "prefix_conflict_evidenced", "ts": "2026-12-09T03:21:59Z", "url": "https://github.com/cveForge/CVE-2026-107654", "url_ids": ["CVE-2026-107654"]}

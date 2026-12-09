@@ -55,10 +55,18 @@
 - [https://github.com/Secragon/iis2bleed-radar](https://github.com/Secragon/iis2bleed-radar) : ![starts](https://img.shields.io/github/stars/Secragon/iis2bleed-radar.svg) ![forks](https://img.shields.io/github/forks/Secragon/iis2bleed-radar.svg)
 - [https://github.com/achrafzaryouh/CVE-2026-145705](https://github.com/achrafzaryouh/CVE-2026-145705) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-145705.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-145705.svg)
 
+## CVE-2026-21962
+
+- [https://github.com/achrafzaryouh/CVE-2026-21962](https://github.com/achrafzaryouh/CVE-2026-21962) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-21962.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-21962.svg)
+
 ## CVE-2026-24061
 > telnetd in GNU Inetutils through 2.7 allows remote authentication bypass via a &quot;-f root&quot; value for the USER environment variable.
 
 - [https://github.com/hazartaspinar/CVE-2026-24061-scanner](https://github.com/hazartaspinar/CVE-2026-24061-scanner) : ![starts](https://img.shields.io/github/stars/hazartaspinar/CVE-2026-24061-scanner.svg) ![forks](https://img.shields.io/github/forks/hazartaspinar/CVE-2026-24061-scanner.svg)
+
+## CVE-2026-31816
+
+- [https://github.com/Jonathan1010/CVE-2026-31816](https://github.com/Jonathan1010/CVE-2026-31816) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-31816.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-31816.svg)
 
 ## CVE-2026-32475
 
@@ -205,6 +213,10 @@
 > cPanel and WHM versions after 11.40 contain an authentication bypass vulnerability in the login flow that allows unauthenticated remote attackers to gain unauthorized access to the control panel.
 
 - [https://github.com/Jonathan1010/CVE-2026-41940](https://github.com/Jonathan1010/CVE-2026-41940) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-41940.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-41940.svg)
+
+## CVE-2026-5173
+
+- [https://github.com/achrafzaryouh/CVE-2026-5173](https://github.com/achrafzaryouh/CVE-2026-5173) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-5173.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-5173.svg)
 
 ## CVE-2026-7700
 > A weakness has been identified in langflow-ai langflow up to 1.10.2. This affects the function eval of the file src/lfx/src/lfx/components/llm_operations/lambda_filter.py of the component LambdaFilterComponent. Executing a manipulation can lead to code injection. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.
