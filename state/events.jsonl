@@ -14925,3 +14925,23 @@
 {"cve_id": "CVE-2023-34362", "ts": "2026-12-09T19:06:05Z", "type": "new_poc", "url": "https://github.com/mim2021/moveit-sqli-lab"}
 {"cve_id": "CVE-2026-34197", "ts": "2026-12-09T19:08:39Z", "type": "new_poc", "url": "https://github.com/PRODEVCORP/CVE-2026-34197"}
 {"cve_id": "CVE-2026-34197", "ts": "2026-12-09T19:08:39Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-34197"}
+{"cve_id": "CVE-2025-0102", "ts": "2026-12-09T19:19:05Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-25272", "ts": "2026-12-09T19:19:07Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-3088", "ts": "2026-12-09T19:19:09Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-41671", "ts": "2026-12-09T19:19:11Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-41680", "ts": "2026-12-09T19:19:12Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-41740", "ts": "2026-12-09T19:19:13Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-110928", "ts": "2026-12-09T19:19:21Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-115743", "ts": "2026-12-09T19:19:27Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-0102", "ts": "2026-12-09T19:23:46Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-25272", "ts": "2026-12-09T19:23:48Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-3088", "ts": "2026-12-09T19:23:50Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-41671", "ts": "2026-12-09T19:23:52Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-41680", "ts": "2026-12-09T19:23:53Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-41740", "ts": "2026-12-09T19:23:54Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-110928", "ts": "2026-12-09T19:24:02Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-115743", "ts": "2026-12-09T19:24:09Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-18937", "ts": "2026-12-09T19:28:09Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-18937"}
+{"cve_id": "CVE-2026-18577", "ts": "2026-12-09T19:28:22Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-18577"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-09T19:28:29Z", "type": "new_poc", "url": "https://github.com/gncnpk/nemesiis-honeypot"}
+{"cve_id": "CVE-2026-1357", "ts": "2026-12-09T19:31:10Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-1357"}

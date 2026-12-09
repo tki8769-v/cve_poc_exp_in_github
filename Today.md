@@ -263,6 +263,10 @@
 
 - [https://github.com/oscerd/CVE-2026-133005](https://github.com/oscerd/CVE-2026-133005) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-133005.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-133005.svg)
 
+## CVE-2026-1357
+
+- [https://github.com/achrafzaryouh/CVE-2026-1357](https://github.com/achrafzaryouh/CVE-2026-1357) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-1357.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-1357.svg)
+
 ## CVE-2026-135915
 
 - [https://github.com/oscerd/CVE-2026-135915](https://github.com/oscerd/CVE-2026-135915) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-135915.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-135915.svg)
@@ -307,6 +311,7 @@
 - [https://github.com/cssxn/CVE-2026-142748](https://github.com/cssxn/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/cssxn/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/cssxn/CVE-2026-142748.svg)
 - [https://github.com/dinosn/CVE-2026-142748](https://github.com/dinosn/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/dinosn/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/dinosn/CVE-2026-142748.svg)
 - [https://github.com/ginnoir/nemeslab](https://github.com/ginnoir/nemeslab) : ![starts](https://img.shields.io/github/stars/ginnoir/nemeslab.svg) ![forks](https://img.shields.io/github/forks/ginnoir/nemeslab.svg)
+- [https://github.com/gncnpk/nemesiis-honeypot](https://github.com/gncnpk/nemesiis-honeypot) : ![starts](https://img.shields.io/github/stars/gncnpk/nemesiis-honeypot.svg) ![forks](https://img.shields.io/github/forks/gncnpk/nemesiis-honeypot.svg)
 - [https://github.com/godylockz/CVE-2026-142748](https://github.com/godylockz/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/godylockz/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/godylockz/CVE-2026-142748.svg)
 - [https://github.com/lxdwnpiper/CVE-2026-142748-IIS-RCE](https://github.com/lxdwnpiper/CVE-2026-142748-IIS-RCE) : ![starts](https://img.shields.io/github/stars/lxdwnpiper/CVE-2026-142748-IIS-RCE.svg) ![forks](https://img.shields.io/github/forks/lxdwnpiper/CVE-2026-142748-IIS-RCE.svg)
 - [https://github.com/lxw1973/NemesIIS-CVE-2026-142748](https://github.com/lxw1973/NemesIIS-CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/lxw1973/NemesIIS-CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/lxw1973/NemesIIS-CVE-2026-142748.svg)
@@ -335,6 +340,14 @@
 - [https://github.com/achrafzaryouh/CVE-2026-145705](https://github.com/achrafzaryouh/CVE-2026-145705) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-145705.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-145705.svg)
 - [https://github.com/caveeroo/IIS2BLEED](https://github.com/caveeroo/IIS2BLEED) : ![starts](https://img.shields.io/github/stars/caveeroo/IIS2BLEED.svg) ![forks](https://img.shields.io/github/forks/caveeroo/IIS2BLEED.svg)
 - [https://github.com/shamo0/CVE-2026-145705-iis2bleed-Scanner](https://github.com/shamo0/CVE-2026-145705-iis2bleed-Scanner) : ![starts](https://img.shields.io/github/stars/shamo0/CVE-2026-145705-iis2bleed-Scanner.svg) ![forks](https://img.shields.io/github/forks/shamo0/CVE-2026-145705-iis2bleed-Scanner.svg)
+
+## CVE-2026-18577
+
+- [https://github.com/Jonathan1010/CVE-2026-18577](https://github.com/Jonathan1010/CVE-2026-18577) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-18577.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-18577.svg)
+
+## CVE-2026-18937
+
+- [https://github.com/Jonathan1010/CVE-2026-18937](https://github.com/Jonathan1010/CVE-2026-18937) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-18937.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-18937.svg)
 
 ## CVE-2026-18963
 > A flaw was found in the reset-credentials flow of the keycloak-services component, which is the core engine for identity and access management in Red Hat Build of Keycloak. The issue allows an unauthenticated attacker to force the password reset process for any user without needing to click the required email verification link. This can result in the attacker gaining full control over target user accounts by directly setting new credentials.
