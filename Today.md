@@ -11,6 +11,10 @@
 
 - [https://github.com/chapter87/gitlab-ato-oidc-theft](https://github.com/chapter87/gitlab-ato-oidc-theft) : ![starts](https://img.shields.io/github/stars/chapter87/gitlab-ato-oidc-theft.svg) ![forks](https://img.shields.io/github/forks/chapter87/gitlab-ato-oidc-theft.svg)
 
+## CVE-2025-49844
+
+- [https://github.com/achrafzaryouh/CVE-2025-49844](https://github.com/achrafzaryouh/CVE-2025-49844) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2025-49844.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2025-49844.svg)
+
 ## CVE-2025-55182
 > A pre-authentication remote code execution vulnerability exists in React Server Components versions 19.0.0, 19.1.0, 19.1.1, and 19.2.0 including the following packages: react-server-dom-parcel, react-server-dom-turbopack, and react-server-dom-webpack. The vulnerable code unsafely deserializes payloads from HTTP requests to Server Function endpoints.
 
@@ -25,6 +29,11 @@
 ## CVE-2026-108391
 
 - [https://github.com/googlesky/CVE-2026-108391](https://github.com/googlesky/CVE-2026-108391) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-108391.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-108391.svg)
+
+## CVE-2026-109618
+> PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling of the request. Some contexts may not properly account for this scenario and leave request memory in an uninitialized state before performing an allocation. The subsequent request cleanup procedure may read or branch on this memory. Multiple OOM strategies can consistently trigger this condition and lead to remote code execution (RCE).
+
+- [https://github.com/VKKKV/php2shell-test](https://github.com/VKKKV/php2shell-test) : ![starts](https://img.shields.io/github/stars/VKKKV/php2shell-test.svg) ![forks](https://img.shields.io/github/forks/VKKKV/php2shell-test.svg)
 
 ## CVE-2026-123158
 > sshd in OpenSSH before 10.6p2 on Linux, when musl libc is used without PAM, lacks a workaround for a password authentication bypass (related to misinterpretation of whether a string is intended to be a password hash). For some configurations of accounts, any password between 256 and 1024 characters succeeds. An example of a platform using musl libc without PAM is Alpine Linux.
@@ -63,6 +72,10 @@
 > telnetd in GNU Inetutils through 2.7 allows remote authentication bypass via a &quot;-f root&quot; value for the USER environment variable.
 
 - [https://github.com/hazartaspinar/CVE-2026-24061-scanner](https://github.com/hazartaspinar/CVE-2026-24061-scanner) : ![starts](https://img.shields.io/github/stars/hazartaspinar/CVE-2026-24061-scanner.svg) ![forks](https://img.shields.io/github/forks/hazartaspinar/CVE-2026-24061-scanner.svg)
+
+## CVE-2026-30975
+
+- [https://github.com/Jonathan1010/CVE-2026-30975](https://github.com/Jonathan1010/CVE-2026-30975) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-30975.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-30975.svg)
 
 ## CVE-2026-31816
 
@@ -217,6 +230,10 @@
 ## CVE-2026-5173
 
 - [https://github.com/achrafzaryouh/CVE-2026-5173](https://github.com/achrafzaryouh/CVE-2026-5173) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-5173.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-5173.svg)
+
+## CVE-2026-63072
+
+- [https://github.com/achrafzaryouh/CVE-2026-63072](https://github.com/achrafzaryouh/CVE-2026-63072) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-63072.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-63072.svg)
 
 ## CVE-2026-7700
 > A weakness has been identified in langflow-ai langflow up to 1.10.2. This affects the function eval of the file src/lfx/src/lfx/components/llm_operations/lambda_filter.py of the component LambdaFilterComponent. Executing a manipulation can lead to code injection. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.

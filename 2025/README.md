@@ -5740,6 +5740,8 @@ Users are recommended to upgrade to version 11.0.9, 10.1.43 or 9.0.107, which fi
 
 - [https://github.com/ashrafzaryouh/CVE-2025-49844](https://github.com/ashrafzaryouh/CVE-2025-49844) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2025-49844.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2025-49844.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2025-49844](https://github.com/achrafzaryouh/CVE-2025-49844) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2025-49844.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2025-49844.svg)
+
 ## CVE-2025-49812
 
 - [https://github.com/kimdongjun22/cve-2025-49812-ctf](https://github.com/kimdongjun22/cve-2025-49812-ctf) : ![starts](https://img.shields.io/github/stars/kimdongjun22/cve-2025-49812-ctf.svg) ![forks](https://img.shields.io/github/forks/kimdongjun22/cve-2025-49812-ctf.svg)

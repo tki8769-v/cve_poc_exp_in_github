@@ -14747,3 +14747,23 @@
 {"cve_id": "CVE-2026-31816", "ts": "2026-12-09T03:13:23Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-31816"}
 {"cve_id": "CVE-2026-5173", "ts": "2026-12-09T03:18:52Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-5173"}
 {"cve_id": "CVE-2026-21962", "ts": "2026-12-09T03:24:45Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-21962"}
+{"cve_id": "CVE-2025-0102", "ts": "2026-12-09T03:27:16Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-25272", "ts": "2026-12-09T03:27:19Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-3088", "ts": "2026-12-09T03:27:20Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-41671", "ts": "2026-12-09T03:27:22Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-41680", "ts": "2026-12-09T03:27:24Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-41740", "ts": "2026-12-09T03:27:25Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-110928", "ts": "2026-12-09T03:27:31Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-115743", "ts": "2026-12-09T03:27:37Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-0102", "ts": "2026-12-09T03:30:31Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-25272", "ts": "2026-12-09T03:30:33Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-3088", "ts": "2026-12-09T03:30:35Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-41671", "ts": "2026-12-09T03:30:37Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-41680", "ts": "2026-12-09T03:30:38Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-41740", "ts": "2026-12-09T03:30:40Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-110928", "ts": "2026-12-09T03:30:45Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-115743", "ts": "2026-12-09T03:30:52Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-30975", "ts": "2026-12-09T03:33:34Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-30975"}
+{"cve_id": "CVE-2026-109618", "ts": "2026-12-09T03:34:46Z", "type": "new_poc", "url": "https://github.com/VKKKV/php2shell-test"}
+{"cve_id": "CVE-2026-63072", "ts": "2026-12-09T03:38:55Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-63072"}
+{"cve_id": "CVE-2025-49844", "ts": "2026-12-09T03:42:43Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2025-49844"}

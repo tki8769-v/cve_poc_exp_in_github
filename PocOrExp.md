@@ -7121,6 +7121,8 @@ This issue has been fixed in version 2.5.
 
 - [https://github.com/Jonathan1010/CVE-2026-109618](https://github.com/Jonathan1010/CVE-2026-109618) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-109618.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-109618.svg)
 
+- [https://github.com/VKKKV/php2shell-test](https://github.com/VKKKV/php2shell-test) : ![starts](https://img.shields.io/github/stars/VKKKV/php2shell-test.svg) ![forks](https://img.shields.io/github/forks/VKKKV/php2shell-test.svg)
+
 ## CVE-2026-109566
 > Rapyd Admin from 9.0.0 before 9.20.0 contains a hard-coded credentials vulnerability that allows remote unauthenticated attackers to gain super-admin access through an AuthSeeder-created admin@laravel account with password admin. The account is seeded by the setup installer and silently re-created on every rpd:make run, letting attackers log in as a global super admin bypassing per-record authorization and tenant scoping.
 
@@ -15920,6 +15922,8 @@ modules are affected by this CVE.
 - [https://github.com/0xBlackash/CVE-2026-63072](https://github.com/0xBlackash/CVE-2026-63072) : ![starts](https://img.shields.io/github/stars/0xBlackash/CVE-2026-63072.svg) ![forks](https://img.shields.io/github/forks/0xBlackash/CVE-2026-63072.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-63072](https://github.com/ashrafzaryouh/CVE-2026-63072) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-63072.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-63072.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-63072](https://github.com/achrafzaryouh/CVE-2026-63072) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-63072.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-63072.svg)
 
 ## CVE-2026-63039
  Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Apache InLong. This allows an attacker to inject the string value into
@@ -27022,6 +27026,10 @@ correct response on the original request.
  An issue in the codepickle/code protocol of Pyro v3.x allows attackers to execute arbitrary code via supplying a crafted pickled string message.
 
 - [https://github.com/Sif-0x01/security-advisories](https://github.com/Sif-0x01/security-advisories) : ![starts](https://img.shields.io/github/stars/Sif-0x01/security-advisories.svg) ![forks](https://img.shields.io/github/forks/Sif-0x01/security-advisories.svg)
+
+## CVE-2026-30975
+
+- [https://github.com/Jonathan1010/CVE-2026-30975](https://github.com/Jonathan1010/CVE-2026-30975) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-30975.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-30975.svg)
 
 ## CVE-2026-30971
 > ZoneMinder is a free, open source closed-circuit television software application. Prior to 1.39.2, 1.38.2, and 1.36.40, ZoneMinder interpolates an unvalidated monitor Device field into shell commands in PHP and Perl control paths when an authenticated user with monitor-create or monitor-edit permission saves a Local monitor whose Device Path contains shell metacharacters and the monitor control or startup path runs. In this attack mechanism, the stored Device value reaches Perl qx() and backtick
@@ -42143,6 +42151,8 @@ Users are recommended to upgrade to version 11.0.9, 10.1.43 or 9.0.107, which fi
 - [https://github.com/zbyszkok/CVE-2025-49844-RediShell-AI-made-Revshell](https://github.com/zbyszkok/CVE-2025-49844-RediShell-AI-made-Revshell) : ![starts](https://img.shields.io/github/stars/zbyszkok/CVE-2025-49844-RediShell-AI-made-Revshell.svg) ![forks](https://img.shields.io/github/forks/zbyszkok/CVE-2025-49844-RediShell-AI-made-Revshell.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2025-49844](https://github.com/ashrafzaryouh/CVE-2025-49844) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2025-49844.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2025-49844.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2025-49844](https://github.com/achrafzaryouh/CVE-2025-49844) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2025-49844.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2025-49844.svg)
 
 ## CVE-2025-49812
 
