@@ -14945,3 +14945,22 @@
 {"cve_id": "CVE-2026-18577", "ts": "2026-12-09T19:28:22Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-18577"}
 {"cve_id": "CVE-2026-142748", "ts": "2026-12-09T19:28:29Z", "type": "new_poc", "url": "https://github.com/gncnpk/nemesiis-honeypot"}
 {"cve_id": "CVE-2026-1357", "ts": "2026-12-09T19:31:10Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-1357"}
+{"cve_id": "CVE-2025-0102", "ts": "2026-12-09T19:39:30Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-25272", "ts": "2026-12-09T19:39:32Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-3088", "ts": "2026-12-09T19:39:34Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-41671", "ts": "2026-12-09T19:39:36Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-41680", "ts": "2026-12-09T19:39:37Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-41740", "ts": "2026-12-09T19:39:39Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-110928", "ts": "2026-12-09T19:39:47Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-115743", "ts": "2026-12-09T19:39:53Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-0102", "ts": "2026-12-09T19:44:12Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-25272", "ts": "2026-12-09T19:44:14Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-3088", "ts": "2026-12-09T19:44:16Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-41671", "ts": "2026-12-09T19:44:18Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-41680", "ts": "2026-12-09T19:44:19Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-41740", "ts": "2026-12-09T19:44:20Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-110928", "ts": "2026-12-09T19:44:29Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-115743", "ts": "2026-12-09T19:44:35Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-18351", "ts": "2026-12-09T19:48:49Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-18351"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-09T19:49:04Z", "type": "new_poc", "url": "https://github.com/cleverg0d/NemesIIS-CVE-2026-142748"}
+{"cve_id": "CVE-2020-5902", "ts": "2026-12-09T19:49:53Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2020-5902"}

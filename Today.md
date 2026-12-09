@@ -16,6 +16,10 @@
 
 - [https://github.com/BegdeBekir/ZeroLogonCheck](https://github.com/BegdeBekir/ZeroLogonCheck) : ![starts](https://img.shields.io/github/stars/BegdeBekir/ZeroLogonCheck.svg) ![forks](https://img.shields.io/github/forks/BegdeBekir/ZeroLogonCheck.svg)
 
+## CVE-2020-5902
+
+- [https://github.com/achrafzaryouh/CVE-2020-5902](https://github.com/achrafzaryouh/CVE-2020-5902) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2020-5902.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2020-5902.svg)
+
 ## CVE-2023-34362
 
 - [https://github.com/mim2021/moveit-sqli-lab](https://github.com/mim2021/moveit-sqli-lab) : ![starts](https://img.shields.io/github/stars/mim2021/moveit-sqli-lab.svg) ![forks](https://img.shields.io/github/forks/mim2021/moveit-sqli-lab.svg)
@@ -308,6 +312,7 @@
 - [https://github.com/achrafzaryouh/CVE-2026-142748](https://github.com/achrafzaryouh/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-142748.svg)
 - [https://github.com/arnsec/CVE-2026-142748](https://github.com/arnsec/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/arnsec/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/arnsec/CVE-2026-142748.svg)
 - [https://github.com/bdziyi/CVE-2026-142748](https://github.com/bdziyi/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/bdziyi/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/bdziyi/CVE-2026-142748.svg)
+- [https://github.com/cleverg0d/NemesIIS-CVE-2026-142748](https://github.com/cleverg0d/NemesIIS-CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/cleverg0d/NemesIIS-CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/cleverg0d/NemesIIS-CVE-2026-142748.svg)
 - [https://github.com/cssxn/CVE-2026-142748](https://github.com/cssxn/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/cssxn/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/cssxn/CVE-2026-142748.svg)
 - [https://github.com/dinosn/CVE-2026-142748](https://github.com/dinosn/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/dinosn/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/dinosn/CVE-2026-142748.svg)
 - [https://github.com/ginnoir/nemeslab](https://github.com/ginnoir/nemeslab) : ![starts](https://img.shields.io/github/stars/ginnoir/nemeslab.svg) ![forks](https://img.shields.io/github/forks/ginnoir/nemeslab.svg)
@@ -340,6 +345,10 @@
 - [https://github.com/achrafzaryouh/CVE-2026-145705](https://github.com/achrafzaryouh/CVE-2026-145705) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-145705.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-145705.svg)
 - [https://github.com/caveeroo/IIS2BLEED](https://github.com/caveeroo/IIS2BLEED) : ![starts](https://img.shields.io/github/stars/caveeroo/IIS2BLEED.svg) ![forks](https://img.shields.io/github/forks/caveeroo/IIS2BLEED.svg)
 - [https://github.com/shamo0/CVE-2026-145705-iis2bleed-Scanner](https://github.com/shamo0/CVE-2026-145705-iis2bleed-Scanner) : ![starts](https://img.shields.io/github/stars/shamo0/CVE-2026-145705-iis2bleed-Scanner.svg) ![forks](https://img.shields.io/github/forks/shamo0/CVE-2026-145705-iis2bleed-Scanner.svg)
+
+## CVE-2026-18351
+
+- [https://github.com/Jonathan1010/CVE-2026-18351](https://github.com/Jonathan1010/CVE-2026-18351) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-18351.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-18351.svg)
 
 ## CVE-2026-18577
 

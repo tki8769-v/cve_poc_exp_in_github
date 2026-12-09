@@ -5010,3 +5010,4 @@
 {"cve_id": "CVE-2026-2576", "reason": "prefix_conflict_evidenced", "ts": "2026-12-09T19:32:09Z", "url": "https://github.com/achrafzaryouh/CVE-2026-25769", "url_ids": ["CVE-2026-25769"]}
 {"cve_id": "CVE-2026-1337", "reason": "prefix_conflict_evidenced", "ts": "2026-12-09T19:37:16Z", "url": "https://github.com/tryformy/CVE-2026-133742", "url_ids": ["CVE-2026-133742"]}
 {"cve_id": "CVE-2026-1337", "reason": "prefix_conflict_evidenced", "ts": "2026-12-09T19:37:16Z", "url": "https://github.com/googlesky/CVE-2026-133780", "url_ids": ["CVE-2026-133780"]}
+{"cve_id": "CVE-2026-12683", "reason": "prefix_conflict_evidenced", "ts": "2026-12-09T19:52:39Z", "url": "https://github.com/googlesky/CVE-2026-126837", "url_ids": ["CVE-2026-126837"]}
