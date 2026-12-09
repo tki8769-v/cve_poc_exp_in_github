@@ -14767,3 +14767,161 @@
 {"cve_id": "CVE-2026-109618", "ts": "2026-12-09T03:34:46Z", "type": "new_poc", "url": "https://github.com/VKKKV/php2shell-test"}
 {"cve_id": "CVE-2026-63072", "ts": "2026-12-09T03:38:55Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-63072"}
 {"cve_id": "CVE-2025-49844", "ts": "2026-12-09T03:42:43Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2025-49844"}
+{"cve_id": "CVE-2025-0102", "ts": "2026-12-09T18:56:48Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-25272", "ts": "2026-12-09T18:56:51Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-3088", "ts": "2026-12-09T18:56:52Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-41671", "ts": "2026-12-09T18:56:53Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-41680", "ts": "2026-12-09T18:56:55Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-41740", "ts": "2026-12-09T18:56:56Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-110928", "ts": "2026-12-09T18:57:04Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-115743", "ts": "2026-12-09T18:57:10Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-0102", "ts": "2026-12-09T19:01:18Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-25272", "ts": "2026-12-09T19:01:20Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-3088", "ts": "2026-12-09T19:01:22Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-41671", "ts": "2026-12-09T19:01:23Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-41680", "ts": "2026-12-09T19:01:24Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-41740", "ts": "2026-12-09T19:01:26Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-110928", "ts": "2026-12-09T19:01:32Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-115743", "ts": "2026-12-09T19:01:38Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-09T19:05:30Z", "type": "new_poc", "url": "https://github.com/AabyssZG/NemesIIS-CVE-2026-142748"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-09T19:05:30Z", "type": "new_poc", "url": "https://github.com/dinosn/CVE-2026-142748"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-09T19:05:30Z", "type": "new_poc", "url": "https://github.com/cssxn/CVE-2026-142748"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-09T19:05:30Z", "type": "new_poc", "url": "https://github.com/ynsmroztas/IISniper"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-09T19:05:31Z", "type": "new_poc", "url": "https://github.com/stevenyu113228/nemesiis-cve-2026-142748"}
+{"cve_id": "CVE-2026-145705", "ts": "2026-12-09T19:05:31Z", "type": "new_poc", "url": "https://github.com/caveeroo/IIS2BLEED"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-09T19:05:31Z", "type": "new_poc", "url": "https://github.com/13337356453/CVE-2026-142748"}
+{"cve_id": "CVE-2026-125690", "ts": "2026-12-09T19:05:31Z", "type": "new_poc", "url": "https://github.com/Christbowel/CVE-2026-125690"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-09T19:05:31Z", "type": "new_poc", "url": "https://github.com/HackSpeak/CVE-2026-142748"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-09T19:05:32Z", "type": "new_poc", "url": "https://github.com/BlackHatExploitation/Exploit-For-CVE-2026-142748"}
+{"cve_id": "CVE-2026-145705", "ts": "2026-12-09T19:05:32Z", "type": "new_poc", "url": "https://github.com/shamo0/CVE-2026-145705-iis2bleed-Scanner"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-09T19:05:32Z", "type": "new_poc", "url": "https://github.com/mr-r3b00t/CVE-2026-142748"}
+{"cve_id": "CVE-2026-145693", "ts": "2026-12-09T19:05:33Z", "type": "new_poc", "url": "https://github.com/slabbdev/exchange-owa-cve-2026-145693"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-09T19:05:33Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-142748"}
+{"cve_id": "CVE-2026-107487", "ts": "2026-12-09T19:05:33Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-107487"}
+{"cve_id": "CVE-2026-109146", "ts": "2026-12-09T19:05:33Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-109146"}
+{"cve_id": "CVE-2026-27604", "ts": "2026-12-09T19:05:34Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-27604"}
+{"cve_id": "CVE-2026-119026", "ts": "2026-12-09T19:05:34Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-119026"}
+{"cve_id": "CVE-2026-20079", "ts": "2026-12-09T19:05:34Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-20079"}
+{"cve_id": "CVE-2026-29058", "ts": "2026-12-09T19:05:34Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-29058"}
+{"cve_id": "CVE-2026-112194", "ts": "2026-12-09T19:05:35Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-112194"}
+{"cve_id": "CVE-2026-116484", "ts": "2026-12-09T19:05:35Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-116484"}
+{"cve_id": "CVE-2026-23744", "ts": "2026-12-09T19:05:35Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-23744"}
+{"cve_id": "CVE-2026-18963", "ts": "2026-12-09T19:05:35Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-18963"}
+{"cve_id": "CVE-2026-130612", "ts": "2026-12-09T19:05:36Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-130612"}
+{"cve_id": "CVE-2026-28516", "ts": "2026-12-09T19:05:36Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-28516"}
+{"cve_id": "CVE-2026-132828", "ts": "2026-12-09T19:05:36Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-132828"}
+{"cve_id": "CVE-2025-26399", "ts": "2026-12-09T19:05:36Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2025-26399"}
+{"cve_id": "CVE-2026-112253", "ts": "2026-12-09T19:05:36Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-112253"}
+{"cve_id": "CVE-2026-62970", "ts": "2026-12-09T19:05:37Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-62970"}
+{"cve_id": "CVE-2026-117529", "ts": "2026-12-09T19:05:37Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-117529"}
+{"cve_id": "CVE-2026-27542", "ts": "2026-12-09T19:05:37Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-27542"}
+{"cve_id": "CVE-2025-26793", "ts": "2026-12-09T19:05:37Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2025-26793"}
+{"cve_id": "CVE-2026-111580", "ts": "2026-12-09T19:05:38Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-111580"}
+{"cve_id": "CVE-2026-21643", "ts": "2026-12-09T19:05:38Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-21643"}
+{"cve_id": "CVE-2026-109120", "ts": "2026-12-09T19:05:38Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-109120"}
+{"cve_id": "CVE-2026-26190", "ts": "2026-12-09T19:05:39Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-26190"}
+{"cve_id": "CVE-2026-113632", "ts": "2026-12-09T19:05:39Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-113632"}
+{"cve_id": "CVE-2026-116379", "ts": "2026-12-09T19:05:39Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-116379"}
+{"cve_id": "CVE-2026-111556", "ts": "2026-12-09T19:05:39Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-111556"}
+{"cve_id": "CVE-2026-135915", "ts": "2026-12-09T19:05:39Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-135915"}
+{"cve_id": "CVE-2026-19092", "ts": "2026-12-09T19:05:40Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-19092"}
+{"cve_id": "CVE-2026-20253", "ts": "2026-12-09T19:05:40Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-20253"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-09T19:05:40Z", "type": "new_poc", "url": "https://github.com/Sachinart/CVE-2026-142748"}
+{"cve_id": "CVE-2026-109112", "ts": "2026-12-09T19:05:40Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-109112"}
+{"cve_id": "CVE-2026-135916", "ts": "2026-12-09T19:05:41Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-135916"}
+{"cve_id": "CVE-2026-19598", "ts": "2026-12-09T19:05:41Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-19598"}
+{"cve_id": "CVE-2026-19900", "ts": "2026-12-09T19:05:41Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-19900"}
+{"cve_id": "CVE-2026-110471", "ts": "2026-12-09T19:05:41Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-110471"}
+{"cve_id": "CVE-2026-107489", "ts": "2026-12-09T19:05:41Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-107489"}
+{"cve_id": "CVE-2026-22679", "ts": "2026-12-09T19:05:42Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-22679"}
+{"cve_id": "CVE-2026-128982", "ts": "2026-12-09T19:05:42Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-128982"}
+{"cve_id": "CVE-2026-109128", "ts": "2026-12-09T19:05:42Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-109128"}
+{"cve_id": "CVE-2026-22778", "ts": "2026-12-09T19:05:42Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-22778"}
+{"cve_id": "CVE-2026-19478", "ts": "2026-12-09T19:05:43Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-19478"}
+{"cve_id": "CVE-2026-28411", "ts": "2026-12-09T19:05:43Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-28411"}
+{"cve_id": "CVE-2026-109130", "ts": "2026-12-09T19:05:43Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-109130"}
+{"cve_id": "CVE-2026-126635", "ts": "2026-12-09T19:05:43Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-126635"}
+{"cve_id": "CVE-2026-27971", "ts": "2026-12-09T19:05:43Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-27971"}
+{"cve_id": "CVE-2026-116628", "ts": "2026-12-09T19:05:44Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-116628"}
+{"cve_id": "CVE-2026-114367", "ts": "2026-12-09T19:05:44Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-114367"}
+{"cve_id": "CVE-2026-21877", "ts": "2026-12-09T19:05:44Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-21877"}
+{"cve_id": "CVE-2026-28496", "ts": "2026-12-09T19:05:44Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-28496"}
+{"cve_id": "CVE-2026-110477", "ts": "2026-12-09T19:05:45Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-110477"}
+{"cve_id": "CVE-2026-20131", "ts": "2026-12-09T19:05:45Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-20131"}
+{"cve_id": "CVE-2026-129902", "ts": "2026-12-09T19:05:45Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-129902"}
+{"cve_id": "CVE-2026-133005", "ts": "2026-12-09T19:05:45Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-133005"}
+{"cve_id": "CVE-2026-129893", "ts": "2026-12-09T19:05:46Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-129893"}
+{"cve_id": "CVE-2026-116377", "ts": "2026-12-09T19:05:46Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-116377"}
+{"cve_id": "CVE-2026-21875", "ts": "2026-12-09T19:05:46Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-21875"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-09T19:05:46Z", "type": "new_poc", "url": "https://github.com/mverschu/CVE-2026-142748"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-09T19:05:47Z", "type": "new_poc", "url": "https://github.com/bdziyi/CVE-2026-142748"}
+{"cve_id": "CVE-2026-41179", "ts": "2026-12-09T19:05:47Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-41179"}
+{"cve_id": "CVE-2026-25895", "ts": "2026-12-09T19:05:47Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-25895"}
+{"cve_id": "CVE-2026-110481", "ts": "2026-12-09T19:05:47Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-110481"}
+{"cve_id": "CVE-2026-135917", "ts": "2026-12-09T19:05:48Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-135917"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-09T19:05:48Z", "type": "new_poc", "url": "https://github.com/godylockz/CVE-2026-142748"}
+{"cve_id": "CVE-2026-111476", "ts": "2026-12-09T19:05:48Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-111476"}
+{"cve_id": "CVE-2026-107486", "ts": "2026-12-09T19:05:48Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-107486"}
+{"cve_id": "CVE-2026-120400", "ts": "2026-12-09T19:05:49Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-120400"}
+{"cve_id": "CVE-2026-115674", "ts": "2026-12-09T19:05:49Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-115674"}
+{"cve_id": "CVE-2026-132829", "ts": "2026-12-09T19:05:49Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-132829"}
+{"cve_id": "CVE-2026-27174", "ts": "2026-12-09T19:05:50Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-27174"}
+{"cve_id": "CVE-2026-29059", "ts": "2026-12-09T19:05:50Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-29059"}
+{"cve_id": "CVE-2026-23696", "ts": "2026-12-09T19:05:50Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-23696"}
+{"cve_id": "CVE-2026-28517", "ts": "2026-12-09T19:05:50Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-28517"}
+{"cve_id": "CVE-2026-127042", "ts": "2026-12-09T19:05:51Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-127042"}
+{"cve_id": "CVE-2026-121149", "ts": "2026-12-09T19:05:51Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-121149"}
+{"cve_id": "CVE-2026-115278", "ts": "2026-12-09T19:05:51Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-115278"}
+{"cve_id": "CVE-2026-111558", "ts": "2026-12-09T19:05:51Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-111558"}
+{"cve_id": "CVE-2026-120397", "ts": "2026-12-09T19:05:52Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-120397"}
+{"cve_id": "CVE-2026-111557", "ts": "2026-12-09T19:05:52Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-111557"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-09T19:05:52Z", "type": "new_poc", "url": "https://github.com/mainaamos/CVE-2026-142748"}
+{"cve_id": "CVE-2026-82401", "ts": "2026-12-09T19:05:52Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-82401"}
+{"cve_id": "CVE-2026-72530", "ts": "2026-12-09T19:05:53Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-72530"}
+{"cve_id": "CVE-2026-107485", "ts": "2026-12-09T19:05:53Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-107485"}
+{"cve_id": "CVE-2026-21858", "ts": "2026-12-09T19:05:53Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-21858"}
+{"cve_id": "CVE-2026-24423", "ts": "2026-12-09T19:05:54Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-24423"}
+{"cve_id": "CVE-2026-128984", "ts": "2026-12-09T19:05:54Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-128984"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-09T19:05:54Z", "type": "new_poc", "url": "https://github.com/arnsec/CVE-2026-142748"}
+{"cve_id": "CVE-2026-110480", "ts": "2026-12-09T19:05:54Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-110480"}
+{"cve_id": "CVE-2026-135919", "ts": "2026-12-09T19:05:55Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-135919"}
+{"cve_id": "CVE-2026-20045", "ts": "2026-12-09T19:05:55Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-20045"}
+{"cve_id": "CVE-2026-116629", "ts": "2026-12-09T19:05:55Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-116629"}
+{"cve_id": "CVE-2026-122029", "ts": "2026-12-09T19:05:55Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-122029"}
+{"cve_id": "CVE-2026-21891", "ts": "2026-12-09T19:05:56Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-21891"}
+{"cve_id": "CVE-2026-27493", "ts": "2026-12-09T19:05:56Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-27493"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-09T19:05:56Z", "type": "new_poc", "url": "https://github.com/SwiftSecur/CVE-2026-142748"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-09T19:05:56Z", "type": "new_poc", "url": "https://github.com/Rex50527/CVE-2026-142748"}
+{"cve_id": "CVE-2026-28409", "ts": "2026-12-09T19:05:57Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-28409"}
+{"cve_id": "CVE-2026-27175", "ts": "2026-12-09T19:05:57Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-27175"}
+{"cve_id": "CVE-2026-29014", "ts": "2026-12-09T19:05:57Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-29014"}
+{"cve_id": "CVE-2026-24207", "ts": "2026-12-09T19:05:57Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-24207"}
+{"cve_id": "CVE-2026-24898", "ts": "2026-12-09T19:05:58Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-24898"}
+{"cve_id": "CVE-2026-25512", "ts": "2026-12-09T19:05:58Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-25512"}
+{"cve_id": "CVE-2026-23760", "ts": "2026-12-09T19:05:58Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-23760"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-09T19:05:58Z", "type": "new_poc", "url": "https://github.com/shivabalaj/CVE-2026-142748"}
+{"cve_id": "CVE-2026-20963", "ts": "2026-12-09T19:05:59Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-20963"}
+{"cve_id": "CVE-2026-107505", "ts": "2026-12-09T19:05:59Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-107505"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-09T19:05:59Z", "type": "new_poc", "url": "https://github.com/Masriyan/CVE-2026-142748"}
+{"cve_id": "CVE-2026-26216", "ts": "2026-12-09T19:05:59Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-26216"}
+{"cve_id": "CVE-2026-25939", "ts": "2026-12-09T19:06:00Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-25939"}
+{"cve_id": "CVE-2026-19089", "ts": "2026-12-09T19:06:00Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-19089"}
+{"cve_id": "CVE-2026-121883", "ts": "2026-12-09T19:06:01Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-121883"}
+{"cve_id": "CVE-2026-135918", "ts": "2026-12-09T19:06:01Z", "type": "new_poc", "url": "https://github.com/oscerd/CVE-2026-135918"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-09T19:06:01Z", "type": "new_poc", "url": "https://github.com/BlackHatExploitation/Sploitus-CVE-2026-142748"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-09T19:06:01Z", "type": "new_poc", "url": "https://github.com/lxw1973/NemesIIS-CVE-2026-142748"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-09T19:06:02Z", "type": "new_poc", "url": "https://github.com/lxdwnpiper/CVE-2026-142748-IIS-RCE"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-09T19:06:02Z", "type": "new_poc", "url": "https://github.com/Quaerendir/cve-2026-142748-nemesiis-audit"}
+{"cve_id": "CVE-2026-143152", "ts": "2026-12-09T19:06:02Z", "type": "new_poc", "url": "https://github.com/CaptainAI-Labs/CaptainAI-LPE-CVE-2026-143152"}
+{"cve_id": "CVE-2026-99362", "ts": "2026-12-09T19:06:02Z", "type": "new_poc", "url": "https://github.com/hasan-Adibara/nfs2root-cve-2026-99362"}
+{"cve_id": "CVE-2026-72898", "ts": "2026-12-09T19:06:03Z", "type": "new_poc", "url": "https://github.com/moi404/CVE-2026-72898-Metabase-SQLi-PoC"}
+{"cve_id": "CVE-2024-36401", "ts": "2026-12-09T19:06:03Z", "type": "new_poc", "url": "https://github.com/wtfwhoyouare/GeoServer-CVE-2024-36401-Unauthenticated-RCE"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-09T19:06:03Z", "type": "new_poc", "url": "https://github.com/r0otsec/nemesiis-poc"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-09T19:06:04Z", "type": "new_poc", "url": "https://github.com/Cytadel-Cyber/nemesiis-checker"}
+{"cve_id": "CVE-2018-25032", "ts": "2026-12-09T19:06:04Z", "type": "new_poc", "url": "https://github.com/shichen521/zlib-deflate-overflow-diff"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-09T19:06:04Z", "type": "new_poc", "url": "https://github.com/ginnoir/nemeslab"}
+{"cve_id": "CVE-2019-9053", "ts": "2026-12-09T19:06:04Z", "type": "new_poc", "url": "https://github.com/RootedByVivek/simple-ctf-thm-writeup"}
+{"cve_id": "CVE-2023-48795", "ts": "2026-12-09T19:06:05Z", "type": "new_poc", "url": "https://github.com/BegdeBekir/SSHAudit"}
+{"cve_id": "CVE-2023-34362", "ts": "2026-12-09T19:06:05Z", "type": "new_poc", "url": "https://github.com/mim2021/moveit-sqli-lab"}
+{"cve_id": "CVE-2026-34197", "ts": "2026-12-09T19:08:39Z", "type": "new_poc", "url": "https://github.com/PRODEVCORP/CVE-2026-34197"}
+{"cve_id": "CVE-2026-34197", "ts": "2026-12-09T19:08:39Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-34197"}

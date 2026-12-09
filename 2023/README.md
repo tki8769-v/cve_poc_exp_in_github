@@ -851,6 +851,8 @@ Users are recommended to upgrade to version 18.12.10
 
 - [https://github.com/fumioryoto/Terrapin-attack](https://github.com/fumioryoto/Terrapin-attack) : ![starts](https://img.shields.io/github/stars/fumioryoto/Terrapin-attack.svg) ![forks](https://img.shields.io/github/forks/fumioryoto/Terrapin-attack.svg)
 
+- [https://github.com/BegdeBekir/SSHAudit](https://github.com/BegdeBekir/SSHAudit) : ![starts](https://img.shields.io/github/stars/BegdeBekir/SSHAudit.svg) ![forks](https://img.shields.io/github/forks/BegdeBekir/SSHAudit.svg)
+
 ## CVE-2023-48788
  A improper neutralization of special elements used in an sql command ('sql injection') in Fortinet FortiClientEMS version 7.2.0 through 7.2.2, FortiClientEMS 7.0.1 through 7.0.10 allows attacker to execute unauthorized code or commands via specially crafted packets.
 
@@ -4685,6 +4687,8 @@ You are recommended to upgrade to version 1.22.0 or later which fixes this issue
 - [https://github.com/googlesky/CVE-2023-34362](https://github.com/googlesky/CVE-2023-34362) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2023-34362.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2023-34362.svg)
 
 - [https://github.com/tahmidhasnat22/isft-fortinet-moveit-case-study](https://github.com/tahmidhasnat22/isft-fortinet-moveit-case-study) : ![starts](https://img.shields.io/github/stars/tahmidhasnat22/isft-fortinet-moveit-case-study.svg) ![forks](https://img.shields.io/github/forks/tahmidhasnat22/isft-fortinet-moveit-case-study.svg)
+
+- [https://github.com/mim2021/moveit-sqli-lab](https://github.com/mim2021/moveit-sqli-lab) : ![starts](https://img.shields.io/github/stars/mim2021/moveit-sqli-lab.svg) ![forks](https://img.shields.io/github/forks/mim2021/moveit-sqli-lab.svg)
 
 ## CVE-2023-34312
  In Tencent QQ through 9.7.8.29039 and TIM through 3.4.7.22084, QQProtect.exe and QQProtectEngine.dll do not validate pointers from inter-process communication, which leads to a write-what-where condition.

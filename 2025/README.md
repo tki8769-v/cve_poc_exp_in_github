@@ -9955,6 +9955,10 @@ In that case, users are recommended to upgrade to version 18.12.18, which fixes 
 
 - [https://github.com/ishwardeepp/CVE-2025-26794-Exim-Mail-SQLi](https://github.com/ishwardeepp/CVE-2025-26794-Exim-Mail-SQLi) : ![starts](https://img.shields.io/github/stars/ishwardeepp/CVE-2025-26794-Exim-Mail-SQLi.svg) ![forks](https://img.shields.io/github/forks/ishwardeepp/CVE-2025-26794-Exim-Mail-SQLi.svg)
 
+## CVE-2025-26793
+
+- [https://github.com/Jonathan1010/CVE-2025-26793](https://github.com/Jonathan1010/CVE-2025-26793) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-26793.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-26793.svg)
+
 ## CVE-2025-26788
  StrongKey FIDO Server before 4.15.1 treats a non-discoverable (namedcredential) flow as a discoverable transaction.
 
@@ -10030,6 +10034,8 @@ required additional sanitizing to prevent a stored XSS risk.
  SolarWinds Web Help Desk was found to be susceptible to an unauthenticated AjaxProxy deserialization remote code execution vulnerability that, if exploited, would allow an attacker to run commands on the host machine. This vulnerability is a patch bypass of CVE-2024-28988, which in turn is a patch bypass of CVE-2024-28986.
 
 - [https://github.com/rxerium/CVE-2025-26399](https://github.com/rxerium/CVE-2025-26399) : ![starts](https://img.shields.io/github/stars/rxerium/CVE-2025-26399.svg) ![forks](https://img.shields.io/github/forks/rxerium/CVE-2025-26399.svg)
+
+- [https://github.com/Jonathan1010/CVE-2025-26399](https://github.com/Jonathan1010/CVE-2025-26399) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-26399.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-26399.svg)
 
 ## CVE-2025-26326
  A vulnerability was identified in the NVDA Remote (version 2.6.4) and Tele NVDA Remote (version 2025.3.3) remote connection add-ons, which allows an attacker to obtain total control of the remote system by guessing a weak password. The problem occurs because these add-ons accept any password entered by the user and do not have an additional authentication or computer verification mechanism. Tests indicate that more than 1,000 systems use easy-to-guess passwords, many with less than 4 to 6 characters, including common sequences. This allows brute force attacks or trial-and-error attempts by malicious invaders. The vulnerability can be exploited by a remote attacker who knows or can guess the password used in the connection. As a result, the attacker gains complete access to the affected system and can execute commands, modify files, and compromise user security.
