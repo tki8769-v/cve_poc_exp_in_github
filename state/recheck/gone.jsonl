@@ -1,7 +1,14 @@
+{"cve_id": "CVE-2013-5664", "reason": "repo_gone", "rule_version": "2", "url": "https://github.com/phusion/rails-cve-2012-5664-test"}
+{"cve_id": "CVE-2016-0856", "reason": "repo_gone", "rule_version": "2", "url": "https://github.com/hamzamalik3461/CVE-2026-20841"}
+{"cve_id": "CVE-2019-1926", "reason": "repo_gone", "rule_version": "2", "url": "https://github.com/TheCyberGeek/CVE-2019-19268"}
+{"cve_id": "CVE-2019-1936", "reason": "repo_gone", "rule_version": "2", "url": "https://github.com/TheCyberGeek/CVE-2019-19369"}
 {"cve_id": "CVE-2021-4177", "reason": "repo_gone", "rule_version": "2", "url": "https://github.com/faizdotid/CVE-2021-41773"}
 {"cve_id": "CVE-2024-4050", "reason": "repo_gone", "rule_version": "2", "url": "https://github.com/nitipoom-jar/CVE-2024-40500"}
 {"cve_id": "CVE-2024-4408", "reason": "repo_gone", "rule_version": "2", "url": "https://github.com/Azvanzed/CVE-2024-44083"}
+{"cve_id": "CVE-2024-6387", "reason": "repo_gone", "rule_version": "2", "url": "https://github.com/X-Projetion/CVE-2023-4596-OpenSSH-Multi-Checker"}
 {"cve_id": "CVE-2025-5518", "reason": "repo_gone", "rule_version": "2", "url": "https://github.com/logesh-GIT001/CVE-2025-55182"}
+{"cve_id": "CVE-2025-5518", "reason": "repo_gone", "rule_version": "2", "url": "https://github.com/lucyz1125/CVE-2025-55182-Next.js-RCE"}
+{"cve_id": "CVE-2025-5652", "reason": "repo_gone", "rule_version": "2", "url": "https://github.com/Dong-hui-li/CVE-2025-56521andCVE-2025-56522"}
 {"cve_id": "CVE-2025-6647", "reason": "repo_gone", "rule_version": "2", "url": "https://github.com/Mustafa1p/Next.js-RCE-Scanner---CVE-2025-55182-CVE-2025-66478"}
 {"cve_id": "CVE-2025-6647", "reason": "repo_gone", "rule_version": "2", "url": "https://github.com/nilfredb/CVE-2025-66478-Research-Proof-of-Concept"}
 {"cve_id": "CVE-2025-68613", "reason": "repo_gone", "rule_version": "2", "url": "https://github.com/ZeroDayEvil/CVE-2026-21858-n8n-FullChain"}

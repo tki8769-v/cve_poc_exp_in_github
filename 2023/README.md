@@ -8887,6 +8887,8 @@ the service UUID is Basic Audio Announcement Service UUID.
 
 - [https://github.com/Shimon03/CVE-2023-7028-Account-Take-Over-Gitlab](https://github.com/Shimon03/CVE-2023-7028-Account-Take-Over-Gitlab) : ![starts](https://img.shields.io/github/stars/Shimon03/CVE-2023-7028-Account-Take-Over-Gitlab.svg) ![forks](https://img.shields.io/github/forks/Shimon03/CVE-2023-7028-Account-Take-Over-Gitlab.svg)
 
+- [https://github.com/chapter87/gitlab-ato-oidc-theft](https://github.com/chapter87/gitlab-ato-oidc-theft) : ![starts](https://img.shields.io/github/stars/chapter87/gitlab-ato-oidc-theft.svg) ![forks](https://img.shields.io/github/forks/chapter87/gitlab-ato-oidc-theft.svg)
+
 ## CVE-2023-7024
  Heap buffer overflow in WebRTC in Google Chrome prior to 120.0.6099.129 allowed a remote attacker to potentially exploit heap corruption via a crafted HTML page. (Chromium security severity: High)
 

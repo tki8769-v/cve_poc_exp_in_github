@@ -2762,6 +2762,8 @@ Refer to the Security Update for ASUS Router Firmware section on the ASUS Securi
 
 - [https://github.com/RadzaRr/WSUSResponder](https://github.com/RadzaRr/WSUSResponder) : ![starts](https://img.shields.io/github/stars/RadzaRr/WSUSResponder.svg) ![forks](https://img.shields.io/github/forks/RadzaRr/WSUSResponder.svg)
 
+- [https://github.com/BegdeBekir/WSUSAudit](https://github.com/BegdeBekir/WSUSAudit) : ![starts](https://img.shields.io/github/stars/BegdeBekir/WSUSAudit.svg) ![forks](https://img.shields.io/github/forks/BegdeBekir/WSUSAudit.svg)
+
 ## CVE-2025-59284
  Exposure of sensitive information to an unauthorized actor in Windows NTLM allows an unauthorized attacker to perform spoofing locally.
 
@@ -4562,6 +4564,12 @@ Adopt appropriate SMB Server hardening measures.
 - [https://github.com/alinaclark672377250/React2Shell_Rce-cve-2025-55182](https://github.com/alinaclark672377250/React2Shell_Rce-cve-2025-55182) : ![starts](https://img.shields.io/github/stars/alinaclark672377250/React2Shell_Rce-cve-2025-55182.svg) ![forks](https://img.shields.io/github/forks/alinaclark672377250/React2Shell_Rce-cve-2025-55182.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2025-55182](https://github.com/ashrafzaryouh/CVE-2025-55182) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2025-55182.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2025-55182.svg)
+
+- [https://github.com/zuwasi/rsc-demo-admin](https://github.com/zuwasi/rsc-demo-admin) : ![starts](https://img.shields.io/github/stars/zuwasi/rsc-demo-admin.svg) ![forks](https://img.shields.io/github/forks/zuwasi/rsc-demo-admin.svg)
+
+- [https://github.com/zuwasi/rsc-demo-dashboard](https://github.com/zuwasi/rsc-demo-dashboard) : ![starts](https://img.shields.io/github/stars/zuwasi/rsc-demo-dashboard.svg) ![forks](https://img.shields.io/github/forks/zuwasi/rsc-demo-dashboard.svg)
+
+- [https://github.com/zuwasi/rsc-demo-storefront](https://github.com/zuwasi/rsc-demo-storefront) : ![starts](https://img.shields.io/github/stars/zuwasi/rsc-demo-storefront.svg) ![forks](https://img.shields.io/github/forks/zuwasi/rsc-demo-storefront.svg)
 
 ## CVE-2025-55177
  Incomplete authorization of linked device synchronization messages in WhatsApp for iOS prior to v2.25.21.73, WhatsApp Business for iOS v2.25.21.78, and WhatsApp for Mac v2.25.21.78 could have allowed an unrelated user to trigger processing of content from an arbitrary URL on a target’s device. We assess that this vulnerability, in combination with an OS-level vulnerability on Apple platforms (CVE-2025-43300), may have been exploited in a sophisticated attack against specific targeted users.

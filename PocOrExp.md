@@ -55,11 +55,21 @@
 
 - [https://github.com/D7EAD/CVE-2026-145800](https://github.com/D7EAD/CVE-2026-145800) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-145800.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-145800.svg)
 
+## CVE-2026-145705
+
+- [https://github.com/Ibonok/CVE-2026-145705-Poc](https://github.com/Ibonok/CVE-2026-145705-Poc) : ![starts](https://img.shields.io/github/stars/Ibonok/CVE-2026-145705-Poc.svg) ![forks](https://img.shields.io/github/forks/Ibonok/CVE-2026-145705-Poc.svg)
+
+- [https://github.com/Secragon/iis2bleed-radar](https://github.com/Secragon/iis2bleed-radar) : ![starts](https://img.shields.io/github/stars/Secragon/iis2bleed-radar.svg) ![forks](https://img.shields.io/github/forks/Secragon/iis2bleed-radar.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-145705](https://github.com/achrafzaryouh/CVE-2026-145705) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-145705.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-145705.svg)
+
 ## CVE-2026-145693
 
 - [https://github.com/AmesianX/CVE-2026-145693-poc](https://github.com/AmesianX/CVE-2026-145693-poc) : ![starts](https://img.shields.io/github/stars/AmesianX/CVE-2026-145693-poc.svg) ![forks](https://img.shields.io/github/forks/AmesianX/CVE-2026-145693-poc.svg)
 
 - [https://github.com/ubitquity/cve-2026-145693-exchange-virtual-patch](https://github.com/ubitquity/cve-2026-145693-exchange-virtual-patch) : ![starts](https://img.shields.io/github/stars/ubitquity/cve-2026-145693-exchange-virtual-patch.svg) ![forks](https://img.shields.io/github/forks/ubitquity/cve-2026-145693-exchange-virtual-patch.svg)
+
+- [https://github.com/CVEs-Labs/CVE-2026-145693](https://github.com/CVEs-Labs/CVE-2026-145693) : ![starts](https://img.shields.io/github/stars/CVEs-Labs/CVE-2026-145693.svg) ![forks](https://img.shields.io/github/forks/CVEs-Labs/CVE-2026-145693.svg)
 
 ## CVE-2026-145672
 
@@ -135,6 +145,12 @@
 
 - [https://github.com/tsalulsatou/CVE-2026-143147-PoC](https://github.com/tsalulsatou/CVE-2026-143147-PoC) : ![starts](https://img.shields.io/github/stars/tsalulsatou/CVE-2026-143147-PoC.svg) ![forks](https://img.shields.io/github/forks/tsalulsatou/CVE-2026-143147-PoC.svg)
 
+## CVE-2026-142748
+
+- [https://github.com/0x0asif/CVE-2026-142748](https://github.com/0x0asif/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/0x0asif/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/0x0asif/CVE-2026-142748.svg)
+
+- [https://github.com/offseq/nemesiis-check](https://github.com/offseq/nemesiis-check) : ![starts](https://img.shields.io/github/stars/offseq/nemesiis-check.svg) ![forks](https://img.shields.io/github/forks/offseq/nemesiis-check.svg)
+
 ## CVE-2026-142700
 
 - [https://github.com/vaibhav1466/CVE-2026-142700](https://github.com/vaibhav1466/CVE-2026-142700) : ![starts](https://img.shields.io/github/stars/vaibhav1466/CVE-2026-142700.svg) ![forks](https://img.shields.io/github/forks/vaibhav1466/CVE-2026-142700.svg)
@@ -186,6 +202,10 @@
 ## CVE-2026-142118
 
 - [https://github.com/himfatihoner/CVE-2026-142118](https://github.com/himfatihoner/CVE-2026-142118) : ![starts](https://img.shields.io/github/stars/himfatihoner/CVE-2026-142118.svg) ![forks](https://img.shields.io/github/forks/himfatihoner/CVE-2026-142118.svg)
+
+## CVE-2026-142029
+
+- [https://github.com/ohackercego/CVE-2026-142029](https://github.com/ohackercego/CVE-2026-142029) : ![starts](https://img.shields.io/github/stars/ohackercego/CVE-2026-142029.svg) ![forks](https://img.shields.io/github/forks/ohackercego/CVE-2026-142029.svg)
 
 ## CVE-2026-141600
 
@@ -869,6 +889,7 @@
 - [https://github.com/cveForge/CVE-2026-135686](https://github.com/cveForge/CVE-2026-135686) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-135686.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-135686.svg)
 
 ## CVE-2026-135626
+> The Simple Membership plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 4.9.0 This is due to the `SwpmLevelForm::role()` function applying only `sanitize_text_field()` to the user-supplied `role` parameter with no allowlist, permitting the `administrator` role to be stored verbatim into `swpm_membership_tbl` and subsequently applied to a member&#x27;s WordPress account via `$user-&gt;add_role()` inside `update_wp_user_role()` — also without any role allowli
 
 - [https://github.com/5ilver-bullet/cve-2026-135626-lab](https://github.com/5ilver-bullet/cve-2026-135626-lab) : ![starts](https://img.shields.io/github/stars/5ilver-bullet/cve-2026-135626-lab.svg) ![forks](https://img.shields.io/github/forks/5ilver-bullet/cve-2026-135626-lab.svg)
 
@@ -3051,6 +3072,10 @@ This vulnerability was patched on 10 October 2026, and no customer action is nee
 
 - [https://github.com/tobiastillstam/Scan4TV](https://github.com/tobiastillstam/Scan4TV) : ![starts](https://img.shields.io/github/stars/tobiastillstam/Scan4TV.svg) ![forks](https://img.shields.io/github/forks/tobiastillstam/Scan4TV.svg)
 
+- [https://github.com/Quaerendir/cve-2026-125690-teamviewer-audit](https://github.com/Quaerendir/cve-2026-125690-teamviewer-audit) : ![starts](https://img.shields.io/github/stars/Quaerendir/cve-2026-125690-teamviewer-audit.svg) ![forks](https://img.shields.io/github/forks/Quaerendir/cve-2026-125690-teamviewer-audit.svg)
+
+- [https://github.com/SirajKoka/TeamViewer-CVE-2026-125690](https://github.com/SirajKoka/TeamViewer-CVE-2026-125690) : ![starts](https://img.shields.io/github/stars/SirajKoka/TeamViewer-CVE-2026-125690.svg) ![forks](https://img.shields.io/github/forks/SirajKoka/TeamViewer-CVE-2026-125690.svg)
+
 ## CVE-2026-125683
 > A flaw was found in QEMU&#x27;s NBD server. A remote attacker can crash qemu-nbd, qemu-storage-daemon, or qemu-system by sending NBD_OPT_SET_META_CONTEXT or NBD_OPT_LIST_META_CONTEXT with a declared option length exceeding the actual payload, triggering an assertion failure and denial of service.
 
@@ -3577,6 +3602,8 @@ This vulnerability may allow remote attackers to cause a denial-of-service (D
 - [https://github.com/hosun-hwang/CVE-2026-123158_PoC](https://github.com/hosun-hwang/CVE-2026-123158_PoC) : ![starts](https://img.shields.io/github/stars/hosun-hwang/CVE-2026-123158_PoC.svg) ![forks](https://img.shields.io/github/forks/hosun-hwang/CVE-2026-123158_PoC.svg)
 
 - [https://github.com/achrafzaryouh/CVE-2026-123158](https://github.com/achrafzaryouh/CVE-2026-123158) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-123158.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-123158.svg)
+
+- [https://github.com/BardLaudian/CVE-2026-123158](https://github.com/BardLaudian/CVE-2026-123158) : ![starts](https://img.shields.io/github/stars/BardLaudian/CVE-2026-123158.svg) ![forks](https://img.shields.io/github/forks/BardLaudian/CVE-2026-123158.svg)
 
 ## CVE-2026-123039
 > The Gaia OS DynamicCLI daemon runs as root and listens on a world-writable local socket (/tmp/dynamic_socket) without authenticating connecting processes. An authenticated local user can send a command to the socket and have it executed as root.
@@ -7194,6 +7221,10 @@ privileges. Exploitation requir
 
 - [https://github.com/Zombie-Kaiser/CVE-2026-108551-POC](https://github.com/Zombie-Kaiser/CVE-2026-108551-POC) : ![starts](https://img.shields.io/github/stars/Zombie-Kaiser/CVE-2026-108551-POC.svg) ![forks](https://img.shields.io/github/forks/Zombie-Kaiser/CVE-2026-108551-POC.svg)
 
+## CVE-2026-108391
+
+- [https://github.com/googlesky/CVE-2026-108391](https://github.com/googlesky/CVE-2026-108391) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-108391.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-108391.svg)
+
 ## CVE-2026-108360
 > PhpSpreadsheet is a pure PHP library for reading and writing spreadsheet files. Prior to 1.30.7, 2.1.19, 2.4.8, 3.10.8, and 5.10.0, Worksheet\Drawing::setPath validates only the initial external-image URL with setIsWhitelisted when setAllowExternalImages is enabled. The HTTP stream context permits PHP to follow a redirect without applying the callback to the redirected URL, so a permitted image host can redirect the server to an internal address and cause a blind GET request. The response body i
 
@@ -7453,6 +7484,7 @@ NetScaler ADC or NetScaler Gateway must be configured as a SAML SP or SAML IdP, 
 - [https://github.com/fumioryoto/CVE-2026-106152](https://github.com/fumioryoto/CVE-2026-106152) : ![starts](https://img.shields.io/github/stars/fumioryoto/CVE-2026-106152.svg) ![forks](https://img.shields.io/github/forks/fumioryoto/CVE-2026-106152.svg)
 
 ## CVE-2026-106125
+> The Sneeit Framework plugin for WordPress is vulnerable to Remote Code Execution in versions up to, and including, 8.7 via the &#x27;callback&#x27; parameter of the sneeit_compact_menu_mega_content AJAX action. The handler sneeit_compact_menu_mega_content_callback() is registered on the wp_ajax_nopriv_ hook and passes the attacker-supplied &#x27;callback&#x27; value directly into call_user_func() after only a function_exists() check, with the single argument also attacker-controlled via a JSON-decoded &#x27;args&#x27; parame
 
 - [https://github.com/Xeyalm/-CVE-2026-106125-](https://github.com/Xeyalm/-CVE-2026-106125-) : ![starts](https://img.shields.io/github/stars/Xeyalm/-CVE-2026-106125-.svg) ![forks](https://img.shields.io/github/forks/Xeyalm/-CVE-2026-106125-.svg)
 
@@ -8757,6 +8789,8 @@ dereferences the freed pointer, leading to a Use-Afte
 
 - [https://github.com/Aoki-Shinshi/CVE-2026-99491-FANXIAOCHAO](https://github.com/Aoki-Shinshi/CVE-2026-99491-FANXIAOCHAO) : ![starts](https://img.shields.io/github/stars/Aoki-Shinshi/CVE-2026-99491-FANXIAOCHAO.svg) ![forks](https://img.shields.io/github/forks/Aoki-Shinshi/CVE-2026-99491-FANXIAOCHAO.svg)
 
+- [https://github.com/xiaoyuyu6420/GTPro-TempRoot](https://github.com/xiaoyuyu6420/GTPro-TempRoot) : ![starts](https://img.shields.io/github/stars/xiaoyuyu6420/GTPro-TempRoot.svg) ![forks](https://img.shields.io/github/forks/xiaoyuyu6420/GTPro-TempRoot.svg)
+
 ## CVE-2026-99490
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -9517,6 +9551,8 @@ but the node is still queued on tsk, which
 
 - [https://github.com/AlingQ/Meizu-Note16Pro-TempRoot](https://github.com/AlingQ/Meizu-Note16Pro-TempRoot) : ![starts](https://img.shields.io/github/stars/AlingQ/Meizu-Note16Pro-TempRoot.svg) ![forks](https://img.shields.io/github/forks/AlingQ/Meizu-Note16Pro-TempRoot.svg)
 
+- [https://github.com/Type010/timer](https://github.com/Type010/timer) : ![starts](https://img.shields.io/github/stars/Type010/timer.svg) ![forks](https://img.shields.io/github/forks/Type010/timer.svg)
+
 ## CVE-2026-98258
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -10040,6 +10076,7 @@ DoclingProducer builds the command line of the external docling tool and appends
 - [https://github.com/oscerd/CVE-2026-95628](https://github.com/oscerd/CVE-2026-95628) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-95628.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-95628.svg)
 
 ## CVE-2026-95622
+> A flaw was found in ModemManager. When parsing a Cell Broadcast Message, some 3GPP data-coding-scheme values (8-bit and reserved character sets) are not handled. The process hits a reachable assertion and aborts. An attacker who can deliver a crafted Cell Broadcast PDU over the radio network, or via a modem AT channel, can cause ModemManager to exit. Repeated aborts can exhaust systemd&#x27;s default start limit and leave the service failed.
 
 - [https://github.com/0xSemizzz/CVE-2026-95622](https://github.com/0xSemizzz/CVE-2026-95622) : ![starts](https://img.shields.io/github/stars/0xSemizzz/CVE-2026-95622.svg) ![forks](https://img.shields.io/github/forks/0xSemizzz/CVE-2026-95622.svg)
 
@@ -23094,6 +23131,8 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 
 - [https://github.com/cveForge/CVE-2026-41940](https://github.com/cveForge/CVE-2026-41940) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-41940.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-41940.svg)
 
+- [https://github.com/Jonathan1010/CVE-2026-41940](https://github.com/Jonathan1010/CVE-2026-41940) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-41940.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-41940.svg)
+
 ## CVE-2026-41901
  Thymeleaf is a server-side Java template engine for web and standalone environments. Prior to 3.1.5.RELEASE, a security bypass vulnerability exists in the expression execution mechanisms of Thymeleaf. Although the library provides mechanisms to avoid the execution of potentially dangerous expressions in some specific sandboxed (restricted) contexts, it fails to properly neutralize specific constructs that allow this kind of expressions to be executed. If an application developer passes to the template engine unsanitized variables that contain such expressions, and these values are used in sandboxed contexts inside the templates, these expressions can be executed achieving Server-Side Template Injection (SSTI). This vulnerability is fixed in 3.1.5.RELEASE.
 
@@ -23182,6 +23221,8 @@ Spring Retry 2.0.0 through 2.0.12; 1.3.0 through 1.3.4.
 
 - [https://github.com/bartfroklage/cve-2026-41679](https://github.com/bartfroklage/cve-2026-41679) : ![starts](https://img.shields.io/github/stars/bartfroklage/cve-2026-41679.svg) ![forks](https://img.shields.io/github/forks/bartfroklage/cve-2026-41679.svg)
 
+- [https://github.com/Jonathan1010/CVE-2026-41679](https://github.com/Jonathan1010/CVE-2026-41679) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-41679.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-41679.svg)
+
 ## CVE-2026-41653
  BentoPDF is a client-side PDF toolkit that is self hostable. Prior to version 2.8.3, a cross-site scripting vulnerability was identified in BentoPD. An attacker may be able to execute arbitrary JavaScript in certain circumstances in Markdown to PDF Tool. This issue has been patched in version 2.8.3.
 
@@ -23259,6 +23300,10 @@ This could allow a remote attacker to access arbitrary files on the device.
 
 - [https://github.com/oliv4s/CVE-2026-41528](https://github.com/oliv4s/CVE-2026-41528) : ![starts](https://img.shields.io/github/stars/oliv4s/CVE-2026-41528.svg) ![forks](https://img.shields.io/github/forks/oliv4s/CVE-2026-41528.svg)
 
+## CVE-2026-41492
+
+- [https://github.com/Jonathan1010/CVE-2026-41492](https://github.com/Jonathan1010/CVE-2026-41492) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-41492.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-41492.svg)
+
 ## CVE-2026-41490
  Dagster is an orchestration platform for the development, production, and observation of data assets. Prior to Dagster Core version 1.13.1 and prior to Dagster libraries version 0.29.1, the DuckDB, Snowflake, BigQuery, and DeltaLake I/O managers constructed SQL WHERE clauses by interpolating dynamic partition key values into queries without escaping. A user with the Add Dynamic Partitions permission could create a partition key that injects arbitrary SQL, which would execute against the target database backend under the I/O manager's credentials. Only deployments that use dynamic partitions are affected. Pipelines using static or time-window partitions are not impacted. This issue has been patched in Dagster Core version 1.13.1 and Dagster libraries version 0.29.1.
 
@@ -23268,6 +23313,8 @@ This could allow a remote attacker to access arbitrary files on the device.
  CyberPanel versions prior to 2.4.5 contain an authentication bypass vulnerability in the AI Scanner worker API endpoints that allows unauthenticated remote attackers to write arbitrary data to the database by sending requests to the /api/ai-scanner/status-webhook and /api/ai-scanner/callback endpoints. Attackers can exploit the lack of authentication checks to cause denial of service through storage exhaustion, corrupt scan history records, and pollute database fields with malicious data.
 
 - [https://github.com/PenteraIO/CVE-2026-41473-CyberPanel-AI-Scanner-Unauth](https://github.com/PenteraIO/CVE-2026-41473-CyberPanel-AI-Scanner-Unauth) : ![starts](https://img.shields.io/github/stars/PenteraIO/CVE-2026-41473-CyberPanel-AI-Scanner-Unauth.svg) ![forks](https://img.shields.io/github/forks/PenteraIO/CVE-2026-41473-CyberPanel-AI-Scanner-Unauth.svg)
+
+- [https://github.com/Jonathan1010/CVE-2026-41473](https://github.com/Jonathan1010/CVE-2026-41473) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-41473.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-41473.svg)
 
 ## CVE-2026-41472
  CyberPanel versions prior to 2.4.5 contain a stored cross-site scripting vulnerability in the AI Scanner dashboard where the POST /api/ai-scanner/callback endpoint lacks authentication and allows unauthenticated attackers to inject malicious JavaScript by overwriting the findings_json field of ScanHistory records. Attackers can inject JavaScript that executes in an administrator's authenticated session when they visit the AI Scanner dashboard, allowing them to issue same-origin requests to plant cron jobs and achieve remote code execution on the server.
@@ -23293,10 +23340,20 @@ This could allow a remote attacker to access arbitrary files on the device.
 
 - [https://github.com/o-sec/CVE-2026-41452-poc](https://github.com/o-sec/CVE-2026-41452-poc) : ![starts](https://img.shields.io/github/stars/o-sec/CVE-2026-41452-poc.svg) ![forks](https://img.shields.io/github/forks/o-sec/CVE-2026-41452-poc.svg)
 
+- [https://github.com/Jonathan1010/CVE-2026-41452](https://github.com/Jonathan1010/CVE-2026-41452) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-41452.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-41452.svg)
+
+## CVE-2026-41428
+
+- [https://github.com/Jonathan1010/CVE-2026-41428](https://github.com/Jonathan1010/CVE-2026-41428) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-41428.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-41428.svg)
+
 ## CVE-2026-41414
  Skim is a fuzzy finder designed to through files, lines, and commands. The generate-files job in .github/workflows/pr.yml checks out attacker-controlled fork code and executes it via cargo run, with access to SKIM_RS_BOT_PRIVATE_KEY and GITHUB_TOKEN (contents:write). No gates prevent exploitation - any GitHub user can trigger this by opening a pull request from a fork. This vulnerability is fixed with commit bf63404ad51985b00ed304690ba9d477860a5a75.
 
 - [https://github.com/pvharmo2/gha-lab-456dd8a245](https://github.com/pvharmo2/gha-lab-456dd8a245) : ![starts](https://img.shields.io/github/stars/pvharmo2/gha-lab-456dd8a245.svg) ![forks](https://img.shields.io/github/forks/pvharmo2/gha-lab-456dd8a245.svg)
+
+## CVE-2026-41327
+
+- [https://github.com/Jonathan1010/CVE-2026-41327](https://github.com/Jonathan1010/CVE-2026-41327) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-41327.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-41327.svg)
 
 ## CVE-2026-41303
  OpenClaw before 2026.3.28 contains an authorization bypass vulnerability in Discord text approval commands that allows non-approvers to resolve pending exec approvals. Attackers can send Discord text commands to bypass the channels.discord.execApprovals.approvers allowlist and approve pending host execution requests.
@@ -23346,6 +23403,10 @@ Users are recommended to upgrade to version [FIXED_VERSION], which fixes the iss
  Squidex is an open source headless content management system and content management hub. Prior to version 7.23.0, the Squidex Restore API is vulnerable to Blind Server-Side Request Forgery (SSRF). The application fails to validate the URI scheme of the user-supplied `Url` parameter, allowing the use of the `file://` protocol. This allows an authenticated administrator to force the backend server to interact with the local filesystem, which can lead to Local File Interaction (LFI) and potential disclosure of sensitive system information through side-channel analysis of internal logs. Version 7.23.0 contains a fix.
 
 - [https://github.com/TurkiOS/CVE-2026-41177-Squidex-CMS](https://github.com/TurkiOS/CVE-2026-41177-Squidex-CMS) : ![starts](https://img.shields.io/github/stars/TurkiOS/CVE-2026-41177-Squidex-CMS.svg) ![forks](https://img.shields.io/github/forks/TurkiOS/CVE-2026-41177-Squidex-CMS.svg)
+
+## CVE-2026-41176
+
+- [https://github.com/Jonathan1010/CVE-2026-41176](https://github.com/Jonathan1010/CVE-2026-41176) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-41176.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-41176.svg)
 
 ## CVE-2026-41096
  Heap-based buffer overflow in Microsoft Windows DNS allows an unauthorized attacker to execute code over a network.
@@ -23436,6 +23497,8 @@ This issue only happens when using H2, and H2 is mainly used for testing and loc
 
 - [https://github.com/Lulztigre/cve-2026-41042](https://github.com/Lulztigre/cve-2026-41042) : ![starts](https://img.shields.io/github/stars/Lulztigre/cve-2026-41042.svg) ![forks](https://img.shields.io/github/forks/Lulztigre/cve-2026-41042.svg)
 
+- [https://github.com/Jonathan1010/CVE-2026-41042](https://github.com/Jonathan1010/CVE-2026-41042) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-41042.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-41042.svg)
+
 ## CVE-2026-41039
 
 - [https://github.com/0x5t4l1n/CVE-2026-41039](https://github.com/0x5t4l1n/CVE-2026-41039) : ![starts](https://img.shields.io/github/stars/0x5t4l1n/CVE-2026-41039.svg) ![forks](https://img.shields.io/github/forks/0x5t4l1n/CVE-2026-41039.svg)
@@ -23480,6 +23543,10 @@ Affected: Spring Boot 4.0.0–4.0.5; upgrade to 4.0.6 or later per vendor adviso
 - [https://github.com/EQSTLab/CVE-2026-40897](https://github.com/EQSTLab/CVE-2026-40897) : ![starts](https://img.shields.io/github/stars/EQSTLab/CVE-2026-40897.svg) ![forks](https://img.shields.io/github/forks/EQSTLab/CVE-2026-40897.svg)
 
 - [https://github.com/yym8538/CVE-2026-40897](https://github.com/yym8538/CVE-2026-40897) : ![starts](https://img.shields.io/github/stars/yym8538/CVE-2026-40897.svg) ![forks](https://img.shields.io/github/forks/yym8538/CVE-2026-40897.svg)
+
+## CVE-2026-40887
+
+- [https://github.com/Jonathan1010/CVE-2026-40887](https://github.com/Jonathan1010/CVE-2026-40887) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-40887.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-40887.svg)
 
 ## CVE-2026-40864
  JupyterHub is software that allows users to create a multi-user server for Jupyter notebooks. In versions 4.1.0 through 5.4.4, XSRF protection (updated in 4.1.0) inappropriately treated requests with Sec-Fetch-Mode: no-cors as same-origin requests, bypassing XSRF checks. The JSON API is not affected, only HTTP form endpoints, such as /hub/spawn and /hub/accept-share, meaning attackers could trigger server spawn (but not access the server) and if the attacker is a JupyterHub user permitted to share access to their server, cause a user to accept a share and have access to the attacker's server. This issue has been fixed in version 5.4.5. If developers are unable to immediately upgrade, they can temporarily mitigate this issue by dropping requests to JupyterHub with Sec-Fetch-Mode: no-cors if they are using a reverse proxy.
@@ -23642,6 +23709,12 @@ Users are recommended to upgrade to version 4.20.0, which fixes the issue. If us
 - [https://github.com/rabakuku/CVE-2026-40281](https://github.com/rabakuku/CVE-2026-40281) : ![starts](https://img.shields.io/github/stars/rabakuku/CVE-2026-40281.svg) ![forks](https://img.shields.io/github/forks/rabakuku/CVE-2026-40281.svg)
 
 - [https://github.com/piecar21/CVE-2026-40281](https://github.com/piecar21/CVE-2026-40281) : ![starts](https://img.shields.io/github/stars/piecar21/CVE-2026-40281.svg) ![forks](https://img.shields.io/github/forks/piecar21/CVE-2026-40281.svg)
+
+- [https://github.com/Jonathan1010/CVE-2026-40281](https://github.com/Jonathan1010/CVE-2026-40281) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-40281.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-40281.svg)
+
+## CVE-2026-40280
+
+- [https://github.com/Jonathan1010/CVE-2026-40280](https://github.com/Jonathan1010/CVE-2026-40280) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-40280.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-40280.svg)
 
 ## CVE-2026-40261
  Composer is a dependency manager for PHP. Versions 1.0 through 2.2.26 and 2.3 through 2.9.5 contain a command injection vulnerability in the Perforce::syncCodeBase() method, which appends the $sourceReference parameter to a shell command without proper escaping, and additionally in the Perforce::generateP4Command() method as in GHSA-wg36-wvj6-r67p / CVE-2026-40176, which interpolates user-supplied Perforce connection parameters (port, user, client) from the source url field without proper escaping. An attacker can inject arbitrary commands through crafted source reference or source url values containing shell metacharacters, even if Perforce is not installed. Unlike CVE-2026-40176, the source reference and url are provided as part of package metadata, meaning any compromised or malicious Composer repository can serve package metadata declaring perforce as a source type with malicious values. This vulnerability is exploitable when installing or updating dependencies from source, including the default behavior when installing dev-prefixed versions. This issue has been fixed in Composer 2.2.27 (2.2 LTS) and 2.9.6 (mainline). If developers are unable to immediately update, they can avoid installing dependencies from source by using --prefer-dist or the preferred-install: dist config setting, and only use trusted Composer repositories as a workaround.
@@ -23823,6 +23896,8 @@ Users are recommended to upgrade to version 4.20.0, which fixes the issue. If us
 
 - [https://github.com/RockKingdom/Marimo-CVE-2026-39987](https://github.com/RockKingdom/Marimo-CVE-2026-39987) : ![starts](https://img.shields.io/github/stars/RockKingdom/Marimo-CVE-2026-39987.svg) ![forks](https://img.shields.io/github/forks/RockKingdom/Marimo-CVE-2026-39987.svg)
 
+- [https://github.com/Jonathan1010/CVE-2026-39987](https://github.com/Jonathan1010/CVE-2026-39987) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-39987.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-39987.svg)
+
 ## CVE-2026-39983
  basic-ftp is an FTP client for Node.js. Prior to 5.2.1, basic-ftp allows FTP command injection via CRLF sequences (\r\n) in file path parameters passed to high-level path APIs such as cd(), remove(), rename(), uploadFrom(), downloadTo(), list(), and removeDir(). The library's protectWhitespace() helper only handles leading spaces and returns other paths unchanged, while FtpContext.send() writes the resulting command string directly to the control socket with \r\n appended. This lets attacker-controlled path strings split one intended FTP command into multiple commands. This vulnerability is fixed in 5.2.1.
 
@@ -23910,6 +23985,8 @@ Users are recommended to upgrade to version 4.20.0, which fixes the issue. If us
 
 - [https://github.com/joel-correa/Fortinet-Exploits-CVE-2026-39808-106173-107656](https://github.com/joel-correa/Fortinet-Exploits-CVE-2026-39808-106173-107656) : ![starts](https://img.shields.io/github/stars/joel-correa/Fortinet-Exploits-CVE-2026-39808-106173-107656.svg) ![forks](https://img.shields.io/github/forks/joel-correa/Fortinet-Exploits-CVE-2026-39808-106173-107656.svg)
 
+- [https://github.com/Jonathan1010/CVE-2026-39808](https://github.com/Jonathan1010/CVE-2026-39808) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-39808.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-39808.svg)
+
 ## CVE-2026-39755
 > Subscriber Arbitrary File Upload in WP Duplicate &lt;= 1.1.11 versions.
 
@@ -23968,6 +24045,10 @@ Users are recommended to upgrade to version 4.20.0, which fixes the issue. If us
 - [https://github.com/f4s1on/CVE-2026-39363](https://github.com/f4s1on/CVE-2026-39363) : ![starts](https://img.shields.io/github/stars/f4s1on/CVE-2026-39363.svg) ![forks](https://img.shields.io/github/forks/f4s1on/CVE-2026-39363.svg)
 
 - [https://github.com/sunynov/CVE-2026-39363](https://github.com/sunynov/CVE-2026-39363) : ![starts](https://img.shields.io/github/stars/sunynov/CVE-2026-39363.svg) ![forks](https://img.shields.io/github/forks/sunynov/CVE-2026-39363.svg)
+
+## CVE-2026-39339
+
+- [https://github.com/Jonathan1010/CVE-2026-39339](https://github.com/Jonathan1010/CVE-2026-39339) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-39339.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-39339.svg)
 
 ## CVE-2026-39324
  Rack::Session is a session management implementation for Rack. From 2.0.0 to before 2.1.2, Rack::Session::Cookie incorrectly handles decryption failures when configured with secrets:. If cookie decryption fails, the implementation falls back to a default decoder instead of rejecting the cookie. This allows an unauthenticated attacker to supply a crafted session cookie that is accepted as valid session data without knowledge of any configured secret. Because this mechanism is used to load session state, an attacker can manipulate session contents and potentially gain unauthorized access. This vulnerability is fixed in 2.1.2.
@@ -24153,6 +24234,8 @@ Users are recommended to upgrade to version 4.20.0, which fixes the issue. If us
 
 - [https://github.com/a1ohadance/CVE-2026-38360](https://github.com/a1ohadance/CVE-2026-38360) : ![starts](https://img.shields.io/github/stars/a1ohadance/CVE-2026-38360.svg) ![forks](https://img.shields.io/github/forks/a1ohadance/CVE-2026-38360.svg)
 
+- [https://github.com/Jonathan1010/CVE-2026-38360](https://github.com/Jonathan1010/CVE-2026-38360) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-38360.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-38360.svg)
+
 ## CVE-2026-38194
 
 - [https://github.com/269s/Vuln-Driver-Mapper](https://github.com/269s/Vuln-Driver-Mapper) : ![starts](https://img.shields.io/github/stars/269s/Vuln-Driver-Mapper.svg) ![forks](https://img.shields.io/github/forks/269s/Vuln-Driver-Mapper.svg)
@@ -24259,6 +24342,10 @@ Users are recommended to upgrade to version 4.20.0, which fixes the issue. If us
  User enumeration in /vfm-admin/ajax/usr-check.php in Veno File Manager Project 4.4.9 allows an unauthenticated attacker to enumerate the application users via sending a specially crafted POST request to the affected endpoint with a chosen 'user_name' parameter to test if the user exists.
 
 - [https://github.com/jfs-jfs/CVE-2026-37064](https://github.com/jfs-jfs/CVE-2026-37064) : ![starts](https://img.shields.io/github/stars/jfs-jfs/CVE-2026-37064.svg) ![forks](https://img.shields.io/github/forks/jfs-jfs/CVE-2026-37064.svg)
+
+## CVE-2026-37004
+
+- [https://github.com/Jonathan1010/CVE-2026-37004](https://github.com/Jonathan1010/CVE-2026-37004) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-37004.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-37004.svg)
 
 ## CVE-2026-36960
  A Cross-Site Request Forgery (CSRF) vulnerability exists in the web management interface of the U-SPEED N300 Rounter V1.0.0. The device does not implement CSRF protection mechanisms such as anti-CSRF tokens or strict Origin/Referer validation for administrative API endpoints. An attacker can craft a malicious webpage that sends forged HTTP requests to configuration endpoints. If an authenticated administrator visits the malicious webpage, the victim's browser automatically includes the valid session cookie in the request, allowing the router to process the request as a legitimate administrative action.
@@ -24537,6 +24624,8 @@ Version 2.18.0 contains a fix. As a workaround, ensure folder names do not share
 
 - [https://github.com/achrafzaryouh/CVE-2026-35273](https://github.com/achrafzaryouh/CVE-2026-35273) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-35273.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-35273.svg)
 
+- [https://github.com/Jonathan1010/CVE-2026-35273](https://github.com/Jonathan1010/CVE-2026-35273) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-35273.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-35273.svg)
+
 ## CVE-2026-35223
 
 - [https://github.com/LaRemontada12/CVE-2026-35223-Joomla-Access-Control](https://github.com/LaRemontada12/CVE-2026-35223-Joomla-Access-Control) : ![starts](https://img.shields.io/github/stars/LaRemontada12/CVE-2026-35223-Joomla-Access-Control.svg) ![forks](https://img.shields.io/github/forks/LaRemontada12/CVE-2026-35223-Joomla-Access-Control.svg)
@@ -24646,15 +24735,21 @@ This vulnerability is only exploitable on the on-premise version of Apex One and
 
 - [https://github.com/gagaltotal/CVE-2026-34910-unifi-poc](https://github.com/gagaltotal/CVE-2026-34910-unifi-poc) : ![starts](https://img.shields.io/github/stars/gagaltotal/CVE-2026-34910-unifi-poc.svg) ![forks](https://img.shields.io/github/forks/gagaltotal/CVE-2026-34910-unifi-poc.svg)
 
+- [https://github.com/Jonathan1010/CVE-2026-34910](https://github.com/Jonathan1010/CVE-2026-34910) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-34910.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-34910.svg)
+
 ## CVE-2026-34909
  A malicious actor with access to the network could exploit a Path Traversal vulnerability found in UniFi OS devices to access files on the underlying system that could be manipulated to access an underlying account.
 
 - [https://github.com/gagaltotal/CVE-2026-34910-unifi-poc](https://github.com/gagaltotal/CVE-2026-34910-unifi-poc) : ![starts](https://img.shields.io/github/stars/gagaltotal/CVE-2026-34910-unifi-poc.svg) ![forks](https://img.shields.io/github/forks/gagaltotal/CVE-2026-34910-unifi-poc.svg)
 
+- [https://github.com/Jonathan1010/CVE-2026-34909](https://github.com/Jonathan1010/CVE-2026-34909) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-34909.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-34909.svg)
+
 ## CVE-2026-34908
  A malicious actor with access to the network could exploit an Improper Access Control vulnerability found in UniFi OS devices to make unauthorized changes to the system.
 
 - [https://github.com/BishopFox/CVE-2026-34908-check](https://github.com/BishopFox/CVE-2026-34908-check) : ![starts](https://img.shields.io/github/stars/BishopFox/CVE-2026-34908-check.svg) ![forks](https://img.shields.io/github/forks/BishopFox/CVE-2026-34908-check.svg)
+
+- [https://github.com/Jonathan1010/CVE-2026-34908](https://github.com/Jonathan1010/CVE-2026-34908) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-34908.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-34908.svg)
 
 ## CVE-2026-34838
  Group-Office is an enterprise customer relationship management and groupware tool. Prior to versions 6.8.156, 25.0.90, and 26.0.12, a vulnerability in the AbstractSettingsCollection model leads to insecure deserialization when these settings are loaded. By injecting a serialized FileCookieJar object into a setting string, an authenticated attacker can achieve Arbitrary File Write, leading directly to Remote Code Execution (RCE) on the server. This issue has been patched in versions 6.8.156, 25.0.90, and 26.0.12.
@@ -24725,6 +24820,8 @@ Users are recommended to upgrade to version 11.0.21, 10.1.54 or 9.0.117, which f
 - [https://github.com/anonmrc/CVE-2026-34486-e-Tomcat-Tribes](https://github.com/anonmrc/CVE-2026-34486-e-Tomcat-Tribes) : ![starts](https://img.shields.io/github/stars/anonmrc/CVE-2026-34486-e-Tomcat-Tribes.svg) ![forks](https://img.shields.io/github/forks/anonmrc/CVE-2026-34486-e-Tomcat-Tribes.svg)
 
 - [https://github.com/CypherHippie/CVE-2026-34486---unauthenticated-RCE-via-Java-deserialization](https://github.com/CypherHippie/CVE-2026-34486---unauthenticated-RCE-via-Java-deserialization) : ![starts](https://img.shields.io/github/stars/CypherHippie/CVE-2026-34486---unauthenticated-RCE-via-Java-deserialization.svg) ![forks](https://img.shields.io/github/forks/CypherHippie/CVE-2026-34486---unauthenticated-RCE-via-Java-deserialization.svg)
+
+- [https://github.com/Jonathan1010/CVE-2026-34486](https://github.com/Jonathan1010/CVE-2026-34486) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-34486.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-34486.svg)
 
 ## CVE-2026-34481
  Apache Log4j's  JsonTemplateLayout https://logging.apache.org/log4j/2.x/manual/json-template-layout.html , in versions up to and including 2.25.3, produces invalid JSON output when log events contain non-finite floating-point values (NaN, Infinity, or -Infinity), which are prohibited by RFC 8259. This may cause downstream log processing systems to reject or fail to index affected records.
@@ -24822,6 +24919,14 @@ Users are advised to upgrade to Apache Log4j Core 2.25.4, which corrects this is
 
 - [https://github.com/redyank/CVE-2026-34444](https://github.com/redyank/CVE-2026-34444) : ![starts](https://img.shields.io/github/stars/redyank/CVE-2026-34444.svg) ![forks](https://img.shields.io/github/forks/redyank/CVE-2026-34444.svg)
 
+## CVE-2026-34413
+
+- [https://github.com/Jonathan1010/CVE-2026-34413](https://github.com/Jonathan1010/CVE-2026-34413) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-34413.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-34413.svg)
+
+## CVE-2026-34400
+
+- [https://github.com/Jonathan1010/CVE-2026-34400](https://github.com/Jonathan1010/CVE-2026-34400) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-34400.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-34400.svg)
+
 ## CVE-2026-34348
  Protection mechanism failure in Windows Event Logging Service allows an authorized attacker to disclose information over a network.
 
@@ -24850,6 +24955,8 @@ Users are advised to upgrade to Apache Log4j Core 2.25.4, which corrects this is
  CtrlPanel is open-source billing software for hosting providers. In versions 1.1.1 and prior, the web-based installer (public/installer/index.php) is vulnerable to unauthenticated Remote Code Execution (RCE) because it performs the install.lock check only after including and executing form handler files, leaving installer endpoints reachable on already-installed instances. The handlers also pass unsanitized user input directly into shell commands, allowing an attacker to submit crafted requests that execute arbitrary commands on the server. The vulnerability stems from two combined weaknesses: (1) premature form handler execution before the lock file gate, and (2) unsafe use of user input in shell command construction. This issue is reported to be actively exploited in the wild. The issue has been fixed in version 1.2.0.
 
 - [https://github.com/rootdirective-sec/CVE-2026-34234-Lab](https://github.com/rootdirective-sec/CVE-2026-34234-Lab) : ![starts](https://img.shields.io/github/stars/rootdirective-sec/CVE-2026-34234-Lab.svg) ![forks](https://img.shields.io/github/forks/rootdirective-sec/CVE-2026-34234-Lab.svg)
+
+- [https://github.com/Jonathan1010/CVE-2026-34234](https://github.com/Jonathan1010/CVE-2026-34234) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-34234.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-34234.svg)
 
 ## CVE-2026-34227
  Sliver is a command and control framework that uses a custom Wireguard netstack. Prior to version 1.7.4, a single click on a malicious link gives an unauthenticated attacker immediate, silent control over every active C2 session or beacon, capable of exfiltrating all collected target data (e.g. SSH keys, ntds.dit) or destroying the entire compromised infrastructure, entirely through the operator's own browser. This issue has been patched in version 1.7.4.
@@ -24934,6 +25041,8 @@ Users are recommended to upgrade to version 5.19.4 or 6.2.3, which fixes the iss
 
 - [https://github.com/ashrafzaryouh/CVE-2026-34197](https://github.com/ashrafzaryouh/CVE-2026-34197) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-34197.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-34197.svg)
 
+- [https://github.com/Jonathan1010/CVE-2026-34197](https://github.com/Jonathan1010/CVE-2026-34197) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-34197.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-34197.svg)
+
 ## CVE-2026-34160
  Chamilo LMS is an open-source learning management system. In versions prior to 2.0.0-RC.3, the PENS (Package Exchange Notification Services) plugin endpoint at public/plugin/Pens/pens.php is accessible without authentication and accepts a user-controlled package-url parameter that the server fetches using curl without filtering private or internal IP addresses, enabling unauthenticated Server-Side Request Forgery (SSRF). An attacker can exploit this to probe internal network services, access cloud metadata endpoints (such as 169.254.169.254) to steal IAM credentials and sensitive instance metadata, or trigger state-changing operations on internal services via the receipt and alerts callback parameters. No authentication is required to exploit either SSRF vector, significantly increasing the attack surface. This issue has been fixed in version 2.0.0-RC.3.
 
@@ -24961,6 +25070,8 @@ Users are recommended to upgrade to version 5.19.4 or 6.2.3, which fixes the iss
 - [https://github.com/Dhananjayasj/CVE-2026-34156-NocoBase-Sandbox-Escape-via-Workflow-Execution-Vulnerability-](https://github.com/Dhananjayasj/CVE-2026-34156-NocoBase-Sandbox-Escape-via-Workflow-Execution-Vulnerability-) : ![starts](https://img.shields.io/github/stars/Dhananjayasj/CVE-2026-34156-NocoBase-Sandbox-Escape-via-Workflow-Execution-Vulnerability-.svg) ![forks](https://img.shields.io/github/forks/Dhananjayasj/CVE-2026-34156-NocoBase-Sandbox-Escape-via-Workflow-Execution-Vulnerability-.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-34156](https://github.com/ashrafzaryouh/CVE-2026-34156) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-34156.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-34156.svg)
+
+- [https://github.com/Jonathan1010/CVE-2026-34156](https://github.com/Jonathan1010/CVE-2026-34156) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-34156.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-34156.svg)
 
 ## CVE-2026-34070
  LangChain is a framework for building agents and LLM-powered applications. Prior to version 1.2.22, multiple functions in langchain_core.prompts.loading read files from paths embedded in deserialized config dicts without validating against directory traversal or absolute path injection. When an application passes user-influenced prompt configurations to load_prompt() or load_prompt_from_config(), an attacker can read arbitrary files on the host filesystem, constrained only by file-extension checks (.txt for templates, .json/.yaml for examples). This issue has been patched in version 1.2.22.
@@ -25183,6 +25294,10 @@ Users are recommended to upgrade to version 5.19.4 or 6.2.3, which fixes the iss
 
 - [https://github.com/alonaki/InvenTree-Path-Traversal-CVE-2026-33531](https://github.com/alonaki/InvenTree-Path-Traversal-CVE-2026-33531) : ![starts](https://img.shields.io/github/stars/alonaki/InvenTree-Path-Traversal-CVE-2026-33531.svg) ![forks](https://img.shields.io/github/forks/alonaki/InvenTree-Path-Traversal-CVE-2026-33531.svg)
 
+## CVE-2026-33478
+
+- [https://github.com/Jonathan1010/CVE-2026-33478](https://github.com/Jonathan1010/CVE-2026-33478) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-33478.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-33478.svg)
+
 ## CVE-2026-33475
  Langflow is a tool for building and deploying AI-powered agents and workflows. An unauthenticated remote shell injection vulnerability exists in multiple GitHub Actions workflows in the Langflow repository prior to version 1.9.0. Unsanitized interpolation of GitHub context variables (e.g., `${{ github.head_ref }}`) in `run:` steps allows attackers to inject and execute arbitrary shell commands via a malicious branch name or pull request title. This can lead to secret exfiltration (e.g., `GITHUB_TOKEN`), infrastructure manipulation, or supply chain compromise during CI/CD execution. Version 1.9.0 patches the vulnerability.
 
@@ -25294,6 +25409,8 @@ Users are recommended to upgrade to version 4.18.1 or 4.19.0, fixing the issue.
 
 - [https://github.com/dinosn/CVE-2026-33453](https://github.com/dinosn/CVE-2026-33453) : ![starts](https://img.shields.io/github/stars/dinosn/CVE-2026-33453.svg) ![forks](https://img.shields.io/github/forks/dinosn/CVE-2026-33453.svg)
 
+- [https://github.com/Jonathan1010/CVE-2026-33453](https://github.com/Jonathan1010/CVE-2026-33453) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-33453.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-33453.svg)
+
 ## CVE-2026-33439
  Open Access Management (OpenAM) is an access management solution. Prior to 16.0.6, OpenIdentityPlatform OpenAM is vulnerable to pre-authentication Remote Code Execution (RCE) via unsafe Java deserialization of the jato.clientSession HTTP parameter. This bypasses the WhitelistObjectInputStream mitigation that was applied to the jato.pageSession parameter after CVE-2021-35464. An unauthenticated attacker can achieve arbitrary command execution on the server by sending a crafted serialized Java object as the jato.clientSession GET/POST parameter to any JATO ViewBean endpoint whose JSP contains jato:form tags (e.g., the Password Reset pages). This vulnerability is fixed in 16.0.6.
 
@@ -25321,10 +25438,14 @@ Users are recommended to upgrade to version 4.18.1 or 4.19.0, fixing the issue.
 
 - [https://github.com/RockKingdom/CVE-2026-33439-Python-PoC-main](https://github.com/RockKingdom/CVE-2026-33439-Python-PoC-main) : ![starts](https://img.shields.io/github/stars/RockKingdom/CVE-2026-33439-Python-PoC-main.svg) ![forks](https://img.shields.io/github/forks/RockKingdom/CVE-2026-33439-Python-PoC-main.svg)
 
+- [https://github.com/Jonathan1010/CVE-2026-33439](https://github.com/Jonathan1010/CVE-2026-33439) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-33439.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-33439.svg)
+
 ## CVE-2026-33340
  LoLLMs WEBUI provides the Web user interface for Lord of Large Language and Multi modal Systems. A critical Server-Side Request Forgery (SSRF) vulnerability has been identified in all known existing versions of `lollms-webui`. The `@router.post("/api/proxy")` endpoint allows unauthenticated attackers to force the server into making arbitrary GET requests. This can be exploited to access internal services, scan local networks, or exfiltrate sensitive cloud metadata (e.g., AWS/GCP IAM tokens). As of time of publication, no known patched versions are available.
 
 - [https://github.com/regaan/CVE-2026-33340](https://github.com/regaan/CVE-2026-33340) : ![starts](https://img.shields.io/github/stars/regaan/CVE-2026-33340.svg) ![forks](https://img.shields.io/github/forks/regaan/CVE-2026-33340.svg)
+
+- [https://github.com/Jonathan1010/CVE-2026-33340](https://github.com/Jonathan1010/CVE-2026-33340) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-33340.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-33340.svg)
 
 ## CVE-2026-33331
  oRPC is an tool that helps build APIs that are end-to-end type-safe and adhere to OpenAPI standards. Prior to version 1.13.9, a stored cross-site scripting (XSS) vulnerability exists in the OpenAPI documentation generation of orpc. If an attacker can control any field within the OpenAPI specification (such as info.description), they can break out of the JSON context and execute arbitrary JavaScript when a user views the generated API documentation. This issue has been patched in version 1.13.9.
@@ -25349,6 +25470,10 @@ Users are recommended to upgrade to version 4.18.1 or 4.19.0, fixing the issue.
  Intake is a package for finding, investigating, loading and disseminating data. Prior to version 2.0.9, the shell() syntax within parameter default values appears to be automatically expanded during the catalog parsing process. If a catalog contains a parameter default such as shell(command), the command may be executed when the catalog source is accessed. This means that if a user loads a malicious catalog YAML, embedded commands could execute on the host system. Version 2.0.9 mitigates the issue by making getshell False by default everywhere.
 
 - [https://github.com/redyank/CVE-2026-33310](https://github.com/redyank/CVE-2026-33310) : ![starts](https://img.shields.io/github/stars/redyank/CVE-2026-33310.svg) ![forks](https://img.shields.io/github/forks/redyank/CVE-2026-33310.svg)
+
+## CVE-2026-33309
+
+- [https://github.com/Jonathan1010/CVE-2026-33309](https://github.com/Jonathan1010/CVE-2026-33309) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-33309.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-33309.svg)
 
 ## CVE-2026-33267
  Improper Input Validation vulnerability in Apache Traffic Server.
@@ -25436,6 +25561,8 @@ Users are recommended to upgrade to version 9.2.15 or 10.1.4, which fixes the is
 
 - [https://github.com/hackpatato/CVE-2026-33057---Mesop-Unauthenticated-RCE-PoC-and-yara-rules](https://github.com/hackpatato/CVE-2026-33057---Mesop-Unauthenticated-RCE-PoC-and-yara-rules) : ![starts](https://img.shields.io/github/stars/hackpatato/CVE-2026-33057---Mesop-Unauthenticated-RCE-PoC-and-yara-rules.svg) ![forks](https://img.shields.io/github/forks/hackpatato/CVE-2026-33057---Mesop-Unauthenticated-RCE-PoC-and-yara-rules.svg)
 
+- [https://github.com/Jonathan1010/CVE-2026-33057](https://github.com/Jonathan1010/CVE-2026-33057) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-33057.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-33057.svg)
+
 ## CVE-2026-33050
 > GeoNode is a geospatial content management system, a platform for the management and publication of geospatial data. Prior to 5.1.0, a crafted vector file layer name supplied during upload allows a low-privileged remote user to inject shell syntax and execute arbitrary operating-system commands on the GeoNode server. This issue is fixed in version 5.1.0.
 
@@ -25461,6 +25588,8 @@ Django would like to thank Seokchan Yoon for reporting this issue.
 - [https://github.com/Shreda/CVE-2026-33032-nginx-ui-vuln-lab](https://github.com/Shreda/CVE-2026-33032-nginx-ui-vuln-lab) : ![starts](https://img.shields.io/github/stars/Shreda/CVE-2026-33032-nginx-ui-vuln-lab.svg) ![forks](https://img.shields.io/github/forks/Shreda/CVE-2026-33032-nginx-ui-vuln-lab.svg)
 
 - [https://github.com/Baba01hacker666/CVE-2026-33032](https://github.com/Baba01hacker666/CVE-2026-33032) : ![starts](https://img.shields.io/github/stars/Baba01hacker666/CVE-2026-33032.svg) ![forks](https://img.shields.io/github/forks/Baba01hacker666/CVE-2026-33032.svg)
+
+- [https://github.com/Jonathan1010/CVE-2026-33032](https://github.com/Jonathan1010/CVE-2026-33032) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-33032.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-33032.svg)
 
 ## CVE-2026-33017
  Langflow is a tool for building and deploying AI-powered agents and workflows. In versions prior to 1.9.0, the POST /api/v1/build_public_tmp/{flow_id}/flow endpoint allows building public flows without requiring authentication. When the optional data parameter is supplied, the endpoint uses attacker-controlled flow data (containing arbitrary Python code in node definitions) instead of the stored flow data from the database. This code is passed to exec() with zero sandboxing, resulting in unauthenticated remote code execution. This is distinct from CVE-2025-3248, which fixed /api/v1/validate/code by adding authentication. The build_public_tmp endpoint is designed to be unauthenticated (for public flows) but incorrectly accepts attacker-supplied flow data containing arbitrary executable code. This issue has been fixed in version 1.9.0.
@@ -25528,6 +25657,8 @@ Django would like to thank Seokchan Yoon for reporting this issue.
 - [https://github.com/ashrafzaryouh/CVE-2026-33017](https://github.com/ashrafzaryouh/CVE-2026-33017) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-33017.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-33017.svg)
 
 - [https://github.com/K3ysTr0K3R/CVE-2026-33017](https://github.com/K3ysTr0K3R/CVE-2026-33017) : ![starts](https://img.shields.io/github/stars/K3ysTr0K3R/CVE-2026-33017.svg) ![forks](https://img.shields.io/github/forks/K3ysTr0K3R/CVE-2026-33017.svg)
+
+- [https://github.com/Jonathan1010/CVE-2026-33017](https://github.com/Jonathan1010/CVE-2026-33017) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-33017.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-33017.svg)
 
 ## CVE-2026-33006
  A timing attack against mod_auth_digest in Apache HTTP Server 2.4.66 allows a bypass of Digest authentication by a remote attacker.
@@ -25687,6 +25818,10 @@ This issue affects Elementor Pro: from n/a through 4.2.1.
 - [https://github.com/ashrafzaryouh/CVE-2026-32475](https://github.com/ashrafzaryouh/CVE-2026-32475) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-32475.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-32475.svg)
 
 - [https://github.com/tenderacer-lgtm/cve-32475-lab](https://github.com/tenderacer-lgtm/cve-32475-lab) : ![starts](https://img.shields.io/github/stars/tenderacer-lgtm/cve-32475-lab.svg) ![forks](https://img.shields.io/github/forks/tenderacer-lgtm/cve-32475-lab.svg)
+
+- [https://github.com/Jonathan1010/CVE-2026-32475](https://github.com/Jonathan1010/CVE-2026-32475) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-32475.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-32475.svg)
+
+- [https://github.com/iratusnet/rvg-poc](https://github.com/iratusnet/rvg-poc) : ![starts](https://img.shields.io/github/stars/iratusnet/rvg-poc.svg) ![forks](https://img.shields.io/github/forks/iratusnet/rvg-poc.svg)
 
 ## CVE-2026-32321
  ClipBucket v5 is an open source video sharing platform. An authenticated time-based blind SQL injection vulnerability exists in ClipBucket prior to 5.5.3 #80 within the `actions/ajax.php` endpoint. Due to insufficient input sanitization of the `userid` parameter, an authenticated attacker can execute arbitrary SQL queries, leading to full database disclosure and potential administrative account takeover. Version 5.5.3 #80 fixes the issue.
@@ -28751,6 +28886,8 @@ Users are recommended to upgrade to version 2.4.67, which fixes this issue.
 - [https://github.com/ashrafzaryouh/CVE-2026-24061](https://github.com/ashrafzaryouh/CVE-2026-24061) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-24061.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-24061.svg)
 
 - [https://github.com/hosun-hwang/CVE-2026-24061_PoC](https://github.com/hosun-hwang/CVE-2026-24061_PoC) : ![starts](https://img.shields.io/github/stars/hosun-hwang/CVE-2026-24061_PoC.svg) ![forks](https://img.shields.io/github/forks/hosun-hwang/CVE-2026-24061_PoC.svg)
+
+- [https://github.com/hazartaspinar/CVE-2026-24061-scanner](https://github.com/hazartaspinar/CVE-2026-24061-scanner) : ![starts](https://img.shields.io/github/stars/hazartaspinar/CVE-2026-24061-scanner.svg) ![forks](https://img.shields.io/github/forks/hazartaspinar/CVE-2026-24061-scanner.svg)
 
 ## CVE-2026-24060
  Service information is not encrypted when transmitted as BACnet packets 
@@ -33568,6 +33705,11 @@ This issue impacts MongoDB Server v5.0 versions prior to 5.0.33, v6.0 versions p
  A weakness has been identified in Totolink WA300 5.2cu.7112_B20190227. The impacted element is the function setLanguageCfg of the file /cgi-bin/cstecgi.cgi of the component POST Request Handler. This manipulation of the argument langType causes command injection. Remote exploitation of the attack is possible. The exploit has been made available to the public and could be used for attacks.
 
 - [https://github.com/davidrxchester/CVE-2026-7020](https://github.com/davidrxchester/CVE-2026-7020) : ![starts](https://img.shields.io/github/stars/davidrxchester/CVE-2026-7020.svg) ![forks](https://img.shields.io/github/forks/davidrxchester/CVE-2026-7020.svg)
+
+## CVE-2026-7700
+> A weakness has been identified in langflow-ai langflow up to 1.10.2. This affects the function eval of the file src/lfx/src/lfx/components/llm_operations/lambda_filter.py of the component LambdaFilterComponent. Executing a manipulation can lead to code injection. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.
+
+- [https://github.com/pdx34/evil-ollama](https://github.com/pdx34/evil-ollama) : ![starts](https://img.shields.io/github/stars/pdx34/evil-ollama.svg) ![forks](https://img.shields.io/github/forks/pdx34/evil-ollama.svg)
 
 ## CVE-2026-7671
  A vulnerability has been found in CodeWise Tornet Scooter Mobile App 4.75 on iOS/Android. The impacted element is an unknown function of the file /TwoFactor. Such manipulation leads to improper restriction of excessive authentication attempts. The attack may be performed from remote. Attacks of this nature are highly complex. The exploitability is regarded as difficult. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.
@@ -39017,6 +39159,8 @@ Refer to the Security Update for ASUS Router Firmware section on the ASUS Securi
 
 - [https://github.com/RadzaRr/WSUSResponder](https://github.com/RadzaRr/WSUSResponder) : ![starts](https://img.shields.io/github/stars/RadzaRr/WSUSResponder.svg) ![forks](https://img.shields.io/github/forks/RadzaRr/WSUSResponder.svg)
 
+- [https://github.com/BegdeBekir/WSUSAudit](https://github.com/BegdeBekir/WSUSAudit) : ![starts](https://img.shields.io/github/stars/BegdeBekir/WSUSAudit.svg) ![forks](https://img.shields.io/github/forks/BegdeBekir/WSUSAudit.svg)
+
 ## CVE-2025-59284
  Exposure of sensitive information to an unauthorized actor in Windows NTLM allows an unauthorized attacker to perform spoofing locally.
 
@@ -40817,6 +40961,12 @@ Adopt appropriate SMB Server hardening measures.
 - [https://github.com/alinaclark672377250/React2Shell_Rce-cve-2025-55182](https://github.com/alinaclark672377250/React2Shell_Rce-cve-2025-55182) : ![starts](https://img.shields.io/github/stars/alinaclark672377250/React2Shell_Rce-cve-2025-55182.svg) ![forks](https://img.shields.io/github/forks/alinaclark672377250/React2Shell_Rce-cve-2025-55182.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2025-55182](https://github.com/ashrafzaryouh/CVE-2025-55182) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2025-55182.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2025-55182.svg)
+
+- [https://github.com/zuwasi/rsc-demo-admin](https://github.com/zuwasi/rsc-demo-admin) : ![starts](https://img.shields.io/github/stars/zuwasi/rsc-demo-admin.svg) ![forks](https://img.shields.io/github/forks/zuwasi/rsc-demo-admin.svg)
+
+- [https://github.com/zuwasi/rsc-demo-dashboard](https://github.com/zuwasi/rsc-demo-dashboard) : ![starts](https://img.shields.io/github/stars/zuwasi/rsc-demo-dashboard.svg) ![forks](https://img.shields.io/github/forks/zuwasi/rsc-demo-dashboard.svg)
+
+- [https://github.com/zuwasi/rsc-demo-storefront](https://github.com/zuwasi/rsc-demo-storefront) : ![starts](https://img.shields.io/github/stars/zuwasi/rsc-demo-storefront.svg) ![forks](https://img.shields.io/github/forks/zuwasi/rsc-demo-storefront.svg)
 
 ## CVE-2025-55177
  Incomplete authorization of linked device synchronization messages in WhatsApp for iOS prior to v2.25.21.73, WhatsApp Business for iOS v2.25.21.78, and WhatsApp for Mac v2.25.21.78 could have allowed an unrelated user to trigger processing of content from an arbitrary URL on a target’s device. We assess that this vulnerability, in combination with an OS-level vulnerability on Apple platforms (CVE-2025-43300), may have been exploited in a sophisticated attack against specific targeted users.
@@ -74251,6 +74401,8 @@ the service UUID is Basic Audio Announcement Service UUID.
 
 - [https://github.com/Shimon03/CVE-2023-7028-Account-Take-Over-Gitlab](https://github.com/Shimon03/CVE-2023-7028-Account-Take-Over-Gitlab) : ![starts](https://img.shields.io/github/stars/Shimon03/CVE-2023-7028-Account-Take-Over-Gitlab.svg) ![forks](https://img.shields.io/github/forks/Shimon03/CVE-2023-7028-Account-Take-Over-Gitlab.svg)
 
+- [https://github.com/chapter87/gitlab-ato-oidc-theft](https://github.com/chapter87/gitlab-ato-oidc-theft) : ![starts](https://img.shields.io/github/stars/chapter87/gitlab-ato-oidc-theft.svg) ![forks](https://img.shields.io/github/forks/chapter87/gitlab-ato-oidc-theft.svg)
+
 ## CVE-2023-7024
  Heap buffer overflow in WebRTC in Google Chrome prior to 120.0.6099.129 allowed a remote attacker to potentially exploit heap corruption via a crafted HTML page. (Chromium security severity: High)
 
@@ -100022,6 +100174,8 @@ When the second phase of Windows updates become available in Q1 2021, customers 
 
 - [https://github.com/googlesky/CVE-2020-1472](https://github.com/googlesky/CVE-2020-1472) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2020-1472.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2020-1472.svg)
 
+- [https://github.com/BegdeBekir/ZeroLogonCheck](https://github.com/BegdeBekir/ZeroLogonCheck) : ![starts](https://img.shields.io/github/stars/BegdeBekir/ZeroLogonCheck.svg) ![forks](https://img.shields.io/github/forks/BegdeBekir/ZeroLogonCheck.svg)
+
 ## CVE-2020-1362
  An elevation of privilege vulnerability exists in the way that the Windows WalletService handles objects in memory, aka 'Windows WalletService Elevation of Privilege Vulnerability'. This CVE ID is unique from CVE-2020-1344, CVE-2020-1369.
 
@@ -118827,6 +118981,8 @@ Only traffic directed to the affected system can be used to exploit this vulnera
 - [https://github.com/requiempentest/NTP_CVE-2013-5211](https://github.com/requiempentest/NTP_CVE-2013-5211) : ![starts](https://img.shields.io/github/stars/requiempentest/NTP_CVE-2013-5211.svg) ![forks](https://img.shields.io/github/forks/requiempentest/NTP_CVE-2013-5211.svg)
 
 - [https://github.com/requiempentest/-exploit-check-CVE-2013-5211](https://github.com/requiempentest/-exploit-check-CVE-2013-5211) : ![starts](https://img.shields.io/github/stars/requiempentest/-exploit-check-CVE-2013-5211.svg) ![forks](https://img.shields.io/github/forks/requiempentest/-exploit-check-CVE-2013-5211.svg)
+
+- [https://github.com/BegdeBekir/NTPAudit](https://github.com/BegdeBekir/NTPAudit) : ![starts](https://img.shields.io/github/stars/BegdeBekir/NTPAudit.svg) ![forks](https://img.shields.io/github/forks/BegdeBekir/NTPAudit.svg)
 
 ## CVE-2013-5065
  NDProxy.sys in the kernel in Microsoft Windows XP SP2 and SP3 and Server 2003 SP2 allows local users to gain privileges via a crafted application, as exploited in the wild in November 2013.
