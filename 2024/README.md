@@ -6975,6 +6975,8 @@ Users are recommended to upgrade to version 1.26, which fixes the issue.
 
 - [https://github.com/khdertaysh1/CVE-2024-24919-PoC](https://github.com/khdertaysh1/CVE-2024-24919-PoC) : ![starts](https://img.shields.io/github/stars/khdertaysh1/CVE-2024-24919-PoC.svg) ![forks](https://img.shields.io/github/forks/khdertaysh1/CVE-2024-24919-PoC.svg)
 
+- [https://github.com/khder-Tayshoori/CVE-2024-24919-PoC](https://github.com/khder-Tayshoori/CVE-2024-24919-PoC) : ![starts](https://img.shields.io/github/stars/khder-Tayshoori/CVE-2024-24919-PoC.svg) ![forks](https://img.shields.io/github/forks/khder-Tayshoori/CVE-2024-24919-PoC.svg)
+
 ## CVE-2024-24824
  Graylog is a free and open log management platform. Starting in version 2.0.0 and prior to versions 5.1.11 and 5.2.4, arbitrary classes can be loaded and instantiated using a HTTP PUT request to the `/api/system/cluster_config/` endpoint. Graylog's cluster config system uses fully qualified class names as config keys. To validate the existence of the requested class before using them, Graylog loads the class using the class loader. If a user with the appropriate permissions performs the request, arbitrary classes with 1-arg String constructors can be instantiated. This will execute arbitrary code that is run during class instantiation. In the specific use case of `java.io.File`, the behavior of the internal web-server stack will lead to information exposure by including the entire file content in the response to the REST request. Versions 5.1.11 and 5.2.4 contain a fix for this issue.
 
@@ -11316,6 +11318,8 @@ The specific flaw exists within the integral-dialog-page.html file. When parsing
 - [https://github.com/SeVen-777777/cve-2024-4367-poc](https://github.com/SeVen-777777/cve-2024-4367-poc) : ![starts](https://img.shields.io/github/stars/SeVen-777777/cve-2024-4367-poc.svg) ![forks](https://img.shields.io/github/forks/SeVen-777777/cve-2024-4367-poc.svg)
 
 - [https://github.com/toobunbo/CVE-2024-4367](https://github.com/toobunbo/CVE-2024-4367) : ![starts](https://img.shields.io/github/stars/toobunbo/CVE-2024-4367.svg) ![forks](https://img.shields.io/github/forks/toobunbo/CVE-2024-4367.svg)
+
+- [https://github.com/crushforyou/CVE-2024-4367_payload](https://github.com/crushforyou/CVE-2024-4367_payload) : ![starts](https://img.shields.io/github/stars/crushforyou/CVE-2024-4367_payload.svg) ![forks](https://img.shields.io/github/forks/crushforyou/CVE-2024-4367_payload.svg)
 
 ## CVE-2024-4358
  In Progress Telerik Report Server, version 2024 Q1 (10.0.24.305) or earlier, on IIS, an unauthenticated attacker can gain access to Telerik Report Server restricted functionality via an authentication bypass vulnerability.
