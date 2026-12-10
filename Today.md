@@ -23,6 +23,10 @@
 
 - [https://github.com/aliyabuz25/CVE-2025-49173](https://github.com/aliyabuz25/CVE-2025-49173) : ![starts](https://img.shields.io/github/stars/aliyabuz25/CVE-2025-49173.svg) ![forks](https://img.shields.io/github/forks/aliyabuz25/CVE-2025-49173.svg)
 
+## CVE-2025-71481
+
+- [https://github.com/googlesky/CVE-2025-71481](https://github.com/googlesky/CVE-2025-71481) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2025-71481.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2025-71481.svg)
+
 ## CVE-2026-110796
 
 - [https://github.com/googlesky/CVE-2026-110796](https://github.com/googlesky/CVE-2026-110796) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-110796.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-110796.svg)
@@ -57,6 +61,7 @@
 - [https://github.com/MorphyKutay/CVE-2026-142748-POC](https://github.com/MorphyKutay/CVE-2026-142748-POC) : ![starts](https://img.shields.io/github/stars/MorphyKutay/CVE-2026-142748-POC.svg) ![forks](https://img.shields.io/github/forks/MorphyKutay/CVE-2026-142748-POC.svg)
 - [https://github.com/MrMusaaa/nemesiis-cve-2026-142748-recon](https://github.com/MrMusaaa/nemesiis-cve-2026-142748-recon) : ![starts](https://img.shields.io/github/stars/MrMusaaa/nemesiis-cve-2026-142748-recon.svg) ![forks](https://img.shields.io/github/forks/MrMusaaa/nemesiis-cve-2026-142748-recon.svg)
 - [https://github.com/Pretera/nemesiis-toolkit](https://github.com/Pretera/nemesiis-toolkit) : ![starts](https://img.shields.io/github/stars/Pretera/nemesiis-toolkit.svg) ![forks](https://img.shields.io/github/forks/Pretera/nemesiis-toolkit.svg)
+- [https://github.com/RahilSahu/nemesiis-detector](https://github.com/RahilSahu/nemesiis-detector) : ![starts](https://img.shields.io/github/stars/RahilSahu/nemesiis-detector.svg) ![forks](https://img.shields.io/github/forks/RahilSahu/nemesiis-detector.svg)
 - [https://github.com/RainbowDynamix/nemesiis_poc](https://github.com/RainbowDynamix/nemesiis_poc) : ![starts](https://img.shields.io/github/stars/RainbowDynamix/nemesiis_poc.svg) ![forks](https://img.shields.io/github/forks/RainbowDynamix/nemesiis_poc.svg)
 - [https://github.com/RetroHoboSpot/Audit-CVE-2026-142748](https://github.com/RetroHoboSpot/Audit-CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/RetroHoboSpot/Audit-CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/RetroHoboSpot/Audit-CVE-2026-142748.svg)
 - [https://github.com/SimsekBerk/CVE-2026-142748-NemesIIS-Scanner](https://github.com/SimsekBerk/CVE-2026-142748-NemesIIS-Scanner) : ![starts](https://img.shields.io/github/stars/SimsekBerk/CVE-2026-142748-NemesIIS-Scanner.svg) ![forks](https://img.shields.io/github/forks/SimsekBerk/CVE-2026-142748-NemesIIS-Scanner.svg)
@@ -75,6 +80,7 @@
 - [https://github.com/ikow/nemesiis-poc](https://github.com/ikow/nemesiis-poc) : ![starts](https://img.shields.io/github/stars/ikow/nemesiis-poc.svg) ![forks](https://img.shields.io/github/forks/ikow/nemesiis-poc.svg)
 - [https://github.com/initconf/nemesiis](https://github.com/initconf/nemesiis) : ![starts](https://img.shields.io/github/stars/initconf/nemesiis.svg) ![forks](https://img.shields.io/github/forks/initconf/nemesiis.svg)
 - [https://github.com/kasem545/NemesesIIS-CVE-2026-142748](https://github.com/kasem545/NemesesIIS-CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/kasem545/NemesesIIS-CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/kasem545/NemesesIIS-CVE-2026-142748.svg)
+- [https://github.com/kayabaguette/cve-2026-142748](https://github.com/kayabaguette/cve-2026-142748) : ![starts](https://img.shields.io/github/stars/kayabaguette/cve-2026-142748.svg) ![forks](https://img.shields.io/github/forks/kayabaguette/cve-2026-142748.svg)
 - [https://github.com/luizviana/iis2shell](https://github.com/luizviana/iis2shell) : ![starts](https://img.shields.io/github/stars/luizviana/iis2shell.svg) ![forks](https://img.shields.io/github/forks/luizviana/iis2shell.svg)
 - [https://github.com/malloryai/cve-2026-142748-iis-configuration-check](https://github.com/malloryai/cve-2026-142748-iis-configuration-check) : ![starts](https://img.shields.io/github/stars/malloryai/cve-2026-142748-iis-configuration-check.svg) ![forks](https://img.shields.io/github/forks/malloryai/cve-2026-142748-iis-configuration-check.svg)
 - [https://github.com/materaj2/CVE-2026-142748-scanner](https://github.com/materaj2/CVE-2026-142748-scanner) : ![starts](https://img.shields.io/github/stars/materaj2/CVE-2026-142748-scanner.svg) ![forks](https://img.shields.io/github/forks/materaj2/CVE-2026-142748-scanner.svg)
@@ -91,6 +97,7 @@
 - [https://github.com/um3b0shi/nemesiis-shell](https://github.com/um3b0shi/nemesiis-shell) : ![starts](https://img.shields.io/github/stars/um3b0shi/nemesiis-shell.svg) ![forks](https://img.shields.io/github/forks/um3b0shi/nemesiis-shell.svg)
 - [https://github.com/vanticosec/nemesiis-hunter](https://github.com/vanticosec/nemesiis-hunter) : ![starts](https://img.shields.io/github/stars/vanticosec/nemesiis-hunter.svg) ![forks](https://img.shields.io/github/forks/vanticosec/nemesiis-hunter.svg)
 - [https://github.com/weilung/nemesiis-check](https://github.com/weilung/nemesiis-check) : ![starts](https://img.shields.io/github/stars/weilung/nemesiis-check.svg) ![forks](https://img.shields.io/github/forks/weilung/nemesiis-check.svg)
+- [https://github.com/x3by/CVE-2026-142748-PoC](https://github.com/x3by/CVE-2026-142748-PoC) : ![starts](https://img.shields.io/github/stars/x3by/CVE-2026-142748-PoC.svg) ![forks](https://img.shields.io/github/forks/x3by/CVE-2026-142748-PoC.svg)
 - [https://github.com/xavz1/NemesISSPatch](https://github.com/xavz1/NemesISSPatch) : ![starts](https://img.shields.io/github/stars/xavz1/NemesISSPatch.svg) ![forks](https://img.shields.io/github/forks/xavz1/NemesISSPatch.svg)
 - [https://github.com/zglozman/nemesiis-check](https://github.com/zglozman/nemesiis-check) : ![starts](https://img.shields.io/github/stars/zglozman/nemesiis-check.svg) ![forks](https://img.shields.io/github/forks/zglozman/nemesiis-check.svg)
 
@@ -106,6 +113,10 @@
 ## CVE-2026-145717
 
 - [https://github.com/Sable-Research/CVE-2026-145717](https://github.com/Sable-Research/CVE-2026-145717) : ![starts](https://img.shields.io/github/stars/Sable-Research/CVE-2026-145717.svg) ![forks](https://img.shields.io/github/forks/Sable-Research/CVE-2026-145717.svg)
+
+## CVE-2026-147577
+
+- [https://github.com/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste](https://github.com/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste) : ![starts](https://img.shields.io/github/stars/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste.svg) ![forks](https://img.shields.io/github/forks/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste.svg)
 
 ## CVE-2026-14894
 
@@ -148,6 +159,10 @@
 
 - [https://github.com/Jonathan1010/CVE-2026-18072](https://github.com/Jonathan1010/CVE-2026-18072) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-18072.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-18072.svg)
 
+## CVE-2026-1830
+
+- [https://github.com/Jonathan1010/CVE-2026-1830](https://github.com/Jonathan1010/CVE-2026-1830) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-1830.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-1830.svg)
+
 ## CVE-2026-2113
 
 - [https://github.com/Jonathan1010/CVE-2026-2113](https://github.com/Jonathan1010/CVE-2026-2113) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-2113.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-2113.svg)
@@ -171,6 +186,10 @@ timer_list, triggering debugobjects war
 
 - [https://github.com/Jonathan1010/CVE-2026-2699](https://github.com/Jonathan1010/CVE-2026-2699) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-2699.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-2699.svg)
 
+## CVE-2026-28289
+
+- [https://github.com/achrafzaryouh/CVE-2026-28289](https://github.com/achrafzaryouh/CVE-2026-28289) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-28289.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-28289.svg)
+
 ## CVE-2026-3055
 
 - [https://github.com/Jonathan1010/CVE-2026-3055](https://github.com/Jonathan1010/CVE-2026-3055) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-3055.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-3055.svg)
@@ -182,6 +201,10 @@ timer_list, triggering debugobjects war
 ## CVE-2026-3300
 
 - [https://github.com/Jonathan1010/CVE-2026-3300](https://github.com/Jonathan1010/CVE-2026-3300) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-3300.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-3300.svg)
+
+## CVE-2026-33017
+
+- [https://github.com/achrafzaryouh/CVE-2026-33017](https://github.com/achrafzaryouh/CVE-2026-33017) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-33017.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-33017.svg)
 
 ## CVE-2026-3584
 
@@ -244,6 +267,10 @@ timer_list, triggering debugobjects war
 ## CVE-2026-6875
 
 - [https://github.com/Jonathan1010/CVE-2026-6875](https://github.com/Jonathan1010/CVE-2026-6875) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-6875.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-6875.svg)
+
+## CVE-2026-72898
+
+- [https://github.com/achrafzaryouh/CVE-2026-72898](https://github.com/achrafzaryouh/CVE-2026-72898) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-72898.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-72898.svg)
 
 ## CVE-2026-7873
 

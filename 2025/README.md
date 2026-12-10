@@ -1,3 +1,7 @@
+## CVE-2025-71481
+
+- [https://github.com/googlesky/CVE-2025-71481](https://github.com/googlesky/CVE-2025-71481) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2025-71481.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2025-71481.svg)
+
 ## CVE-2025-71389
  Cal.com (calcom/cal.diy) before 5.9.9 is vulnerable to unauthenticated remote code execution because it bundles a version of Next.js whose React Server Components (RSC) request handling deserializes attacker-controlled input. A remote attacker can send a crafted RSC request to the server and cause arbitrary code to be executed during server-side processing, without authentication or user interaction. The flaw derives from the upstream Next.js vulnerability CVE-2025-55182 and is resolved in 5.9.9 by updating the affected dependency.
 

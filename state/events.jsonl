@@ -15076,3 +15076,12 @@
 {"cve_id": "CVE-2025-49173", "ts": "2026-12-10T10:00:28Z", "type": "new_poc", "url": "https://github.com/aliyabuz25/CVE-2025-49173"}
 {"cve_id": "CVE-2025-32463", "ts": "2026-12-10T10:00:54Z", "type": "new_poc", "url": "https://github.com/2gu2gu/CVE-2025-32463-Chwoot"}
 {"cve_id": "CVE-2026-142748", "ts": "2026-12-10T10:01:13Z", "type": "new_poc", "url": "https://github.com/corelight/cve-2026-142748"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-10T10:19:48Z", "type": "new_poc", "url": "https://github.com/RahilSahu/nemesiis-detector"}
+{"cve_id": "CVE-2026-1830", "ts": "2026-12-10T10:19:51Z", "type": "new_poc", "url": "https://github.com/Jonathan1010/CVE-2026-1830"}
+{"cve_id": "CVE-2025-71481", "ts": "2026-12-10T10:19:51Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2025-71481"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-10T10:19:53Z", "type": "new_poc", "url": "https://github.com/kayabaguette/cve-2026-142748"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-10T10:19:55Z", "type": "new_poc", "url": "https://github.com/x3by/CVE-2026-142748-PoC"}
+{"cve_id": "CVE-2026-147577", "ts": "2026-12-10T10:19:56Z", "type": "new_poc", "url": "https://github.com/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste"}
+{"cve_id": "CVE-2026-72898", "ts": "2026-12-10T10:23:47Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-72898"}
+{"cve_id": "CVE-2026-28289", "ts": "2026-12-10T10:24:55Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-28289"}
+{"cve_id": "CVE-2026-33017", "ts": "2026-12-10T10:25:57Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-33017"}

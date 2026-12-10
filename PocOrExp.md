@@ -33,6 +33,10 @@
 
 - [https://github.com/D7EAD/CVE-2026-149073](https://github.com/D7EAD/CVE-2026-149073) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-149073.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-149073.svg)
 
+## CVE-2026-147577
+
+- [https://github.com/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste](https://github.com/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste) : ![starts](https://img.shields.io/github/stars/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste.svg) ![forks](https://img.shields.io/github/forks/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste.svg)
+
 ## CVE-2026-147017
 
 - [https://github.com/mbanyamer/CVE-2026-147017-MISP-Protected-Event-Integrity-Bypass-via-Feed](https://github.com/mbanyamer/CVE-2026-147017-MISP-Protected-Event-Integrity-Bypass-via-Feed) : ![starts](https://img.shields.io/github/stars/mbanyamer/CVE-2026-147017-MISP-Protected-Event-Integrity-Bypass-via-Feed.svg) ![forks](https://img.shields.io/github/forks/mbanyamer/CVE-2026-147017-MISP-Protected-Event-Integrity-Bypass-via-Feed.svg)
@@ -344,6 +348,12 @@
 - [https://github.com/prap05/cve-2026-142748-nemesiis-lab](https://github.com/prap05/cve-2026-142748-nemesiis-lab) : ![starts](https://img.shields.io/github/stars/prap05/cve-2026-142748-nemesiis-lab.svg) ![forks](https://img.shields.io/github/forks/prap05/cve-2026-142748-nemesiis-lab.svg)
 
 - [https://github.com/xavz1/NemesISSPatch](https://github.com/xavz1/NemesISSPatch) : ![starts](https://img.shields.io/github/stars/xavz1/NemesISSPatch.svg) ![forks](https://img.shields.io/github/forks/xavz1/NemesISSPatch.svg)
+
+- [https://github.com/RahilSahu/nemesiis-detector](https://github.com/RahilSahu/nemesiis-detector) : ![starts](https://img.shields.io/github/stars/RahilSahu/nemesiis-detector.svg) ![forks](https://img.shields.io/github/forks/RahilSahu/nemesiis-detector.svg)
+
+- [https://github.com/kayabaguette/cve-2026-142748](https://github.com/kayabaguette/cve-2026-142748) : ![starts](https://img.shields.io/github/stars/kayabaguette/cve-2026-142748.svg) ![forks](https://img.shields.io/github/forks/kayabaguette/cve-2026-142748.svg)
+
+- [https://github.com/x3by/CVE-2026-142748-PoC](https://github.com/x3by/CVE-2026-142748-PoC) : ![starts](https://img.shields.io/github/stars/x3by/CVE-2026-142748-PoC.svg) ![forks](https://img.shields.io/github/forks/x3by/CVE-2026-142748-PoC.svg)
 
 ## CVE-2026-142700
 
@@ -14241,6 +14251,8 @@ Users are recommended to upgrade to version 6.11.0 or 7.3.0, which fixes the iss
 
 - [https://github.com/moi404/CVE-2026-72898-Metabase-SQLi-PoC](https://github.com/moi404/CVE-2026-72898-Metabase-SQLi-PoC) : ![starts](https://img.shields.io/github/stars/moi404/CVE-2026-72898-Metabase-SQLi-PoC.svg) ![forks](https://img.shields.io/github/forks/moi404/CVE-2026-72898-Metabase-SQLi-PoC.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-72898](https://github.com/achrafzaryouh/CVE-2026-72898) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-72898.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-72898.svg)
+
 ## CVE-2026-72867
 
 - [https://github.com/Lulztigre/CVE-2026-72867](https://github.com/Lulztigre/CVE-2026-72867) : ![starts](https://img.shields.io/github/stars/Lulztigre/CVE-2026-72867.svg) ![forks](https://img.shields.io/github/forks/Lulztigre/CVE-2026-72867.svg)
@@ -26121,6 +26133,8 @@ Django would like to thank Seokchan Yoon for reporting this issue.
 
 - [https://github.com/Jonathan1010/CVE-2026-33017](https://github.com/Jonathan1010/CVE-2026-33017) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-33017.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-33017.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-33017](https://github.com/achrafzaryouh/CVE-2026-33017) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-33017.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-33017.svg)
+
 ## CVE-2026-33006
  A timing attack against mod_auth_digest in Apache HTTP Server 2.4.66 allows a bypass of Digest authentication by a remote attacker.
 
@@ -28049,6 +28063,8 @@ This issue affects Apache Ranger: from 0.6 through 2.8.
 - [https://github.com/0xBlackash/CVE-2026-28289](https://github.com/0xBlackash/CVE-2026-28289) : ![starts](https://img.shields.io/github/stars/0xBlackash/CVE-2026-28289.svg) ![forks](https://img.shields.io/github/forks/0xBlackash/CVE-2026-28289.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-28289](https://github.com/ashrafzaryouh/CVE-2026-28289) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-28289.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-28289.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-28289](https://github.com/achrafzaryouh/CVE-2026-28289) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-28289.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-28289.svg)
 
 ## CVE-2026-28286
  ZimaOS is a fork of CasaOS, an operating system for Zima devices and x86-64 systems with UEFI. In version 1.5.2-beta3, the application enforces restrictions in the frontend/UI to prevent users from creating files or folders in internal OS paths. However, when interacting directly with the API, the restrictions are bypass-able. By sending a crafted request targeting paths like /etc, /usr, or other sensitive system directories, the API successfully creates files or directories in locations where normal users should have no write access. This indicates that the API does not properly validate the target path, allowing unauthorized operations on critical system directories. No known patch is publicly available.
@@ -36264,6 +36280,10 @@ Refer to the 'Security Update for ASUS DriverHub' section on the ASUS Security A
 
 - [https://github.com/adamshaikhma/CVE-2026-1844](https://github.com/adamshaikhma/CVE-2026-1844) : ![starts](https://img.shields.io/github/stars/adamshaikhma/CVE-2026-1844.svg) ![forks](https://img.shields.io/github/forks/adamshaikhma/CVE-2026-1844.svg)
 
+## CVE-2026-1830
+
+- [https://github.com/Jonathan1010/CVE-2026-1830](https://github.com/Jonathan1010/CVE-2026-1830) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-1830.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-1830.svg)
+
 ## CVE-2026-1814
  Rapid7 Nexpose versions 6.4.50 and later are vulnerable to an insufficient entropy issue in the CredentialsKeyStorePassword.generateRandomPassword() method. When updating legacy keystore passwords, the application generates a new password with insufficient length (7-12 characters) and a static prefix 'p', resulting in a weak keyspace. An attacker with access to the nsc.ks file can brute-force this password using consumer-grade hardware to decrypt stored credentials.
 
@@ -37096,6 +37116,10 @@ This issue affects Bifrost GPU Kernel Driver: from r41p0 through r49p5, from r50
 - [https://github.com/sohanbhowmik/cyberthreat_DBSproject](https://github.com/sohanbhowmik/cyberthreat_DBSproject) : ![starts](https://img.shields.io/github/stars/sohanbhowmik/cyberthreat_DBSproject.svg) ![forks](https://img.shields.io/github/forks/sohanbhowmik/cyberthreat_DBSproject.svg)
 
 ## 2025
+## CVE-2025-71481
+
+- [https://github.com/googlesky/CVE-2025-71481](https://github.com/googlesky/CVE-2025-71481) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2025-71481.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2025-71481.svg)
+
 ## CVE-2025-71389
  Cal.com (calcom/cal.diy) before 5.9.9 is vulnerable to unauthenticated remote code execution because it bundles a version of Next.js whose React Server Components (RSC) request handling deserializes attacker-controlled input. A remote attacker can send a crafted RSC request to the server and cause arbitrary code to be executed during server-side processing, without authentication or user interaction. The flaw derives from the upstream Next.js vulnerability CVE-2025-55182 and is resolved in 5.9.9 by updating the affected dependency.
 

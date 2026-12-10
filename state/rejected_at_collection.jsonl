@@ -5017,3 +5017,22 @@
 {"cve_id": "CVE-2022-2463", "reason": "prefix_conflict_evidenced", "ts": "2026-12-10T10:08:06Z", "url": "https://github.com/hupe1980/CVE-2022-24637", "url_ids": ["CVE-2022-24637"]}
 {"cve_id": "CVE-2026-6230", "reason": "prefix_conflict_evidenced", "ts": "2026-12-10T10:10:09Z", "url": "https://github.com/4qu4r1um/tugtainer-1.30.2-CVE-2026-55494-and-CVE-2026-62308-to-RCE", "url_ids": ["CVE-2026-55494", "CVE-2026-62308"]}
 {"cve_id": "CVE-2024-5643", "reason": "prefix_conflict_evidenced", "ts": "2026-12-10T10:10:23Z", "url": "https://github.com/JonnyWhatshisface/CVE-2024-56433", "url_ids": ["CVE-2024-56433"]}
+{"cve_id": "CVE-2026-1199", "reason": "prefix_conflict_evidenced", "ts": "2026-12-10T10:21:47Z", "url": "https://github.com/karollooool/CVE-2026-119987-writeup", "url_ids": ["CVE-2026-119987"]}
+{"cve_id": "CVE-2026-1199", "reason": "prefix_conflict_evidenced", "ts": "2026-12-10T10:21:47Z", "url": "https://github.com/tc4dy/CVE-2026-119977-Toolkit", "url_ids": ["CVE-2026-119977"]}
+{"cve_id": "CVE-2026-1199", "reason": "prefix_conflict_evidenced", "ts": "2026-12-10T10:21:47Z", "url": "https://github.com/googlesky/CVE-2026-119958", "url_ids": ["CVE-2026-119958"]}
+{"cve_id": "CVE-2026-1199", "reason": "prefix_conflict_evidenced", "ts": "2026-12-10T10:21:47Z", "url": "https://github.com/googlesky/CVE-2026-119983", "url_ids": ["CVE-2026-119983"]}
+{"cve_id": "CVE-2026-1199", "reason": "prefix_conflict_evidenced", "ts": "2026-12-10T10:21:47Z", "url": "https://github.com/cveForge/CVE-2026-119958", "url_ids": ["CVE-2026-119958"]}
+{"cve_id": "CVE-2026-1199", "reason": "prefix_conflict_evidenced", "ts": "2026-12-10T10:21:47Z", "url": "https://github.com/mehmet-emir-eroglu/CVE-2026-119977", "url_ids": ["CVE-2026-119977"]}
+{"cve_id": "CVE-2026-1199", "reason": "prefix_conflict_evidenced", "ts": "2026-12-10T10:21:47Z", "url": "https://github.com/LLCForge/CVE-2026-119958", "url_ids": ["CVE-2026-119958"]}
+{"cve_id": "CVE-2026-1199", "reason": "prefix_conflict_evidenced", "ts": "2026-12-10T10:21:47Z", "url": "https://github.com/googlesky/CVE-2026-119985", "url_ids": ["CVE-2026-119985"]}
+{"cve_id": "CVE-2026-1199", "reason": "prefix_conflict_evidenced", "ts": "2026-12-10T10:21:47Z", "url": "https://github.com/cveForge/CVE-2026-119977", "url_ids": ["CVE-2026-119977"]}
+{"cve_id": "CVE-2026-1199", "reason": "prefix_conflict_evidenced", "ts": "2026-12-10T10:21:47Z", "url": "https://github.com/Ghost-Bx1/cve-2026-119948-windows-ad-rce", "url_ids": ["CVE-2026-119948"]}
+{"cve_id": "CVE-2026-5261", "reason": "prefix_conflict_evidenced", "ts": "2026-12-10T10:24:04Z", "url": "https://github.com/s1ko/CVE-2026-52617", "url_ids": ["CVE-2026-52617"]}
+{"cve_id": "CVE-2026-5261", "reason": "prefix_conflict_evidenced", "ts": "2026-12-10T10:24:04Z", "url": "https://github.com/s1ko/CVE-2026-52618", "url_ids": ["CVE-2026-52618"]}
+{"cve_id": "CVE-2026-5261", "reason": "prefix_conflict_evidenced", "ts": "2026-12-10T10:24:04Z", "url": "https://github.com/s1ko/CVE-2026-52616", "url_ids": ["CVE-2026-52616"]}
+{"cve_id": "CVE-2026-1207", "reason": "prefix_conflict_evidenced", "ts": "2026-12-10T10:26:57Z", "url": "https://github.com/googlesky/CVE-2026-120705", "url_ids": ["CVE-2026-120705"]}
+{"cve_id": "CVE-2026-1207", "reason": "prefix_conflict_evidenced", "ts": "2026-12-10T10:26:57Z", "url": "https://github.com/cveForge/CVE-2026-120777", "url_ids": ["CVE-2026-120777"]}
+{"cve_id": "CVE-2026-1207", "reason": "prefix_conflict_evidenced", "ts": "2026-12-10T10:26:57Z", "url": "https://github.com/googlesky/CVE-2026-120779", "url_ids": ["CVE-2026-120779"]}
+{"cve_id": "CVE-2026-1207", "reason": "prefix_conflict_evidenced", "ts": "2026-12-10T10:26:57Z", "url": "https://github.com/googlesky/CVE-2026-120782", "url_ids": ["CVE-2026-120782"]}
+{"cve_id": "CVE-2026-1207", "reason": "prefix_conflict_evidenced", "ts": "2026-12-10T10:26:57Z", "url": "https://github.com/cveForge/CVE-2026-120787", "url_ids": ["CVE-2026-120787"]}
+{"cve_id": "CVE-2026-1207", "reason": "prefix_conflict_evidenced", "ts": "2026-12-10T10:26:57Z", "url": "https://github.com/googlesky/CVE-2026-120780", "url_ids": ["CVE-2026-120780"]}
