@@ -338,6 +338,12 @@
 
 - [https://github.com/weilung/nemesiis-check](https://github.com/weilung/nemesiis-check) : ![starts](https://img.shields.io/github/stars/weilung/nemesiis-check.svg) ![forks](https://img.shields.io/github/forks/weilung/nemesiis-check.svg)
 
+- [https://github.com/corelight/cve-2026-142748](https://github.com/corelight/cve-2026-142748) : ![starts](https://img.shields.io/github/stars/corelight/cve-2026-142748.svg) ![forks](https://img.shields.io/github/forks/corelight/cve-2026-142748.svg)
+
+- [https://github.com/prap05/cve-2026-142748-nemesiis-lab](https://github.com/prap05/cve-2026-142748-nemesiis-lab) : ![starts](https://img.shields.io/github/stars/prap05/cve-2026-142748-nemesiis-lab.svg) ![forks](https://img.shields.io/github/forks/prap05/cve-2026-142748-nemesiis-lab.svg)
+
+- [https://github.com/xavz1/NemesISSPatch](https://github.com/xavz1/NemesISSPatch) : ![starts](https://img.shields.io/github/stars/xavz1/NemesISSPatch.svg) ![forks](https://img.shields.io/github/forks/xavz1/NemesISSPatch.svg)
+
 ## CVE-2026-142700
 
 - [https://github.com/vaibhav1466/CVE-2026-142700](https://github.com/vaibhav1466/CVE-2026-142700) : ![starts](https://img.shields.io/github/stars/vaibhav1466/CVE-2026-142700.svg) ![forks](https://img.shields.io/github/forks/vaibhav1466/CVE-2026-142700.svg)
@@ -549,6 +555,7 @@
 - [https://github.com/muba76ma/CVE-2026-138378-react-native-pure-jwt](https://github.com/muba76ma/CVE-2026-138378-react-native-pure-jwt) : ![starts](https://img.shields.io/github/stars/muba76ma/CVE-2026-138378-react-native-pure-jwt.svg) ![forks](https://img.shields.io/github/forks/muba76ma/CVE-2026-138378-react-native-pure-jwt.svg)
 
 ## CVE-2026-138294
+> GPAC before 26.07.0 contains a path traversal vulnerability in the httpout filter that allows unauthenticated remote attackers to read files outside the rdirs root by sending unnormalized request paths. Attackers can send GET or HEAD requests containing ../ or %2e%2e%2f sequences to read configuration files, TLS private keys, or credentials readable by the gpac process.
 
 - [https://github.com/rxsklife/CVE-2026-138294](https://github.com/rxsklife/CVE-2026-138294) : ![starts](https://img.shields.io/github/stars/rxsklife/CVE-2026-138294.svg) ![forks](https://img.shields.io/github/forks/rxsklife/CVE-2026-138294.svg)
 
@@ -10544,6 +10551,10 @@ The following versions were EOL at the time the CVE was created but are known to
 
 - [https://github.com/reputati0n/CVE-2026-95149](https://github.com/reputati0n/CVE-2026-95149) : ![starts](https://img.shields.io/github/stars/reputati0n/CVE-2026-95149.svg) ![forks](https://img.shields.io/github/forks/reputati0n/CVE-2026-95149.svg)
 
+## CVE-2026-94794
+
+- [https://github.com/ilmercu/CVE-2026-94794](https://github.com/ilmercu/CVE-2026-94794) : ![starts](https://img.shields.io/github/stars/ilmercu/CVE-2026-94794.svg) ![forks](https://img.shields.io/github/forks/ilmercu/CVE-2026-94794.svg)
+
 ## CVE-2026-94641
 > Improper Neutralization of Input During Web Page Generation (&#x27;Cross-site Scripting&#x27;) vulnerability in Stiofan UsersWP userswp allows Reflected XSS.This issue affects UsersWP: from n/a through 1.2.73.
 
@@ -17878,6 +17889,8 @@ Upgrade to version 3.0.0 or later, which fixes the issue.
 > Cap-go before 12.128.2 contains an authentication logic flaw that lets an attacker register and control an account bound to a victim&#x27;s email address before that email is verified. By enabling two-factor authentication on the pre-registered account, the attacker gains control over the account claimed under the victim&#x27;s identity, allowing them to read and modify its state and enforce organization-level policies, while the legitimate user is denied access to the account tied to their own email.
 
 - [https://github.com/Theeherbie/theepikajayasekaran](https://github.com/Theeherbie/theepikajayasekaran) : ![starts](https://img.shields.io/github/stars/Theeherbie/theepikajayasekaran.svg) ![forks](https://img.shields.io/github/forks/Theeherbie/theepikajayasekaran.svg)
+
+- [https://github.com/Theeherbie/theepikaj](https://github.com/Theeherbie/theepikaj) : ![starts](https://img.shields.io/github/stars/Theeherbie/theepikaj.svg) ![forks](https://img.shields.io/github/forks/Theeherbie/theepikaj.svg)
 
 ## CVE-2026-56070
 

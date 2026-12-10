@@ -15069,3 +15069,10 @@
 {"cve_id": "CVE-2026-142748", "ts": "2026-12-10T09:40:34Z", "type": "new_poc", "url": "https://github.com/Pretera/nemesiis-toolkit"}
 {"cve_id": "CVE-2024-24919", "ts": "2026-12-10T09:41:06Z", "type": "new_poc", "url": "https://github.com/khder-Tayshoori/CVE-2024-24919-PoC"}
 {"cve_id": "CVE-2019-7609", "ts": "2026-12-10T09:43:31Z", "type": "new_poc", "url": "https://github.com/kaali0001/CVE-2019-7609"}
+{"cve_id": "CVE-2026-94794", "ts": "2026-12-10T09:59:34Z", "type": "new_poc", "url": "https://github.com/ilmercu/CVE-2026-94794"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-10T09:59:39Z", "type": "new_poc", "url": "https://github.com/prap05/cve-2026-142748-nemesiis-lab"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-10T09:59:40Z", "type": "new_poc", "url": "https://github.com/xavz1/NemesISSPatch"}
+{"cve_id": "CVE-2026-56081", "ts": "2026-12-10T10:00:09Z", "type": "new_poc", "url": "https://github.com/Theeherbie/theepikaj"}
+{"cve_id": "CVE-2025-49173", "ts": "2026-12-10T10:00:28Z", "type": "new_poc", "url": "https://github.com/aliyabuz25/CVE-2025-49173"}
+{"cve_id": "CVE-2025-32463", "ts": "2026-12-10T10:00:54Z", "type": "new_poc", "url": "https://github.com/2gu2gu/CVE-2025-32463-Chwoot"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-10T10:01:13Z", "type": "new_poc", "url": "https://github.com/corelight/cve-2026-142748"}
