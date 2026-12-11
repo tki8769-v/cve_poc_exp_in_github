@@ -2519,6 +2519,7 @@ Users are recommended to u
 - [https://github.com/cveForge/CVE-2026-132079](https://github.com/cveForge/CVE-2026-132079) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-132079.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-132079.svg)
 
 ## CVE-2026-131924
+> LiteSpeed Web Server (LSWS) before 6.3.7 build 10 allows a shared-hosting tenant to execute code under a specific unintended account, which might have important privileges. Specifically, it mishandles PHP script handler selection after a per-directory configuration file (.htaccess) is removed or renamed, letting a low-privileged tenant execute code as the server-level script handler account instead of their own.
 
 - [https://github.com/kristupasp/CVE-2026-131924](https://github.com/kristupasp/CVE-2026-131924) : ![starts](https://img.shields.io/github/stars/kristupasp/CVE-2026-131924.svg) ![forks](https://img.shields.io/github/forks/kristupasp/CVE-2026-131924.svg)
 
@@ -8260,6 +8261,8 @@ configuration,
 - [https://github.com/mr-r3b00t/CVE-2026-142748-CVE-2026-105519-IIS-audit](https://github.com/mr-r3b00t/CVE-2026-142748-CVE-2026-105519-IIS-audit) : ![starts](https://img.shields.io/github/stars/mr-r3b00t/CVE-2026-142748-CVE-2026-105519-IIS-audit.svg) ![forks](https://img.shields.io/github/forks/mr-r3b00t/CVE-2026-142748-CVE-2026-105519-IIS-audit.svg)
 
 - [https://github.com/leetnooblet/iis-oob-pdq](https://github.com/leetnooblet/iis-oob-pdq) : ![starts](https://img.shields.io/github/stars/leetnooblet/iis-oob-pdq.svg) ![forks](https://img.shields.io/github/forks/leetnooblet/iis-oob-pdq.svg)
+
+- [https://github.com/dinosn/CVE-2026-105519](https://github.com/dinosn/CVE-2026-105519) : ![starts](https://img.shields.io/github/stars/dinosn/CVE-2026-105519.svg) ![forks](https://img.shields.io/github/forks/dinosn/CVE-2026-105519.svg)
 
 ## CVE-2026-105484
 > A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.652_B20230116. The impacted element is the function firmware_check of the file /cgi-bin/cstecgi.cgi of the component UploadFirmwareFile Handler. Such manipulation of the argument file_name leads to os command injection. The attack may be performed from remote.

@@ -27,6 +27,10 @@
 
 - [https://github.com/M0zartt/CVE-2024-6782-Calibre-Analysis](https://github.com/M0zartt/CVE-2024-6782-Calibre-Analysis) : ![starts](https://img.shields.io/github/stars/M0zartt/CVE-2024-6782-Calibre-Analysis.svg) ![forks](https://img.shields.io/github/forks/M0zartt/CVE-2024-6782-Calibre-Analysis.svg)
 
+## CVE-2025-14847
+
+- [https://github.com/achrafzaryouh/CVE-2025-14847](https://github.com/achrafzaryouh/CVE-2025-14847) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2025-14847.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2025-14847.svg)
+
 ## CVE-2025-34152
 > An unauthenticated OS command injection vulnerability exists in the Shenzhen Aitemi M300 Wi-Fi Repeater (hardware model MT02) via the &#x27;time&#x27; parameter of the &#x27;/protocol.csp?&#x27; endpoint. The input is processed by the internal date &#x27;-s&#x27; command without rebooting or disrupting HTTP service. Unlike other injection points, this vector allows remote compromise without triggering visible configuration changes.
 
@@ -44,6 +48,10 @@
 
 - [https://github.com/timgad794/Connected-HTB-Writeup](https://github.com/timgad794/Connected-HTB-Writeup) : ![starts](https://img.shields.io/github/stars/timgad794/Connected-HTB-Writeup.svg) ![forks](https://img.shields.io/github/forks/timgad794/Connected-HTB-Writeup.svg)
 
+## CVE-2025-59536
+
+- [https://github.com/AetherAi4/AETHER-PROTOCOL-P](https://github.com/AetherAi4/AETHER-PROTOCOL-P) : ![starts](https://img.shields.io/github/stars/AetherAi4/AETHER-PROTOCOL-P.svg) ![forks](https://img.shields.io/github/forks/AetherAi4/AETHER-PROTOCOL-P.svg)
+
 ## CVE-2026-0342
 
 - [https://github.com/donxud/PAN-OS-CVE-2026-0342-Defensive-Playbook](https://github.com/donxud/PAN-OS-CVE-2026-0342-Defensive-Playbook) : ![starts](https://img.shields.io/github/stars/donxud/PAN-OS-CVE-2026-0342-Defensive-Playbook.svg) ![forks](https://img.shields.io/github/forks/donxud/PAN-OS-CVE-2026-0342-Defensive-Playbook.svg)
@@ -55,6 +63,7 @@
 
 ## CVE-2026-105519
 
+- [https://github.com/dinosn/CVE-2026-105519](https://github.com/dinosn/CVE-2026-105519) : ![starts](https://img.shields.io/github/stars/dinosn/CVE-2026-105519.svg) ![forks](https://img.shields.io/github/forks/dinosn/CVE-2026-105519.svg)
 - [https://github.com/leetnooblet/iis-oob-pdq](https://github.com/leetnooblet/iis-oob-pdq) : ![starts](https://img.shields.io/github/stars/leetnooblet/iis-oob-pdq.svg) ![forks](https://img.shields.io/github/forks/leetnooblet/iis-oob-pdq.svg)
 - [https://github.com/mr-r3b00t/CVE-2026-142748-CVE-2026-105519-IIS-audit](https://github.com/mr-r3b00t/CVE-2026-142748-CVE-2026-105519-IIS-audit) : ![starts](https://img.shields.io/github/stars/mr-r3b00t/CVE-2026-142748-CVE-2026-105519-IIS-audit.svg) ![forks](https://img.shields.io/github/forks/mr-r3b00t/CVE-2026-142748-CVE-2026-105519-IIS-audit.svg)
 
