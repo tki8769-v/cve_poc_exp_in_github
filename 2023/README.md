@@ -6222,6 +6222,10 @@ Upgrade deployments to release v2.43.0 or higher to receive a patch. This releas
 
 - [https://github.com/shoucheng3/xwiki__xwiki-commons_CVE-2023-29201_14-5](https://github.com/shoucheng3/xwiki__xwiki-commons_CVE-2023-29201_14-5) : ![starts](https://img.shields.io/github/stars/shoucheng3/xwiki__xwiki-commons_CVE-2023-29201_14-5.svg) ![forks](https://img.shields.io/github/forks/shoucheng3/xwiki__xwiki-commons_CVE-2023-29201_14-5.svg)
 
+## CVE-2023-29159
+
+- [https://github.com/dangnguyenducanh/cve-variant-hunt](https://github.com/dangnguyenducanh/cve-variant-hunt) : ![starts](https://img.shields.io/github/stars/dangnguyenducanh/cve-variant-hunt.svg) ![forks](https://img.shields.io/github/forks/dangnguyenducanh/cve-variant-hunt.svg)
+
 ## CVE-2023-29084
  Zoho ManageEngine ADManager Plus before 7181 allows for authenticated users to exploit command injection via Proxy settings.
 
@@ -10813,6 +10817,8 @@ The protection bypass vulnerability in DLP for Windows 11.9.x is addressed in ve
 - [https://github.com/karimelsheikh1/HTB-TwoMillion-Writeup](https://github.com/karimelsheikh1/HTB-TwoMillion-Writeup) : ![starts](https://img.shields.io/github/stars/karimelsheikh1/HTB-TwoMillion-Writeup.svg) ![forks](https://img.shields.io/github/forks/karimelsheikh1/HTB-TwoMillion-Writeup.svg)
 
 - [https://github.com/abedallarawashdeh/HTB-TwoMillion-machine](https://github.com/abedallarawashdeh/HTB-TwoMillion-machine) : ![starts](https://img.shields.io/github/stars/abedallarawashdeh/HTB-TwoMillion-machine.svg) ![forks](https://img.shields.io/github/forks/abedallarawashdeh/HTB-TwoMillion-machine.svg)
+
+- [https://github.com/CKevens/CVE-2023-0386](https://github.com/CKevens/CVE-2023-0386) : ![starts](https://img.shields.io/github/stars/CKevens/CVE-2023-0386.svg) ![forks](https://img.shields.io/github/forks/CKevens/CVE-2023-0386.svg)
 
 ## CVE-2023-0315
  Command Injection in GitHub repository froxlor/froxlor prior to 2.0.8.

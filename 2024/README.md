@@ -10176,6 +10176,8 @@ The issue was partially fixed in version 2.3.8 and fully fixed in 2.3.9
 
 - [https://github.com/jdpsl/CVE-2024-6782](https://github.com/jdpsl/CVE-2024-6782) : ![starts](https://img.shields.io/github/stars/jdpsl/CVE-2024-6782.svg) ![forks](https://img.shields.io/github/forks/jdpsl/CVE-2024-6782.svg)
 
+- [https://github.com/M0zartt/CVE-2024-6782-Calibre-Analysis](https://github.com/M0zartt/CVE-2024-6782-Calibre-Analysis) : ![starts](https://img.shields.io/github/stars/M0zartt/CVE-2024-6782-Calibre-Analysis.svg) ![forks](https://img.shields.io/github/forks/M0zartt/CVE-2024-6782-Calibre-Analysis.svg)
+
 ## CVE-2024-6781
  Path traversal in Calibre = 7.14.0 allow unauthenticated attackers to achieve arbitrary file read.
 
@@ -11320,6 +11322,8 @@ The specific flaw exists within the integral-dialog-page.html file. When parsing
 - [https://github.com/toobunbo/CVE-2024-4367](https://github.com/toobunbo/CVE-2024-4367) : ![starts](https://img.shields.io/github/stars/toobunbo/CVE-2024-4367.svg) ![forks](https://img.shields.io/github/forks/toobunbo/CVE-2024-4367.svg)
 
 - [https://github.com/crushforyou/CVE-2024-4367_payload](https://github.com/crushforyou/CVE-2024-4367_payload) : ![starts](https://img.shields.io/github/stars/crushforyou/CVE-2024-4367_payload.svg) ![forks](https://img.shields.io/github/forks/crushforyou/CVE-2024-4367_payload.svg)
+
+- [https://github.com/h0nayuzu/pdfjs-cve-2024-4367-poc](https://github.com/h0nayuzu/pdfjs-cve-2024-4367-poc) : ![starts](https://img.shields.io/github/stars/h0nayuzu/pdfjs-cve-2024-4367-poc.svg) ![forks](https://img.shields.io/github/forks/h0nayuzu/pdfjs-cve-2024-4367-poc.svg)
 
 ## CVE-2024-4358
  In Progress Telerik Report Server, version 2024 Q1 (10.0.24.305) or earlier, on IIS, an unauthenticated attacker can gain access to Telerik Report Server restricted functionality via an authentication bypass vulnerability.

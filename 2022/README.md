@@ -4148,6 +4148,10 @@ Please see the MSRC Blog Entry for important information about steps you can ta
 
 - [https://github.com/TheCyberGeek/CVE-2022-27251](https://github.com/TheCyberGeek/CVE-2022-27251) : ![starts](https://img.shields.io/github/stars/TheCyberGeek/CVE-2022-27251.svg) ![forks](https://img.shields.io/github/forks/TheCyberGeek/CVE-2022-27251.svg)
 
+## CVE-2022-27228
+
+- [https://github.com/krolchonok/bitrix-scanner](https://github.com/krolchonok/bitrix-scanner) : ![starts](https://img.shields.io/github/stars/krolchonok/bitrix-scanner.svg) ![forks](https://img.shields.io/github/forks/krolchonok/bitrix-scanner.svg)
+
 ## CVE-2022-27226
  A CSRF issue in /api/crontab on iRZ Mobile Routers through 2022-03-16 allows a threat actor to create a crontab entry in the router administration panel. The cronjob will consequently execute the entry on the threat actor's defined interval, leading to remote code execution, allowing the threat actor to gain filesystem access. In addition, if the router's default credentials aren't rotated or a threat actor discovers valid credentials, remote code execution can be achieved without user interaction.
 

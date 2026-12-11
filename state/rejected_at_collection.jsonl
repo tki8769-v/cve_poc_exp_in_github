@@ -5036,3 +5036,6 @@
 {"cve_id": "CVE-2026-1207", "reason": "prefix_conflict_evidenced", "ts": "2026-12-10T10:26:57Z", "url": "https://github.com/googlesky/CVE-2026-120782", "url_ids": ["CVE-2026-120782"]}
 {"cve_id": "CVE-2026-1207", "reason": "prefix_conflict_evidenced", "ts": "2026-12-10T10:26:57Z", "url": "https://github.com/cveForge/CVE-2026-120787", "url_ids": ["CVE-2026-120787"]}
 {"cve_id": "CVE-2026-1207", "reason": "prefix_conflict_evidenced", "ts": "2026-12-10T10:26:57Z", "url": "https://github.com/googlesky/CVE-2026-120780", "url_ids": ["CVE-2026-120780"]}
+{"cve_id": "CVE-2026-11118", "reason": "prefix_conflict_evidenced", "ts": "2026-12-11T06:45:01Z", "url": "https://github.com/googlesky/CVE-2026-111183", "url_ids": ["CVE-2026-111183"]}
+{"cve_id": "CVE-2026-11118", "reason": "prefix_conflict_evidenced", "ts": "2026-12-11T06:45:01Z", "url": "https://github.com/coboliqcom/cve-2026-111182-orjson-safe-rust", "url_ids": ["CVE-2026-111182"]}
+{"cve_id": "CVE-2026-8697", "reason": "prefix_conflict_evidenced", "ts": "2026-12-11T06:45:08Z", "url": "https://github.com/3j27/jsToWasm-CVE-2026-86974-partial-register-control", "url_ids": ["CVE-2026-86974"]}

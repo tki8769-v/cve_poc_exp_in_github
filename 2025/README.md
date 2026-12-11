@@ -3039,6 +3039,12 @@ Users are recommended to upgrade to version 2.4.66, which fixes the issue.
 
 - [https://github.com/donggle0802/cve-2025-57819](https://github.com/donggle0802/cve-2025-57819) : ![starts](https://img.shields.io/github/stars/donggle0802/cve-2025-57819.svg) ![forks](https://img.shields.io/github/forks/donggle0802/cve-2025-57819.svg)
 
+- [https://github.com/timgad794/Connected-HTB-Writeup](https://github.com/timgad794/Connected-HTB-Writeup) : ![starts](https://img.shields.io/github/stars/timgad794/Connected-HTB-Writeup.svg) ![forks](https://img.shields.io/github/forks/timgad794/Connected-HTB-Writeup.svg)
+
+## CVE-2025-57801
+
+- [https://github.com/enessubass/hardened-j0-gnark-batch-plume](https://github.com/enessubass/hardened-j0-gnark-batch-plume) : ![starts](https://img.shields.io/github/stars/enessubass/hardened-j0-gnark-batch-plume.svg) ![forks](https://img.shields.io/github/forks/enessubass/hardened-j0-gnark-batch-plume.svg)
+
 ## CVE-2025-57576
  PHPGurukul Online Shopping Portal 2.1 is vulnerable to Cross Site Scripting (XSS) in /admin/updateorder.php.
 
@@ -8005,6 +8011,8 @@ be in the smb2_sess_setup function which makes use of sess-user.
 - [https://github.com/Chocapikk/CVE-2025-34152](https://github.com/Chocapikk/CVE-2025-34152) : ![starts](https://img.shields.io/github/stars/Chocapikk/CVE-2025-34152.svg) ![forks](https://img.shields.io/github/forks/Chocapikk/CVE-2025-34152.svg)
 
 - [https://github.com/kh4sh3i/CVE-2025-34152](https://github.com/kh4sh3i/CVE-2025-34152) : ![starts](https://img.shields.io/github/stars/kh4sh3i/CVE-2025-34152.svg) ![forks](https://img.shields.io/github/forks/kh4sh3i/CVE-2025-34152.svg)
+
+- [https://github.com/Andrea-Bruno/srepeater-mac](https://github.com/Andrea-Bruno/srepeater-mac) : ![starts](https://img.shields.io/github/stars/Andrea-Bruno/srepeater-mac.svg) ![forks](https://img.shields.io/github/forks/Andrea-Bruno/srepeater-mac.svg)
 
 ## CVE-2025-34100
  An unrestricted file upload vulnerability exists in BuilderEngine 3.5.0 via the integration of the elFinder 2.0 file manager and its use of the jQuery File Upload plugin. The plugin fails to properly validate or restrict file types or locations during upload operations, allowing an attacker to upload a malicious .php file and subsequently execute arbitrary PHP code on the server under the context of the web server process. While the root vulnerability lies within the jQuery File Upload component, BuilderEngine’s improper integration and lack of access controls expose this functionality to unauthenticated users, resulting in full remote code execution.
