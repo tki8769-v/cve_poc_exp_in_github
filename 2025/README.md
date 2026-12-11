@@ -7896,6 +7896,8 @@ be in the smb2_sess_setup function which makes use of sess-user.
 
 - [https://github.com/markmysler/wpair-cli](https://github.com/markmysler/wpair-cli) : ![starts](https://img.shields.io/github/stars/markmysler/wpair-cli.svg) ![forks](https://img.shields.io/github/forks/markmysler/wpair-cli.svg)
 
+- [https://github.com/jvitor211/TheyListen](https://github.com/jvitor211/TheyListen) : ![starts](https://img.shields.io/github/stars/jvitor211/TheyListen.svg) ![forks](https://img.shields.io/github/forks/jvitor211/TheyListen.svg)
+
 ## CVE-2025-36604
  Dell Unity, version(s) 5.5 and prior, contain(s) an Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability, leading to arbitrary command execution.
 

@@ -15184,3 +15184,9 @@
 {"cve_id": "CVE-2026-142748", "ts": "2026-12-11T06:42:12Z", "type": "new_poc", "url": "https://github.com/JGreenInfoTech/NemesIIS-Check-and-Patch"}
 {"cve_id": "CVE-2026-102878", "ts": "2026-12-11T06:43:07Z", "type": "new_poc", "url": "https://github.com/1234567Yang/mcp-chrome-oneclick-RCE"}
 {"cve_id": "CVE-2023-0386", "ts": "2026-12-11T06:47:10Z", "type": "new_poc", "url": "https://github.com/CKevens/CVE-2023-0386"}
+{"cve_id": "CVE-2018-11236", "ts": "2026-12-11T07:00:55Z", "type": "new_poc", "url": "https://github.com/johnyProDev/CVE-2018-11236-Study"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-11T07:01:52Z", "type": "new_poc", "url": "https://github.com/bhideki/NemesIIS-CVE-2026-142748"}
+{"cve_id": "CVE-2026-131914", "ts": "2026-12-11T07:01:53Z", "type": "new_poc", "url": "https://github.com/Ghost-Bx1/aspnet-exploits"}
+{"cve_id": "CVE-2026-80468", "ts": "2026-12-11T07:01:53Z", "type": "new_poc", "url": "https://github.com/Hasanuyarrr/CVE-2026-80468-BAP-Bilimsel-Arastirma-Projeleri-SQL-Enjeksiyonu-Zafiyeti"}
+{"cve_id": "CVE-2026-99491", "ts": "2026-12-11T07:02:09Z", "type": "new_poc", "url": "https://github.com/lyFit873/pd2505-oneroot"}
+{"cve_id": "CVE-2025-36911", "ts": "2026-12-11T07:10:37Z", "type": "new_poc", "url": "https://github.com/jvitor211/TheyListen"}

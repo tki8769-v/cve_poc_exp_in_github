@@ -5039,3 +5039,15 @@
 {"cve_id": "CVE-2026-11118", "reason": "prefix_conflict_evidenced", "ts": "2026-12-11T06:45:01Z", "url": "https://github.com/googlesky/CVE-2026-111183", "url_ids": ["CVE-2026-111183"]}
 {"cve_id": "CVE-2026-11118", "reason": "prefix_conflict_evidenced", "ts": "2026-12-11T06:45:01Z", "url": "https://github.com/coboliqcom/cve-2026-111182-orjson-safe-rust", "url_ids": ["CVE-2026-111182"]}
 {"cve_id": "CVE-2026-8697", "reason": "prefix_conflict_evidenced", "ts": "2026-12-11T06:45:08Z", "url": "https://github.com/3j27/jsToWasm-CVE-2026-86974-partial-register-control", "url_ids": ["CVE-2026-86974"]}
+{"cve_id": "CVE-2024-3640", "reason": "prefix_conflict_evidenced", "ts": "2026-12-11T07:06:34Z", "url": "https://github.com/Mr-xn/CVE-2024-36401", "url_ids": ["CVE-2024-36401"]}
+{"cve_id": "CVE-2024-3640", "reason": "prefix_conflict_evidenced", "ts": "2026-12-11T07:06:34Z", "url": "https://github.com/bmth666/GeoServer-Tools-CVE-2024-36401", "url_ids": ["CVE-2024-36401"]}
+{"cve_id": "CVE-2024-3640", "reason": "prefix_conflict_evidenced", "ts": "2026-12-11T07:06:34Z", "url": "https://github.com/bigb0x/CVE-2024-36401", "url_ids": ["CVE-2024-36401"]}
+{"cve_id": "CVE-2024-3640", "reason": "prefix_conflict_evidenced", "ts": "2026-12-11T07:06:34Z", "url": "https://github.com/daniellowrie/CVE-2024-36401-PoC", "url_ids": ["CVE-2024-36401"]}
+{"cve_id": "CVE-2024-3640", "reason": "prefix_conflict_evidenced", "ts": "2026-12-11T07:06:34Z", "url": "https://github.com/0x0d3ad/CVE-2024-36401", "url_ids": ["CVE-2024-36401"]}
+{"cve_id": "CVE-2024-3640", "reason": "prefix_conflict_evidenced", "ts": "2026-12-11T07:06:34Z", "url": "https://github.com/amoy6228/CVE-2024-36401_Geoserver_RCE_POC", "url_ids": ["CVE-2024-36401"]}
+{"cve_id": "CVE-2024-3640", "reason": "prefix_conflict_evidenced", "ts": "2026-12-11T07:06:34Z", "url": "https://github.com/RevoltSecurities/CVE-2024-36401", "url_ids": ["CVE-2024-36401"]}
+{"cve_id": "CVE-2024-3640", "reason": "prefix_conflict_evidenced", "ts": "2026-12-11T07:06:34Z", "url": "https://github.com/punitdarji/GeoServer-CVE-2024-36401", "url_ids": ["CVE-2024-36401"]}
+{"cve_id": "CVE-2024-3640", "reason": "prefix_conflict_evidenced", "ts": "2026-12-11T07:06:34Z", "url": "https://github.com/astr4liteEx/CVE-2024-36401", "url_ids": ["CVE-2024-36401"]}
+{"cve_id": "CVE-2024-3640", "reason": "prefix_conflict_evidenced", "ts": "2026-12-11T07:06:34Z", "url": "https://github.com/funnyDog896/CVE-2024-36401-WoodpeckerPlugin", "url_ids": ["CVE-2024-36401"]}
+{"cve_id": "CVE-2024-3640", "reason": "prefix_conflict_evidenced", "ts": "2026-12-11T07:06:34Z", "url": "https://github.com/basesixtythree/B63-POC-CVE-2024-36401", "url_ids": ["CVE-2024-36401"]}
+{"cve_id": "CVE-2026-7791", "reason": "prefix_conflict_evidenced", "ts": "2026-12-11T07:07:27Z", "url": "https://github.com/googlesky/CVE-2026-77918", "url_ids": ["CVE-2026-77918"]}
