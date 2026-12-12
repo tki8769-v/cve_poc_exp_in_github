@@ -613,6 +613,8 @@
 
 - [https://github.com/Quaerendir/cve-2026-142748-nemesiis-iis2bleed-audit](https://github.com/Quaerendir/cve-2026-142748-nemesiis-iis2bleed-audit) : ![starts](https://img.shields.io/github/stars/Quaerendir/cve-2026-142748-nemesiis-iis2bleed-audit.svg) ![forks](https://img.shields.io/github/forks/Quaerendir/cve-2026-142748-nemesiis-iis2bleed-audit.svg)
 
+- [https://github.com/zeallag/NemesIISChecker](https://github.com/zeallag/NemesIISChecker) : ![starts](https://img.shields.io/github/stars/zeallag/NemesIISChecker.svg) ![forks](https://img.shields.io/github/forks/zeallag/NemesIISChecker.svg)
+
 ## CVE-2026-142700
 
 - [https://github.com/vaibhav1466/CVE-2026-142700](https://github.com/vaibhav1466/CVE-2026-142700) : ![starts](https://img.shields.io/github/stars/vaibhav1466/CVE-2026-142700.svg) ![forks](https://img.shields.io/github/forks/vaibhav1466/CVE-2026-142700.svg)
@@ -3304,6 +3306,7 @@ The HTTP and FTP stream wrappers recognise URL schemes case-insensitively, but e
 - [https://github.com/rahulreddykarne/CVE-2026-127222-sglang](https://github.com/rahulreddykarne/CVE-2026-127222-sglang) : ![starts](https://img.shields.io/github/stars/rahulreddykarne/CVE-2026-127222-sglang.svg) ![forks](https://img.shields.io/github/forks/rahulreddykarne/CVE-2026-127222-sglang.svg)
 
 ## CVE-2026-127148
+> The CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime system performs improper length checking when handling online service packets, resulting in an out-of-bounds write. By sending a specially crafted packet, an unauthenticated remote attacker can exploit this flaw to execute arbitrary code on the affected product.
 
 - [https://github.com/dinosn/cve-2026-127148-poc](https://github.com/dinosn/cve-2026-127148-poc) : ![starts](https://img.shields.io/github/stars/dinosn/cve-2026-127148-poc.svg) ![forks](https://img.shields.io/github/forks/dinosn/cve-2026-127148-poc.svg)
 
@@ -13729,6 +13732,8 @@ The camel-hazelcast component applies a default Hazelcast JavaSerializationFilte
 - [https://github.com/z3r0s6/gogs-private-fork-disclosure-CVE-2026-77918](https://github.com/z3r0s6/gogs-private-fork-disclosure-CVE-2026-77918) : ![starts](https://img.shields.io/github/stars/z3r0s6/gogs-private-fork-disclosure-CVE-2026-77918.svg) ![forks](https://img.shields.io/github/forks/z3r0s6/gogs-private-fork-disclosure-CVE-2026-77918.svg)
 
 - [https://github.com/googlesky/CVE-2026-77918](https://github.com/googlesky/CVE-2026-77918) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-77918.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-77918.svg)
+
+- [https://github.com/z3r0s6/CVE-2026-77918](https://github.com/z3r0s6/CVE-2026-77918) : ![starts](https://img.shields.io/github/stars/z3r0s6/CVE-2026-77918.svg) ![forks](https://img.shields.io/github/forks/z3r0s6/CVE-2026-77918.svg)
 
 ## CVE-2026-77882
 > A deserialization of untrusted data vulnerability was discovered in Lenovo System Update that could allow a local authenticated user to execute code with elevated privileges.

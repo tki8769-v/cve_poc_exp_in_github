@@ -156,6 +156,7 @@ Impact: An attacker could leverage this vulnerability to crash t
 - [https://github.com/pjcampbe11/nemesiis-detection](https://github.com/pjcampbe11/nemesiis-detection) : ![starts](https://img.shields.io/github/stars/pjcampbe11/nemesiis-detection.svg) ![forks](https://img.shields.io/github/forks/pjcampbe11/nemesiis-detection.svg)
 - [https://github.com/romit-on/NemesIIS-CVE-2026-142748-Blue-Team-Threat-Hunting-Lab](https://github.com/romit-on/NemesIIS-CVE-2026-142748-Blue-Team-Threat-Hunting-Lab) : ![starts](https://img.shields.io/github/stars/romit-on/NemesIIS-CVE-2026-142748-Blue-Team-Threat-Hunting-Lab.svg) ![forks](https://img.shields.io/github/forks/romit-on/NemesIIS-CVE-2026-142748-Blue-Team-Threat-Hunting-Lab.svg)
 - [https://github.com/ubais7/NemesIIS-CVE-2026-142748-Windows-Forensics](https://github.com/ubais7/NemesIIS-CVE-2026-142748-Windows-Forensics) : ![starts](https://img.shields.io/github/stars/ubais7/NemesIIS-CVE-2026-142748-Windows-Forensics.svg) ![forks](https://img.shields.io/github/forks/ubais7/NemesIIS-CVE-2026-142748-Windows-Forensics.svg)
+- [https://github.com/zeallag/NemesIISChecker](https://github.com/zeallag/NemesIISChecker) : ![starts](https://img.shields.io/github/stars/zeallag/NemesIISChecker.svg) ![forks](https://img.shields.io/github/forks/zeallag/NemesIISChecker.svg)
 
 ## CVE-2026-143204
 
@@ -269,6 +270,11 @@ multiple stages while cBPF prog is freed immediately by
 ## CVE-2026-77402
 
 - [https://github.com/googlesky/CVE-2026-77402](https://github.com/googlesky/CVE-2026-77402) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-77402.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-77402.svg)
+
+## CVE-2026-77918
+> Gogs through 0.14.4 contains an information disclosure vulnerability that allows authenticated users to view private forks by querying fork listings without per-fork read checks. Attackers with read access to a private base repository can call GET /api/v1/repos/{owner}/{repo}/forks or the Forks web handler to obtain other users&#x27; private fork owners, names, descriptions and clone URLs.
+
+- [https://github.com/z3r0s6/CVE-2026-77918](https://github.com/z3r0s6/CVE-2026-77918) : ![starts](https://img.shields.io/github/stars/z3r0s6/CVE-2026-77918.svg) ![forks](https://img.shields.io/github/forks/z3r0s6/CVE-2026-77918.svg)
 
 ## CVE-2026-84612
 > An authorization issue was addressed with improved access control. This issue is fixed in iOS 26.7 and iPadOS 26.7, iOS 27 and iPadOS 27, macOS Golden Gate 27, macOS Sequoia 15.8, macOS Tahoe 26.7, tvOS 27, visionOS 27, watchOS 27. An app may be able to read persistent device identifiers.

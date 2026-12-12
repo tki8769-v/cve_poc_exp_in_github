@@ -5058,3 +5058,7 @@
 {"cve_id": "CVE-2026-4426", "reason": "prefix_conflict_evidenced", "ts": "2026-12-12T02:43:54Z", "url": "https://github.com/umair-aziz025/CVE-2026-44267", "url_ids": ["CVE-2026-44267"]}
 {"cve_id": "CVE-2026-7458", "reason": "prefix_conflict_evidenced", "ts": "2026-12-12T03:03:12Z", "url": "https://github.com/YounesHfa/CVE-2026-74580", "url_ids": ["CVE-2026-74580"]}
 {"cve_id": "CVE-2026-7458", "reason": "prefix_conflict_evidenced", "ts": "2026-12-12T03:03:12Z", "url": "https://github.com/santoshkalluri/CVE-2026-74583", "url_ids": ["CVE-2026-74583"]}
+{"cve_id": "CVE-2023-2825", "reason": "prefix_conflict_evidenced", "ts": "2026-12-12T03:21:15Z", "url": "https://github.com/duck-sec/CVE-2023-28252-Compiled-exe", "url_ids": ["CVE-2023-28252"]}
+{"cve_id": "CVE-2023-2825", "reason": "prefix_conflict_evidenced", "ts": "2026-12-12T03:21:15Z", "url": "https://github.com/bkstephen/Compiled-PoC-Binary-For-CVE-2023-28252", "url_ids": ["CVE-2023-28252"]}
+{"cve_id": "CVE-2023-2825", "reason": "prefix_conflict_evidenced", "ts": "2026-12-12T03:21:15Z", "url": "https://github.com/Vulmatch/CVE-2023-28252", "url_ids": ["CVE-2023-28252"]}
+{"cve_id": "CVE-2023-2825", "reason": "prefix_conflict_evidenced", "ts": "2026-12-12T03:21:15Z", "url": "https://github.com/Danasuley/CVE-2023-28252-", "url_ids": ["CVE-2023-28252"]}
