@@ -12020,6 +12020,8 @@ Through a series of complex obfuscations, the liblzma build process extracts a p
 
 - [https://github.com/achrafzaryouh/CVE-2024-3094](https://github.com/achrafzaryouh/CVE-2024-3094) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2024-3094.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2024-3094.svg)
 
+- [https://github.com/yyerenburh/xz-cve-2024-3094-audit](https://github.com/yyerenburh/xz-cve-2024-3094-audit) : ![starts](https://img.shields.io/github/stars/yyerenburh/xz-cve-2024-3094-audit.svg) ![forks](https://img.shields.io/github/forks/yyerenburh/xz-cve-2024-3094-audit.svg)
+
 ## CVE-2024-2997
  A vulnerability was found in Bdtask Multi-Store Inventory Management System up to 20240320. It has been declared as problematic. Affected by this vulnerability is an unknown functionality. The manipulation of the argument Category Name/Model Name/Brand Name/Unit Name leads to cross site scripting. The attack can be launched remotely. The exploit has been disclosed to the public and may be used. The associated identifier of this vulnerability is VDB-258199. NOTE: The vendor was contacted early about this disclosure but did not respond in any way.
 
@@ -12591,6 +12593,8 @@ We recommend upgrading past commit f342de4e2f33e0e39165d8639387aa6c19dff660.
 - [https://github.com/ClaraSto/CVE-2024-1086_Ausarbeitung](https://github.com/ClaraSto/CVE-2024-1086_Ausarbeitung) : ![starts](https://img.shields.io/github/stars/ClaraSto/CVE-2024-1086_Ausarbeitung.svg) ![forks](https://img.shields.io/github/forks/ClaraSto/CVE-2024-1086_Ausarbeitung.svg)
 
 - [https://github.com/Vedantk6403/KOOBE-Guard](https://github.com/Vedantk6403/KOOBE-Guard) : ![starts](https://img.shields.io/github/stars/Vedantk6403/KOOBE-Guard.svg) ![forks](https://img.shields.io/github/forks/Vedantk6403/KOOBE-Guard.svg)
+
+- [https://github.com/JashanVirk07/cve-2024-1086-project](https://github.com/JashanVirk07/cve-2024-1086-project) : ![starts](https://img.shields.io/github/stars/JashanVirk07/cve-2024-1086-project.svg) ![forks](https://img.shields.io/github/forks/JashanVirk07/cve-2024-1086-project.svg)
 
 ## CVE-2024-1071
  The Ultimate Member – User Profile, Registration, Login, Member Directory, Content Restriction & Membership Plugin plugin for WordPress is vulnerable to SQL Injection via the 'sorting' parameter in versions 2.1.3 to 2.8.2 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query.  This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database.

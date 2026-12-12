@@ -4692,6 +4692,8 @@ You are recommended to upgrade to version 1.22.0 or later which fixes this issue
 
 - [https://github.com/mim2021/moveit-sqli-lab](https://github.com/mim2021/moveit-sqli-lab) : ![starts](https://img.shields.io/github/stars/mim2021/moveit-sqli-lab.svg) ![forks](https://img.shields.io/github/forks/mim2021/moveit-sqli-lab.svg)
 
+- [https://github.com/Seif-Abdelhamid/moveit-iis-scoper](https://github.com/Seif-Abdelhamid/moveit-iis-scoper) : ![starts](https://img.shields.io/github/stars/Seif-Abdelhamid/moveit-iis-scoper.svg) ![forks](https://img.shields.io/github/forks/Seif-Abdelhamid/moveit-iis-scoper.svg)
+
 ## CVE-2023-34312
  In Tencent QQ through 9.7.8.29039 and TIM through 3.4.7.22084, QQProtect.exe and QQProtectEngine.dll do not validate pointers from inter-process communication, which leads to a write-what-where condition.
 
@@ -5140,6 +5142,8 @@ To prevent these attacks, users are recommended to upgrade to version 5.1.1 or a
 - [https://github.com/TaTrap/Pixel4XL_GPU_TempRoot](https://github.com/TaTrap/Pixel4XL_GPU_TempRoot) : ![starts](https://img.shields.io/github/stars/TaTrap/Pixel4XL_GPU_TempRoot.svg) ![forks](https://img.shields.io/github/forks/TaTrap/Pixel4XL_GPU_TempRoot.svg)
 
 - [https://github.com/fenny-org/cve-2023-33107-pixel5-redfin](https://github.com/fenny-org/cve-2023-33107-pixel5-redfin) : ![starts](https://img.shields.io/github/stars/fenny-org/cve-2023-33107-pixel5-redfin.svg) ![forks](https://img.shields.io/github/forks/fenny-org/cve-2023-33107-pixel5-redfin.svg)
+
+- [https://github.com/lokey0905/nokia34-cve-2023-33107](https://github.com/lokey0905/nokia34-cve-2023-33107) : ![starts](https://img.shields.io/github/stars/lokey0905/nokia34-cve-2023-33107.svg) ![forks](https://img.shields.io/github/forks/lokey0905/nokia34-cve-2023-33107.svg)
 
 ## CVE-2023-33105
  Transient DOS in WLAN Host and Firmware when large number of open authentication frames are sent with an invalid transaction sequence number.

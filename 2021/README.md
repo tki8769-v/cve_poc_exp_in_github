@@ -2323,6 +2323,8 @@
 
 - [https://github.com/Unskilled0ne/reveal](https://github.com/Unskilled0ne/reveal) : ![starts](https://img.shields.io/github/stars/Unskilled0ne/reveal.svg) ![forks](https://img.shields.io/github/forks/Unskilled0ne/reveal.svg)
 
+- [https://github.com/hermanndiamond-jpg/certified-pdf-to-llm-dataset-engine](https://github.com/hermanndiamond-jpg/certified-pdf-to-llm-dataset-engine) : ![starts](https://img.shields.io/github/stars/hermanndiamond-jpg/certified-pdf-to-llm-dataset-engine.svg) ![forks](https://img.shields.io/github/forks/hermanndiamond-jpg/certified-pdf-to-llm-dataset-engine.svg)
+
 ## CVE-2021-42562
  An issue was discovered in CALDERA 2.8.1. It does not properly segregate user privileges, resulting in non-admin users having access to read and modify configuration or other components that should only be accessible by admin users.
 
@@ -3090,6 +3092,8 @@
 - [https://github.com/buonguquaaa/soc-home-lab](https://github.com/buonguquaaa/soc-home-lab) : ![starts](https://img.shields.io/github/stars/buonguquaaa/soc-home-lab.svg) ![forks](https://img.shields.io/github/forks/buonguquaaa/soc-home-lab.svg)
 
 - [https://github.com/oubellaismail/CVE-2021-41773-Lab](https://github.com/oubellaismail/CVE-2021-41773-Lab) : ![starts](https://img.shields.io/github/stars/oubellaismail/CVE-2021-41773-Lab.svg) ![forks](https://img.shields.io/github/forks/oubellaismail/CVE-2021-41773-Lab.svg)
+
+- [https://github.com/Bl00dr4yne/cve-2021-41773-lab](https://github.com/Bl00dr4yne/cve-2021-41773-lab) : ![starts](https://img.shields.io/github/stars/Bl00dr4yne/cve-2021-41773-lab.svg) ![forks](https://img.shields.io/github/forks/Bl00dr4yne/cve-2021-41773-lab.svg)
 
 ## CVE-2021-41753
  A denial-of-service attack in WPA2, and WPA3-SAE authentication methods in D-Link DIR-X1560, v1.04B04, and DIR-X6060, v1.11B04 allows a remote unauthenticated attacker to disconnect a wireless client via sending specific spoofed SAE authentication frames.

@@ -659,6 +659,8 @@
 
 - [https://github.com/cveForge/CVE-2015-3306](https://github.com/cveForge/CVE-2015-3306) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2015-3306.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2015-3306.svg)
 
+- [https://github.com/RootedByVivek/kenobi-thm-writeup](https://github.com/RootedByVivek/kenobi-thm-writeup) : ![starts](https://img.shields.io/github/stars/RootedByVivek/kenobi-thm-writeup.svg) ![forks](https://img.shields.io/github/forks/RootedByVivek/kenobi-thm-writeup.svg)
+
 ## CVE-2015-3256
  PolicyKit (aka polkit) before 0.113 allows local users to cause a denial of service (memory corruption and polkitd daemon crash) and possibly gain privileges via unspecified vectors, related to "javascript rule evaluation."
 
