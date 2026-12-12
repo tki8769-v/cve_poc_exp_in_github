@@ -5051,3 +5051,8 @@
 {"cve_id": "CVE-2024-3640", "reason": "prefix_conflict_evidenced", "ts": "2026-12-11T07:06:34Z", "url": "https://github.com/funnyDog896/CVE-2024-36401-WoodpeckerPlugin", "url_ids": ["CVE-2024-36401"]}
 {"cve_id": "CVE-2024-3640", "reason": "prefix_conflict_evidenced", "ts": "2026-12-11T07:06:34Z", "url": "https://github.com/basesixtythree/B63-POC-CVE-2024-36401", "url_ids": ["CVE-2024-36401"]}
 {"cve_id": "CVE-2026-7791", "reason": "prefix_conflict_evidenced", "ts": "2026-12-11T07:07:27Z", "url": "https://github.com/googlesky/CVE-2026-77918", "url_ids": ["CVE-2026-77918"]}
+{"cve_id": "CVE-2026-6327", "reason": "prefix_conflict_evidenced", "ts": "2026-12-12T02:39:49Z", "url": "https://github.com/HORKimhab/CVE-2026-63277", "url_ids": ["CVE-2026-63277"]}
+{"cve_id": "CVE-2026-2603", "reason": "prefix_conflict_evidenced", "ts": "2026-12-12T02:42:48Z", "url": "https://github.com/InertFluid/sk-cve-2026-26030-lab", "url_ids": ["CVE-2026-26030"]}
+{"cve_id": "CVE-2026-4255", "reason": "prefix_conflict_evidenced", "ts": "2026-12-12T02:43:48Z", "url": "https://github.com/joaovicdev/EXPLOIT-CVE-2026-42559", "url_ids": ["CVE-2026-42559"]}
+{"cve_id": "CVE-2026-4426", "reason": "prefix_conflict_evidenced", "ts": "2026-12-12T02:43:54Z", "url": "https://github.com/joshuavanderpoll/CVE-2026-44262", "url_ids": ["CVE-2026-44262"]}
+{"cve_id": "CVE-2026-4426", "reason": "prefix_conflict_evidenced", "ts": "2026-12-12T02:43:54Z", "url": "https://github.com/umair-aziz025/CVE-2026-44267", "url_ids": ["CVE-2026-44267"]}
