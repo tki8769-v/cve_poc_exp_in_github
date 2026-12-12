@@ -850,38 +850,47 @@
 - [https://github.com/googlesky/CVE-2026-140095](https://github.com/googlesky/CVE-2026-140095) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-140095.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-140095.svg)
 
 ## CVE-2026-140010
+> HTML Minifier Next is a configurable HTML minifier and the enhanced successor to HTML Minifier. Prior to html-minifier-next 9.1.2, and from html-minifier 3.1.1 until 5.0.1, minify() in src/htmlminifier.js uses ambiguous regular expressions that can repeatedly rescan ignored or custom-fragment content. The ignoreCustomFragments whitespace-splitting variant dates to html-minifier 3.1.1, while html-minifier 5.0.0 carries both that variant and the RE_LAST_HTML_TAG variant used for htmlmin:ignore con
 
 - [https://github.com/googlesky/CVE-2026-140010](https://github.com/googlesky/CVE-2026-140010) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-140010.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-140010.svg)
 
 ## CVE-2026-140009
+> ws is an open source WebSocket client and server for Node.js. Prior to 5.2.8, 6.2.7, 7.5.14, and 8.23.0, a malicious WebSocket peer can send Ping frames while stopping reads, causing ws to generate and buffer automatic Pong responses without a pending-response bound. The queued Pong frames can exhaust process memory and terminate the application; disabling autoPong where available or combining rate limiting with heartbeats mitigates the issue. This issue is fixed in versions 5.2.8, 6.2.7, 7.5.14
 
 - [https://github.com/googlesky/CVE-2026-140009](https://github.com/googlesky/CVE-2026-140009) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-140009.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-140009.svg)
 
 ## CVE-2026-140008
+> minimatch is a minimal matching utility for converting glob expressions into JavaScript RegExp objects. From 11.0.0 until 11.0.7, mergeRows() in src/index.ts repeatedly copies and joins an entire pattern row while iterating each wildcard position, causing quadratic compilation time for long wildcard-only path patterns even when only one row exists. An attacker who can supply uncached patterns to new Minimatch or another compiling entry point can block the JavaScript event loop and cause a denial
 
 - [https://github.com/googlesky/CVE-2026-140008](https://github.com/googlesky/CVE-2026-140008) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-140008.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-140008.svg)
 
 ## CVE-2026-140005
+> websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.0, pong payloads are used directly as property names in an ordinary JavaScript callback object, allowing inherited Object properties to be selected even when no matching ping callback was registered. An unauthenticated remote peer can send a pong whose payload names a property such as __proto__ or hasOwnProperty, causing the driver to call a non-callback value or an unbound built-in method and crash th
 
 - [https://github.com/googlesky/CVE-2026-140005](https://github.com/googlesky/CVE-2026-140005) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-140005.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-140005.svg)
 
 ## CVE-2026-140004
+> websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.0, a bug in the draft75 and draft76 message parser mishandles a short crafted byte sequence. An unauthenticated remote client can send this sequence over a legacy WebSocket connection, causing a received message to be emitted twice or causing the server process to crash. This issue is fixed in version 0.8.0.
 
 - [https://github.com/googlesky/CVE-2026-140004](https://github.com/googlesky/CVE-2026-140004) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-140004.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-140004.svg)
 
 ## CVE-2026-140003
+> websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.0, the draft76 handshake parser derives integers from Sec-WebSocket-Key1 and Sec-WebSocket-Key2 by extracting digits and dividing by the number of spaces, then writes the results as unsigned 32-bit values. An unauthenticated remote client can supply a key whose derived value exceeds 32 bits, causing a Buffer range exception that crashes the process on Node.js v22 and below. This issue is fixed in versi
 
 - [https://github.com/googlesky/CVE-2026-140003](https://github.com/googlesky/CVE-2026-140003) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-140003.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-140003.svg)
 
 ## CVE-2026-140002
+> websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.1, receiving a WebSocket close frame moves the driver into a state where the parser no longer consumes input, but a half-open TCP client can continue sending bytes that the driver buffers in memory. An unauthenticated remote client can send one close frame, keep its side of the connection open, and stream data indefinitely until the server exhausts memory and crashes. This issue is fixed in version 0.8
 
 - [https://github.com/googlesky/CVE-2026-140002](https://github.com/googlesky/CVE-2026-140002) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-140002.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-140002.svg)
 
 ## CVE-2026-140001
+> websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.1, the fragmented-message buffer stores every received frame payload, including zero-length Buffer objects, until a final fragment arrives. An unauthenticated remote client can keep one message unfinished while sending an indefinite stream of zero-length continuation frames, causing the fragment array to grow until the Node.js process exhausts heap memory and crashes. This issue is fixed in version 0.8
 
 - [https://github.com/googlesky/CVE-2026-140001](https://github.com/googlesky/CVE-2026-140001) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-140001.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-140001.svg)
 
 ## CVE-2026-139996
+> React Router is a router for React. From 7.0.0 until 7.18.5 and 8.5.1, React Router Framework mode contains a prototype pollution vulnerability in data deserialization. Processing attacker-controlled serialized data through the affected decoder may interfere with application behavior, potentially compromising application integrity or availability. This issue is fixed in versions 7.18.5 and 8.5.1.
 
 - [https://github.com/googlesky/CVE-2026-139996](https://github.com/googlesky/CVE-2026-139996) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-139996.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-139996.svg)
 
