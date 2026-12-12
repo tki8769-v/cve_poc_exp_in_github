@@ -100,6 +100,7 @@ Through a series of complex obfuscations, the liblzma build process extracts a p
 
 ## CVE-2026-111182
 
+- [https://github.com/dexteon/CVE-2026-111182-poc](https://github.com/dexteon/CVE-2026-111182-poc) : ![starts](https://img.shields.io/github/stars/dexteon/CVE-2026-111182-poc.svg) ![forks](https://img.shields.io/github/forks/dexteon/CVE-2026-111182-poc.svg)
 - [https://github.com/hashgraph-online/orjson-unpatched-rce](https://github.com/hashgraph-online/orjson-unpatched-rce) : ![starts](https://img.shields.io/github/stars/hashgraph-online/orjson-unpatched-rce.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/orjson-unpatched-rce.svg)
 
 ## CVE-2026-112706
@@ -181,6 +182,7 @@ Header field.
 - [https://github.com/muba76ma/cve-2026-139281-linux-ipv6-firewall-bypass](https://github.com/muba76ma/cve-2026-139281-linux-ipv6-firewall-bypass) : ![starts](https://img.shields.io/github/stars/muba76ma/cve-2026-139281-linux-ipv6-firewall-bypass.svg) ![forks](https://img.shields.io/github/forks/muba76ma/cve-2026-139281-linux-ipv6-firewall-bypass.svg)
 
 ## CVE-2026-140097
+> Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external:&lt;suffix&gt; and __vite-optional-peer-dep:&lt;suffix&gt; virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to the server.fs module allow list and can
 
 - [https://github.com/hashgraph-online/cve-2026-140097-vite-dev-server-rce](https://github.com/hashgraph-online/cve-2026-140097-vite-dev-server-rce) : ![starts](https://img.shields.io/github/stars/hashgraph-online/cve-2026-140097-vite-dev-server-rce.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/cve-2026-140097-vite-dev-server-rce.svg)
 
@@ -356,6 +358,10 @@ Header field.
 ## CVE-2026-150649
 
 - [https://github.com/hashgraph-online/letta-150649-default-database](https://github.com/hashgraph-online/letta-150649-default-database) : ![starts](https://img.shields.io/github/stars/hashgraph-online/letta-150649-default-database.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/letta-150649-default-database.svg)
+
+## CVE-2026-150683
+
+- [https://github.com/googlesky/CVE-2026-150683](https://github.com/googlesky/CVE-2026-150683) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-150683.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-150683.svg)
 
 ## CVE-2026-18407
 
