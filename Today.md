@@ -8,6 +8,10 @@
 
 - [https://github.com/efekirbas/CVE-2023-44487-PoC](https://github.com/efekirbas/CVE-2023-44487-PoC) : ![starts](https://img.shields.io/github/stars/efekirbas/CVE-2023-44487-PoC.svg) ![forks](https://img.shields.io/github/forks/efekirbas/CVE-2023-44487-PoC.svg)
 
+## CVE-2024-4320
+
+- [https://github.com/hjpark02/CVE-2024-4320](https://github.com/hjpark02/CVE-2024-4320) : ![starts](https://img.shields.io/github/stars/hjpark02/CVE-2024-4320.svg) ![forks](https://img.shields.io/github/forks/hjpark02/CVE-2024-4320.svg)
+
 ## CVE-2025-54068
 
 - [https://github.com/hashgraph-online/cve-2025-54068-livewire-kleptoparasite](https://github.com/hashgraph-online/cve-2025-54068-livewire-kleptoparasite) : ![starts](https://img.shields.io/github/stars/hashgraph-online/cve-2025-54068-livewire-kleptoparasite.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/cve-2025-54068-livewire-kleptoparasite.svg)
@@ -70,6 +74,11 @@ Impact: An attacker could leverage this vulnerability to crash t
 
 - [https://github.com/PatyManuCryBone/CVE-2026-123158-SSHole](https://github.com/PatyManuCryBone/CVE-2026-123158-SSHole) : ![starts](https://img.shields.io/github/stars/PatyManuCryBone/CVE-2026-123158-SSHole.svg) ![forks](https://img.shields.io/github/forks/PatyManuCryBone/CVE-2026-123158-SSHole.svg)
 
+## CVE-2026-125350
+> Use after free in XML in Google Chrome prior to 157.0.8103.50 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)
+
+- [https://github.com/achrafzaryouh/CVE-2026-125350](https://github.com/achrafzaryouh/CVE-2026-125350) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-125350.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-125350.svg)
+
 ## CVE-2026-125690
 
 - [https://github.com/BLuef0x27/teamviewer-RCE](https://github.com/BLuef0x27/teamviewer-RCE) : ![starts](https://img.shields.io/github/stars/BLuef0x27/teamviewer-RCE.svg) ![forks](https://img.shields.io/github/forks/BLuef0x27/teamviewer-RCE.svg)
@@ -131,6 +140,7 @@ Impact: An attacker could leverage this vulnerability to crash t
 - [https://github.com/Iaramsri/NemesIIS-CVE-2026-142748](https://github.com/Iaramsri/NemesIIS-CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/Iaramsri/NemesIIS-CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/Iaramsri/NemesIIS-CVE-2026-142748.svg)
 - [https://github.com/Jacked-cpu/NemesIIS](https://github.com/Jacked-cpu/NemesIIS) : ![starts](https://img.shields.io/github/stars/Jacked-cpu/NemesIIS.svg) ![forks](https://img.shields.io/github/forks/Jacked-cpu/NemesIIS.svg)
 - [https://github.com/Lulztigre/nemesiis-CVE-2026-142748](https://github.com/Lulztigre/nemesiis-CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/Lulztigre/nemesiis-CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/Lulztigre/nemesiis-CVE-2026-142748.svg)
+- [https://github.com/Quaerendir/cve-2026-142748-nemesiis-iis2bleed-audit](https://github.com/Quaerendir/cve-2026-142748-nemesiis-iis2bleed-audit) : ![starts](https://img.shields.io/github/stars/Quaerendir/cve-2026-142748-nemesiis-iis2bleed-audit.svg) ![forks](https://img.shields.io/github/forks/Quaerendir/cve-2026-142748-nemesiis-iis2bleed-audit.svg)
 - [https://github.com/R2600G/iis-dotnet-patch-verify](https://github.com/R2600G/iis-dotnet-patch-verify) : ![starts](https://img.shields.io/github/stars/R2600G/iis-dotnet-patch-verify.svg) ![forks](https://img.shields.io/github/forks/R2600G/iis-dotnet-patch-verify.svg)
 - [https://github.com/Ramikan/Nemesiis-exploit-code](https://github.com/Ramikan/Nemesiis-exploit-code) : ![starts](https://img.shields.io/github/stars/Ramikan/Nemesiis-exploit-code.svg) ![forks](https://img.shields.io/github/forks/Ramikan/Nemesiis-exploit-code.svg)
 - [https://github.com/ZSHYSRC/POC_CVE-2026-142748](https://github.com/ZSHYSRC/POC_CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/ZSHYSRC/POC_CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/ZSHYSRC/POC_CVE-2026-142748.svg)

@@ -611,6 +611,8 @@
 
 - [https://github.com/ubais7/NemesIIS-CVE-2026-142748-Windows-Forensics](https://github.com/ubais7/NemesIIS-CVE-2026-142748-Windows-Forensics) : ![starts](https://img.shields.io/github/stars/ubais7/NemesIIS-CVE-2026-142748-Windows-Forensics.svg) ![forks](https://img.shields.io/github/forks/ubais7/NemesIIS-CVE-2026-142748-Windows-Forensics.svg)
 
+- [https://github.com/Quaerendir/cve-2026-142748-nemesiis-iis2bleed-audit](https://github.com/Quaerendir/cve-2026-142748-nemesiis-iis2bleed-audit) : ![starts](https://img.shields.io/github/stars/Quaerendir/cve-2026-142748-nemesiis-iis2bleed-audit.svg) ![forks](https://img.shields.io/github/forks/Quaerendir/cve-2026-142748-nemesiis-iis2bleed-audit.svg)
+
 ## CVE-2026-142700
 
 - [https://github.com/vaibhav1466/CVE-2026-142700](https://github.com/vaibhav1466/CVE-2026-142700) : ![starts](https://img.shields.io/github/stars/vaibhav1466/CVE-2026-142700.svg) ![forks](https://img.shields.io/github/forks/vaibhav1466/CVE-2026-142700.svg)
@@ -3746,6 +3748,8 @@ This vulnerability was patched on 10 October 2026, and no customer action is nee
 - [https://github.com/cveForge/CVE-2026-125350](https://github.com/cveForge/CVE-2026-125350) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-125350.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-125350.svg)
 
 - [https://github.com/carlosmenezes0209-rgb/CVE-2026-125350-poc](https://github.com/carlosmenezes0209-rgb/CVE-2026-125350-poc) : ![starts](https://img.shields.io/github/stars/carlosmenezes0209-rgb/CVE-2026-125350-poc.svg) ![forks](https://img.shields.io/github/forks/carlosmenezes0209-rgb/CVE-2026-125350-poc.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-125350](https://github.com/achrafzaryouh/CVE-2026-125350) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-125350.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-125350.svg)
 
 ## CVE-2026-125294
 > The Nexter Blocks Pro plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 5.0.10 via the `tpgb_ajax_register_user()` function. This is due to a byte-level denylist on the `tpgb_acf_key[]` and `tpgb_acf[]` parameters that fails to block Unicode look-alike characters — such as U+1E87 and U+00E7 in a key like `ẇp_çapabilities` — whose UTF-8 byte sequences do not match any ASCII-based pattern check, while the database&#x27;s default accent-insensitive collatio
@@ -65117,6 +65121,8 @@ The specific flaw exists within the integral-dialog-page.html file. When parsing
  A remote code execution (RCE) vulnerability exists in the '/install_extension' endpoint of the parisneo/lollms-webui application, specifically within the `@router.post("/install_extension")` route handler. The vulnerability arises due to improper handling of the `name` parameter in the `ExtensionBuilder().build_extension()` method, which allows for local file inclusion (LFI) leading to arbitrary code execution. An attacker can exploit this vulnerability by crafting a malicious `name` parameter that causes the server to load and execute a `__init__.py` file from an arbitrary location, such as the upload directory for discussions. This vulnerability affects the latest version of parisneo/lollms-webui and can lead to remote code execution without requiring user interaction, especially when the application is exposed to an external endpoint or operated in headless mode.
 
 - [https://github.com/bolkv/CVE-2024-4320](https://github.com/bolkv/CVE-2024-4320) : ![starts](https://img.shields.io/github/stars/bolkv/CVE-2024-4320.svg) ![forks](https://img.shields.io/github/forks/bolkv/CVE-2024-4320.svg)
+
+- [https://github.com/hjpark02/CVE-2024-4320](https://github.com/hjpark02/CVE-2024-4320) : ![starts](https://img.shields.io/github/stars/hjpark02/CVE-2024-4320.svg) ![forks](https://img.shields.io/github/forks/hjpark02/CVE-2024-4320.svg)
 
 ## CVE-2024-4309
  SQL injection vulnerability in HubBank affecting version 1.0.2. This vulnerability could allow an attacker to send a specially crafted SQL query to the database through different endpoints (/user/transaction.php?id=1, /user/credit-debit_transaction.php?id=1,/user/view_transaction. php?id=1 and  /user/viewloantrans.php?id=1, id parameter) and retrieve the information stored in the database.

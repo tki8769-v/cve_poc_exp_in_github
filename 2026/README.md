@@ -610,6 +610,8 @@
 
 - [https://github.com/ubais7/NemesIIS-CVE-2026-142748-Windows-Forensics](https://github.com/ubais7/NemesIIS-CVE-2026-142748-Windows-Forensics) : ![starts](https://img.shields.io/github/stars/ubais7/NemesIIS-CVE-2026-142748-Windows-Forensics.svg) ![forks](https://img.shields.io/github/forks/ubais7/NemesIIS-CVE-2026-142748-Windows-Forensics.svg)
 
+- [https://github.com/Quaerendir/cve-2026-142748-nemesiis-iis2bleed-audit](https://github.com/Quaerendir/cve-2026-142748-nemesiis-iis2bleed-audit) : ![starts](https://img.shields.io/github/stars/Quaerendir/cve-2026-142748-nemesiis-iis2bleed-audit.svg) ![forks](https://img.shields.io/github/forks/Quaerendir/cve-2026-142748-nemesiis-iis2bleed-audit.svg)
+
 ## CVE-2026-142700
 
 - [https://github.com/vaibhav1466/CVE-2026-142700](https://github.com/vaibhav1466/CVE-2026-142700) : ![starts](https://img.shields.io/github/stars/vaibhav1466/CVE-2026-142700.svg) ![forks](https://img.shields.io/github/forks/vaibhav1466/CVE-2026-142700.svg)
@@ -3745,6 +3747,8 @@ This vulnerability was patched on 10 October 2026, and no customer action is nee
 - [https://github.com/cveForge/CVE-2026-125350](https://github.com/cveForge/CVE-2026-125350) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-125350.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-125350.svg)
 
 - [https://github.com/carlosmenezes0209-rgb/CVE-2026-125350-poc](https://github.com/carlosmenezes0209-rgb/CVE-2026-125350-poc) : ![starts](https://img.shields.io/github/stars/carlosmenezes0209-rgb/CVE-2026-125350-poc.svg) ![forks](https://img.shields.io/github/forks/carlosmenezes0209-rgb/CVE-2026-125350-poc.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-125350](https://github.com/achrafzaryouh/CVE-2026-125350) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-125350.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-125350.svg)
 
 ## CVE-2026-125294
 > The Nexter Blocks Pro plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 5.0.10 via the `tpgb_ajax_register_user()` function. This is due to a byte-level denylist on the `tpgb_acf_key[]` and `tpgb_acf[]` parameters that fails to block Unicode look-alike characters — such as U+1E87 and U+00E7 in a key like `ẇp_çapabilities` — whose UTF-8 byte sequences do not match any ASCII-based pattern check, while the database&#x27;s default accent-insensitive collatio

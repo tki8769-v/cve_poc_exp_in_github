@@ -11364,6 +11364,8 @@ The specific flaw exists within the integral-dialog-page.html file. When parsing
 
 - [https://github.com/bolkv/CVE-2024-4320](https://github.com/bolkv/CVE-2024-4320) : ![starts](https://img.shields.io/github/stars/bolkv/CVE-2024-4320.svg) ![forks](https://img.shields.io/github/forks/bolkv/CVE-2024-4320.svg)
 
+- [https://github.com/hjpark02/CVE-2024-4320](https://github.com/hjpark02/CVE-2024-4320) : ![starts](https://img.shields.io/github/stars/hjpark02/CVE-2024-4320.svg) ![forks](https://img.shields.io/github/forks/hjpark02/CVE-2024-4320.svg)
+
 ## CVE-2024-4309
  SQL injection vulnerability in HubBank affecting version 1.0.2. This vulnerability could allow an attacker to send a specially crafted SQL query to the database through different endpoints (/user/transaction.php?id=1, /user/credit-debit_transaction.php?id=1,/user/view_transaction. php?id=1 and  /user/viewloantrans.php?id=1, id parameter) and retrieve the information stored in the database.
 
