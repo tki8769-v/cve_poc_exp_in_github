@@ -940,6 +940,8 @@
 
 - [https://github.com/capivara-research/CVE-2026-139978](https://github.com/capivara-research/CVE-2026-139978) : ![starts](https://img.shields.io/github/stars/capivara-research/CVE-2026-139978.svg) ![forks](https://img.shields.io/github/forks/capivara-research/CVE-2026-139978.svg)
 
+- [https://github.com/capivara-research/GHSA-jpc4-w9r8-43j3](https://github.com/capivara-research/GHSA-jpc4-w9r8-43j3) : ![starts](https://img.shields.io/github/stars/capivara-research/GHSA-jpc4-w9r8-43j3.svg) ![forks](https://img.shields.io/github/forks/capivara-research/GHSA-jpc4-w9r8-43j3.svg)
+
 ## CVE-2026-139877
 > mysql2 before 3.25.0 contains an sql injection vulnerability in Connection.format() and Connection.escape() because quotes are always backslash-escaped regardless of session SQL mode. When NO_BACKSLASH_ESCAPES is enabled, attackers can pass crafted values through ? placeholders in connection.query() to close string literals and append SQL, disclosing or modifying data.
 
@@ -5086,10 +5088,20 @@ Impact: This vulnerability allows a remote, unauthenticated att
 - [https://github.com/cveForge/CVE-2026-118899](https://github.com/cveForge/CVE-2026-118899) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-118899.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-118899.svg)
 
 ## CVE-2026-118788
+> Improper input validation in the virtqueue handling of
+NXP rpmsg-lite before v5.6.0 may allow a compromised peer core to supply
+invalid shared-memory descriptor data, potentially resulting in out-of-bounds
+memory access, denial of service, or code execution on the receiving core.
+Software version 26.12.00-pvw2 has fixed this issue.
 
 - [https://github.com/D7EAD/CVE-2026-118788](https://github.com/D7EAD/CVE-2026-118788) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-118788.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-118788.svg)
 
 ## CVE-2026-118787
+> A time-of-check to time-of-use (TOCTOU) race condition in
+NXP rpmsg-lite before v5.6.0 may allow a compromised peer core to modify
+message-handling state held in shared memory, potentially resulting in
+out-of-bounds memory access, denial of service, or memory corruption on the
+receiving core. Software version 26.12.00-pvw2 has fixed this issue.
 
 - [https://github.com/D7EAD/CVE-2026-118787](https://github.com/D7EAD/CVE-2026-118787) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-118787.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-118787.svg)
 
@@ -21847,6 +21859,8 @@ issue, as the affected code is outside the OpenSSL FIPS module boundary.
 
 - [https://github.com/ashrafzaryouh/CVE-2026-45447](https://github.com/ashrafzaryouh/CVE-2026-45447) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-45447.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-45447.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-45447](https://github.com/achrafzaryouh/CVE-2026-45447) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-45447.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-45447.svg)
+
 ## CVE-2026-45401
  Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Prior to 0.9.5, the validate_url() function in backend/open_webui/retrieval/web/utils.py only validates the initial URL submitted by the caller. The HTTP clients used downstream (sync requests, async aiohttp, langchain's WebBaseLoader) follow HTTP 3xx redirects by default and do not re-validate the redirect target against the private-IP / metadata-IP block list. Any authenticated user can therefore submit a public URL that 302-redirects to an internal address (e.g. 127.0.0.1, 169.254.169.254, RFC1918) and read the internal response body via the /api/v1/retrieval/process/web endpoint, the /api/v1/images/... endpoints, the /api/chat/completions endpoint with an image_url content part, and any other route that calls these helpers. This vulnerability is fixed in 0.9.5.
 
@@ -32390,6 +32404,8 @@ Cisco recommends that customers upgrade to the fixed software that is documented
 - [https://github.com/HORKimhab/CVE-2026-20245](https://github.com/HORKimhab/CVE-2026-20245) : ![starts](https://img.shields.io/github/stars/HORKimhab/CVE-2026-20245.svg) ![forks](https://img.shields.io/github/forks/HORKimhab/CVE-2026-20245.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-20245](https://github.com/ashrafzaryouh/CVE-2026-20245) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-20245.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-20245.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-20245](https://github.com/achrafzaryouh/CVE-2026-20245) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-20245.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-20245.svg)
 
 ## CVE-2026-20230
  A vulnerability in Cisco Unified Communications Manager (Unified CM) and Cisco Unified Communications Manager Session Management Edition (Unified CM SME) could allow an unauthenticated, remote attacker to conduct server-side request forgery (SSRF) attacks through an affected device.
@@ -64546,6 +64562,8 @@ In the event an attacker has already gained network access, they could exploit t
 - [https://github.com/CKevens/CVE-2024-6387](https://github.com/CKevens/CVE-2024-6387) : ![starts](https://img.shields.io/github/stars/CKevens/CVE-2024-6387.svg) ![forks](https://img.shields.io/github/forks/CKevens/CVE-2024-6387.svg)
 
 - [https://github.com/GabrieleDattile/CVE-2024-6387](https://github.com/GabrieleDattile/CVE-2024-6387) : ![starts](https://img.shields.io/github/stars/GabrieleDattile/CVE-2024-6387.svg) ![forks](https://img.shields.io/github/forks/GabrieleDattile/CVE-2024-6387.svg)
+
+- [https://github.com/jocker2410/sshd-version-auditor](https://github.com/jocker2410/sshd-version-auditor) : ![starts](https://img.shields.io/github/stars/jocker2410/sshd-version-auditor.svg) ![forks](https://img.shields.io/github/forks/jocker2410/sshd-version-auditor.svg)
 
 ## CVE-2024-6386
  The WPML plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 4.6.12 via Twig Server-Side Template Injection. This is due to missing input validation and sanitization on the render function. This makes it possible for authenticated attackers, with Contributor-level access and above, to execute code on the server.

@@ -17038,3 +17038,8 @@
 {"cve_id": "CVE-2026-147536", "ts": "2026-12-13T09:15:33Z", "type": "new_poc", "url": "https://github.com/mda1r/CVE-2026-147536"}
 {"cve_id": "CVE-2026-99490", "ts": "2026-12-13T09:15:45Z", "type": "new_poc", "url": "https://github.com/Yunnijian/CVE-2026-99490"}
 {"cve_id": "CVE-2026-34156", "ts": "2026-12-13T09:20:58Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-34156"}
+{"cve_id": "CVE-2026-99597", "ts": "2026-12-13T09:29:54Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-99597", "ts": "2026-12-13T09:34:49Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2024-6387", "ts": "2026-12-13T09:37:15Z", "type": "new_poc", "url": "https://github.com/jocker2410/sshd-version-auditor"}
+{"cve_id": "CVE-2026-20245", "ts": "2026-12-13T09:46:05Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-20245"}
+{"cve_id": "CVE-2026-45447", "ts": "2026-12-13T09:47:07Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-45447"}

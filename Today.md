@@ -11,6 +11,11 @@
 
 - [https://github.com/prasanna3072/cve-2024-21626-project](https://github.com/prasanna3072/cve-2024-21626-project) : ![starts](https://img.shields.io/github/stars/prasanna3072/cve-2024-21626-project.svg) ![forks](https://img.shields.io/github/forks/prasanna3072/cve-2024-21626-project.svg)
 
+## CVE-2024-6387
+> A security regression (CVE-2006-5051) was discovered in OpenSSH&#x27;s server (sshd). There is a race condition which can lead sshd to handle some signals in an unsafe manner. An unauthenticated, remote attacker may be able to trigger it by failing to authenticate within a set time period.
+
+- [https://github.com/jocker2410/sshd-version-auditor](https://github.com/jocker2410/sshd-version-auditor) : ![starts](https://img.shields.io/github/stars/jocker2410/sshd-version-auditor.svg) ![forks](https://img.shields.io/github/forks/jocker2410/sshd-version-auditor.svg)
+
 ## CVE-2026-107007
 
 - [https://github.com/M8seven/cve-2026-107007-urbackup-restore-token-permissions](https://github.com/M8seven/cve-2026-107007-urbackup-restore-token-permissions) : ![starts](https://img.shields.io/github/stars/M8seven/cve-2026-107007-urbackup-restore-token-permissions.svg) ![forks](https://img.shields.io/github/forks/M8seven/cve-2026-107007-urbackup-restore-token-permissions.svg)
@@ -36,6 +41,11 @@
 
 - [https://github.com/dexteon/CVE-2026-137827-poc](https://github.com/dexteon/CVE-2026-137827-poc) : ![starts](https://img.shields.io/github/stars/dexteon/CVE-2026-137827-poc.svg) ![forks](https://img.shields.io/github/forks/dexteon/CVE-2026-137827-poc.svg)
 - [https://github.com/dexteon/cve-2026-137827-apache-http2-poc](https://github.com/dexteon/cve-2026-137827-apache-http2-poc) : ![starts](https://img.shields.io/github/stars/dexteon/cve-2026-137827-apache-http2-poc.svg) ![forks](https://img.shields.io/github/forks/dexteon/cve-2026-137827-apache-http2-poc.svg)
+
+## CVE-2026-139978
+> A vulnerability was determined in Statamic CMS up to 6.43.1. This issue affects the function Upload of the file src/Http/Controllers/CP/Fieldtypes/FilesFieldtypeController.php of the component Control Panel Files Fieldtype Handler. This manipulation causes missing authorization. The attack can be initiated remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.
+
+- [https://github.com/capivara-research/GHSA-jpc4-w9r8-43j3](https://github.com/capivara-research/GHSA-jpc4-w9r8-43j3) : ![starts](https://img.shields.io/github/stars/capivara-research/GHSA-jpc4-w9r8-43j3.svg) ![forks](https://img.shields.io/github/forks/capivara-research/GHSA-jpc4-w9r8-43j3.svg)
 
 ## CVE-2026-140097
 > Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external:&lt;suffix&gt; and __vite-optional-peer-dep:&lt;suffix&gt; virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to the server.fs module allow list and can
@@ -70,9 +80,17 @@
 
 - [https://github.com/googlesky/CVE-2026-150674](https://github.com/googlesky/CVE-2026-150674) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-150674.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-150674.svg)
 
+## CVE-2026-20245
+
+- [https://github.com/achrafzaryouh/CVE-2026-20245](https://github.com/achrafzaryouh/CVE-2026-20245) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-20245.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-20245.svg)
+
 ## CVE-2026-34156
 
 - [https://github.com/achrafzaryouh/CVE-2026-34156](https://github.com/achrafzaryouh/CVE-2026-34156) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-34156.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-34156.svg)
+
+## CVE-2026-45447
+
+- [https://github.com/achrafzaryouh/CVE-2026-45447](https://github.com/achrafzaryouh/CVE-2026-45447) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-45447.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-45447.svg)
 
 ## CVE-2026-72002
 
