@@ -5068,3 +5068,7 @@
 {"cve_id": "CVE-2024-5742", "reason": "prefix_conflict_evidenced", "ts": "2026-12-13T09:26:00Z", "url": "https://github.com/ahrixia/CVE-2024-57427", "url_ids": ["CVE-2024-57427"]}
 {"cve_id": "CVE-2024-5742", "reason": "prefix_conflict_evidenced", "ts": "2026-12-13T09:26:00Z", "url": "https://github.com/ahrixia/CVE-2024-57429", "url_ids": ["CVE-2024-57429"]}
 {"cve_id": "CVE-2024-5742", "reason": "prefix_conflict_evidenced", "ts": "2026-12-13T09:26:00Z", "url": "https://github.com/ahrixia/CVE-2024-57428", "url_ids": ["CVE-2024-57428"]}
+{"cve_id": "CVE-2026-12528", "reason": "prefix_conflict_evidenced", "ts": "2026-12-13T10:01:02Z", "url": "https://github.com/LLCForge/CVE-2026-125283", "url_ids": ["CVE-2026-125283"]}
+{"cve_id": "CVE-2026-12528", "reason": "prefix_conflict_evidenced", "ts": "2026-12-13T10:01:02Z", "url": "https://github.com/cveForge/CVE-2026-125283", "url_ids": ["CVE-2026-125283"]}
+{"cve_id": "CVE-2022-4063", "reason": "prefix_conflict_evidenced", "ts": "2026-12-13T10:01:23Z", "url": "https://github.com/mbadanoiu/CVE-2022-40635", "url_ids": ["CVE-2022-40635"]}
+{"cve_id": "CVE-2022-4063", "reason": "prefix_conflict_evidenced", "ts": "2026-12-13T10:01:23Z", "url": "https://github.com/mbadanoiu/CVE-2022-40634", "url_ids": ["CVE-2022-40634"]}

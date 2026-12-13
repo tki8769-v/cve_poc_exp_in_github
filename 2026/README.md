@@ -712,6 +712,8 @@
 
 - [https://github.com/therealgulltop/NemesIIS-check](https://github.com/therealgulltop/NemesIIS-check) : ![starts](https://img.shields.io/github/stars/therealgulltop/NemesIIS-check.svg) ![forks](https://img.shields.io/github/forks/therealgulltop/NemesIIS-check.svg)
 
+- [https://github.com/jbr1337/cve-2026-142748-Reverse-Shell](https://github.com/jbr1337/cve-2026-142748-Reverse-Shell) : ![starts](https://img.shields.io/github/stars/jbr1337/cve-2026-142748-Reverse-Shell.svg) ![forks](https://img.shields.io/github/forks/jbr1337/cve-2026-142748-Reverse-Shell.svg)
+
 ## CVE-2026-142700
 
 - [https://github.com/vaibhav1466/CVE-2026-142700](https://github.com/vaibhav1466/CVE-2026-142700) : ![starts](https://img.shields.io/github/stars/vaibhav1466/CVE-2026-142700.svg) ![forks](https://img.shields.io/github/forks/vaibhav1466/CVE-2026-142700.svg)
@@ -2850,6 +2852,8 @@ Users are recommended to u
 - [https://github.com/eh-amish/CVE-2026-131914-Advanced-Vulnerability-Scanner-Exploit-Framework](https://github.com/eh-amish/CVE-2026-131914-Advanced-Vulnerability-Scanner-Exploit-Framework) : ![starts](https://img.shields.io/github/stars/eh-amish/CVE-2026-131914-Advanced-Vulnerability-Scanner-Exploit-Framework.svg) ![forks](https://img.shields.io/github/forks/eh-amish/CVE-2026-131914-Advanced-Vulnerability-Scanner-Exploit-Framework.svg)
 
 - [https://github.com/Ghost-Bx1/aspnet-exploits](https://github.com/Ghost-Bx1/aspnet-exploits) : ![starts](https://img.shields.io/github/stars/Ghost-Bx1/aspnet-exploits.svg) ![forks](https://img.shields.io/github/forks/Ghost-Bx1/aspnet-exploits.svg)
+
+- [https://github.com/Hakchandara/CVE-2026-131914-POC](https://github.com/Hakchandara/CVE-2026-131914-POC) : ![starts](https://img.shields.io/github/stars/Hakchandara/CVE-2026-131914-POC.svg) ![forks](https://img.shields.io/github/forks/Hakchandara/CVE-2026-131914-POC.svg)
 
 ## CVE-2026-131873
 > Gargoyle 2023.1 through 2026.1.1 contains a stack-based buffer overflow vulnerability in the bundled Plus interpreter&#x27;s ReadAction() function in terps/plus/loaddatabase.c, which never bounds-checks the index into the 1024-entry conditions array. Attackers can supply a crafted or truncated .plus game file with unterminated action conditions to write file-controlled values past the array and crash the player.

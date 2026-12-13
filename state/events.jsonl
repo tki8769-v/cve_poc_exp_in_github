@@ -17043,3 +17043,7 @@
 {"cve_id": "CVE-2024-6387", "ts": "2026-12-13T09:37:15Z", "type": "new_poc", "url": "https://github.com/jocker2410/sshd-version-auditor"}
 {"cve_id": "CVE-2026-20245", "ts": "2026-12-13T09:46:05Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-20245"}
 {"cve_id": "CVE-2026-45447", "ts": "2026-12-13T09:47:07Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-45447"}
+{"cve_id": "CVE-2026-99597", "ts": "2026-12-13T09:52:20Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-99597", "ts": "2026-12-13T09:58:17Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-13T10:00:14Z", "type": "new_poc", "url": "https://github.com/jbr1337/cve-2026-142748-Reverse-Shell"}
+{"cve_id": "CVE-2026-131914", "ts": "2026-12-13T10:04:29Z", "type": "new_poc", "url": "https://github.com/Hakchandara/CVE-2026-131914-POC"}
