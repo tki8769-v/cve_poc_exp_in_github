@@ -5062,3 +5062,9 @@
 {"cve_id": "CVE-2023-2825", "reason": "prefix_conflict_evidenced", "ts": "2026-12-12T03:21:15Z", "url": "https://github.com/bkstephen/Compiled-PoC-Binary-For-CVE-2023-28252", "url_ids": ["CVE-2023-28252"]}
 {"cve_id": "CVE-2023-2825", "reason": "prefix_conflict_evidenced", "ts": "2026-12-12T03:21:15Z", "url": "https://github.com/Vulmatch/CVE-2023-28252", "url_ids": ["CVE-2023-28252"]}
 {"cve_id": "CVE-2023-2825", "reason": "prefix_conflict_evidenced", "ts": "2026-12-12T03:21:15Z", "url": "https://github.com/Danasuley/CVE-2023-28252-", "url_ids": ["CVE-2023-28252"]}
+{"cve_id": "CVE-2026-10580", "reason": "prefix_conflict_evidenced", "ts": "2026-12-13T09:22:06Z", "url": "https://github.com/googlesky/CVE-2026-105803", "url_ids": ["CVE-2026-105803"]}
+{"cve_id": "CVE-2026-10580", "reason": "prefix_conflict_evidenced", "ts": "2026-12-13T09:22:06Z", "url": "https://github.com/googlesky/CVE-2026-105802", "url_ids": ["CVE-2026-105802"]}
+{"cve_id": "CVE-2024-2494", "reason": "prefix_conflict_evidenced", "ts": "2026-12-13T09:25:05Z", "url": "https://github.com/BenedictEjepu/CVE-2024-24945-NGINX-RIFT---TryHackMe-Lab-Walkthrough", "url_ids": ["CVE-2024-24945"]}
+{"cve_id": "CVE-2024-5742", "reason": "prefix_conflict_evidenced", "ts": "2026-12-13T09:26:00Z", "url": "https://github.com/ahrixia/CVE-2024-57427", "url_ids": ["CVE-2024-57427"]}
+{"cve_id": "CVE-2024-5742", "reason": "prefix_conflict_evidenced", "ts": "2026-12-13T09:26:00Z", "url": "https://github.com/ahrixia/CVE-2024-57429", "url_ids": ["CVE-2024-57429"]}
+{"cve_id": "CVE-2024-5742", "reason": "prefix_conflict_evidenced", "ts": "2026-12-13T09:26:00Z", "url": "https://github.com/ahrixia/CVE-2024-57428", "url_ids": ["CVE-2024-57428"]}

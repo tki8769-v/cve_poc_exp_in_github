@@ -17008,3 +17008,33 @@
 {"cve_id": "CVE-2026-134923", "ts": "2026-12-12T22:14:21Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-150683", "ts": "2026-12-12T22:42:07Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-150683"}
 {"cve_id": "CVE-2026-111182", "ts": "2026-12-12T22:42:10Z", "type": "new_poc", "url": "https://github.com/dexteon/CVE-2026-111182-poc"}
+{"cve_id": "CVE-2026-99597", "ts": "2026-12-13T09:08:48Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-99597", "ts": "2026-12-13T09:13:11Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-129515", "ts": "2026-12-13T09:14:47Z", "type": "new_poc", "url": "https://github.com/suominen/CVE-2026-129515"}
+{"cve_id": "CVE-2019-13358", "ts": "2026-12-13T09:14:48Z", "type": "new_poc", "url": "https://github.com/DevBlocks42/CVE-2019-13358"}
+{"cve_id": "CVE-2026-140097", "ts": "2026-12-13T09:15:01Z", "type": "new_poc", "url": "https://github.com/radvansec/CVE-2026-140097"}
+{"cve_id": "CVE-2026-141110", "ts": "2026-12-13T09:15:01Z", "type": "new_poc", "url": "https://github.com/dinosn/CVE-2026-141110"}
+{"cve_id": "CVE-2026-150674", "ts": "2026-12-13T09:15:02Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-150674"}
+{"cve_id": "CVE-2026-141275", "ts": "2026-12-13T09:15:03Z", "type": "new_poc", "url": "https://github.com/ex-cal1bur/CVE-2026-141275"}
+{"cve_id": "CVE-2026-120201", "ts": "2026-12-13T09:15:03Z", "type": "new_poc", "url": "https://github.com/Nxploited/CVE-2026-120201"}
+{"cve_id": "CVE-2026-137827", "ts": "2026-12-13T09:15:03Z", "type": "new_poc", "url": "https://github.com/dexteon/CVE-2026-137827-poc"}
+{"cve_id": "CVE-2026-136270", "ts": "2026-12-13T09:15:04Z", "type": "new_poc", "url": "https://github.com/dexteon/CVE-2026-136270-poc"}
+{"cve_id": "CVE-2024-21626", "ts": "2026-12-13T09:15:04Z", "type": "new_poc", "url": "https://github.com/prasanna3072/cve-2024-21626-project"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-13T09:15:05Z", "type": "new_poc", "url": "https://github.com/fahimalshihab/NemesIIS-CVE-2026-142748-"}
+{"cve_id": "CVE-2026-98432", "ts": "2026-12-13T09:15:05Z", "type": "new_poc", "url": "https://github.com/wzjwzjsd/cve-2026-98432-tcp-uaf"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-13T09:15:05Z", "type": "new_poc", "url": "https://github.com/socanalyst81-dotcom/NemesIIS-CVE-2026-142748---Detections-"}
+{"cve_id": "CVE-2019-2215", "ts": "2026-12-13T09:15:05Z", "type": "new_poc", "url": "https://github.com/wzjwzjsd/cve-2019-2215-sagit-temp-root"}
+{"cve_id": "CVE-2026-107007", "ts": "2026-12-13T09:15:06Z", "type": "new_poc", "url": "https://github.com/M8seven/cve-2026-107007-urbackup-restore-token-permissions"}
+{"cve_id": "CVE-2026-137827", "ts": "2026-12-13T09:15:06Z", "type": "new_poc", "url": "https://github.com/dexteon/cve-2026-137827-apache-http2-poc"}
+{"cve_id": "CVE-2026-116991", "ts": "2026-12-13T09:15:06Z", "type": "new_poc", "url": "https://github.com/M8seven/cve-2026-116991-meshcentral-upload-path-traversal"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-13T09:15:07Z", "type": "new_poc", "url": "https://github.com/pseudosu/nemesiis-iocs"}
+{"cve_id": "CVE-2026-98276", "ts": "2026-12-13T09:15:07Z", "type": "new_poc", "url": "https://github.com/SonaCreator216/mochi"}
+{"cve_id": "CVE-2026-88965", "ts": "2026-12-13T09:15:07Z", "type": "new_poc", "url": "https://github.com/hashgraph-online/grafana-88965-signup-invite-bypass"}
+{"cve_id": "CVE-2026-150648", "ts": "2026-12-13T09:15:07Z", "type": "new_poc", "url": "https://github.com/hashgraph-online/sglang-mori-150648"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-13T09:15:08Z", "type": "new_poc", "url": "https://github.com/cuiwenyuan/DotNet.NemesIIS.Hot.Fix"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-13T09:15:08Z", "type": "new_poc", "url": "https://github.com/therealgulltop/NemesIIS-check"}
+{"cve_id": "CVE-2026-98260", "ts": "2026-12-13T09:15:08Z", "type": "new_poc", "url": "https://github.com/Sehan64/TimerRoot-EN"}
+{"cve_id": "CVE-2026-72002", "ts": "2026-12-13T09:15:09Z", "type": "new_poc", "url": "https://github.com/hashgraph-online/homarr-72002-mcp-oauth-csrf"}
+{"cve_id": "CVE-2026-147536", "ts": "2026-12-13T09:15:33Z", "type": "new_poc", "url": "https://github.com/mda1r/CVE-2026-147536"}
+{"cve_id": "CVE-2026-99490", "ts": "2026-12-13T09:15:45Z", "type": "new_poc", "url": "https://github.com/Yunnijian/CVE-2026-99490"}
+{"cve_id": "CVE-2026-34156", "ts": "2026-12-13T09:20:58Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-34156"}
