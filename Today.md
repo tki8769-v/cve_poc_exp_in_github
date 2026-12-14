@@ -7,6 +7,10 @@
 
 - [https://github.com/F1cus2/-11.-Python-10-Fakhretdinov-D-HW10](https://github.com/F1cus2/-11.-Python-10-Fakhretdinov-D-HW10) : ![starts](https://img.shields.io/github/stars/F1cus2/-11.-Python-10-Fakhretdinov-D-HW10.svg) ![forks](https://img.shields.io/github/forks/F1cus2/-11.-Python-10-Fakhretdinov-D-HW10.svg)
 
+## CVE-2022-22965
+
+- [https://github.com/achrafzaryouh/CVE-2022-22965](https://github.com/achrafzaryouh/CVE-2022-22965) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2022-22965.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2022-22965.svg)
+
 ## CVE-2023-22622
 
 - [https://github.com/sa4d-adhd-WDNightmare/safe-wp-cron](https://github.com/sa4d-adhd-WDNightmare/safe-wp-cron) : ![starts](https://img.shields.io/github/stars/sa4d-adhd-WDNightmare/safe-wp-cron.svg) ![forks](https://img.shields.io/github/forks/sa4d-adhd-WDNightmare/safe-wp-cron.svg)
@@ -14,6 +18,10 @@
 ## CVE-2023-32784
 
 - [https://github.com/exploitcartel/network-memory-forensics-keepass-writeup](https://github.com/exploitcartel/network-memory-forensics-keepass-writeup) : ![starts](https://img.shields.io/github/stars/exploitcartel/network-memory-forensics-keepass-writeup.svg) ![forks](https://img.shields.io/github/forks/exploitcartel/network-memory-forensics-keepass-writeup.svg)
+
+## CVE-2023-33829
+
+- [https://github.com/CKevens/CVE-2023-33829-POC](https://github.com/CKevens/CVE-2023-33829-POC) : ![starts](https://img.shields.io/github/stars/CKevens/CVE-2023-33829-POC.svg) ![forks](https://img.shields.io/github/forks/CKevens/CVE-2023-33829-POC.svg)
 
 ## CVE-2023-3452
 
@@ -49,7 +57,12 @@
 - [https://github.com/TSVgroup1/nemesiis-iis-check](https://github.com/TSVgroup1/nemesiis-iis-check) : ![starts](https://img.shields.io/github/stars/TSVgroup1/nemesiis-iis-check.svg) ![forks](https://img.shields.io/github/forks/TSVgroup1/nemesiis-iis-check.svg)
 - [https://github.com/c4bbage/nemesiis-waf](https://github.com/c4bbage/nemesiis-waf) : ![starts](https://img.shields.io/github/stars/c4bbage/nemesiis-waf.svg) ![forks](https://img.shields.io/github/forks/c4bbage/nemesiis-waf.svg)
 - [https://github.com/lasitha-b/windows-iis-lab](https://github.com/lasitha-b/windows-iis-lab) : ![starts](https://img.shields.io/github/stars/lasitha-b/windows-iis-lab.svg) ![forks](https://img.shields.io/github/forks/lasitha-b/windows-iis-lab.svg)
+- [https://github.com/pduggusa/dugganusa-sentinel](https://github.com/pduggusa/dugganusa-sentinel) : ![starts](https://img.shields.io/github/stars/pduggusa/dugganusa-sentinel.svg) ![forks](https://img.shields.io/github/forks/pduggusa/dugganusa-sentinel.svg)
 - [https://github.com/saiedatef/CVE-2026-142748-NemesIIS-Detections](https://github.com/saiedatef/CVE-2026-142748-NemesIIS-Detections) : ![starts](https://img.shields.io/github/stars/saiedatef/CVE-2026-142748-NemesIIS-Detections.svg) ![forks](https://img.shields.io/github/forks/saiedatef/CVE-2026-142748-NemesIIS-Detections.svg)
+
+## CVE-2026-143204
+
+- [https://github.com/dexteon/cve-2026-143204-linux-socket-uaf-poc](https://github.com/dexteon/cve-2026-143204-linux-socket-uaf-poc) : ![starts](https://img.shields.io/github/stars/dexteon/cve-2026-143204-linux-socket-uaf-poc.svg) ![forks](https://img.shields.io/github/forks/dexteon/cve-2026-143204-linux-socket-uaf-poc.svg)
 
 ## CVE-2026-143532
 
@@ -104,6 +117,7 @@ problems:
   1) the rbtree dequeue happens without waiter::task::pi_l
 
 - [https://github.com/A8Cl233395/smartisan-r2-ghostlock-root](https://github.com/A8Cl233395/smartisan-r2-ghostlock-root) : ![starts](https://img.shields.io/github/stars/A8Cl233395/smartisan-r2-ghostlock-root.svg) ![forks](https://img.shields.io/github/forks/A8Cl233395/smartisan-r2-ghostlock-root.svg)
+- [https://github.com/Huy-y/ghostlock-pisarro](https://github.com/Huy-y/ghostlock-pisarro) : ![starts](https://img.shields.io/github/stars/Huy-y/ghostlock-pisarro.svg) ![forks](https://img.shields.io/github/forks/Huy-y/ghostlock-pisarro.svg)
 
 ## CVE-2026-61547
 > rabbitmq-c is a C-language AMQP client library for RabbitMQ. Prior to version 0.17.0, a heap buffer overflow exists in rabbitmq-c when the public amqp_send_frame() API is used to serialize an oversized AMQP_FRAME_BODY. The issue occurs because amqp_frame_to_bytes() copies frame.payload.body_fragment.len bytes into the connection outbound buffer without validating that the body fragment fits within the allocated frame buffer. An application that passes an oversized body frame to amqp_send_frame()

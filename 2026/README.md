@@ -334,6 +334,8 @@
 
 - [https://github.com/hashgraph-online/cve-2026-143204-linux-kernel-use-after-rebirth](https://github.com/hashgraph-online/cve-2026-143204-linux-kernel-use-after-rebirth) : ![starts](https://img.shields.io/github/stars/hashgraph-online/cve-2026-143204-linux-kernel-use-after-rebirth.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/cve-2026-143204-linux-kernel-use-after-rebirth.svg)
 
+- [https://github.com/dexteon/cve-2026-143204-linux-socket-uaf-poc](https://github.com/dexteon/cve-2026-143204-linux-socket-uaf-poc) : ![starts](https://img.shields.io/github/stars/dexteon/cve-2026-143204-linux-socket-uaf-poc.svg) ![forks](https://img.shields.io/github/forks/dexteon/cve-2026-143204-linux-socket-uaf-poc.svg)
+
 ## CVE-2026-143152
 
 - [https://github.com/CaptainAI-Labs/CaptainAI-LPE-CVE-2026-143152](https://github.com/CaptainAI-Labs/CaptainAI-LPE-CVE-2026-143152) : ![starts](https://img.shields.io/github/stars/CaptainAI-Labs/CaptainAI-LPE-CVE-2026-143152.svg) ![forks](https://img.shields.io/github/forks/CaptainAI-Labs/CaptainAI-LPE-CVE-2026-143152.svg)
@@ -745,6 +747,8 @@
 - [https://github.com/lasitha-b/windows-iis-lab](https://github.com/lasitha-b/windows-iis-lab) : ![starts](https://img.shields.io/github/stars/lasitha-b/windows-iis-lab.svg) ![forks](https://img.shields.io/github/forks/lasitha-b/windows-iis-lab.svg)
 
 - [https://github.com/saiedatef/CVE-2026-142748-NemesIIS-Detections](https://github.com/saiedatef/CVE-2026-142748-NemesIIS-Detections) : ![starts](https://img.shields.io/github/stars/saiedatef/CVE-2026-142748-NemesIIS-Detections.svg) ![forks](https://img.shields.io/github/forks/saiedatef/CVE-2026-142748-NemesIIS-Detections.svg)
+
+- [https://github.com/pduggusa/dugganusa-sentinel](https://github.com/pduggusa/dugganusa-sentinel) : ![starts](https://img.shields.io/github/stars/pduggusa/dugganusa-sentinel.svg) ![forks](https://img.shields.io/github/forks/pduggusa/dugganusa-sentinel.svg)
 
 ## CVE-2026-142700
 
@@ -23333,6 +23337,8 @@ remove_waiter() to cure those problems.
 - [https://github.com/seele0019/CVE-2026-43499-HBN-AL10-KernelSU](https://github.com/seele0019/CVE-2026-43499-HBN-AL10-KernelSU) : ![starts](https://img.shields.io/github/stars/seele0019/CVE-2026-43499-HBN-AL10-KernelSU.svg) ![forks](https://img.shields.io/github/forks/seele0019/CVE-2026-43499-HBN-AL10-KernelSU.svg)
 
 - [https://github.com/A8Cl233395/smartisan-r2-ghostlock-root](https://github.com/A8Cl233395/smartisan-r2-ghostlock-root) : ![starts](https://img.shields.io/github/stars/A8Cl233395/smartisan-r2-ghostlock-root.svg) ![forks](https://img.shields.io/github/forks/A8Cl233395/smartisan-r2-ghostlock-root.svg)
+
+- [https://github.com/Huy-y/ghostlock-pisarro](https://github.com/Huy-y/ghostlock-pisarro) : ![starts](https://img.shields.io/github/stars/Huy-y/ghostlock-pisarro.svg) ![forks](https://img.shields.io/github/forks/Huy-y/ghostlock-pisarro.svg)
 
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:
