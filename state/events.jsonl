@@ -17087,3 +17087,7 @@
 {"cve_id": "CVE-2026-142748", "ts": "2026-12-14T01:19:32Z", "type": "new_poc", "url": "https://github.com/pduggusa/dugganusa-sentinel"}
 {"cve_id": "CVE-2022-22965", "ts": "2026-12-14T01:23:20Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2022-22965"}
 {"cve_id": "CVE-2023-33829", "ts": "2026-12-14T01:24:20Z", "type": "new_poc", "url": "https://github.com/CKevens/CVE-2023-33829-POC"}
+{"cve_id": "CVE-2026-141992", "ts": "2026-12-14T01:31:34Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-141992", "ts": "2026-12-14T01:35:36Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-0770", "ts": "2026-12-14T01:41:46Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-0770"}
+{"cve_id": "CVE-2026-64638", "ts": "2026-12-14T01:42:41Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-64638"}

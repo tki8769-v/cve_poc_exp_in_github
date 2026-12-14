@@ -1723,6 +1723,7 @@ Header field.
 - [https://github.com/googlesky/CVE-2026-135288](https://github.com/googlesky/CVE-2026-135288) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135288.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135288.svg)
 
 ## CVE-2026-135273
+> The WP Directory Kit plugin for WordPress is vulnerable to SQL Injection via the &#x27;post_id&#x27; parameter of the &#x27;map_infowindow&#x27; action of the &#x27;wdk_public_action&#x27; AJAX handler in versions up to, and including, 1.6.3 This is due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query — $_POST[&#x27;post_id&#x27;] is stripslashed, passed through a tag-stripping filter that performs no SQL escaping, promoted to the global $wdk_listing_id inside wdk_lis
 
 - [https://github.com/rxsklife/CVE-2026-135273](https://github.com/rxsklife/CVE-2026-135273) : ![starts](https://img.shields.io/github/stars/rxsklife/CVE-2026-135273.svg) ![forks](https://img.shields.io/github/forks/rxsklife/CVE-2026-135273.svg)
 
@@ -16507,6 +16508,8 @@ Discovered and responsibly disclosed by [the team at pwn.ai](https://pwn.ai/).
 - [https://github.com/ashrafzaryouh/CVE-2026-64638](https://github.com/ashrafzaryouh/CVE-2026-64638) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-64638.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-64638.svg)
 
 - [https://github.com/secplayground/CVE-2026-64638-scanner-and-exploit](https://github.com/secplayground/CVE-2026-64638-scanner-and-exploit) : ![starts](https://img.shields.io/github/stars/secplayground/CVE-2026-64638-scanner-and-exploit.svg) ![forks](https://img.shields.io/github/forks/secplayground/CVE-2026-64638-scanner-and-exploit.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-64638](https://github.com/achrafzaryouh/CVE-2026-64638) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-64638.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-64638.svg)
 
 ## CVE-2026-64633
  A vulnerability allowing remote unauthenticated code execution on the agent host.
@@ -37609,6 +37612,8 @@ The specific flaw exists within the handling of the exec_globals parameter provi
 - [https://github.com/razureink/cve-2026-0770-langflow_rce_reproduction](https://github.com/razureink/cve-2026-0770-langflow_rce_reproduction) : ![starts](https://img.shields.io/github/stars/razureink/cve-2026-0770-langflow_rce_reproduction.svg) ![forks](https://img.shields.io/github/forks/razureink/cve-2026-0770-langflow_rce_reproduction.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-0770](https://github.com/ashrafzaryouh/CVE-2026-0770) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-0770.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-0770.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-0770](https://github.com/achrafzaryouh/CVE-2026-0770) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-0770.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-0770.svg)
 
 ## CVE-2026-0769
  Langflow eval_custom_component_code Eval Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of Langflow. Authentication is not required to exploit this vulnerability.

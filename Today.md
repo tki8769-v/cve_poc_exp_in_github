@@ -31,6 +31,10 @@
 
 - [https://github.com/sudoanthony/cve-2025-64714-privatebin-lfi](https://github.com/sudoanthony/cve-2025-64714-privatebin-lfi) : ![starts](https://img.shields.io/github/stars/sudoanthony/cve-2025-64714-privatebin-lfi.svg) ![forks](https://img.shields.io/github/forks/sudoanthony/cve-2025-64714-privatebin-lfi.svg)
 
+## CVE-2026-0770
+
+- [https://github.com/achrafzaryouh/CVE-2026-0770](https://github.com/achrafzaryouh/CVE-2026-0770) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-0770.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-0770.svg)
+
 ## CVE-2026-105519
 
 - [https://github.com/funwithscience-org/iis-dec2026-checks](https://github.com/funwithscience-org/iis-dec2026-checks) : ![starts](https://img.shields.io/github/stars/funwithscience-org/iis-dec2026-checks.svg) ![forks](https://img.shields.io/github/forks/funwithscience-org/iis-dec2026-checks.svg)
@@ -123,6 +127,10 @@ problems:
 > rabbitmq-c is a C-language AMQP client library for RabbitMQ. Prior to version 0.17.0, a heap buffer overflow exists in rabbitmq-c when the public amqp_send_frame() API is used to serialize an oversized AMQP_FRAME_BODY. The issue occurs because amqp_frame_to_bytes() copies frame.payload.body_fragment.len bytes into the connection outbound buffer without validating that the body fragment fits within the allocated frame buffer. An application that passes an oversized body frame to amqp_send_frame()
 
 - [https://github.com/yousif-IQ/rabbitmq-c-research](https://github.com/yousif-IQ/rabbitmq-c-research) : ![starts](https://img.shields.io/github/stars/yousif-IQ/rabbitmq-c-research.svg) ![forks](https://img.shields.io/github/forks/yousif-IQ/rabbitmq-c-research.svg)
+
+## CVE-2026-64638
+
+- [https://github.com/achrafzaryouh/CVE-2026-64638](https://github.com/achrafzaryouh/CVE-2026-64638) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-64638.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-64638.svg)
 
 ## CVE-2026-76466
 > A vulnerability in the database service feature of Cisco Expressway Series could allow an unauthenticated, remote attacker with network access to a Cisco Expressway device to execute arbitrary operating system commands as&amp;nbsp;root.
