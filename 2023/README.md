@@ -5190,6 +5190,8 @@ To prevent these attacks, users are recommended to upgrade to version 5.1.1 or a
 
 - [https://github.com/1ocho3/NCL_V](https://github.com/1ocho3/NCL_V) : ![starts](https://img.shields.io/github/stars/1ocho3/NCL_V.svg) ![forks](https://img.shields.io/github/forks/1ocho3/NCL_V.svg)
 
+- [https://github.com/exploitcartel/network-memory-forensics-keepass-writeup](https://github.com/exploitcartel/network-memory-forensics-keepass-writeup) : ![starts](https://img.shields.io/github/stars/exploitcartel/network-memory-forensics-keepass-writeup.svg) ![forks](https://img.shields.io/github/forks/exploitcartel/network-memory-forensics-keepass-writeup.svg)
+
 ## CVE-2023-32749
  Pydio Cells allows users by default to create so-called external users in order to share files with them. By modifying the HTTP request sent when creating such an external user, it is possible to assign the new user arbitrary roles. By assigning all roles to a newly created user, access to all cells and non-personal workspaces is granted.
 
@@ -7875,6 +7877,8 @@ This issue affects Apache Dubbo 2.7.x version 2.7.21 and prior versions; Apache 
 
 - [https://github.com/michael-david-fry/CVE-2023-22622](https://github.com/michael-david-fry/CVE-2023-22622) : ![starts](https://img.shields.io/github/stars/michael-david-fry/CVE-2023-22622.svg) ![forks](https://img.shields.io/github/forks/michael-david-fry/CVE-2023-22622.svg)
 
+- [https://github.com/sa4d-adhd-WDNightmare/safe-wp-cron](https://github.com/sa4d-adhd-WDNightmare/safe-wp-cron) : ![starts](https://img.shields.io/github/stars/sa4d-adhd-WDNightmare/safe-wp-cron.svg) ![forks](https://img.shields.io/github/forks/sa4d-adhd-WDNightmare/safe-wp-cron.svg)
+
 ## CVE-2023-22621
  Strapi through 4.5.5 allows authenticated Server-Side Template Injection (SSTI) that can be exploited to execute arbitrary code on the server. A remote attacker with access to the Strapi admin panel can inject a crafted payload that executes code on the server into an email template that bypasses the validation checks that should prevent code execution.
 
@@ -10075,6 +10079,8 @@ All versions of GE Digital CIMPLICITY that are not adhering to SDG guidance and 
 - [https://github.com/Alpastx/CVE-2023-3452---WordPress-Canto-Plugin-RCE](https://github.com/Alpastx/CVE-2023-3452---WordPress-Canto-Plugin-RCE) : ![starts](https://img.shields.io/github/stars/Alpastx/CVE-2023-3452---WordPress-Canto-Plugin-RCE.svg) ![forks](https://img.shields.io/github/forks/Alpastx/CVE-2023-3452---WordPress-Canto-Plugin-RCE.svg)
 
 - [https://github.com/puppetma4ster/Metasploit-Wordpress-Canto-Exploit-RCE](https://github.com/puppetma4ster/Metasploit-Wordpress-Canto-Exploit-RCE) : ![starts](https://img.shields.io/github/stars/puppetma4ster/Metasploit-Wordpress-Canto-Exploit-RCE.svg) ![forks](https://img.shields.io/github/forks/puppetma4ster/Metasploit-Wordpress-Canto-Exploit-RCE.svg)
+
+- [https://github.com/sudoanthony/cve-2023-3452-canto-poc](https://github.com/sudoanthony/cve-2023-3452-canto-poc) : ![starts](https://img.shields.io/github/stars/sudoanthony/cve-2023-3452-canto-poc.svg) ![forks](https://img.shields.io/github/forks/sudoanthony/cve-2023-3452-canto-poc.svg)
 
 ## CVE-2023-3450
  A vulnerability was found in Ruijie RG-BCR860 2.5.13 and classified as critical. This issue affects some unknown processing of the component Network Diagnostic Page. The manipulation leads to os command injection. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used. The associated identifier of this vulnerability is VDB-232547. NOTE: The vendor was contacted early about this disclosure but did not respond in any way.

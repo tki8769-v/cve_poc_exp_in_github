@@ -4769,6 +4769,10 @@ use after free.
 
 - [https://github.com/delbertgiovanni/test-xss-swagger-CVE-2019-1749](https://github.com/delbertgiovanni/test-xss-swagger-CVE-2019-1749) : ![starts](https://img.shields.io/github/stars/delbertgiovanni/test-xss-swagger-CVE-2019-1749.svg) ![forks](https://img.shields.io/github/forks/delbertgiovanni/test-xss-swagger-CVE-2019-1749.svg)
 
+## CVE-2019-1732
+
+- [https://github.com/00xAuto/tagWND-CVE-2019-1732](https://github.com/00xAuto/tagWND-CVE-2019-1732) : ![starts](https://img.shields.io/github/stars/00xAuto/tagWND-CVE-2019-1732.svg) ![forks](https://img.shields.io/github/forks/00xAuto/tagWND-CVE-2019-1732.svg)
+
 ## CVE-2019-1698
  A vulnerability in the web-based user interface of Cisco Internet of Things Field Network Director (IoT-FND) Software could allow an authenticated, remote attacker to gain read access to information that is stored on an affected system. The vulnerability is due to improper handling of XML External Entity (XXE) entries when parsing certain XML files. An attacker could exploit this vulnerability by importing a crafted XML file with malicious entries, which could allow the attacker to read files within the affected application. Versions prior to 4.4(0.26) are affected.
 
