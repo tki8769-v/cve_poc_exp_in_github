@@ -1482,6 +1482,10 @@ Users are recommended to upgrade to version 0.9.0, which fixes the issue.
 
 - [https://github.com/natsuki-engr/live-server-evil-crawler](https://github.com/natsuki-engr/live-server-evil-crawler) : ![starts](https://img.shields.io/github/stars/natsuki-engr/live-server-evil-crawler.svg) ![forks](https://img.shields.io/github/forks/natsuki-engr/live-server-evil-crawler.svg)
 
+## CVE-2025-65715
+
+- [https://github.com/ArvtekEarn/code-runner-maintained](https://github.com/ArvtekEarn/code-runner-maintained) : ![starts](https://img.shields.io/github/stars/ArvtekEarn/code-runner-maintained.svg) ![forks](https://img.shields.io/github/forks/ArvtekEarn/code-runner-maintained.svg)
+
 ## CVE-2025-65681
  An issue was discovered in Overhang.IO (tutor-open-edx) (overhangio/tutor) 20.0.2 allowing local unauthorized attackers to gain access to sensitive information due to the absence of proper cache-control HTTP headers and client-side session checks.
 

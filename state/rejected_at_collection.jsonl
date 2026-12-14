@@ -5094,3 +5094,6 @@
 {"cve_id": "CVE-2026-4630", "reason": "prefix_conflict_evidenced", "ts": "2026-12-14T01:47:58Z", "url": "https://github.com/BenedictEjepu/CVE-2026-46300-Fragnesia---TryHackMe-Lab-Walkthrough", "url_ids": ["CVE-2026-46300"]}
 {"cve_id": "CVE-2026-4636", "reason": "prefix_conflict_evidenced", "ts": "2026-12-14T01:48:43Z", "url": "https://github.com/iwallplace/CVE-2026-46368-OpenWrt-Exploit", "url_ids": ["CVE-2026-46368"]}
 {"cve_id": "CVE-2026-4636", "reason": "prefix_conflict_evidenced", "ts": "2026-12-14T01:48:43Z", "url": "https://github.com/googlesky/CVE-2026-46364", "url_ids": ["CVE-2026-46364"]}
+{"cve_id": "CVE-2026-14913", "reason": "prefix_conflict_evidenced", "ts": "2026-12-14T15:46:27Z", "url": "https://github.com/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-149136-ste", "url_ids": ["CVE-2026-149136"]}
+{"cve_id": "CVE-2026-5138", "reason": "prefix_conflict_evidenced", "ts": "2026-12-14T15:46:29Z", "url": "https://github.com/Arturo0x90/CVE-2026-51385", "url_ids": ["CVE-2026-51385"]}
+{"cve_id": "CVE-2026-11116", "reason": "prefix_conflict_evidenced", "ts": "2026-12-14T15:53:46Z", "url": "https://github.com/mansurmavlankulov/CVE-2026-111169", "url_ids": ["CVE-2026-111169"]}
