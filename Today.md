@@ -11,6 +11,10 @@
 
 - [https://github.com/achrafzaryouh/CVE-2022-22965](https://github.com/achrafzaryouh/CVE-2022-22965) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2022-22965.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2022-22965.svg)
 
+## CVE-2023-21716
+
+- [https://github.com/CKevens/CVE-2023-21716-POC](https://github.com/CKevens/CVE-2023-21716-POC) : ![starts](https://img.shields.io/github/stars/CKevens/CVE-2023-21716-POC.svg) ![forks](https://img.shields.io/github/forks/CKevens/CVE-2023-21716-POC.svg)
+
 ## CVE-2023-22622
 
 - [https://github.com/sa4d-adhd-WDNightmare/safe-wp-cron](https://github.com/sa4d-adhd-WDNightmare/safe-wp-cron) : ![starts](https://img.shields.io/github/stars/sa4d-adhd-WDNightmare/safe-wp-cron.svg) ![forks](https://img.shields.io/github/forks/sa4d-adhd-WDNightmare/safe-wp-cron.svg)
@@ -26,6 +30,10 @@
 ## CVE-2023-3452
 
 - [https://github.com/sudoanthony/cve-2023-3452-canto-poc](https://github.com/sudoanthony/cve-2023-3452-canto-poc) : ![starts](https://img.shields.io/github/stars/sudoanthony/cve-2023-3452-canto-poc.svg) ![forks](https://img.shields.io/github/forks/sudoanthony/cve-2023-3452-canto-poc.svg)
+
+## CVE-2024-13985
+
+- [https://github.com/bigbodytonka22282/CVE-2024-13985](https://github.com/bigbodytonka22282/CVE-2024-13985) : ![starts](https://img.shields.io/github/stars/bigbodytonka22282/CVE-2024-13985.svg) ![forks](https://img.shields.io/github/forks/bigbodytonka22282/CVE-2024-13985.svg)
 
 ## CVE-2024-27198
 
@@ -71,6 +79,13 @@
 > Lektor 3.3.14 and 3.4.0b15 contains a cross-site request forgery vulnerability in the admin API blueprint that allows unauthenticated attackers to perform state-changing actions by sending cross-origin requests without CSRF tokens, Origin/Referer validation, CORS configuration, or Host allowlisting. Attackers can exploit the newattachment, deleterecord, build, clean, and publish endpoints from a malicious web page to write arbitrary files, delete pages, wipe build output, trigger deployment publ
 
 - [https://github.com/mansurmavlankulov/CVE-2026-104059](https://github.com/mansurmavlankulov/CVE-2026-104059) : ![starts](https://img.shields.io/github/stars/mansurmavlankulov/CVE-2026-104059.svg) ![forks](https://img.shields.io/github/forks/mansurmavlankulov/CVE-2026-104059.svg)
+
+## CVE-2026-105482
+> A flaw in Node.js DNS resolution allows hostnames containing a NUL byte to be silently truncated by the dns.resolve*() functions and dns.reverse(). This is an incomplete fix of CVE-2026-48930, which only covered dns.lookup() and the net/tls host options.
+
+Because the name is passed to c-ares as a C string, resolving attacker.example\0.trusted.example queries attacker.example and returns its records without any error. Applications that validate a hostname, for example against a domain allowlist
+
+- [https://github.com/EtanZ0/CVE-2026-105482-Reproduce](https://github.com/EtanZ0/CVE-2026-105482-Reproduce) : ![starts](https://img.shields.io/github/stars/EtanZ0/CVE-2026-105482-Reproduce.svg) ![forks](https://img.shields.io/github/forks/EtanZ0/CVE-2026-105482-Reproduce.svg)
 
 ## CVE-2026-105519
 
@@ -186,6 +201,7 @@ Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.
 
 ## CVE-2026-142383
 
+- [https://github.com/Hika-sec/Forti-Kill](https://github.com/Hika-sec/Forti-Kill) : ![starts](https://img.shields.io/github/stars/Hika-sec/Forti-Kill.svg) ![forks](https://img.shields.io/github/forks/Hika-sec/Forti-Kill.svg)
 - [https://github.com/pouyadarabi/CVE-2026-142383](https://github.com/pouyadarabi/CVE-2026-142383) : ![starts](https://img.shields.io/github/stars/pouyadarabi/CVE-2026-142383.svg) ![forks](https://img.shields.io/github/forks/pouyadarabi/CVE-2026-142383.svg)
 
 ## CVE-2026-142748
@@ -215,6 +231,10 @@ Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.
 ## CVE-2026-143532
 
 - [https://github.com/dexteon/CVE-2026-143532-poc](https://github.com/dexteon/CVE-2026-143532-poc) : ![starts](https://img.shields.io/github/stars/dexteon/CVE-2026-143532-poc.svg) ![forks](https://img.shields.io/github/forks/dexteon/CVE-2026-143532-poc.svg)
+
+## CVE-2026-145693
+
+- [https://github.com/ucanml/CVE-2026-145693-poc](https://github.com/ucanml/CVE-2026-145693-poc) : ![starts](https://img.shields.io/github/stars/ucanml/CVE-2026-145693-poc.svg) ![forks](https://img.shields.io/github/forks/ucanml/CVE-2026-145693-poc.svg)
 
 ## CVE-2026-145705
 
@@ -267,6 +287,10 @@ Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.
 
 - [https://github.com/RaynLight/CVE-2026-28226](https://github.com/RaynLight/CVE-2026-28226) : ![starts](https://img.shields.io/github/stars/RaynLight/CVE-2026-28226.svg) ![forks](https://img.shields.io/github/forks/RaynLight/CVE-2026-28226.svg)
 
+## CVE-2026-34908
+
+- [https://github.com/achrafzaryouh/CVE-2026-34908](https://github.com/achrafzaryouh/CVE-2026-34908) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-34908.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-34908.svg)
+
 ## CVE-2026-41680
 
 - [https://github.com/brixtonpham/marked-rs](https://github.com/brixtonpham/marked-rs) : ![starts](https://img.shields.io/github/stars/brixtonpham/marked-rs.svg) ![forks](https://img.shields.io/github/forks/brixtonpham/marked-rs.svg)
@@ -313,6 +337,10 @@ problems:
 ## CVE-2026-6948
 
 - [https://github.com/FAlhumaid/CVE-2026-6948](https://github.com/FAlhumaid/CVE-2026-6948) : ![starts](https://img.shields.io/github/stars/FAlhumaid/CVE-2026-6948.svg) ![forks](https://img.shields.io/github/forks/FAlhumaid/CVE-2026-6948.svg)
+
+## CVE-2026-72898
+
+- [https://github.com/securityhamzariaz/CS50-Metabase-SQL-Injection](https://github.com/securityhamzariaz/CS50-Metabase-SQL-Injection) : ![starts](https://img.shields.io/github/stars/securityhamzariaz/CS50-Metabase-SQL-Injection.svg) ![forks](https://img.shields.io/github/forks/securityhamzariaz/CS50-Metabase-SQL-Injection.svg)
 
 ## CVE-2026-76466
 > A vulnerability in the database service feature of Cisco Expressway Series could allow an unauthenticated, remote attacker with network access to a Cisco Expressway device to execute arbitrary operating system commands as&amp;nbsp;root.

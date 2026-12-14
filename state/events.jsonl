@@ -17144,3 +17144,16 @@
 {"cve_id": "CVE-2026-142748", "ts": "2026-12-14T15:44:48Z", "type": "new_poc", "url": "https://github.com/Nancy521926/IISHotFixer"}
 {"cve_id": "CVE-2026-44963", "ts": "2026-12-14T15:45:16Z", "type": "new_poc", "url": "https://github.com/suce0155/CVE-2026-44963"}
 {"cve_id": "CVE-2024-27198", "ts": "2026-12-14T15:45:17Z", "type": "new_poc", "url": "https://github.com/ptd200110/SOC"}
+{"cve_id": "CVE-2026-120369", "ts": "2026-12-14T15:57:13Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-120377", "ts": "2026-12-14T15:57:15Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-124022", "ts": "2026-12-14T15:57:27Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135114", "ts": "2026-12-14T15:58:10Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-141992", "ts": "2026-12-14T16:00:01Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-64817", "ts": "2026-12-14T16:04:04Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-34908", "ts": "2026-12-14T16:07:36Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-34908"}
+{"cve_id": "CVE-2026-72898", "ts": "2026-12-14T16:07:46Z", "type": "new_poc", "url": "https://github.com/securityhamzariaz/CS50-Metabase-SQL-Injection"}
+{"cve_id": "CVE-2026-142383", "ts": "2026-12-14T16:07:47Z", "type": "new_poc", "url": "https://github.com/Hika-sec/Forti-Kill"}
+{"cve_id": "CVE-2026-145693", "ts": "2026-12-14T16:12:04Z", "type": "new_poc", "url": "https://github.com/ucanml/CVE-2026-145693-poc"}
+{"cve_id": "CVE-2026-105482", "ts": "2026-12-14T16:12:08Z", "type": "new_poc", "url": "https://github.com/EtanZ0/CVE-2026-105482-Reproduce"}
+{"cve_id": "CVE-2023-21716", "ts": "2026-12-14T16:16:11Z", "type": "new_poc", "url": "https://github.com/CKevens/CVE-2023-21716-POC"}
+{"cve_id": "CVE-2024-13985", "ts": "2026-12-14T16:18:06Z", "type": "new_poc", "url": "https://github.com/bigbodytonka22282/CVE-2024-13985"}

@@ -261,6 +261,8 @@
 
 - [https://github.com/hashgraph-online/cve-2026-145693-exchange-owa](https://github.com/hashgraph-online/cve-2026-145693-exchange-owa) : ![starts](https://img.shields.io/github/stars/hashgraph-online/cve-2026-145693-exchange-owa.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/cve-2026-145693-exchange-owa.svg)
 
+- [https://github.com/ucanml/CVE-2026-145693-poc](https://github.com/ucanml/CVE-2026-145693-poc) : ![starts](https://img.shields.io/github/stars/ucanml/CVE-2026-145693-poc.svg) ![forks](https://img.shields.io/github/forks/ucanml/CVE-2026-145693-poc.svg)
+
 ## CVE-2026-145672
 
 - [https://github.com/markmini1234/CVE-2026-145672-poc](https://github.com/markmini1234/CVE-2026-145672-poc) : ![starts](https://img.shields.io/github/stars/markmini1234/CVE-2026-145672-poc.svg) ![forks](https://img.shields.io/github/forks/markmini1234/CVE-2026-145672-poc.svg)
@@ -849,6 +851,8 @@
 
 - [https://github.com/pouyadarabi/CVE-2026-142383](https://github.com/pouyadarabi/CVE-2026-142383) : ![starts](https://img.shields.io/github/stars/pouyadarabi/CVE-2026-142383.svg) ![forks](https://img.shields.io/github/forks/pouyadarabi/CVE-2026-142383.svg)
 
+- [https://github.com/Hika-sec/Forti-Kill](https://github.com/Hika-sec/Forti-Kill) : ![starts](https://img.shields.io/github/stars/Hika-sec/Forti-Kill.svg) ![forks](https://img.shields.io/github/forks/Hika-sec/Forti-Kill.svg)
+
 ## CVE-2026-142119
 
 - [https://github.com/himfatihoner/CVE-2026-142119](https://github.com/himfatihoner/CVE-2026-142119) : ![starts](https://img.shields.io/github/stars/himfatihoner/CVE-2026-142119.svg) ![forks](https://img.shields.io/github/forks/himfatihoner/CVE-2026-142119.svg)
@@ -867,6 +871,7 @@
 - [https://github.com/dquangpt/CVE-2026-141600-CyberPanel-AI-Scanner-Command-Injection](https://github.com/dquangpt/CVE-2026-141600-CyberPanel-AI-Scanner-Command-Injection) : ![starts](https://img.shields.io/github/stars/dquangpt/CVE-2026-141600-CyberPanel-AI-Scanner-Command-Injection.svg) ![forks](https://img.shields.io/github/forks/dquangpt/CVE-2026-141600-CyberPanel-AI-Scanner-Command-Injection.svg)
 
 ## CVE-2026-141468
+> Bootstrap is the most popular HTML, CSS, and JavaScript framework for developing responsive, mobile-first projects on the web. From version 6.0.0-alpha.1 until 6.0.0-alpha.2, the Bootstrap 6 Toggler plugin accepts an attacker-controlled attribute name in data-bs-attribute and value in data-bs-value, which an application may preserve while sanitizing untrusted rich HTML with DOMPurify&#x27;s default configuration. In js/src/toggler.ts, Toggler._execute() rejects only id and otherwise passes the name a
 
 - [https://github.com/googlesky/CVE-2026-141468](https://github.com/googlesky/CVE-2026-141468) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-141468.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-141468.svg)
 
@@ -1145,6 +1150,7 @@ Header field.
 - [https://github.com/googlesky/CVE-2026-137389](https://github.com/googlesky/CVE-2026-137389) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-137389.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-137389.svg)
 
 ## CVE-2026-137330
+> vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability in BBCode attachment settings parsed via the contententry_editor render endpoint. Unauthenticated attackers can send an [ATTACH=CONFIG] tag with a serialized object chain passed to unserialize() to call arbitrary PHP functions and execute operating system commands.
 
 - [https://github.com/Christbowel/CVE-2026-137330-POC](https://github.com/Christbowel/CVE-2026-137330-POC) : ![starts](https://img.shields.io/github/stars/Christbowel/CVE-2026-137330-POC.svg) ![forks](https://img.shields.io/github/forks/Christbowel/CVE-2026-137330-POC.svg)
 
@@ -1155,6 +1161,7 @@ Header field.
 - [https://github.com/JohnFelixx/CVE-2026-137330-MASS](https://github.com/JohnFelixx/CVE-2026-137330-MASS) : ![starts](https://img.shields.io/github/stars/JohnFelixx/CVE-2026-137330-MASS.svg) ![forks](https://img.shields.io/github/forks/JohnFelixx/CVE-2026-137330-MASS.svg)
 
 ## CVE-2026-137328
+> vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a missing authorization vulnerability that allows unauthenticated guests to read private messages via AJAX API paths lacking sentto checks. Attackers can use the guest security token to read messages by node id or bypass the json2criteria filter with a channel value suffixed by a letter, exposing every private conversation including bodies, recipients, and attachment metadata.
 
 - [https://github.com/rxsklife/CVE-2026-137328](https://github.com/rxsklife/CVE-2026-137328) : ![starts](https://img.shields.io/github/stars/rxsklife/CVE-2026-137328.svg) ![forks](https://img.shields.io/github/forks/rxsklife/CVE-2026-137328.svg)
 
@@ -8906,6 +8913,8 @@ Because the name is passed to c-ares as a C string, resolving attacker.example\0
 
 - [https://github.com/CompleteTech-Security/node-cve-2026-105482-check](https://github.com/CompleteTech-Security/node-cve-2026-105482-check) : ![starts](https://img.shields.io/github/stars/CompleteTech-Security/node-cve-2026-105482-check.svg) ![forks](https://img.shields.io/github/forks/CompleteTech-Security/node-cve-2026-105482-check.svg)
 
+- [https://github.com/EtanZ0/CVE-2026-105482-Reproduce](https://github.com/EtanZ0/CVE-2026-105482-Reproduce) : ![starts](https://img.shields.io/github/stars/EtanZ0/CVE-2026-105482-Reproduce.svg) ![forks](https://img.shields.io/github/forks/EtanZ0/CVE-2026-105482-Reproduce.svg)
+
 ## CVE-2026-105481
 > A flaw in Node.js HTTP Agent connection reuse can cause a client to accept as valid a response that was sent before the client has sent the request. This is an incomplete fix of CVE-2026-48931.
 
@@ -15196,6 +15205,8 @@ Users are recommended to upgrade to version 6.11.0 or 7.3.0, which fixes the iss
 - [https://github.com/moi404/CVE-2026-72898-Metabase-SQLi-PoC](https://github.com/moi404/CVE-2026-72898-Metabase-SQLi-PoC) : ![starts](https://img.shields.io/github/stars/moi404/CVE-2026-72898-Metabase-SQLi-PoC.svg) ![forks](https://img.shields.io/github/forks/moi404/CVE-2026-72898-Metabase-SQLi-PoC.svg)
 
 - [https://github.com/achrafzaryouh/CVE-2026-72898](https://github.com/achrafzaryouh/CVE-2026-72898) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-72898.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-72898.svg)
+
+- [https://github.com/securityhamzariaz/CS50-Metabase-SQL-Injection](https://github.com/securityhamzariaz/CS50-Metabase-SQL-Injection) : ![starts](https://img.shields.io/github/stars/securityhamzariaz/CS50-Metabase-SQL-Injection.svg) ![forks](https://img.shields.io/github/forks/securityhamzariaz/CS50-Metabase-SQL-Injection.svg)
 
 ## CVE-2026-72867
 
@@ -26223,6 +26234,8 @@ This vulnerability is only exploitable on the on-premise version of Apex One and
 - [https://github.com/BishopFox/CVE-2026-34908-check](https://github.com/BishopFox/CVE-2026-34908-check) : ![starts](https://img.shields.io/github/stars/BishopFox/CVE-2026-34908-check.svg) ![forks](https://img.shields.io/github/forks/BishopFox/CVE-2026-34908-check.svg)
 
 - [https://github.com/Jonathan1010/CVE-2026-34908](https://github.com/Jonathan1010/CVE-2026-34908) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-34908.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-34908.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-34908](https://github.com/achrafzaryouh/CVE-2026-34908) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-34908.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-34908.svg)
 
 ## CVE-2026-34838
  Group-Office is an enterprise customer relationship management and groupware tool. Prior to versions 6.8.156, 25.0.90, and 26.0.12, a vulnerability in the AbstractSettingsCollection model leads to insecure deserialization when these settings are loaded. By injecting a serialized FileCookieJar object into a setting string, an authenticated attacker can achieve Arbitrary File Write, leading directly to Remote Code Execution (RCE) on the server. This issue has been patched in versions 6.8.156, 25.0.90, and 26.0.12.
@@ -63058,6 +63071,8 @@ a71874379ec8 ("xattr: switch to CLASS(fd)").
 
 - [https://github.com/piecar21/CVE-2024-13985](https://github.com/piecar21/CVE-2024-13985) : ![starts](https://img.shields.io/github/stars/piecar21/CVE-2024-13985.svg) ![forks](https://img.shields.io/github/forks/piecar21/CVE-2024-13985.svg)
 
+- [https://github.com/bigbodytonka22282/CVE-2024-13985](https://github.com/bigbodytonka22282/CVE-2024-13985) : ![starts](https://img.shields.io/github/stars/bigbodytonka22282/CVE-2024-13985.svg) ![forks](https://img.shields.io/github/forks/bigbodytonka22282/CVE-2024-13985.svg)
+
 ## CVE-2024-13869
  The Migration, Backup, Staging – WPvivid Backup & Migration plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the 'upload_files' function in all versions up to, and including, 0.9.112. This makes it possible for authenticated attackers, with Administrator-level access and above, to upload arbitrary files on the affected site's server which may make remote code execution possible. NOTE: Uploaded files are only accessible on WordPress instances running on the NGINX web server as the existing .htaccess within the target file upload folder prevents access on Apache servers.
 
@@ -75658,6 +75673,8 @@ A fix has been prepared and will appear in v2.39.2 v2.38.4 v2.37.6 v2.36.5 v2.35
 - [https://github.com/mikesxrs/CVE-2023-21716_YARA_Results](https://github.com/mikesxrs/CVE-2023-21716_YARA_Results) : ![starts](https://img.shields.io/github/stars/mikesxrs/CVE-2023-21716_YARA_Results.svg) ![forks](https://img.shields.io/github/forks/mikesxrs/CVE-2023-21716_YARA_Results.svg)
 
 - [https://github.com/Caliburn9/CVE-2023-21716-Analysis-ICT287](https://github.com/Caliburn9/CVE-2023-21716-Analysis-ICT287) : ![starts](https://img.shields.io/github/stars/Caliburn9/CVE-2023-21716-Analysis-ICT287.svg) ![forks](https://img.shields.io/github/forks/Caliburn9/CVE-2023-21716-Analysis-ICT287.svg)
+
+- [https://github.com/CKevens/CVE-2023-21716-POC](https://github.com/CKevens/CVE-2023-21716-POC) : ![starts](https://img.shields.io/github/stars/CKevens/CVE-2023-21716-POC.svg) ![forks](https://img.shields.io/github/forks/CKevens/CVE-2023-21716-POC.svg)
 
 ## CVE-2023-21707
  Microsoft Exchange Server Remote Code Execution Vulnerability
