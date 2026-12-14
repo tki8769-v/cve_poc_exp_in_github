@@ -7,6 +7,10 @@
 
 - [https://github.com/F1cus2/-11.-Python-10-Fakhretdinov-D-HW10](https://github.com/F1cus2/-11.-Python-10-Fakhretdinov-D-HW10) : ![starts](https://img.shields.io/github/stars/F1cus2/-11.-Python-10-Fakhretdinov-D-HW10.svg) ![forks](https://img.shields.io/github/forks/F1cus2/-11.-Python-10-Fakhretdinov-D-HW10.svg)
 
+## CVE-2021-43798
+
+- [https://github.com/Squ1shification/Grafana-Plugin-Enumerator](https://github.com/Squ1shification/Grafana-Plugin-Enumerator) : ![starts](https://img.shields.io/github/stars/Squ1shification/Grafana-Plugin-Enumerator.svg) ![forks](https://img.shields.io/github/forks/Squ1shification/Grafana-Plugin-Enumerator.svg)
+
 ## CVE-2022-22965
 
 - [https://github.com/achrafzaryouh/CVE-2022-22965](https://github.com/achrafzaryouh/CVE-2022-22965) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2022-22965.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2022-22965.svg)
@@ -329,6 +333,10 @@ problems:
 ## CVE-2026-64638
 
 - [https://github.com/achrafzaryouh/CVE-2026-64638](https://github.com/achrafzaryouh/CVE-2026-64638) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-64638.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-64638.svg)
+
+## CVE-2026-66066
+
+- [https://github.com/achrafzaryouh/CVE-2026-66066](https://github.com/achrafzaryouh/CVE-2026-66066) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-66066.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-66066.svg)
 
 ## CVE-2026-6863
 

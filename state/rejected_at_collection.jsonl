@@ -5124,3 +5124,13 @@
 {"cve_id": "CVE-2023-4320", "reason": "prefix_conflict_evidenced", "ts": "2026-12-14T16:18:10Z", "url": "https://github.com/4nuxd/CVE-2023-43208", "url_ids": ["CVE-2023-43208"]}
 {"cve_id": "CVE-2023-4586", "reason": "prefix_conflict_evidenced", "ts": "2026-12-14T16:18:57Z", "url": "https://github.com/AvishekDhakal/CVE-2023-45866_EXPLOITS", "url_ids": ["CVE-2023-45866"]}
 {"cve_id": "CVE-2023-4586", "reason": "prefix_conflict_evidenced", "ts": "2026-12-14T16:18:57Z", "url": "https://github.com/KiroShehata/CVE-2023-45866-Bluetooth-Security-Research", "url_ids": ["CVE-2023-45866"]}
+{"cve_id": "CVE-2026-2413", "reason": "prefix_conflict_evidenced", "ts": "2026-12-14T16:34:40Z", "url": "https://github.com/BlankBire/CVE-2026-24136-Lab", "url_ids": ["CVE-2026-24136"]}
+{"cve_id": "CVE-2024-1132", "reason": "prefix_conflict_evidenced", "ts": "2026-12-14T16:36:22Z", "url": "https://github.com/mhaskar/CVE-2024-11320", "url_ids": ["CVE-2024-11320"]}
+{"cve_id": "CVE-2024-1139", "reason": "prefix_conflict_evidenced", "ts": "2026-12-14T16:36:23Z", "url": "https://github.com/Piyush-Bhor/CVE-2024-11393", "url_ids": ["CVE-2024-11393"]}
+{"cve_id": "CVE-2024-1139", "reason": "prefix_conflict_evidenced", "ts": "2026-12-14T16:36:23Z", "url": "https://github.com/Piyush-Bhor/CVE-2024-11392", "url_ids": ["CVE-2024-11392"]}
+{"cve_id": "CVE-2024-1139", "reason": "prefix_conflict_evidenced", "ts": "2026-12-14T16:36:23Z", "url": "https://github.com/Piyush-Bhor/CVE-2024-11394", "url_ids": ["CVE-2024-11394"]}
+{"cve_id": "CVE-2024-5651", "reason": "prefix_conflict_evidenced", "ts": "2026-12-14T16:37:32Z", "url": "https://github.com/absholi7ly/CVE-2024-56512-Apache-NiFi-Exploit", "url_ids": ["CVE-2024-56512"]}
+{"cve_id": "CVE-2025-2251", "reason": "prefix_conflict_evidenced", "ts": "2026-12-14T16:39:32Z", "url": "https://github.com/DoTTak/CVE-2025-22510", "url_ids": ["CVE-2025-22510"]}
+{"cve_id": "CVE-2024-2782", "reason": "prefix_conflict_evidenced", "ts": "2026-12-14T16:40:37Z", "url": "https://github.com/0xilis/CVE-2024-27821", "url_ids": ["CVE-2024-27821"]}
+{"cve_id": "CVE-2026-11610", "reason": "prefix_conflict_evidenced", "ts": "2026-12-14T16:43:37Z", "url": "https://github.com/ohackercego/CVE-2026-116105", "url_ids": ["CVE-2026-116105"]}
+{"cve_id": "CVE-2026-11610", "reason": "prefix_conflict_evidenced", "ts": "2026-12-14T16:43:37Z", "url": "https://github.com/ohackercego/CVE-2026-116106", "url_ids": ["CVE-2026-116106"]}

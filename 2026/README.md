@@ -833,14 +833,17 @@
 - [https://github.com/googlesky/CVE-2026-142596](https://github.com/googlesky/CVE-2026-142596) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-142596.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-142596.svg)
 
 ## CVE-2026-142507
+> CyberPanel 2.4.2 before 3.0.12 contains a missing authentication vulnerability in the AI Scanner live-progress endpoint that allows unauthenticated attackers to read scan status data. Attackers can request /api/ai-scanner/scan/&lt;scan_id&gt;/live-progress with a known or guessed scan identifier to read scan phase, progress, scanned file paths, threat counts, and confirm scan existence.
 
 - [https://github.com/dquangpt/CVE-2026-142507-CyberPanel-AI-Scanner-Live-Progress-Auth](https://github.com/dquangpt/CVE-2026-142507-CyberPanel-AI-Scanner-Live-Progress-Auth) : ![starts](https://img.shields.io/github/stars/dquangpt/CVE-2026-142507-CyberPanel-AI-Scanner-Live-Progress-Auth.svg) ![forks](https://img.shields.io/github/forks/dquangpt/CVE-2026-142507-CyberPanel-AI-Scanner-Live-Progress-Auth.svg)
 
 ## CVE-2026-142506
+> CyberPanel before 3.0.9 contains a path traversal vulnerability in the cancelRemoteBackup handler in backup/backupManager.py that allows users with the remoteBackups permission to delete arbitrary directories via the unvalidated dir parameter. Attackers can send traversal sequences or space-separated paths in dir to POST /backup/cancelRemoteBackup, causing root-executed rm -rf to delete arbitrary server directories.
 
 - [https://github.com/dquangpt/CVE-2026-142506-CyberPanel-cancelRemoteBackup-Traversal](https://github.com/dquangpt/CVE-2026-142506-CyberPanel-cancelRemoteBackup-Traversal) : ![starts](https://img.shields.io/github/stars/dquangpt/CVE-2026-142506-CyberPanel-cancelRemoteBackup-Traversal.svg) ![forks](https://img.shields.io/github/forks/dquangpt/CVE-2026-142506-CyberPanel-cancelRemoteBackup-Traversal.svg)
 
 ## CVE-2026-142505
+> CyberPanel before 3.0.9 contains a missing authorization vulnerability in the SaveBackupSchedule and AddWPsiteforRemoteBackup handlers that allows authenticated panel users to access other tenants&#x27; objects by supplying raw primary keys. Attackers can bind another tenant&#x27;s WordPress site to a schedule using an attacker-controlled S3 or SFTP destination to exfiltrate site files and database contents.
 
 - [https://github.com/dquangpt/CVE-2026-142505-CyberPanel-Remote-Backup-Authorization](https://github.com/dquangpt/CVE-2026-142505-CyberPanel-Remote-Backup-Authorization) : ![starts](https://img.shields.io/github/stars/dquangpt/CVE-2026-142505-CyberPanel-Remote-Backup-Authorization.svg) ![forks](https://img.shields.io/github/forks/dquangpt/CVE-2026-142505-CyberPanel-Remote-Backup-Authorization.svg)
 
@@ -16325,6 +16328,8 @@ Users are recommended to upgrade to version 4.22.0, which fixes the issue. If us
 - [https://github.com/honghyewon29/CVE-2026-66066](https://github.com/honghyewon29/CVE-2026-66066) : ![starts](https://img.shields.io/github/stars/honghyewon29/CVE-2026-66066.svg) ![forks](https://img.shields.io/github/forks/honghyewon29/CVE-2026-66066.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-66066](https://github.com/ashrafzaryouh/CVE-2026-66066) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-66066.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-66066.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-66066](https://github.com/achrafzaryouh/CVE-2026-66066) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-66066.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-66066.svg)
 
 ## CVE-2026-66012
  SiYuan before v3.7.2 contains a missing authorization vulnerability in the POST /mcp kernel endpoint, which is gated only by a general auth check (model.CheckAuth) with no admin-role or read-only enforcement. This exposes 31 MCP tools, including a file tool with list/read/write/delete/rename/copy actions across the entire workspace. When the Publish server is enabled in anonymous mode (Conf.Publish.Enable=true and Conf.Publish.Auth.Enable=false), the Publish reverse proxy attaches an anonymous RoleReader JWT to proxied requests, allowing a remote unauthenticated attacker to reach /mcp. The attacker can read conf/conf.json to extract accessAuthCode, api.token, and cookieKey in plaintext, write arbitrary files in the workspace, and plant a plugin into data/plugins/ that executes with nodeIntegration:true and no contextIsolation on the next desktop launch, leading to administrator takeover.

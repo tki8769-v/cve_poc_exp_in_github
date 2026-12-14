@@ -17157,3 +17157,28 @@
 {"cve_id": "CVE-2026-105482", "ts": "2026-12-14T16:12:08Z", "type": "new_poc", "url": "https://github.com/EtanZ0/CVE-2026-105482-Reproduce"}
 {"cve_id": "CVE-2023-21716", "ts": "2026-12-14T16:16:11Z", "type": "new_poc", "url": "https://github.com/CKevens/CVE-2023-21716-POC"}
 {"cve_id": "CVE-2024-13985", "ts": "2026-12-14T16:18:06Z", "type": "new_poc", "url": "https://github.com/bigbodytonka22282/CVE-2024-13985"}
+{"cve_id": "CVE-2026-109124", "ts": "2026-12-14T16:20:24Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-116082", "ts": "2026-12-14T16:20:37Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-116091", "ts": "2026-12-14T16:20:39Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-116092", "ts": "2026-12-14T16:20:40Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-116954", "ts": "2026-12-14T16:20:44Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-116956", "ts": "2026-12-14T16:20:46Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-117631", "ts": "2026-12-14T16:20:47Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-117639", "ts": "2026-12-14T16:20:49Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-117651", "ts": "2026-12-14T16:20:51Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-117652", "ts": "2026-12-14T16:20:53Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-117669", "ts": "2026-12-14T16:20:55Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-120301", "ts": "2026-12-14T16:21:02Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-120369", "ts": "2026-12-14T16:21:03Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-120377", "ts": "2026-12-14T16:21:05Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-120726", "ts": "2026-12-14T16:21:08Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-120995", "ts": "2026-12-14T16:21:10Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-121253", "ts": "2026-12-14T16:21:12Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-124022", "ts": "2026-12-14T16:21:23Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135114", "ts": "2026-12-14T16:22:09Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-141992", "ts": "2026-12-14T16:24:11Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-55983", "ts": "2026-12-14T16:27:11Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-60055", "ts": "2026-12-14T16:28:03Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-64817", "ts": "2026-12-14T16:28:06Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-66066", "ts": "2026-12-14T16:35:25Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-66066"}
+{"cve_id": "CVE-2021-43798", "ts": "2026-12-14T16:38:37Z", "type": "new_poc", "url": "https://github.com/Squ1shification/Grafana-Plugin-Enumerator"}
