@@ -56,6 +56,17 @@ Through a series of complex obfuscations, the liblzma build process extracts a p
 
 - [https://github.com/zarguell/php2shell-scanner](https://github.com/zarguell/php2shell-scanner) : ![starts](https://img.shields.io/github/stars/zarguell/php2shell-scanner.svg) ![forks](https://img.shields.io/github/forks/zarguell/php2shell-scanner.svg)
 
+## CVE-2026-111497
+> A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.
+
+
+
+
+
+Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.0 to the latest available version: 1.0.10 or 1.1.1 or 1
+
+- [https://github.com/matt-masl/node2shell-cve-2026-111497-lab](https://github.com/matt-masl/node2shell-cve-2026-111497-lab) : ![starts](https://img.shields.io/github/stars/matt-masl/node2shell-cve-2026-111497-lab.svg) ![forks](https://img.shields.io/github/forks/matt-masl/node2shell-cve-2026-111497-lab.svg)
+
 ## CVE-2026-112445
 
 - [https://github.com/therealcoiffeur/uscwoaPWN](https://github.com/therealcoiffeur/uscwoaPWN) : ![starts](https://img.shields.io/github/stars/therealcoiffeur/uscwoaPWN.svg) ![forks](https://img.shields.io/github/forks/therealcoiffeur/uscwoaPWN.svg)
@@ -117,6 +128,7 @@ Through a series of complex obfuscations, the liblzma build process extracts a p
 - [https://github.com/SecuritahGuy/IIS-Sentinel-CVE-2026-142748](https://github.com/SecuritahGuy/IIS-Sentinel-CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/SecuritahGuy/IIS-Sentinel-CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/SecuritahGuy/IIS-Sentinel-CVE-2026-142748.svg)
 - [https://github.com/SomeTech01/NemesIIS-CVE-2026-142748-parser](https://github.com/SomeTech01/NemesIIS-CVE-2026-142748-parser) : ![starts](https://img.shields.io/github/stars/SomeTech01/NemesIIS-CVE-2026-142748-parser.svg) ![forks](https://img.shields.io/github/forks/SomeTech01/NemesIIS-CVE-2026-142748-parser.svg)
 - [https://github.com/World-Zone-Tecnologia/nemesiis-weaxor](https://github.com/World-Zone-Tecnologia/nemesiis-weaxor) : ![starts](https://img.shields.io/github/stars/World-Zone-Tecnologia/nemesiis-weaxor.svg) ![forks](https://img.shields.io/github/forks/World-Zone-Tecnologia/nemesiis-weaxor.svg)
+- [https://github.com/aydinmesut1923/nemesiis-response-kit](https://github.com/aydinmesut1923/nemesiis-response-kit) : ![starts](https://img.shields.io/github/stars/aydinmesut1923/nemesiis-response-kit.svg) ![forks](https://img.shields.io/github/forks/aydinmesut1923/nemesiis-response-kit.svg)
 - [https://github.com/aymenoppa/CVE-2026-142748](https://github.com/aymenoppa/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/aymenoppa/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/aymenoppa/CVE-2026-142748.svg)
 - [https://github.com/hhemantth/NemesIIS-CVE-2026-142748-Exploitation-Analysis-Detection-Engineering-Lab](https://github.com/hhemantth/NemesIIS-CVE-2026-142748-Exploitation-Analysis-Detection-Engineering-Lab) : ![starts](https://img.shields.io/github/stars/hhemantth/NemesIIS-CVE-2026-142748-Exploitation-Analysis-Detection-Engineering-Lab.svg) ![forks](https://img.shields.io/github/forks/hhemantth/NemesIIS-CVE-2026-142748-Exploitation-Analysis-Detection-Engineering-Lab.svg)
 - [https://github.com/hosun-hwang/CVE-2026-142748_PoC](https://github.com/hosun-hwang/CVE-2026-142748_PoC) : ![starts](https://img.shields.io/github/stars/hosun-hwang/CVE-2026-142748_PoC.svg) ![forks](https://img.shields.io/github/forks/hosun-hwang/CVE-2026-142748_PoC.svg)
@@ -164,6 +176,10 @@ AD directly.
 - [https://github.com/KazekageSqueeze7/cve-2026-31431-vulnerability-scanner](https://github.com/KazekageSqueeze7/cve-2026-31431-vulnerability-scanner) : ![starts](https://img.shields.io/github/stars/KazekageSqueeze7/cve-2026-31431-vulnerability-scanner.svg) ![forks](https://img.shields.io/github/forks/KazekageSqueeze7/cve-2026-31431-vulnerability-scanner.svg)
 - [https://github.com/OmarllAli/CVE-2026-31431-CopyFail-Kernel-LPE](https://github.com/OmarllAli/CVE-2026-31431-CopyFail-Kernel-LPE) : ![starts](https://img.shields.io/github/stars/OmarllAli/CVE-2026-31431-CopyFail-Kernel-LPE.svg) ![forks](https://img.shields.io/github/forks/OmarllAli/CVE-2026-31431-CopyFail-Kernel-LPE.svg)
 
+## CVE-2026-31635
+
+- [https://github.com/achrafzaryouh/CVE-2026-31635](https://github.com/achrafzaryouh/CVE-2026-31635) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-31635.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-31635.svg)
+
 ## CVE-2026-33017
 
 - [https://github.com/OmarllAli/CVE-2026-33017-Langflow-RCE](https://github.com/OmarllAli/CVE-2026-33017-Langflow-RCE) : ![starts](https://img.shields.io/github/stars/OmarllAli/CVE-2026-33017-Langflow-RCE.svg) ![forks](https://img.shields.io/github/forks/OmarllAli/CVE-2026-33017-Langflow-RCE.svg)
@@ -192,6 +208,12 @@ problems:
 ## CVE-2026-43994
 
 - [https://github.com/DeeBumG/CVE-2026-43994-POC](https://github.com/DeeBumG/CVE-2026-43994-POC) : ![starts](https://img.shields.io/github/stars/DeeBumG/CVE-2026-43994-POC.svg) ![forks](https://img.shields.io/github/forks/DeeBumG/CVE-2026-43994-POC.svg)
+
+## CVE-2026-4480
+> A flaw was found in the Samba printing subsystem. Samba passes the client-controlled job description string to the command configured with the &quot;print command&quot; setting via the &quot;%J&quot;
+substitution character without escaping shell meta characters. A remote attacker could exploit this vulnerability by sending a specially crafted print job description that contains unescaped shell characters. This could lead to remote code execution on the affected system.
+
+- [https://github.com/achrafzaryouh/CVE-2026-4480](https://github.com/achrafzaryouh/CVE-2026-4480) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-4480.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-4480.svg)
 
 ## CVE-2026-48907
 

@@ -353,6 +353,7 @@
 - [https://github.com/rahulreddykarne/CVE-2026-144337-osticket](https://github.com/rahulreddykarne/CVE-2026-144337-osticket) : ![starts](https://img.shields.io/github/stars/rahulreddykarne/CVE-2026-144337-osticket.svg) ![forks](https://img.shields.io/github/forks/rahulreddykarne/CVE-2026-144337-osticket.svg)
 
 ## CVE-2026-143961
+> Foodle Add-on for Democracy Poll before 2.6.1.3 contains an sql injection vulnerability that allows unauthenticated attackers to inject SQL through the foodle_id parameter of the foodle_copy_non_voters_to_tooltip AJAX action. Attackers can append boolean or time-based SQL to the unquoted numeric query context to extract database contents such as WordPress user password hashes.
 
 - [https://github.com/rxsklife/CVE-2026-143961](https://github.com/rxsklife/CVE-2026-143961) : ![starts](https://img.shields.io/github/stars/rxsklife/CVE-2026-143961.svg) ![forks](https://img.shields.io/github/forks/rxsklife/CVE-2026-143961.svg)
 
@@ -885,6 +886,8 @@ For example, five AH tunnel st
 
 - [https://github.com/SAMsploit1/nemesiis-wazuh](https://github.com/SAMsploit1/nemesiis-wazuh) : ![starts](https://img.shields.io/github/stars/SAMsploit1/nemesiis-wazuh.svg) ![forks](https://img.shields.io/github/forks/SAMsploit1/nemesiis-wazuh.svg)
 
+- [https://github.com/aydinmesut1923/nemesiis-response-kit](https://github.com/aydinmesut1923/nemesiis-response-kit) : ![starts](https://img.shields.io/github/stars/aydinmesut1923/nemesiis-response-kit.svg) ![forks](https://img.shields.io/github/forks/aydinmesut1923/nemesiis-response-kit.svg)
+
 ## CVE-2026-142700
 
 - [https://github.com/vaibhav1466/CVE-2026-142700](https://github.com/vaibhav1466/CVE-2026-142700) : ![starts](https://img.shields.io/github/stars/vaibhav1466/CVE-2026-142700.svg) ![forks](https://img.shields.io/github/forks/vaibhav1466/CVE-2026-142700.svg)
@@ -959,6 +962,7 @@ For example, five AH tunnel st
 - [https://github.com/himfatihoner/CVE-2026-142118](https://github.com/himfatihoner/CVE-2026-142118) : ![starts](https://img.shields.io/github/stars/himfatihoner/CVE-2026-142118.svg) ![forks](https://img.shields.io/github/forks/himfatihoner/CVE-2026-142118.svg)
 
 ## CVE-2026-142029
+> A vulnerability was found in TCL UnionTV R609. Impacted is an unknown function of the file /vendor/etc/tbrowser2/config/crt/client/client_cert_config.xml of the component tbrowser2 Client. Performing a manipulation results in use of hard-coded cryptographic key . Remote exploitation of the attack is possible. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.
 
 - [https://github.com/ohackercego/CVE-2026-142029](https://github.com/ohackercego/CVE-2026-142029) : ![starts](https://img.shields.io/github/stars/ohackercego/CVE-2026-142029.svg) ![forks](https://img.shields.io/github/forks/ohackercego/CVE-2026-142029.svg)
 
@@ -7427,6 +7431,8 @@ Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.
 - [https://github.com/Tenrion618/brscan](https://github.com/Tenrion618/brscan) : ![starts](https://img.shields.io/github/stars/Tenrion618/brscan.svg) ![forks](https://img.shields.io/github/forks/Tenrion618/brscan.svg)
 
 - [https://github.com/basesixtythree/B63-POC-CVE-2026-111497](https://github.com/basesixtythree/B63-POC-CVE-2026-111497) : ![starts](https://img.shields.io/github/stars/basesixtythree/B63-POC-CVE-2026-111497.svg) ![forks](https://img.shields.io/github/forks/basesixtythree/B63-POC-CVE-2026-111497.svg)
+
+- [https://github.com/matt-masl/node2shell-cve-2026-111497-lab](https://github.com/matt-masl/node2shell-cve-2026-111497-lab) : ![starts](https://img.shields.io/github/stars/matt-masl/node2shell-cve-2026-111497-lab.svg) ![forks](https://img.shields.io/github/forks/matt-masl/node2shell-cve-2026-111497-lab.svg)
 
 ## CVE-2026-111476
 > Improper Neutralization of CRLF Sequences (&#x27;CRLF Injection&#x27;) vulnerability in Apache Camel Undertow component.
@@ -28297,6 +28303,8 @@ Reject authenticator lengths that exceed the remaining packet payload.
 
 - [https://github.com/ashrafzaryouh/CVE-2026-31635](https://github.com/ashrafzaryouh/CVE-2026-31635) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-31635.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-31635.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-31635](https://github.com/achrafzaryouh/CVE-2026-31635) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-31635.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-31635.svg)
+
 ## CVE-2026-31606
  In the Linux kernel, the following vulnerability has been resolved:
 
@@ -37087,6 +37095,8 @@ substitution character without escaping shell meta characters. A remote attacker
 - [https://github.com/ashrafzaryouh/CVE-2026-4480](https://github.com/ashrafzaryouh/CVE-2026-4480) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-4480.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-4480.svg)
 
 - [https://github.com/Jonathan1010/CVE-2026-4480](https://github.com/Jonathan1010/CVE-2026-4480) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-4480.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-4480.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-4480](https://github.com/achrafzaryouh/CVE-2026-4480) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-4480.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-4480.svg)
 
 ## CVE-2026-4447
  Inappropriate implementation in V8 in Google Chrome prior to 146.0.7680.153 allowed a remote attacker to execute arbitrary code inside a sandbox via a crafted HTML page. (Chromium security severity: High)

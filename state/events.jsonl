@@ -17246,3 +17246,7 @@
 {"cve_id": "CVE-2026-39987", "ts": "2026-12-15T13:55:48Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-39987"}
 {"cve_id": "CVE-2015-5736", "ts": "2026-12-15T13:59:49Z", "type": "new_poc", "url": "https://github.com/00xAuto/FortiShield.sys-Full-Documentation-CVE-2015-5736"}
 {"cve_id": "CVE-2026-53435", "ts": "2026-12-15T14:02:52Z", "type": "new_poc", "url": "https://github.com/BigColaXD/CVE-2026-53435"}
+{"cve_id": "CVE-2026-111497", "ts": "2026-12-15T14:15:15Z", "type": "new_poc", "url": "https://github.com/matt-masl/node2shell-cve-2026-111497-lab"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-15T14:15:17Z", "type": "new_poc", "url": "https://github.com/aydinmesut1923/nemesiis-response-kit"}
+{"cve_id": "CVE-2026-31635", "ts": "2026-12-15T14:18:46Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-31635"}
+{"cve_id": "CVE-2026-4480", "ts": "2026-12-15T14:20:53Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-4480"}
