@@ -76,6 +76,8 @@
 
 - [https://github.com/kazisabu/CVE-2025-70849-Podinfo](https://github.com/kazisabu/CVE-2025-70849-Podinfo) : ![starts](https://img.shields.io/github/stars/kazisabu/CVE-2025-70849-Podinfo.svg) ![forks](https://img.shields.io/github/forks/kazisabu/CVE-2025-70849-Podinfo.svg)
 
+- [https://github.com/OmarllAli/CVE-2025-70849-Podinfo-Stored-XSS](https://github.com/OmarllAli/CVE-2025-70849-Podinfo-Stored-XSS) : ![starts](https://img.shields.io/github/stars/OmarllAli/CVE-2025-70849-Podinfo-Stored-XSS.svg) ![forks](https://img.shields.io/github/forks/OmarllAli/CVE-2025-70849-Podinfo-Stored-XSS.svg)
+
 ## CVE-2025-70830
  A Server-Side Template Injection (SSTI) vulnerability in the Freemarker template engine of Datart v1.0.0-rc.3 allows authenticated attackers to execute arbitrary code via injecting crafted Freemarker template syntax into the SQL script field.
 
@@ -3048,6 +3050,8 @@ Users are recommended to upgrade to version 2.4.66, which fixes the issue.
 - [https://github.com/donggle0802/cve-2025-57819](https://github.com/donggle0802/cve-2025-57819) : ![starts](https://img.shields.io/github/stars/donggle0802/cve-2025-57819.svg) ![forks](https://img.shields.io/github/forks/donggle0802/cve-2025-57819.svg)
 
 - [https://github.com/timgad794/Connected-HTB-Writeup](https://github.com/timgad794/Connected-HTB-Writeup) : ![starts](https://img.shields.io/github/stars/timgad794/Connected-HTB-Writeup.svg) ![forks](https://img.shields.io/github/forks/timgad794/Connected-HTB-Writeup.svg)
+
+- [https://github.com/batj44/CVE-2025-57819-freepbx-Unauth-RCE](https://github.com/batj44/CVE-2025-57819-freepbx-Unauth-RCE) : ![starts](https://img.shields.io/github/stars/batj44/CVE-2025-57819-freepbx-Unauth-RCE.svg) ![forks](https://img.shields.io/github/forks/batj44/CVE-2025-57819-freepbx-Unauth-RCE.svg)
 
 ## CVE-2025-57801
 

@@ -19,11 +19,21 @@
 
 - [https://github.com/SangSenimanWartefak/CVE-2026-490949](https://github.com/SangSenimanWartefak/CVE-2026-490949) : ![starts](https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-490949.svg) ![forks](https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-490949.svg)
 
+## CVE-2026-151973
+
+- [https://github.com/googlesky/CVE-2026-151973](https://github.com/googlesky/CVE-2026-151973) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-151973.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-151973.svg)
+
+## CVE-2026-151641
+
+- [https://github.com/googlesky/CVE-2026-151641](https://github.com/googlesky/CVE-2026-151641) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-151641.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-151641.svg)
+
 ## CVE-2026-151154
 
 - [https://github.com/googlesky/CVE-2026-151154](https://github.com/googlesky/CVE-2026-151154) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-151154.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-151154.svg)
 
 - [https://github.com/hashgraph-online/fusionpbx-151154-caller-id-injection](https://github.com/hashgraph-online/fusionpbx-151154-caller-id-injection) : ![starts](https://img.shields.io/github/stars/hashgraph-online/fusionpbx-151154-caller-id-injection.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/fusionpbx-151154-caller-id-injection.svg)
+
+- [https://github.com/foxcornlab/fusionpbx-scanner](https://github.com/foxcornlab/fusionpbx-scanner) : ![starts](https://img.shields.io/github/stars/foxcornlab/fusionpbx-scanner.svg) ![forks](https://img.shields.io/github/forks/foxcornlab/fusionpbx-scanner.svg)
 
 ## CVE-2026-151114
 
@@ -88,6 +98,10 @@
 ## CVE-2026-149781
 
 - [https://github.com/xuange-hu/typesmuggle](https://github.com/xuange-hu/typesmuggle) : ![starts](https://img.shields.io/github/stars/xuange-hu/typesmuggle.svg) ![forks](https://img.shields.io/github/forks/xuange-hu/typesmuggle.svg)
+
+## CVE-2026-149771
+
+- [https://github.com/msoneri/CVE-2026-149771](https://github.com/msoneri/CVE-2026-149771) : ![starts](https://img.shields.io/github/stars/msoneri/CVE-2026-149771.svg) ![forks](https://img.shields.io/github/forks/msoneri/CVE-2026-149771.svg)
 
 ## CVE-2026-149765
 
@@ -164,6 +178,10 @@
 ## CVE-2026-147536
 
 - [https://github.com/mda1r/CVE-2026-147536](https://github.com/mda1r/CVE-2026-147536) : ![starts](https://img.shields.io/github/stars/mda1r/CVE-2026-147536.svg) ![forks](https://img.shields.io/github/forks/mda1r/CVE-2026-147536.svg)
+
+## CVE-2026-147453
+
+- [https://github.com/googlesky/CVE-2026-147453](https://github.com/googlesky/CVE-2026-147453) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-147453.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-147453.svg)
 
 ## CVE-2026-147017
 
@@ -356,6 +374,21 @@
 - [https://github.com/mc493/linux-kernel-zero-day-mitigation-zero-downtime-kernel-defense-](https://github.com/mc493/linux-kernel-zero-day-mitigation-zero-downtime-kernel-defense-) : ![starts](https://img.shields.io/github/stars/mc493/linux-kernel-zero-day-mitigation-zero-downtime-kernel-defense-.svg) ![forks](https://img.shields.io/github/forks/mc493/linux-kernel-zero-day-mitigation-zero-downtime-kernel-defense-.svg)
 
 ## CVE-2026-143204
+> In the Linux kernel, the following vulnerability has been resolved:
+
+tcp: Do not allow buggy transitions between ehash and lhash2.
+
+The following state transitions have long been a playground for
+syzbot, and recently AI joined in, reporting a lot more bugs.
+
+  * listen() + shutdown() + connect()
+  * connect() + connect(AF_UNSPEC) + listen()
+
+All the fix attempts would add more code to the fast path, which
+is not worth it.
+
+Instead of playing whack-a-mole with these edge-case bugs,
+let&#x27;s disallow
 
 - [https://github.com/ylh440104/UAR-Android-CVE-2026-143204](https://github.com/ylh440104/UAR-Android-CVE-2026-143204) : ![starts](https://img.shields.io/github/stars/ylh440104/UAR-Android-CVE-2026-143204.svg) ![forks](https://img.shields.io/github/forks/ylh440104/UAR-Android-CVE-2026-143204.svg)
 
@@ -364,10 +397,32 @@
 - [https://github.com/dexteon/cve-2026-143204-linux-socket-uaf-poc](https://github.com/dexteon/cve-2026-143204-linux-socket-uaf-poc) : ![starts](https://img.shields.io/github/stars/dexteon/cve-2026-143204-linux-socket-uaf-poc.svg) ![forks](https://img.shields.io/github/forks/dexteon/cve-2026-143204-linux-socket-uaf-poc.svg)
 
 ## CVE-2026-143152
+> In the Linux kernel, the following vulnerability has been resolved:
+
+tcp: do not coalesce segments after FIN
+
+A FIN consumes a sequence number. If another FIN segment is coalesced
+into an skb that already carries FIN, end_seq advances to account for
+the additional FIN, but tcp_flags still contains only one FIN bit.
+
+When the preceding gap is filled and tcp_ofo_queue() processes the
+coalesced skb, rcv_nxt advances to the skb&#x27;s end_seq. When the receive
+path consumes all data in the skb, copied_se
 
 - [https://github.com/CaptainAI-Labs/CaptainAI-LPE-CVE-2026-143152](https://github.com/CaptainAI-Labs/CaptainAI-LPE-CVE-2026-143152) : ![starts](https://img.shields.io/github/stars/CaptainAI-Labs/CaptainAI-LPE-CVE-2026-143152.svg) ![forks](https://img.shields.io/github/forks/CaptainAI-Labs/CaptainAI-LPE-CVE-2026-143152.svg)
 
 ## CVE-2026-143147
+> In the Linux kernel, the following vulnerability has been resolved:
+
+ipv4: keep XFRM headers out of corked skb lengths
+
+__ip_append_data() allocates space for dst.header_len in the first skb,
+but includes that space in skb-&gt;len until __ip_make_skb() pulls it.
+Fragment accounting uses an MTU that already excludes the XFRM headers.
+As a result, the next skb can have a fraggap larger than its capped
+datalen, and skb_copy_and_csum_bits() can overwrite its shared info.
+
+For example, five AH tunnel st
 
 - [https://github.com/tsalulsatou/CVE-2026-143147-PoC](https://github.com/tsalulsatou/CVE-2026-143147-PoC) : ![starts](https://img.shields.io/github/stars/tsalulsatou/CVE-2026-143147-PoC.svg) ![forks](https://img.shields.io/github/forks/tsalulsatou/CVE-2026-143147-PoC.svg)
 
@@ -793,6 +848,38 @@
 
 - [https://github.com/xilzsec/NemesllS_CVE-2026-142748-POC](https://github.com/xilzsec/NemesllS_CVE-2026-142748-POC) : ![starts](https://img.shields.io/github/stars/xilzsec/NemesllS_CVE-2026-142748-POC.svg) ![forks](https://img.shields.io/github/forks/xilzsec/NemesllS_CVE-2026-142748-POC.svg)
 
+- [https://github.com/AhmetHan/NemesIIS-Exposure-Assessment-Compromise-Triage](https://github.com/AhmetHan/NemesIIS-Exposure-Assessment-Compromise-Triage) : ![starts](https://img.shields.io/github/stars/AhmetHan/NemesIIS-Exposure-Assessment-Compromise-Triage.svg) ![forks](https://img.shields.io/github/forks/AhmetHan/NemesIIS-Exposure-Assessment-Compromise-Triage.svg)
+
+- [https://github.com/Cubiaa/nemesiis-cve-2026-142748](https://github.com/Cubiaa/nemesiis-cve-2026-142748) : ![starts](https://img.shields.io/github/stars/Cubiaa/nemesiis-cve-2026-142748.svg) ![forks](https://img.shields.io/github/forks/Cubiaa/nemesiis-cve-2026-142748.svg)
+
+- [https://github.com/SecuritahGuy/IIS-Sentinel-CVE-2026-142748](https://github.com/SecuritahGuy/IIS-Sentinel-CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/SecuritahGuy/IIS-Sentinel-CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/SecuritahGuy/IIS-Sentinel-CVE-2026-142748.svg)
+
+- [https://github.com/BanroxArt/nemesiis-sweep](https://github.com/BanroxArt/nemesiis-sweep) : ![starts](https://img.shields.io/github/stars/BanroxArt/nemesiis-sweep.svg) ![forks](https://img.shields.io/github/forks/BanroxArt/nemesiis-sweep.svg)
+
+- [https://github.com/DDITTech/Writeup-CVE-2026-142748](https://github.com/DDITTech/Writeup-CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/DDITTech/Writeup-CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/DDITTech/Writeup-CVE-2026-142748.svg)
+
+- [https://github.com/ITCS-GROUP-s-r-o/NemesIIS-CVE-2026-142748-](https://github.com/ITCS-GROUP-s-r-o/NemesIIS-CVE-2026-142748-) : ![starts](https://img.shields.io/github/stars/ITCS-GROUP-s-r-o/NemesIIS-CVE-2026-142748-.svg) ![forks](https://img.shields.io/github/forks/ITCS-GROUP-s-r-o/NemesIIS-CVE-2026-142748-.svg)
+
+- [https://github.com/L33t33L/nemesiis-autohunt](https://github.com/L33t33L/nemesiis-autohunt) : ![starts](https://img.shields.io/github/stars/L33t33L/nemesiis-autohunt.svg) ![forks](https://img.shields.io/github/forks/L33t33L/nemesiis-autohunt.svg)
+
+- [https://github.com/Luscious8/IISdead](https://github.com/Luscious8/IISdead) : ![starts](https://img.shields.io/github/stars/Luscious8/IISdead.svg) ![forks](https://img.shields.io/github/forks/Luscious8/IISdead.svg)
+
+- [https://github.com/SomeTech01/NemesIIS-CVE-2026-142748-parser](https://github.com/SomeTech01/NemesIIS-CVE-2026-142748-parser) : ![starts](https://img.shields.io/github/stars/SomeTech01/NemesIIS-CVE-2026-142748-parser.svg) ![forks](https://img.shields.io/github/forks/SomeTech01/NemesIIS-CVE-2026-142748-parser.svg)
+
+- [https://github.com/World-Zone-Tecnologia/nemesiis-weaxor](https://github.com/World-Zone-Tecnologia/nemesiis-weaxor) : ![starts](https://img.shields.io/github/stars/World-Zone-Tecnologia/nemesiis-weaxor.svg) ![forks](https://img.shields.io/github/forks/World-Zone-Tecnologia/nemesiis-weaxor.svg)
+
+- [https://github.com/aymenoppa/CVE-2026-142748](https://github.com/aymenoppa/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/aymenoppa/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/aymenoppa/CVE-2026-142748.svg)
+
+- [https://github.com/hhemantth/NemesIIS-CVE-2026-142748-Exploitation-Analysis-Detection-Engineering-Lab](https://github.com/hhemantth/NemesIIS-CVE-2026-142748-Exploitation-Analysis-Detection-Engineering-Lab) : ![starts](https://img.shields.io/github/stars/hhemantth/NemesIIS-CVE-2026-142748-Exploitation-Analysis-Detection-Engineering-Lab.svg) ![forks](https://img.shields.io/github/forks/hhemantth/NemesIIS-CVE-2026-142748-Exploitation-Analysis-Detection-Engineering-Lab.svg)
+
+- [https://github.com/hosun-hwang/CVE-2026-142748_PoC](https://github.com/hosun-hwang/CVE-2026-142748_PoC) : ![starts](https://img.shields.io/github/stars/hosun-hwang/CVE-2026-142748_PoC.svg) ![forks](https://img.shields.io/github/forks/hosun-hwang/CVE-2026-142748_PoC.svg)
+
+- [https://github.com/hound-from-the-underground/nemesiis-from-the-decoy-side](https://github.com/hound-from-the-underground/nemesiis-from-the-decoy-side) : ![starts](https://img.shields.io/github/stars/hound-from-the-underground/nemesiis-from-the-decoy-side.svg) ![forks](https://img.shields.io/github/forks/hound-from-the-underground/nemesiis-from-the-decoy-side.svg)
+
+- [https://github.com/mohammadReza-Mokhtaryan/NemesIIS-Patch-Checker](https://github.com/mohammadReza-Mokhtaryan/NemesIIS-Patch-Checker) : ![starts](https://img.shields.io/github/stars/mohammadReza-Mokhtaryan/NemesIIS-Patch-Checker.svg) ![forks](https://img.shields.io/github/forks/mohammadReza-Mokhtaryan/NemesIIS-Patch-Checker.svg)
+
+- [https://github.com/trueTKactual/nemesiis-mitigation-kit](https://github.com/trueTKactual/nemesiis-mitigation-kit) : ![starts](https://img.shields.io/github/stars/trueTKactual/nemesiis-mitigation-kit.svg) ![forks](https://img.shields.io/github/forks/trueTKactual/nemesiis-mitigation-kit.svg)
+
 ## CVE-2026-142700
 
 - [https://github.com/vaibhav1466/CVE-2026-142700](https://github.com/vaibhav1466/CVE-2026-142700) : ![starts](https://img.shields.io/github/stars/vaibhav1466/CVE-2026-142700.svg) ![forks](https://img.shields.io/github/forks/vaibhav1466/CVE-2026-142700.svg)
@@ -856,6 +943,8 @@
 
 - [https://github.com/Hika-sec/Forti-Kill](https://github.com/Hika-sec/Forti-Kill) : ![starts](https://img.shields.io/github/stars/Hika-sec/Forti-Kill.svg) ![forks](https://img.shields.io/github/forks/Hika-sec/Forti-Kill.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-142383](https://github.com/achrafzaryouh/CVE-2026-142383) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-142383.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-142383.svg)
+
 ## CVE-2026-142119
 
 - [https://github.com/himfatihoner/CVE-2026-142119](https://github.com/himfatihoner/CVE-2026-142119) : ![starts](https://img.shields.io/github/stars/himfatihoner/CVE-2026-142119.svg) ![forks](https://img.shields.io/github/forks/himfatihoner/CVE-2026-142119.svg)
@@ -893,6 +982,10 @@
 ## CVE-2026-141128
 
 - [https://github.com/suominen/CVE-2026-141128](https://github.com/suominen/CVE-2026-141128) : ![starts](https://img.shields.io/github/stars/suominen/CVE-2026-141128.svg) ![forks](https://img.shields.io/github/forks/suominen/CVE-2026-141128.svg)
+
+## CVE-2026-141123
+
+- [https://github.com/dinosn/CVE-2026-141123](https://github.com/dinosn/CVE-2026-141123) : ![starts](https://img.shields.io/github/stars/dinosn/CVE-2026-141123.svg) ![forks](https://img.shields.io/github/forks/dinosn/CVE-2026-141123.svg)
 
 ## CVE-2026-141110
 
@@ -971,6 +1064,8 @@
 - [https://github.com/radvansec/CVE-2026-140097](https://github.com/radvansec/CVE-2026-140097) : ![starts](https://img.shields.io/github/stars/radvansec/CVE-2026-140097.svg) ![forks](https://img.shields.io/github/forks/radvansec/CVE-2026-140097.svg)
 
 - [https://github.com/achrafzaryouh/CVE-2026-140097](https://github.com/achrafzaryouh/CVE-2026-140097) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-140097.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-140097.svg)
+
+- [https://github.com/lazywack/vite-CVE-2026-140097-POC](https://github.com/lazywack/vite-CVE-2026-140097-POC) : ![starts](https://img.shields.io/github/stars/lazywack/vite-CVE-2026-140097-POC.svg) ![forks](https://img.shields.io/github/forks/lazywack/vite-CVE-2026-140097-POC.svg)
 
 ## CVE-2026-140095
 > python-semver is a Python package for working with Semantic Versioning. Prior to 3.1.3, semver.Version.parse accepted an arbitrarily long alphabetic BUILD_IDENTIFIER and bump_build passed it through _increment_string to Version._LAST_NUMBER in src/semver/version.py. The expression contained ambiguous repeated non-digit quantifiers around a required digit run, causing super-quadratic backtracking when no digit was present and allowing an attacker-controlled valid version string to monopolize the 
@@ -1311,6 +1406,7 @@ Header field.
 - [https://github.com/googlesky/CVE-2026-136950](https://github.com/googlesky/CVE-2026-136950) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-136950.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-136950.svg)
 
 ## CVE-2026-136858
+> In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents
 
 - [https://github.com/foxcornlab/teamcity-scanner](https://github.com/foxcornlab/teamcity-scanner) : ![starts](https://img.shields.io/github/stars/foxcornlab/teamcity-scanner.svg) ![forks](https://img.shields.io/github/forks/foxcornlab/teamcity-scanner.svg)
 
@@ -1385,24 +1481,75 @@ Header field.
 - [https://github.com/cveForge/CVE-2026-136120](https://github.com/cveForge/CVE-2026-136120) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-136120.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-136120.svg)
 
 ## CVE-2026-135919
+> Exposure of Data Element to Wrong Session vulnerability in Apache Camel XMPP component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.24.0.
+
+
+
+Apache Camel&#x27;s camel-xmpp component kept its own endpoint cache keyed only by the XMPP scheme, host, port and query string, omitting the user and the chat participant that carry identity in an XMPP endpoint URI. Because of that, two routes configured for different participants or different users on the same server could be collapsed onto a singl
 
 - [https://github.com/oscerd/CVE-2026-135919](https://github.com/oscerd/CVE-2026-135919) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-135919.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-135919.svg)
 
 ## CVE-2026-135918
+> Exposure of Data Element to Wrong Session and Exposure of Resource to Wrong Sphere vulnerability in Apache Camel AWS2 Kinesis component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.24.0.
+
+
+
+In affected versions, all endpoints of a single camel-aws2-kinesis component instance shared one lazily-initialized Kinesis client. The client was built from the AWS region and credentials of whichever endpoint started first and then handed back to every other endpoint, so an endpoint configured f
 
 - [https://github.com/oscerd/CVE-2026-135918](https://github.com/oscerd/CVE-2026-135918) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-135918.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-135918.svg)
 
 ## CVE-2026-135917
+> Unintended Proxy or Intermediary (&#x27;Confused Deputy&#x27;) vulnerability in Apache Camel A2A component.
+
+
+
+This issue affects Apache Camel: from 4.21.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+Apache Camel&#x27;s camel-a2a component provides both an A2A agent-server consumer and an A2A agent-client producer, which before the fix shared a single CamelA2A* message-header namespace. In a nested orchestrator route that consumes an A2A request and then calls a downstream A2A agent on the same exchange, meta
 
 - [https://github.com/oscerd/CVE-2026-135917](https://github.com/oscerd/CVE-2026-135917) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-135917.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-135917.svg)
 
 ## CVE-2026-135916
+> Improper Neutralization of CRLF Sequences (&#x27;CRLF Injection&#x27;) vulnerability in Apache Camel JSch component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+The camel-jsch SCP producer assembled the SCP transfer control stream by writing a message-supplied file name into line-feed-delimited protocol lines without rejecting a line feed (U+000A) or a NUL (U+0000) character. Because the file name can originate in untrusted message
 
 - [https://github.com/oscerd/CVE-2026-135916](https://github.com/oscerd/CVE-2026-135916) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-135916.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-135916.svg)
 
 ## CVE-2026-135915
+> Improper Authentication vulnerability in Apache Camel Undertow component.
+
+
+
+This issue affects Apache Camel: from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+In affected versions of the camel-undertow component, the WebSocket handler scoped OAuth (oauthProfile) token-validation state to the connection rather than to the individual endpoint, while its other WebSocket security checks (security provider, allowed roles and custom handlers) were scoped per endpoint. When a single WebSocket p
 
 - [https://github.com/oscerd/CVE-2026-135915](https://github.com/oscerd/CVE-2026-135915) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-135915.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-135915.svg)
+
+## CVE-2026-135912
+
+- [https://github.com/CaptainAI-Labs/CVE-2026-135912](https://github.com/CaptainAI-Labs/CVE-2026-135912) : ![starts](https://img.shields.io/github/stars/CaptainAI-Labs/CVE-2026-135912.svg) ![forks](https://img.shields.io/github/forks/CaptainAI-Labs/CVE-2026-135912.svg)
+
+- [https://github.com/googlesky/CVE-2026-135912](https://github.com/googlesky/CVE-2026-135912) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135912.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135912.svg)
 
 ## CVE-2026-135818
 > A vulnerability was identified in Dispatcharr up to 0.32.0. Affected by this issue is the function get_permissions of the component VODLogoViewSet/M3UAccountViewSet. Such manipulation leads to incorrect authorization. The attack may be launched remotely. Upgrading to version 0.33.0 can resolve this issue. The name of the patch is ac7a23cc584761b88f8d87dd8ac3688426024ed8. It is recommended to upgrade the affected component.
@@ -1649,6 +1796,10 @@ Header field.
 > FFmpeg before 9.1 contains an uninitialized memory use vulnerability in asfrtp_parse_packet() in libavformat/rtpdec_asf.c that allows malicious RTP sources to leak heap contents by supplying an oversized ASF packet length. Attackers controlling an RTSP server with an x-asf-pf payload can set len_off beyond the RTP payload so the ASF demuxer returns stale heap memory as demuxed media data.
 
 - [https://github.com/googlesky/CVE-2026-135703](https://github.com/googlesky/CVE-2026-135703) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135703.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135703.svg)
+
+## CVE-2026-135702
+
+- [https://github.com/googlesky/CVE-2026-135702](https://github.com/googlesky/CVE-2026-135702) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135702.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135702.svg)
 
 ## CVE-2026-135695
 > rConfig Core 8.0.0 before 8.2.13 and rConfig Pro before 8.4.0 contain an authorization bypass vulnerability in the users API that allows authenticated users to modify other accounts. Attackers can send a UserController::update request with an administrator&#x27;s user id and new password, then log in as that administrator to take full control.
@@ -2791,14 +2942,41 @@ To remediate this issue, users should upgrade to version 2.9.5 or later.
 - [https://github.com/capivara-research/CVE-2026-133112](https://github.com/capivara-research/CVE-2026-133112) : ![starts](https://img.shields.io/github/stars/capivara-research/CVE-2026-133112.svg) ![forks](https://img.shields.io/github/forks/capivara-research/CVE-2026-133112.svg)
 
 ## CVE-2026-133005
+> Deserialization of Untrusted Data vulnerability in Apache Camel Redis component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+camel-redis RedisAggregationRepository.doStart() built its Redisson client without setting a codec, so Redisson installed Kryo5Codec with registration not required and a JavaSerializer registered for Throwable, and every value the repository read back from Redis (at route start-up, from the aggregat
 
 - [https://github.com/oscerd/CVE-2026-133005](https://github.com/oscerd/CVE-2026-133005) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-133005.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-133005.svg)
 
 ## CVE-2026-132829
+> Improper Certificate Validation vulnerability in Apache Camel FTP component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+A camel-ftp ftps endpoint configured with neither sslContextParameters nor ftpClientTrustStoreParameters (FtpsEndpoint.createFtpClient) trusted any server certificate that was merely within its validity dates, without verifying who signed it, so an attacker able to intercept the connection could present
 
 - [https://github.com/oscerd/CVE-2026-132829](https://github.com/oscerd/CVE-2026-132829) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-132829.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-132829.svg)
 
 ## CVE-2026-132828
+> Cleartext Transmission of Sensitive Information vulnerability in Apache Camel Vertx HTTP component.
+
+
+
+This issue affects Apache Camel: from 4.21.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+The camel-vertx-http producer sent requests for an https:// address over plain, unencrypted HTTP whenever no sslContextParameters was configured (direct mode, in DefaultVertxHttpBinding.prepareHttpRequest and the VertxHttpEndpoint WebClientOptions), so the request URL, headers, any credentials and the body
 
 - [https://github.com/oscerd/CVE-2026-132828](https://github.com/oscerd/CVE-2026-132828) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-132828.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-132828.svg)
 
@@ -2869,6 +3047,10 @@ System performance can degrade until the NGINX worker process is either forced t
 
 
 - [https://github.com/cveForge/CVE-2026-132658](https://github.com/cveForge/CVE-2026-132658) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-132658.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-132658.svg)
+
+## CVE-2026-132412
+
+- [https://github.com/ecc521/CVE-2026-132412](https://github.com/ecc521/CVE-2026-132412) : ![starts](https://img.shields.io/github/stars/ecc521/CVE-2026-132412.svg) ![forks](https://img.shields.io/github/forks/ecc521/CVE-2026-132412.svg)
 
 ## CVE-2026-132277
 > Inscriptis is a Python library for converting HTML to text. From 2.0.0 until 2.7.6, when the parent is block-level, table_end_handler() in model/tag/table_tag.py writes each sibling table through HtmlElement.write_verbatim_text() in model/html_element.py; Canvas.open_block() leaves the parent padding_inline prefix on the stack, Canvas.close_block() does not remove it, and only Canvas.close_tag() calls prefix.remove_last_prefix(). Each following sibling table therefore carries forward accumulated
@@ -2988,6 +3170,8 @@ The specific flaw exists within the main IPC endpoint exposed by the RustDesk se
 
 - [https://github.com/slabbdev/cisco-esa-cve-2026-131530](https://github.com/slabbdev/cisco-esa-cve-2026-131530) : ![starts](https://img.shields.io/github/stars/slabbdev/cisco-esa-cve-2026-131530.svg) ![forks](https://img.shields.io/github/forks/slabbdev/cisco-esa-cve-2026-131530.svg)
 
+- [https://github.com/maxprog-svg/CVE-2026-131530](https://github.com/maxprog-svg/CVE-2026-131530) : ![starts](https://img.shields.io/github/stars/maxprog-svg/CVE-2026-131530.svg) ![forks](https://img.shields.io/github/forks/maxprog-svg/CVE-2026-131530.svg)
+
 ## CVE-2026-130848
 > Dolibarr ERP CRM through 24.0.3 contains a code injection vulnerability in Website::importWebSite() that allows website editors without PHP permission to execute code by importing templates. Attackers can import a template zip whose javascript.js.php contains PHP code, which the public javascript.js.php endpoint includes, executing code as the web server user.
 
@@ -3015,6 +3199,15 @@ The specific flaw exists within the main IPC endpoint exposed by the RustDesk se
 - [https://github.com/cveForge/CVE-2026-130648](https://github.com/cveForge/CVE-2026-130648) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-130648.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-130648.svg)
 
 ## CVE-2026-130612
+> Use of Externally-Controlled Input to Select Classes or Code (&#x27;Unsafe Reflection&#x27;) and Improper Neutralization of Special Elements used in an Expression Language Statement (&#x27;Expression Language Injection&#x27;) vulnerability in Apache Camel Core component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+In Apache Camel, the option values of a dynamically-computed endpoint URI - such as the URI built from message content by the toD
 
 - [https://github.com/oscerd/CVE-2026-130612](https://github.com/oscerd/CVE-2026-130612) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-130612.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-130612.svg)
 
@@ -3088,10 +3281,28 @@ The specific flaw exists within the main IPC endpoint exposed by the RustDesk se
 - [https://github.com/googlesky/CVE-2026-129975](https://github.com/googlesky/CVE-2026-129975) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-129975.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-129975.svg)
 
 ## CVE-2026-129902
+> Improper Neutralization of CRLF Sequences (&#x27;CRLF Injection&#x27;) vulnerability in Apache Camel FTP component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+camel-ftp passed file and directory names straight onto the FTP control connection (FtpOperations and the FtpsOperations that extends it), so a name containing a carriage return or line feed injected a second FTP command that the server executed, letting a crafted file or di
 
 - [https://github.com/oscerd/CVE-2026-129902](https://github.com/oscerd/CVE-2026-129902) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-129902.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-129902.svg)
 
 ## CVE-2026-129893
+> Insertion of Sensitive Information into Log File vulnerability in Apache Camel Main component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+Several secret camel-main options, including jwtKeystorePassword and a number of camel.vault options, were declared sensitive but their names were absent from SensitiveUtils.SENSITIVE_KEYS, so every log path that masks secrets with SensitiveUtils - including the camel-main start-up aut
 
 - [https://github.com/oscerd/CVE-2026-129893](https://github.com/oscerd/CVE-2026-129893) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-129893.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-129893.svg)
 
@@ -3440,10 +3651,28 @@ A fatal error raised while modified INI settings are restored during request shu
 - [https://github.com/kanokwut/CVE-2026-129024-poc](https://github.com/kanokwut/CVE-2026-129024-poc) : ![starts](https://img.shields.io/github/stars/kanokwut/CVE-2026-129024-poc.svg) ![forks](https://img.shields.io/github/forks/kanokwut/CVE-2026-129024-poc.svg)
 
 ## CVE-2026-128984
+> Improper Limitation of a Pathname to a Restricted Directory (&#x27;Path Traversal&#x27;) vulnerability in Apache Camel SFTP component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+camel-sftp (the JSch-based sftp in the camel-ftp module, SftpOperations) passed file names to JSch put, get, rm and rename as glob patterns rather than literal names, so a name containing ? or * matched and acted on other files in the same directory, allow
 
 - [https://github.com/oscerd/CVE-2026-128984](https://github.com/oscerd/CVE-2026-128984) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-128984.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-128984.svg)
 
 ## CVE-2026-128982
+> Exposure of Resource to Wrong Sphere vulnerability in Apache Camel WordPress component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+camel-wordpress kept the site&#x27;s API base and credentials in JVM-wide shared state (WordpressServiceProvider), so when more than one camel-wordpress endpoint was configured in the same JVM one endpoint could use the credentials or target site of another, sending a request with the wrong site&#x27;s
 
 - [https://github.com/oscerd/CVE-2026-128982](https://github.com/oscerd/CVE-2026-128982) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-128982.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-128982.svg)
 
@@ -3584,6 +3813,15 @@ The HTTP and FTP stream wrappers recognise URL schemes case-insensitively, but e
 - [https://github.com/achrafzaryouh/CVE-2026-127148](https://github.com/achrafzaryouh/CVE-2026-127148) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-127148.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-127148.svg)
 
 ## CVE-2026-127042
+> Insertion of Sensitive Information into Log File vulnerability in Apache Camel WhatsApp component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+The camel-whatsapp component&#x27;s producer (WhatsAppServiceRestAPIAdapter) writes the full REST response body returned by the WhatsApp Cloud API to the application log at INFO on every send, with no opt-in. Because a successful response echoes the submitted recipient value and the Wha
 
 - [https://github.com/oscerd/CVE-2026-127042](https://github.com/oscerd/CVE-2026-127042) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-127042.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-127042.svg)
 
@@ -3798,6 +4036,15 @@ The files session save handler, which is the default, writes updated session dat
 - [https://github.com/googlesky/CVE-2026-126657](https://github.com/googlesky/CVE-2026-126657) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-126657.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-126657.svg)
 
 ## CVE-2026-126635
+> Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Apache Camel OData component.
+
+
+
+This issue affects Apache Camel: from 4.23.0 before 4.24.0.
+
+
+
+In an integration returning an OData result through the default servlet HTTP binding, the authentication that the camel-odata endpoint generates from its configured Basic or Bearer options can be copied into the originating exchange and emitted to the caller as an HTTP response header. The remote OData service does not need to
 
 - [https://github.com/oscerd/CVE-2026-126635](https://github.com/oscerd/CVE-2026-126635) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-126635.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-126635.svg)
 
@@ -4482,6 +4729,8 @@ This vulnerability may allow remote attackers to cause a denial-of-service (D
 
 - [https://github.com/PatyManuCryBone/CVE-2026-123158-SSHole](https://github.com/PatyManuCryBone/CVE-2026-123158-SSHole) : ![starts](https://img.shields.io/github/stars/PatyManuCryBone/CVE-2026-123158-SSHole.svg) ![forks](https://img.shields.io/github/forks/PatyManuCryBone/CVE-2026-123158-SSHole.svg)
 
+- [https://github.com/araizcorp/CVE-2026-123158-SALTPHANTOM-SSH](https://github.com/araizcorp/CVE-2026-123158-SALTPHANTOM-SSH) : ![starts](https://img.shields.io/github/stars/araizcorp/CVE-2026-123158-SALTPHANTOM-SSH.svg) ![forks](https://img.shields.io/github/forks/araizcorp/CVE-2026-123158-SALTPHANTOM-SSH.svg)
+
 ## CVE-2026-123039
 > The Gaia OS DynamicCLI daemon runs as root and listens on a world-writable local socket (/tmp/dynamic_socket) without authenticating connecting processes. An authenticated local user can send a command to the socket and have it executed as root.
 
@@ -4699,6 +4948,15 @@ Impact: An attacker could leverage this vulnerability to crash t
 - [https://github.com/carterlasalle/CVE-2026-122051](https://github.com/carterlasalle/CVE-2026-122051) : ![starts](https://img.shields.io/github/stars/carterlasalle/CVE-2026-122051.svg) ![forks](https://img.shields.io/github/forks/carterlasalle/CVE-2026-122051.svg)
 
 ## CVE-2026-122029
+> Deserialization of Untrusted Data vulnerability in Apache Camel Hazelcast component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+The camel-hazelcast hazelcast-seda consumer unmarshalled a DefaultExchangeHolder taken from the shared Hazelcast structure without checking that transferExchange was enabled, so a crafted serialized object placed on that structure was deserialized through an unfiltered ObjectInputStream, restori
 
 - [https://github.com/oscerd/CVE-2026-122029](https://github.com/oscerd/CVE-2026-122029) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-122029.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-122029.svg)
 
@@ -4723,6 +4981,15 @@ Impact: An attacker could leverage this vulnerability to crash t
 - [https://github.com/googlesky/CVE-2026-121971](https://github.com/googlesky/CVE-2026-121971) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-121971.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-121971.svg)
 
 ## CVE-2026-121883
+> Deserialization of Untrusted Data vulnerability in Apache Camel Netty component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+In Apache Camel camel-netty, when using Netty&#x27;s object codec (ObjectDecoder) on a TCP consumer, NettyPayloadHelper unmarshalled incoming DefaultExchangeHolder objects without verifying whether transferExchange=true was enabled on the endpoint. An unauthenticated network attacker could transmit a cra
 
 - [https://github.com/oscerd/CVE-2026-121883](https://github.com/oscerd/CVE-2026-121883) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-121883.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-121883.svg)
 
@@ -4815,6 +5082,15 @@ An application that passes request data as column values to insert or update
 - [https://github.com/googlesky/CVE-2026-121265](https://github.com/googlesky/CVE-2026-121265) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-121265.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-121265.svg)
 
 ## CVE-2026-121149
+> Improper Neutralization of Special Elements used in an Expression Language Statement (&#x27;Expression Language Injection&#x27;) vulnerability in Apache Camel JPA component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+In Apache Camel camel-jpa, string values provided in the CamelJpaParameters header map are evaluated as Simple expressions by the JPA producer. When a route populates this header with values originating from an extern
 
 - [https://github.com/oscerd/CVE-2026-121149](https://github.com/oscerd/CVE-2026-121149) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-121149.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-121149.svg)
 
@@ -4841,6 +5117,11 @@ Note: Software versions which have rea
 - [https://github.com/LLCForge/CVE-2026-120993](https://github.com/LLCForge/CVE-2026-120993) : ![starts](https://img.shields.io/github/stars/LLCForge/CVE-2026-120993.svg) ![forks](https://img.shields.io/github/forks/LLCForge/CVE-2026-120993.svg)
 
 - [https://github.com/cveForge/CVE-2026-120993](https://github.com/cveForge/CVE-2026-120993) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-120993.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-120993.svg)
+
+## CVE-2026-120984
+> A flaw was found in the Keycloak server&#x27;s client management component. When a client is created or imported with authorization services enabled, the system fails to properly clear an internal session attribute used during the setup process. This allows an authenticated attacker with client management permissions to bypass security controls and upload a malicious JavaScript policy, which is then executed on the server when an authorization request is made. Successful exploitation could allow the 
+
+- [https://github.com/youssefmohamed552/KeyCloak-CVE-2026-120984-poc](https://github.com/youssefmohamed552/KeyCloak-CVE-2026-120984-poc) : ![starts](https://img.shields.io/github/stars/youssefmohamed552/KeyCloak-CVE-2026-120984-poc.svg) ![forks](https://img.shields.io/github/forks/youssefmohamed552/KeyCloak-CVE-2026-120984-poc.svg)
 
 ## CVE-2026-120972
 
@@ -4959,10 +5240,28 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 - [https://github.com/googlesky/CVE-2026-120431](https://github.com/googlesky/CVE-2026-120431) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-120431.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-120431.svg)
 
 ## CVE-2026-120400
+> Exposure of Resource to Wrong Sphere vulnerability in Apache Camel Netty HTTP component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+In camel-netty-http, endpoints that differed only in options shared a single producer when invoked through a ProducerTemplate or toD, because NettyHttpComponent.createEndpoint built a cache key that omitted the security-relevant options, so one endpoint could reuse another endpoint&#x27;s TLS set
 
 - [https://github.com/oscerd/CVE-2026-120400](https://github.com/oscerd/CVE-2026-120400) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-120400.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-120400.svg)
 
 ## CVE-2026-120397
+> Exposure of Data Element to Wrong Session vulnerability in Apache Camel Mina component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+A synchronous camel-mina producer (sync=true) keeps a single, uncorrelated response handler and latch per producer, and a sync producer is pooled and reused across exchanges. When the non-default disconnectOnNoReply=false is configured, a producer whose request has timed out keeps its session
 
 - [https://github.com/oscerd/CVE-2026-120397](https://github.com/oscerd/CVE-2026-120397) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-120397.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-120397.svg)
 
@@ -5196,6 +5495,15 @@ This issue affects vSRM: from v14.08.3 before v14.08.5.
 - [https://github.com/Shashi552/CVE-2026-119073-PoC](https://github.com/Shashi552/CVE-2026-119073-PoC) : ![starts](https://img.shields.io/github/stars/Shashi552/CVE-2026-119073-PoC.svg) ![forks](https://img.shields.io/github/forks/Shashi552/CVE-2026-119073-PoC.svg)
 
 ## CVE-2026-119026
+> Improper Authentication vulnerability in Apache Camel OAuth component.
+
+
+
+This issue affects Apache Camel: from 4.11.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+In Apache Camel camel-oauth component (from 4.11.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0), when using OAuthBearerTokenProcessor on the Jakarta Servlet backend (ServletOAuth), incoming access tokens were validated for signature and expiration, but audience (aud) and authorized pa
 
 - [https://github.com/oscerd/CVE-2026-119026](https://github.com/oscerd/CVE-2026-119026) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-119026.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-119026.svg)
 
@@ -5407,6 +5715,15 @@ This issue affects vSRM: from v14.08.3 before v14.08.5.
 - [https://github.com/asvorg/CVE-2026-117532-poc](https://github.com/asvorg/CVE-2026-117532-poc) : ![starts](https://img.shields.io/github/stars/asvorg/CVE-2026-117532-poc.svg) ![forks](https://img.shields.io/github/forks/asvorg/CVE-2026-117532-poc.svg)
 
 ## CVE-2026-117529
+> Server-Side Request Forgery (SSRF) vulnerability in Apache Camel LRA component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+In Apache Camel camel-lra component (before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0), when starting a new Long Running Action (LRA), the URL returned by the LRA coordinator was used directly to coordinate subsequent participant join, complete, and compensate actions without valid
 
 - [https://github.com/oscerd/CVE-2026-117529](https://github.com/oscerd/CVE-2026-117529) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-117529.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-117529.svg)
 
@@ -5542,10 +5859,28 @@ Note: Tomcat 11.0.28 was not released
 - [https://github.com/Jonathan1010/CVE-2026-116692](https://github.com/Jonathan1010/CVE-2026-116692) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-116692.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-116692.svg)
 
 ## CVE-2026-116629
+> Origin Validation Error vulnerability in Apache Camel CometD component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+In Apache Camel camel-cometd, CometD&#x27;s BayeuxServer was instantiated without restricting the allowed transports. Consequently, CometD&#x27;s legacy JSONP transport (callback-polling) was enabled by default and could not be disabled via endpoint or component configuration. A cross-origin web page could issue GET r
 
 - [https://github.com/oscerd/CVE-2026-116629](https://github.com/oscerd/CVE-2026-116629) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-116629.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-116629.svg)
 
 ## CVE-2026-116628
+> Missing Encryption of Sensitive Data vulnerability in Apache Camel Minio component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+In Apache Camel camel-minio component (all versions before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0), MinioProducer did not apply the configured serverSideEncryption or serverSideEncryptionCustomerKey endpoint options when performing putObject and copyObject operations. When r
 
 - [https://github.com/oscerd/CVE-2026-116628](https://github.com/oscerd/CVE-2026-116628) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-116628.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-116628.svg)
 
@@ -5620,6 +5955,15 @@ The following versions were EOL at the time the CVE was created but are known to
 - [https://github.com/D7EAD/CVE-2026-116487](https://github.com/D7EAD/CVE-2026-116487) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-116487.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-116487.svg)
 
 ## CVE-2026-116484
+> Improper Authentication vulnerability in Apache Camel Shiro component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+In Apache Camel camel-shiro (all versions before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0), INI-based ShiroSecurityPolicy constructors set their SecurityManager in JVM-global static state, and ShiroSecurityProcessor obtained the subject globally via SecurityUtils.getSubject() rather than f
 
 - [https://github.com/oscerd/CVE-2026-116484](https://github.com/oscerd/CVE-2026-116484) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-116484.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-116484.svg)
 
@@ -5648,10 +5992,28 @@ The following versions were EOL at the time the CVE was created but are known to
 - [https://github.com/cveForge/CVE-2026-116442](https://github.com/cveForge/CVE-2026-116442) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-116442.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-116442.svg)
 
 ## CVE-2026-116379
+> Insertion of Sensitive Information into Log File vulnerability in Apache Camel OAuth component.
+
+
+
+This issue affects Apache Camel: from 4.11.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+In Apache Camel camel-oauth component (from 4.11.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0), the default InMemorySessionStore logged newly created session identifiers at the default INFO level. Additionally, upon successful completion of the OAuth authoriz
 
 - [https://github.com/oscerd/CVE-2026-116379](https://github.com/oscerd/CVE-2026-116379) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-116379.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-116379.svg)
 
 ## CVE-2026-116377
+> Exposure of Resource to Wrong Sphere vulnerability in Apache Camel Stripe component.
+
+
+
+This issue affects Apache Camel: from 4.17.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+In Apache Camel camel-stripe component (from 4.17.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0), StripeProducer configured the API key and API base URL by setting JVM-global Stripe SDK static properties instead of endpoint-scoped options. In an application with multiple
 
 - [https://github.com/oscerd/CVE-2026-116377](https://github.com/oscerd/CVE-2026-116377) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-116377.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-116377.svg)
 
@@ -5864,10 +6226,28 @@ Impact  *  SQL injection — The attribute parameter is concatenated into the qu
 - [https://github.com/mansurmavlankulov/CVE-2026-115717](https://github.com/mansurmavlankulov/CVE-2026-115717) : ![starts](https://img.shields.io/github/stars/mansurmavlankulov/CVE-2026-115717.svg) ![forks](https://img.shields.io/github/forks/mansurmavlankulov/CVE-2026-115717.svg)
 
 ## CVE-2026-115689
+> Improper Authentication vulnerability in Apache Camel Netty HTTP component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+In Apache Camel camel-netty-http, when NettyHttpSecurityConfiguration is configured on the component, endpoints created by the component shared the same configuration instance. When an endpoint URI specified securityConfiguration.* options (such as disabling authentication for a public route), the compon
 
 - [https://github.com/oscerd/CVE-2026-115689](https://github.com/oscerd/CVE-2026-115689) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-115689.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-115689.svg)
 
 ## CVE-2026-115674
+> Improper Access Control vulnerability in Apache Camel Netty HTTP component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+camel-netty-http maintains server listening sockets per host and port, but multiplexed request dispatch across consumers on the same port using a shared per-port handler. When an application configured multiple netty-http consumers on the same port bound to different host addresses (such as loopback and 
 
 - [https://github.com/oscerd/CVE-2026-115674](https://github.com/oscerd/CVE-2026-115674) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-115674.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-115674.svg)
 
@@ -5950,6 +6330,15 @@ Session upload progress, when enabled, can store attacker-controlled data in a s
 - [https://github.com/googlesky/CVE-2026-115290](https://github.com/googlesky/CVE-2026-115290) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-115290.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-115290.svg)
 
 ## CVE-2026-115278
+> Improper Certificate Validation vulnerability in Apache Camel Vert.x components.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+In Apache Camel Vert.x components (camel-vertx-common, camel-vertx-http, camel-vertx-websocket, camel-platform-http-vertx), when TLS is configured through SSLContextParameters using a standalone custom TrustManager (such as for certificate pinning or custom certificate validation policies), the Vert
 
 - [https://github.com/oscerd/CVE-2026-115278](https://github.com/oscerd/CVE-2026-115278) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-115278.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-115278.svg)
 
@@ -6311,6 +6700,15 @@ The specific flaw exists within the handling of PUBACK packets. The issue result
 - [https://github.com/5ilver-bullet/cve-2026-114432-lab](https://github.com/5ilver-bullet/cve-2026-114432-lab) : ![starts](https://img.shields.io/github/stars/5ilver-bullet/cve-2026-114432-lab.svg) ![forks](https://img.shields.io/github/forks/5ilver-bullet/cve-2026-114432-lab.svg)
 
 ## CVE-2026-114367
+> Exposure of Resource to Wrong Sphere vulnerability in Apache Camel AS2 component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+camel-as2 keeps one server connection per listening port and builds it from the first endpoint configured on that port. The signing and decrypting material was already selected per request path, but the credentials used to authenticate an asynchronous Message Disposition Notification (mdnUserName, 
 
 - [https://github.com/oscerd/CVE-2026-114367](https://github.com/oscerd/CVE-2026-114367) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-114367.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-114367.svg)
 
@@ -6375,6 +6773,15 @@ Security Update for ASUS Control Center Express Agent  &#x27; section on the A
 - [https://github.com/cveForge/CVE-2026-113824](https://github.com/cveForge/CVE-2026-113824) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-113824.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-113824.svg)
 
 ## CVE-2026-113632
+> Exposure of Data Element to Wrong Session vulnerability in Apache Camel Google Mail, Google Drive, Google Calendar and Google Sheets components.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+The google-mail, google-mail-stream, google-drive, google-calendar, google-calendar-stream, google-sheets and google-sheets-stream components created a single Google API client per component, from the credentials (clientId, clientSecret
 
 - [https://github.com/oscerd/CVE-2026-113632](https://github.com/oscerd/CVE-2026-113632) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-113632.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-113632.svg)
 
@@ -6522,6 +6929,10 @@ A remote unauthenticated attacker may crash an nginx worker process or corrupt i
 
 - [https://github.com/SudoSaturn/CVE-2026-112522](https://github.com/SudoSaturn/CVE-2026-112522) : ![starts](https://img.shields.io/github/stars/SudoSaturn/CVE-2026-112522.svg) ![forks](https://img.shields.io/github/forks/SudoSaturn/CVE-2026-112522.svg)
 
+## CVE-2026-112520
+
+- [https://github.com/ecc521/CVE-2026-112520](https://github.com/ecc521/CVE-2026-112520) : ![starts](https://img.shields.io/github/stars/ecc521/CVE-2026-112520.svg) ![forks](https://img.shields.io/github/forks/ecc521/CVE-2026-112520.svg)
+
 ## CVE-2026-112487
 > A path handling issue was addressed with improved validation. This issue is fixed in macOS Golden Gate 27.2, macOS Sequoia 15.8.2, macOS Tahoe 26.7.2. An app may be able to gain root privileges.
 
@@ -6539,6 +6950,8 @@ A remote unauthenticated attacker may crash an nginx worker process or corrupt i
 ## CVE-2026-112445
 
 - [https://github.com/Mas0nShi/CVE-2026-112445](https://github.com/Mas0nShi/CVE-2026-112445) : ![starts](https://img.shields.io/github/stars/Mas0nShi/CVE-2026-112445.svg) ![forks](https://img.shields.io/github/forks/Mas0nShi/CVE-2026-112445.svg)
+
+- [https://github.com/therealcoiffeur/uscwoaPWN](https://github.com/therealcoiffeur/uscwoaPWN) : ![starts](https://img.shields.io/github/stars/therealcoiffeur/uscwoaPWN.svg) ![forks](https://img.shields.io/github/forks/therealcoiffeur/uscwoaPWN.svg)
 
 ## CVE-2026-112403
 > Pillow is a Python imaging library. Prior to 13.0.0, Pillow&#x27;s JPEG decoder can write a full-width scanline into a buffer sized for a requested draft scale. ImagingJpegDecode does not verify libjpeg&#x27;s actual output width and component count after scaling is requested, and an 8-bit lossless SOF3 JPEG decoded by a build linked to libjpeg-turbo 3.x can ignore the requested downscaling geometry. An attacker can supply such a JPEG to an application that uses draft() or thumbnail() to request downscali
@@ -6565,6 +6978,15 @@ A remote unauthenticated attacker may crash an nginx worker process or corrupt i
 - [https://github.com/j0xh-sec/CVE-2026-112325](https://github.com/j0xh-sec/CVE-2026-112325) : ![starts](https://img.shields.io/github/stars/j0xh-sec/CVE-2026-112325.svg) ![forks](https://img.shields.io/github/forks/j0xh-sec/CVE-2026-112325.svg)
 
 ## CVE-2026-112253
+> Improper Restriction of XML External Entity Reference vulnerability in Apache Camel XSLT Saxon component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+Apache Camel&#x27;s camel-xslt-saxon XsltSaxonAggregationStrategy built its Saxon TransformerFactory without the external-access restrictions Camel applies to its other XML transformers (FEATURE_SECURE_PROCESSING and the ACCESS_EXTERNAL_DTD and ACCESS_EXTERNAL_STYLESHEET limits),
 
 - [https://github.com/oscerd/CVE-2026-112253](https://github.com/oscerd/CVE-2026-112253) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-112253.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-112253.svg)
 
@@ -6584,6 +7006,15 @@ A remote unauthenticated attacker may crash an nginx worker process or corrupt i
 - [https://github.com/jasonbernier/Dialplan-Escape-RCE](https://github.com/jasonbernier/Dialplan-Escape-RCE) : ![starts](https://img.shields.io/github/stars/jasonbernier/Dialplan-Escape-RCE.svg) ![forks](https://img.shields.io/github/forks/jasonbernier/Dialplan-Escape-RCE.svg)
 
 ## CVE-2026-112194
+> Improper Restriction of XML External Entity Reference vulnerability in Apache Camel Smooks component.
+
+
+
+This issue affects Apache Camel: from 4.7.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+Improper Restriction of XML External Entity Reference in the Smooks component (camel-smooks) of Apache Camel allows an attacker who supplies the XML message body to read local files, or to cause requests to hosts the document names, when the route passes that body to the Smooks 
 
 - [https://github.com/oscerd/CVE-2026-112194](https://github.com/oscerd/CVE-2026-112194) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-112194.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-112194.svg)
 
@@ -6681,6 +7112,15 @@ compromised host.
 - [https://github.com/googlesky/CVE-2026-111585](https://github.com/googlesky/CVE-2026-111585) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-111585.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-111585.svg)
 
 ## CVE-2026-111580
+> Generation of Error Message Containing Sensitive Information vulnerability in Apache Camel Netty component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.24.0.
+
+
+
+A synchronous Apache Camel camel-netty consumer (plain TCP or UDP) that failed to process an inbound message could place the internal processing exception in the reply returned to the remote client, disclosing internal exception type, message and related application detail across the consumer boundary when the consumer is con
 
 - [https://github.com/oscerd/CVE-2026-111580](https://github.com/oscerd/CVE-2026-111580) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-111580.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-111580.svg)
 
@@ -6700,14 +7140,41 @@ The project is no longer maintained and the issue has not been fixed.
 - [https://github.com/Tymbark7372/CVE-2026-111559](https://github.com/Tymbark7372/CVE-2026-111559) : ![starts](https://img.shields.io/github/stars/Tymbark7372/CVE-2026-111559.svg) ![forks](https://img.shields.io/github/forks/Tymbark7372/CVE-2026-111559.svg)
 
 ## CVE-2026-111558
+> Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Apache Camel OpenSearch component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+camel-opensearch followed cross-origin redirects and re-sent the configured credentials to the redirect target, disclosing them to a host the operator did not configure. The fixed releases bind the credentials to the configured host and do not forward them on a cross-or
 
 - [https://github.com/oscerd/CVE-2026-111558](https://github.com/oscerd/CVE-2026-111558) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-111558.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-111558.svg)
 
 ## CVE-2026-111557
+> Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Apache Camel Elasticsearch Rest Client component.
+
+
+
+This issue affects Apache Camel: from 4.3.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+camel-elasticsearch-rest-client followed cross-origin redirects and re-sent the configured credentials to the redirect target, disclosing them to a host the operator did not configure. The fixed releases bind the credentials to the configured host and do 
 
 - [https://github.com/oscerd/CVE-2026-111557](https://github.com/oscerd/CVE-2026-111557) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-111557.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-111557.svg)
 
 ## CVE-2026-111556
+> Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Apache Camel Elasticsearch component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+camel-elasticsearch followed cross-origin redirects and re-sent the configured credentials to the redirect target, disclosing them to a host the operator did not configure. The fixed releases bind the credentials to the configured host and do not forward them to a cr
 
 - [https://github.com/oscerd/CVE-2026-111556](https://github.com/oscerd/CVE-2026-111556) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-111556.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-111556.svg)
 
@@ -6957,6 +7424,15 @@ Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.
 - [https://github.com/basesixtythree/B63-POC-CVE-2026-111497](https://github.com/basesixtythree/B63-POC-CVE-2026-111497) : ![starts](https://img.shields.io/github/stars/basesixtythree/B63-POC-CVE-2026-111497.svg) ![forks](https://img.shields.io/github/forks/basesixtythree/B63-POC-CVE-2026-111497.svg)
 
 ## CVE-2026-111476
+> Improper Neutralization of CRLF Sequences (&#x27;CRLF Injection&#x27;) vulnerability in Apache Camel Undertow component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+The Apache Camel camel-undertow HTTP producer built the path and query of its outbound requests from the decoded form of the target URI, so percent-encoded characters supplied through the request path and query (or through REST query-parameter values) were decoded befor
 
 - [https://github.com/oscerd/CVE-2026-111476](https://github.com/oscerd/CVE-2026-111476) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-111476.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-111476.svg)
 
@@ -7117,18 +7593,54 @@ This issue affects Apache Iggy
 - [https://github.com/googlesky/CVE-2026-110486](https://github.com/googlesky/CVE-2026-110486) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-110486.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-110486.svg)
 
 ## CVE-2026-110481
+> Improper Certificate Validation vulnerability in Apache Camel Milo component.
+
+
+
+This issue affects Apache Camel: from 4.16.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+The Apache Camel camel-milo OPC UA client - and the camel-milo browse consumer, which shares its configuration - did not install a certificate validator, so Eclipse Milo&#x27;s default validator was used and the OPC UA server&#x27;s certificate was not validated against a trust list even when a secure (non-None
 
 - [https://github.com/oscerd/CVE-2026-110481](https://github.com/oscerd/CVE-2026-110481) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-110481.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-110481.svg)
 
 ## CVE-2026-110480
+> Incorrect Comparison and Authentication Bypass by Spoofing vulnerability in Apache Camel SSH component.
+
+
+
+This issue affects Apache Camel: from 2.20.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+In Apache Camel&#x27;s camel-ssh component, the ResourceBasedSSHKeyVerifier used when a knownHostsResource is configured selected the server&#x27;s trusted key by matching the connecting host against known_hosts entries with substring comparison and first-match-wins, instead of OpenSSH
 
 - [https://github.com/oscerd/CVE-2026-110480](https://github.com/oscerd/CVE-2026-110480) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-110480.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-110480.svg)
 
 ## CVE-2026-110477
+> Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Apache Camel GraphQL component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.2, from 4.23.0 before 4.24.0.
+
+
+
+camel-graphql sent the configured accessToken or basic credentials with every request, including a request to another origin that an HTTP redirect pointed to, disclosing them to an origin the operator did not configure. From 4.0.0 to 4.18.5 the component followed redirects
 
 - [https://github.com/oscerd/CVE-2026-110477](https://github.com/oscerd/CVE-2026-110477) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-110477.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-110477.svg)
 
 ## CVE-2026-110471
+> Concurrent Execution using Shared Resource with Improper Synchronization (&#x27;Race Condition&#x27;) vulnerability in Apache Camel PQC component.
+
+
+
+This issue affects Apache Camel: from 4.12.0 before 4.18.6, from 4.19.0 before 4.22.2, from 4.23.0 before 4.24.0.
+
+
+
+The key encapsulation operations of the camel-pqc component, including the hybrid ones, and the PQC data format used a single javax.crypto.KeyGenerator instance, and the hybrid operations a single KeyAgreement instance, for every exchange with
 
 - [https://github.com/oscerd/CVE-2026-110471](https://github.com/oscerd/CVE-2026-110471) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-110471.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-110471.svg)
 
@@ -8222,6 +8734,8 @@ This issue has been fixed in version 2.5.
 
 - [https://github.com/AlbertoJAMA/albertojama.github.io](https://github.com/AlbertoJAMA/albertojama.github.io) : ![starts](https://img.shields.io/github/stars/AlbertoJAMA/albertojama.github.io.svg) ![forks](https://img.shields.io/github/forks/AlbertoJAMA/albertojama.github.io.svg)
 
+- [https://github.com/zarguell/php2shell-scanner](https://github.com/zarguell/php2shell-scanner) : ![starts](https://img.shields.io/github/stars/zarguell/php2shell-scanner.svg) ![forks](https://img.shields.io/github/forks/zarguell/php2shell-scanner.svg)
+
 ## CVE-2026-109566
 > Rapyd Admin from 9.0.0 before 9.20.0 contains a hard-coded credentials vulnerability that allows remote unauthenticated attackers to gain super-admin access through an AuthSeeder-created admin@laravel account with password admin. The account is seeded by the setup installer and silently re-created on every rpd:make run, letting attackers log in as a global super admin bypassing per-record authorization and tenant scoping.
 
@@ -8304,18 +8818,54 @@ privileges. Exploitation requir
 - [https://github.com/D7EAD/CVE-2026-109255](https://github.com/D7EAD/CVE-2026-109255) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-109255.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-109255.svg)
 
 ## CVE-2026-109146
+> Improper Neutralization of Special Elements Used in a Template Engine vulnerability in Apache Camel Chunk component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.2, from 4.23.0 before 4.24.0.
+
+
+
+camel-chunk re-parsed untrusted message body and header content as Chunk template code, so template directives contained in attacker-controlled data were evaluated and could read other message headers and template variables. The fixed releases render the message d
 
 - [https://github.com/oscerd/CVE-2026-109146](https://github.com/oscerd/CVE-2026-109146) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-109146.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-109146.svg)
 
 ## CVE-2026-109130
+> Server-Side Request Forgery (SSRF) vulnerability in Apache Camel LRA component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.2, from 4.23.0 before 4.24.0.
+
+
+
+In camel-lra, the Long-Running-Action header supplied with an incoming request was trusted to identify the LRA coordinator, so an untrusted header value could make the component join or contact an attacker-chosen coordinator URL, a server-side request forgery against hosts reachable from the Camel pr
 
 - [https://github.com/oscerd/CVE-2026-109130](https://github.com/oscerd/CVE-2026-109130) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-109130.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-109130.svg)
 
 ## CVE-2026-109128
+> Missing Authentication for Critical Function vulnerability in Apache Camel LRA component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.2, from 4.23.0 before 4.24.0.
+
+
+
+In camel-lra, the participant callbacks that the LRA coordinator invokes to compensate or complete a long-running action were not authenticated, so an unauthenticated caller who could reach the callback endpoints could invoke the registered compensation and completion steps of a long-runnin
 
 - [https://github.com/oscerd/CVE-2026-109128](https://github.com/oscerd/CVE-2026-109128) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-109128.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-109128.svg)
 
 ## CVE-2026-109120
+> Cross-Site Request Forgery (CSRF) vulnerability in Apache Camel OAuth component.
+
+
+
+This issue affects Apache Camel: from 4.11.0 before 4.18.6, from 4.19.0 before 4.22.2, from 4.23.0 before 4.24.0.
+
+
+
+camel-oauth&#x27;s OAuthBearerTokenProcessor was stateful and bound the bearer token request parameters it read to the browser session, so an attacker could cause bearer token request parameters to be bound to a victim&#x27;s browser session, a login cross-site request forgery that let the victim operate und
 
 - [https://github.com/oscerd/CVE-2026-109120](https://github.com/oscerd/CVE-2026-109120) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-109120.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-109120.svg)
 
@@ -8324,6 +8874,15 @@ privileges. Exploitation requir
 - [https://github.com/ex-cal1bur/CVE-2026-109113](https://github.com/ex-cal1bur/CVE-2026-109113) : ![starts](https://img.shields.io/github/stars/ex-cal1bur/CVE-2026-109113.svg) ![forks](https://img.shields.io/github/forks/ex-cal1bur/CVE-2026-109113.svg)
 
 ## CVE-2026-109112
+> Missing Authentication for Critical Function vulnerability in Apache Camel Telegram component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.2, from 4.23.0 before 4.24.0.
+
+
+
+When the Telegram bot token was configured on the camel-telegram component, the webhook consumer accepted updates on a predictable default path without verifying that they came from Telegram, so a party able to reach the path could post crafted updates that the route processed as genui
 
 - [https://github.com/oscerd/CVE-2026-109112](https://github.com/oscerd/CVE-2026-109112) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-109112.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-109112.svg)
 
@@ -8438,6 +8997,15 @@ privileges. Exploitation requir
 - [https://github.com/Makr0x111/CVE-2026-107508-nuclei-template](https://github.com/Makr0x111/CVE-2026-107508-nuclei-template) : ![starts](https://img.shields.io/github/stars/Makr0x111/CVE-2026-107508-nuclei-template.svg) ![forks](https://img.shields.io/github/forks/Makr0x111/CVE-2026-107508-nuclei-template.svg)
 
 ## CVE-2026-107505
+> Improper Authentication vulnerability in Apache Camel Thrift component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+The camel-thrift SSL consumer built its TLS listener from the key store alone, so the trust managers and the required-client-authentication setting that the operator configured through Camel&#x27;s SSLContextParameters were not applied by the consumer. A consumer configured for mutual TLS therefore did not enforc
 
 - [https://github.com/oscerd/CVE-2026-107505](https://github.com/oscerd/CVE-2026-107505) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-107505.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-107505.svg)
 
@@ -8456,18 +9024,58 @@ b
 - [https://github.com/suominen/CVE-2026-107493](https://github.com/suominen/CVE-2026-107493) : ![starts](https://img.shields.io/github/stars/suominen/CVE-2026-107493.svg) ![forks](https://img.shields.io/github/forks/suominen/CVE-2026-107493.svg)
 
 ## CVE-2026-107489
+> Improper Authentication vulnerability in Apache Camel A2A component.
+
+
+
+This issue affects Apache Camel: from 4.21.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+camel-a2a derived the task owner from a shared API key, or from a missing subject claim when the token had none, so tasks were not isolated per authenticated caller and one caller could see or act on another caller&#x27;s tasks. The fixed releases derive the caller profile so tasks are scoped to the authenticated caller.
+
+
+
+Upgrade to Apache
 
 - [https://github.com/oscerd/CVE-2026-107489](https://github.com/oscerd/CVE-2026-107489) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-107489.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-107489.svg)
 
 ## CVE-2026-107487
+> Generation of Error Message Containing Sensitive Information vulnerability in Apache Camel Thrift component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+The Apache Camel camel-thrift component runs a Thrift RPC server for its consumer. When processing of an inbound call failed, the consumer returned the route&#x27;s own exception - including its internal message - to the remote (untrusted) client, disclosing internal applicati
 
 - [https://github.com/oscerd/CVE-2026-107487](https://github.com/oscerd/CVE-2026-107487) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-107487.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-107487.svg)
 
 ## CVE-2026-107486
+> Cleartext Transmission of Sensitive Information vulnerability in Apache Camel Thrift component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+In the camel-thrift component of Apache Camel, a consumer configured with the SSL negotiation type while left in the default asynchronous mode (synchronous=false) started its server without TLS, and the SASL negotiation type - documented as not implemented - was silently treated as pl
 
 - [https://github.com/oscerd/CVE-2026-107486](https://github.com/oscerd/CVE-2026-107486) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-107486.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-107486.svg)
 
 ## CVE-2026-107485
+> Improper Authentication vulnerability in Apache Camel Platform HTTP Main component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+In Apache Camel&#x27;s camel-platform-http-main, when the Camel Main application HTTP server and the management HTTP server are configured to share the same port, the management server&#x27;s own access restrictions (host binding, context path, TLS, and authentication) are not applied to the shared server.
 
 - [https://github.com/oscerd/CVE-2026-107485](https://github.com/oscerd/CVE-2026-107485) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-107485.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-107485.svg)
 
@@ -8884,6 +9492,8 @@ configuration,
 - [https://github.com/litobro/CVE-2026-105519_check](https://github.com/litobro/CVE-2026-105519_check) : ![starts](https://img.shields.io/github/stars/litobro/CVE-2026-105519_check.svg) ![forks](https://img.shields.io/github/forks/litobro/CVE-2026-105519_check.svg)
 
 - [https://github.com/funwithscience-org/iis-dec2026-checks](https://github.com/funwithscience-org/iis-dec2026-checks) : ![starts](https://img.shields.io/github/stars/funwithscience-org/iis-dec2026-checks.svg) ![forks](https://img.shields.io/github/forks/funwithscience-org/iis-dec2026-checks.svg)
+
+- [https://github.com/lrash/iis-nemesiis-sweep](https://github.com/lrash/iis-nemesiis-sweep) : ![starts](https://img.shields.io/github/stars/lrash/iis-nemesiis-sweep.svg) ![forks](https://img.shields.io/github/forks/lrash/iis-nemesiis-sweep.svg)
 
 ## CVE-2026-105484
 > A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.652_B20230116. The impacted element is the function firmware_check of the file /cgi-bin/cstecgi.cgi of the component UploadFirmwareFile Handler. Such manipulation of the argument file_name leads to os command injection. The attack may be performed from remote.
@@ -10113,6 +10723,8 @@ pointers:
 
 - [https://github.com/fvhfn-ai/CVE-2026-99490-credload-route](https://github.com/fvhfn-ai/CVE-2026-99490-credload-route) : ![starts](https://img.shields.io/github/stars/fvhfn-ai/CVE-2026-99490-credload-route.svg) ![forks](https://img.shields.io/github/forks/fvhfn-ai/CVE-2026-99490-credload-route.svg)
 
+- [https://github.com/AwesomeHyper/CVE-2026-99490](https://github.com/AwesomeHyper/CVE-2026-99490) : ![starts](https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-99490.svg) ![forks](https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-99490.svg)
+
 ## CVE-2026-99489
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -10293,6 +10905,8 @@ hist_data is not the histogram it creates. It is one that was al
 
 - [https://github.com/Subtle-profound/CVE-2026-99235](https://github.com/Subtle-profound/CVE-2026-99235) : ![starts](https://img.shields.io/github/stars/Subtle-profound/CVE-2026-99235.svg) ![forks](https://img.shields.io/github/forks/Subtle-profound/CVE-2026-99235.svg)
 
+- [https://github.com/AwesomeHyper/CVE-2026-99235](https://github.com/AwesomeHyper/CVE-2026-99235) : ![starts](https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-99235.svg) ![forks](https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-99235.svg)
+
 ## CVE-2026-99233
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -10309,6 +10923,8 @@ or removing a histogram on a non-synthetic trace event whose b
 - [https://github.com/Aoki-Shinshi/CVE-2026-99233](https://github.com/Aoki-Shinshi/CVE-2026-99233) : ![starts](https://img.shields.io/github/stars/Aoki-Shinshi/CVE-2026-99233.svg) ![forks](https://img.shields.io/github/forks/Aoki-Shinshi/CVE-2026-99233.svg)
 
 - [https://github.com/gsymasd/CVE-2026-99233](https://github.com/gsymasd/CVE-2026-99233) : ![starts](https://img.shields.io/github/stars/gsymasd/CVE-2026-99233.svg) ![forks](https://img.shields.io/github/forks/gsymasd/CVE-2026-99233.svg)
+
+- [https://github.com/AwesomeHyper/CVE-2026-99233](https://github.com/AwesomeHyper/CVE-2026-99233) : ![starts](https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-99233.svg) ![forks](https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-99233.svg)
 
 ## CVE-2026-99223
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -10866,6 +11482,8 @@ but the node is still queued on tsk, which
 - [https://github.com/Type010/timer](https://github.com/Type010/timer) : ![starts](https://img.shields.io/github/stars/Type010/timer.svg) ![forks](https://img.shields.io/github/forks/Type010/timer.svg)
 
 - [https://github.com/Sehan64/TimerRoot-EN](https://github.com/Sehan64/TimerRoot-EN) : ![starts](https://img.shields.io/github/stars/Sehan64/TimerRoot-EN.svg) ![forks](https://img.shields.io/github/forks/Sehan64/TimerRoot-EN.svg)
+
+- [https://github.com/arpangl/CVE-2026-98260-poc-vivo-x300-pro](https://github.com/arpangl/CVE-2026-98260-poc-vivo-x300-pro) : ![starts](https://img.shields.io/github/stars/arpangl/CVE-2026-98260-poc-vivo-x300-pro.svg) ![forks](https://img.shields.io/github/forks/arpangl/CVE-2026-98260-poc-vivo-x300-pro.svg)
 
 ## CVE-2026-98258
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -11576,6 +12194,13 @@ This issue affects BIND 9 versions 9.11.0 through 9.18.50, 9.20.0 through 9.20.2
 > An unauthenticated remote attacker can modify Asset Administration Shell submodel data via PATCH requests and can read all data exposed by the GET endpoints.
 
 - [https://github.com/KernelEditor/CVE-2026-94293](https://github.com/KernelEditor/CVE-2026-94293) : ![starts](https://img.shields.io/github/stars/KernelEditor/CVE-2026-94293.svg) ![forks](https://img.shields.io/github/forks/KernelEditor/CVE-2026-94293.svg)
+
+## CVE-2026-94266
+> libcurl could accidentally return a URL for `curl_easy_getinfo()`&#x27;s
+`CURLINFO_EFFECTIVE_URL` option containing credentials, even though neither
+the URL provided to libcurl nor the redirected URL did.
+
+- [https://github.com/payloads-cc/CVE-2026-94266](https://github.com/payloads-cc/CVE-2026-94266) : ![starts](https://img.shields.io/github/stars/payloads-cc/CVE-2026-94266.svg) ![forks](https://img.shields.io/github/forks/payloads-cc/CVE-2026-94266.svg)
 
 ## CVE-2026-94182
 
@@ -13412,6 +14037,10 @@ This issue affects Apache Camel: from 4.4.0 before 4.18.5, from 4.19.0 before 4.
 The dynamic-router-control endpoint, introduced in 4.4.0, lets routing participants manage Dynamic Router subscriptions by sending control messages. When it handled a subscribe or update request, Dyn
 
 - [https://github.com/oscerd/CVE-2026-83531](https://github.com/oscerd/CVE-2026-83531) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-83531.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-83531.svg)
+
+## CVE-2026-83529
+
+- [https://github.com/im0xfay/CVE-2026-83529-FEU](https://github.com/im0xfay/CVE-2026-83529-FEU) : ![starts](https://img.shields.io/github/stars/im0xfay/CVE-2026-83529-FEU.svg) ![forks](https://img.shields.io/github/forks/im0xfay/CVE-2026-83529-FEU.svg)
 
 ## CVE-2026-82957
 
@@ -17312,6 +17941,8 @@ Users are recommended to upgrade to version 2.4.69, which fixes this issue.
 - [https://github.com/basesixtythree/B63-POC-CVE-2026-63077](https://github.com/basesixtythree/B63-POC-CVE-2026-63077) : ![starts](https://img.shields.io/github/stars/basesixtythree/B63-POC-CVE-2026-63077.svg) ![forks](https://img.shields.io/github/forks/basesixtythree/B63-POC-CVE-2026-63077.svg)
 
 - [https://github.com/Jonathan1010/CVE-2026-63077](https://github.com/Jonathan1010/CVE-2026-63077) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-63077.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-63077.svg)
+
+- [https://github.com/Zwique/CVE-2026-63077](https://github.com/Zwique/CVE-2026-63077) : ![starts](https://img.shields.io/github/stars/Zwique/CVE-2026-63077.svg) ![forks](https://img.shields.io/github/forks/Zwique/CVE-2026-63077.svg)
 
 ## CVE-2026-63072
  Issue summary: OpenSSL CMS decryption sizes the key-unwrap output buffer based
@@ -22580,6 +23211,10 @@ Not affected:
 
 - [https://github.com/TRX-0/CVE-2026-44011-craftcms-rce](https://github.com/TRX-0/CVE-2026-44011-craftcms-rce) : ![starts](https://img.shields.io/github/stars/TRX-0/CVE-2026-44011-craftcms-rce.svg) ![forks](https://img.shields.io/github/forks/TRX-0/CVE-2026-44011-craftcms-rce.svg)
 
+## CVE-2026-43994
+
+- [https://github.com/DeeBumG/CVE-2026-43994-POC](https://github.com/DeeBumG/CVE-2026-43994-POC) : ![starts](https://img.shields.io/github/stars/DeeBumG/CVE-2026-43994-POC.svg) ![forks](https://img.shields.io/github/forks/DeeBumG/CVE-2026-43994-POC.svg)
+
 ## CVE-2026-43964
 
 - [https://github.com/joomo-enterprises/postfix](https://github.com/joomo-enterprises/postfix) : ![starts](https://img.shields.io/github/stars/joomo-enterprises/postfix.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/postfix.svg)
@@ -23523,6 +24158,8 @@ remove_waiter() to cure those problems.
 - [https://github.com/A8Cl233395/smartisan-r2-ghostlock-root](https://github.com/A8Cl233395/smartisan-r2-ghostlock-root) : ![starts](https://img.shields.io/github/stars/A8Cl233395/smartisan-r2-ghostlock-root.svg) ![forks](https://img.shields.io/github/forks/A8Cl233395/smartisan-r2-ghostlock-root.svg)
 
 - [https://github.com/Huy-y/ghostlock-pisarro](https://github.com/Huy-y/ghostlock-pisarro) : ![starts](https://img.shields.io/github/stars/Huy-y/ghostlock-pisarro.svg) ![forks](https://img.shields.io/github/forks/Huy-y/ghostlock-pisarro.svg)
+
+- [https://github.com/caodaxian007/zybaibangos-ghostlock](https://github.com/caodaxian007/zybaibangos-ghostlock) : ![starts](https://img.shields.io/github/stars/caodaxian007/zybaibangos-ghostlock.svg) ![forks](https://img.shields.io/github/forks/caodaxian007/zybaibangos-ghostlock.svg)
 
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:
@@ -27159,6 +27796,8 @@ Django would like to thank Seokchan Yoon for reporting this issue.
 
 - [https://github.com/achrafzaryouh/CVE-2026-33017](https://github.com/achrafzaryouh/CVE-2026-33017) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-33017.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-33017.svg)
 
+- [https://github.com/OmarllAli/CVE-2026-33017-Langflow-RCE](https://github.com/OmarllAli/CVE-2026-33017-Langflow-RCE) : ![starts](https://img.shields.io/github/stars/OmarllAli/CVE-2026-33017-Langflow-RCE.svg) ![forks](https://img.shields.io/github/forks/OmarllAli/CVE-2026-33017-Langflow-RCE.svg)
+
 ## CVE-2026-33006
  A timing attack against mod_auth_digest in Apache HTTP Server 2.4.66 allows a bypass of Digest authentication by a remote attacker.
 
@@ -28380,6 +29019,10 @@ AD directly.
 - [https://github.com/momokii/shirudo-poc](https://github.com/momokii/shirudo-poc) : ![starts](https://img.shields.io/github/stars/momokii/shirudo-poc.svg) ![forks](https://img.shields.io/github/forks/momokii/shirudo-poc.svg)
 
 - [https://github.com/Skynoxk/Copy-Fail-CVE-2026-31431](https://github.com/Skynoxk/Copy-Fail-CVE-2026-31431) : ![starts](https://img.shields.io/github/stars/Skynoxk/Copy-Fail-CVE-2026-31431.svg) ![forks](https://img.shields.io/github/forks/Skynoxk/Copy-Fail-CVE-2026-31431.svg)
+
+- [https://github.com/KazekageSqueeze7/cve-2026-31431-vulnerability-scanner](https://github.com/KazekageSqueeze7/cve-2026-31431-vulnerability-scanner) : ![starts](https://img.shields.io/github/stars/KazekageSqueeze7/cve-2026-31431-vulnerability-scanner.svg) ![forks](https://img.shields.io/github/forks/KazekageSqueeze7/cve-2026-31431-vulnerability-scanner.svg)
+
+- [https://github.com/OmarllAli/CVE-2026-31431-CopyFail-Kernel-LPE](https://github.com/OmarllAli/CVE-2026-31431-CopyFail-Kernel-LPE) : ![starts](https://img.shields.io/github/stars/OmarllAli/CVE-2026-31431-CopyFail-Kernel-LPE.svg) ![forks](https://img.shields.io/github/forks/OmarllAli/CVE-2026-31431-CopyFail-Kernel-LPE.svg)
 
 ## CVE-2026-31429
  In the Linux kernel, the following vulnerability has been resolved:
@@ -38286,6 +38929,8 @@ This issue affects Bifrost GPU Kernel Driver: from r41p0 through r49p5, from r50
 
 - [https://github.com/kazisabu/CVE-2025-70849-Podinfo](https://github.com/kazisabu/CVE-2025-70849-Podinfo) : ![starts](https://img.shields.io/github/stars/kazisabu/CVE-2025-70849-Podinfo.svg) ![forks](https://img.shields.io/github/forks/kazisabu/CVE-2025-70849-Podinfo.svg)
 
+- [https://github.com/OmarllAli/CVE-2025-70849-Podinfo-Stored-XSS](https://github.com/OmarllAli/CVE-2025-70849-Podinfo-Stored-XSS) : ![starts](https://img.shields.io/github/stars/OmarllAli/CVE-2025-70849-Podinfo-Stored-XSS.svg) ![forks](https://img.shields.io/github/forks/OmarllAli/CVE-2025-70849-Podinfo-Stored-XSS.svg)
+
 ## CVE-2025-70830
  A Server-Side Template Injection (SSTI) vulnerability in the Freemarker template engine of Datart v1.0.0-rc.3 allows authenticated attackers to execute arbitrary code via injecting crafted Freemarker template syntax into the SQL script field.
 
@@ -41258,6 +41903,8 @@ Users are recommended to upgrade to version 2.4.66, which fixes the issue.
 - [https://github.com/donggle0802/cve-2025-57819](https://github.com/donggle0802/cve-2025-57819) : ![starts](https://img.shields.io/github/stars/donggle0802/cve-2025-57819.svg) ![forks](https://img.shields.io/github/forks/donggle0802/cve-2025-57819.svg)
 
 - [https://github.com/timgad794/Connected-HTB-Writeup](https://github.com/timgad794/Connected-HTB-Writeup) : ![starts](https://img.shields.io/github/stars/timgad794/Connected-HTB-Writeup.svg) ![forks](https://img.shields.io/github/forks/timgad794/Connected-HTB-Writeup.svg)
+
+- [https://github.com/batj44/CVE-2025-57819-freepbx-Unauth-RCE](https://github.com/batj44/CVE-2025-57819-freepbx-Unauth-RCE) : ![starts](https://img.shields.io/github/stars/batj44/CVE-2025-57819-freepbx-Unauth-RCE.svg) ![forks](https://img.shields.io/github/forks/batj44/CVE-2025-57819-freepbx-Unauth-RCE.svg)
 
 ## CVE-2025-57801
 
@@ -62494,6 +63141,8 @@ This vulnerability affects all users using version greater or equal than Node.js
 
 - [https://github.com/IzanInPublic/CVE-2024-21762-Safe-Check](https://github.com/IzanInPublic/CVE-2024-21762-Safe-Check) : ![starts](https://img.shields.io/github/stars/IzanInPublic/CVE-2024-21762-Safe-Check.svg) ![forks](https://img.shields.io/github/forks/IzanInPublic/CVE-2024-21762-Safe-Check.svg)
 
+- [https://github.com/rightclickhack/CVE-2024-21762](https://github.com/rightclickhack/CVE-2024-21762) : ![starts](https://img.shields.io/github/stars/rightclickhack/CVE-2024-21762.svg) ![forks](https://img.shields.io/github/forks/rightclickhack/CVE-2024-21762.svg)
+
 ## CVE-2024-21754
  A use of password hash with insufficient computational effort vulnerability [CWE-916] affecting FortiOS version 7.4.3 and below, 7.2 all versions, 7.0 all versions, 6.4 all versions and FortiProxy version 7.4.2 and below, 7.2 all versions, 7.0 all versions, 2.0 all versions may allow a privileged attacker with super-admin profile and CLI access to decrypting the backup file.
 
@@ -78653,6 +79302,8 @@ visconti_clk_register_gates().
 - [https://github.com/0xmid00/CVE-2022-46364-poc](https://github.com/0xmid00/CVE-2022-46364-poc) : ![starts](https://img.shields.io/github/stars/0xmid00/CVE-2022-46364-poc.svg) ![forks](https://img.shields.io/github/forks/0xmid00/CVE-2022-46364-poc.svg)
 
 - [https://github.com/ledksv/devarea](https://github.com/ledksv/devarea) : ![starts](https://img.shields.io/github/stars/ledksv/devarea.svg) ![forks](https://img.shields.io/github/forks/ledksv/devarea.svg)
+
+- [https://github.com/um3b0shi/CVE-2022-46364](https://github.com/um3b0shi/CVE-2022-46364) : ![starts](https://img.shields.io/github/stars/um3b0shi/CVE-2022-46364.svg) ![forks](https://img.shields.io/github/forks/um3b0shi/CVE-2022-46364.svg)
 
 ## CVE-2022-46363
  A vulnerability in Apache CXF before versions 3.5.5 and 3.4.10 allows an attacker to perform a remote directory listing or code exfiltration. The vulnerability only applies when the CXFServlet is configured with both the static-resources-list and redirect-query-check attributes. These attributes are not supposed to be used together, and so the vulnerability can only arise if the CXF service is misconfigured.
@@ -108829,6 +109480,8 @@ The security update addresses the vulnerability by correcting how Hyper-V valida
 
 - [https://github.com/shoucheng3/codehaus-plexus__plexus-archiver_CVE-2018-1002200_3-5](https://github.com/shoucheng3/codehaus-plexus__plexus-archiver_CVE-2018-1002200_3-5) : ![starts](https://img.shields.io/github/stars/shoucheng3/codehaus-plexus__plexus-archiver_CVE-2018-1002200_3-5.svg) ![forks](https://img.shields.io/github/forks/shoucheng3/codehaus-plexus__plexus-archiver_CVE-2018-1002200_3-5.svg)
 
+- [https://github.com/johnyProDev/CVE-2018-1002200-Plexus-Archiver-Study](https://github.com/johnyProDev/CVE-2018-1002200-Plexus-Archiver-Study) : ![starts](https://img.shields.io/github/stars/johnyProDev/CVE-2018-1002200-Plexus-Archiver-Study.svg) ![forks](https://img.shields.io/github/forks/johnyProDev/CVE-2018-1002200-Plexus-Archiver-Study.svg)
+
 ## CVE-2018-1002105
  In all Kubernetes versions prior to v1.10.11, v1.11.5, and v1.12.3, incorrect handling of error responses to proxied upgrade requests in the kube-apiserver allowed specially crafted requests to establish a connection through the Kubernetes API server to backend servers, then send arbitrary requests over the same connection directly to the backend, authenticated with the Kubernetes API server's TLS credentials used to establish the backend connection.
 
@@ -123014,6 +123667,10 @@ This issue affects Apache HTTP Server 2.4.54 and earlier.
  Microsoft Terminal Server using Remote Desktop Protocol (RDP) 5.2 stores an RSA private key in mstlsapi.dll and uses it to sign a certificate, which allows remote attackers to spoof public keys of legitimate servers and conduct man-in-the-middle attacks.
 
 - [https://github.com/InitRoot/CVE-2005-1794Scanner](https://github.com/InitRoot/CVE-2005-1794Scanner) : ![starts](https://img.shields.io/github/stars/InitRoot/CVE-2005-1794Scanner.svg) ![forks](https://img.shields.io/github/forks/InitRoot/CVE-2005-1794Scanner.svg)
+
+## CVE-2005-1513
+
+- [https://github.com/panopticdotcom/qmail](https://github.com/panopticdotcom/qmail) : ![starts](https://img.shields.io/github/stars/panopticdotcom/qmail.svg) ![forks](https://img.shields.io/github/forks/panopticdotcom/qmail.svg)
 
 ## CVE-2005-1263
  The elf_core_dump function in binfmt_elf.c for Linux kernel 2.x.x to 2.2.27-rc2, 2.4.x to 2.4.31-pre1, and 2.6.x to 2.6.12-rc4 allows local users to execute arbitrary code via an ELF binary that, in certain conditions involving the create_elf_tables function, causes a negative length argument to pass a signed integer comparison, leading to a buffer overflow.
