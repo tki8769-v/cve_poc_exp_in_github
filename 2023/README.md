@@ -5492,6 +5492,8 @@ The specific flaw exists within the handling of the WacomInstallI.txt file by th
 
 - [https://github.com/xl337x/CVE-2023-31902](https://github.com/xl337x/CVE-2023-31902) : ![starts](https://img.shields.io/github/stars/xl337x/CVE-2023-31902.svg) ![forks](https://img.shields.io/github/forks/xl337x/CVE-2023-31902.svg)
 
+- [https://github.com/mahdiesta/CVE-2023-31902](https://github.com/mahdiesta/CVE-2023-31902) : ![starts](https://img.shields.io/github/stars/mahdiesta/CVE-2023-31902.svg) ![forks](https://img.shields.io/github/forks/mahdiesta/CVE-2023-31902.svg)
+
 ## CVE-2023-31853
  Cudy LT400 1.13.4 is vulnerable Cross Site Scripting (XSS) in /cgi-bin/luci/admin/network/bandwidth via the icon parameter.
 

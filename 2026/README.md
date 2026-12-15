@@ -78,6 +78,10 @@
 
 - [https://github.com/D7EAD/CVE-2026-150359](https://github.com/D7EAD/CVE-2026-150359) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-150359.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-150359.svg)
 
+## CVE-2026-150220
+
+- [https://github.com/dotlinux26/pathway-disclosure](https://github.com/dotlinux26/pathway-disclosure) : ![starts](https://img.shields.io/github/stars/dotlinux26/pathway-disclosure.svg) ![forks](https://img.shields.io/github/forks/dotlinux26/pathway-disclosure.svg)
+
 ## CVE-2026-150137
 
 - [https://github.com/D7EAD/CVE-2026-150137](https://github.com/D7EAD/CVE-2026-150137) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-150137.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-150137.svg)
@@ -878,6 +882,8 @@ For example, five AH tunnel st
 - [https://github.com/mohammadReza-Mokhtaryan/NemesIIS-Patch-Checker](https://github.com/mohammadReza-Mokhtaryan/NemesIIS-Patch-Checker) : ![starts](https://img.shields.io/github/stars/mohammadReza-Mokhtaryan/NemesIIS-Patch-Checker.svg) ![forks](https://img.shields.io/github/forks/mohammadReza-Mokhtaryan/NemesIIS-Patch-Checker.svg)
 
 - [https://github.com/trueTKactual/nemesiis-mitigation-kit](https://github.com/trueTKactual/nemesiis-mitigation-kit) : ![starts](https://img.shields.io/github/stars/trueTKactual/nemesiis-mitigation-kit.svg) ![forks](https://img.shields.io/github/forks/trueTKactual/nemesiis-mitigation-kit.svg)
+
+- [https://github.com/SAMsploit1/nemesiis-wazuh](https://github.com/SAMsploit1/nemesiis-wazuh) : ![starts](https://img.shields.io/github/stars/SAMsploit1/nemesiis-wazuh.svg) ![forks](https://img.shields.io/github/forks/SAMsploit1/nemesiis-wazuh.svg)
 
 ## CVE-2026-142700
 
@@ -10373,6 +10379,11 @@ This issue affects Junos OS on MX Series:
 > The decompress package for Node.js extracts archives. Prior to 10.2.2 and 11.1.4, the default decompress(input, output) API relies on lexical containment checks that do not account for the kernel following a planted symlink chain. An attacker can supply a crafted archive containing chained symlink entries so that a later entry resolves outside the output directory. This allows files outside output to be read or written, and overwriting startup scripts or configuration can lead to remote code exe
 
 - [https://github.com/murrez/CVE-2026-101894](https://github.com/murrez/CVE-2026-101894) : ![starts](https://img.shields.io/github/stars/murrez/CVE-2026-101894.svg) ![forks](https://img.shields.io/github/forks/murrez/CVE-2026-101894.svg)
+
+## CVE-2026-101892
+> LibreOffice documents in ODF format can contain form controls, such as buttons and text fields, and each control names the component that implements it. The component a control named was created even when it was not a form control, and the settings stored with the control were applied to it, so a crafted document could change the configuration of LibreOffice in a way that led to code being run. In fixed versions a control whose component is not a form control is ignored.
+
+- [https://github.com/sickwell/CVE-2026-101892](https://github.com/sickwell/CVE-2026-101892) : ![starts](https://img.shields.io/github/stars/sickwell/CVE-2026-101892.svg) ![forks](https://img.shields.io/github/forks/sickwell/CVE-2026-101892.svg)
 
 ## CVE-2026-101870
 > EUSurvey through 1.6, prior to commit de1145c, contains an authorization bypass vulnerability in the public POST /editcontribution/{code} endpoint that allows unauthenticated attackers to overwrite another respondent&#x27;s submitted answers. The handler in ContributionController selects the survey and answer set from body parameters by numeric contribution ID and never checks that the private edit code in the URL matches that contribution, so an attacker who knows a contribution ID can replace its s
@@ -20076,6 +20087,8 @@ This can be used to impersonate any user and send HTTP requests on their behalf,
 
 - [https://github.com/AmesianX/CVE-2026-53435](https://github.com/AmesianX/CVE-2026-53435) : ![starts](https://img.shields.io/github/stars/AmesianX/CVE-2026-53435.svg) ![forks](https://img.shields.io/github/forks/AmesianX/CVE-2026-53435.svg)
 
+- [https://github.com/BigColaXD/CVE-2026-53435](https://github.com/BigColaXD/CVE-2026-53435) : ![starts](https://img.shields.io/github/stars/BigColaXD/CVE-2026-53435.svg) ![forks](https://img.shields.io/github/forks/BigColaXD/CVE-2026-53435.svg)
+
 ## CVE-2026-53413
  Missing bounds check in the annotator function of Zoom Clients allows buffer over-write, which may allow a meeting participant to achieve remote code execution of another participant via network access.
 
@@ -21564,6 +21577,10 @@ Arbitrary Perl in the output glob executes at the calling process's privilege.
 - [https://github.com/ashrafzaryouh/CVE-2026-48907](https://github.com/ashrafzaryouh/CVE-2026-48907) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-48907.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-48907.svg)
 
 - [https://github.com/aramosf/poc-cve-2026-48907](https://github.com/aramosf/poc-cve-2026-48907) : ![starts](https://img.shields.io/github/stars/aramosf/poc-cve-2026-48907.svg) ![forks](https://img.shields.io/github/forks/aramosf/poc-cve-2026-48907.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-48907](https://github.com/achrafzaryouh/CVE-2026-48907) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-48907.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-48907.svg)
+
+- [https://github.com/mackosec47/CVE-2026-48907](https://github.com/mackosec47/CVE-2026-48907) : ![starts](https://img.shields.io/github/stars/mackosec47/CVE-2026-48907.svg) ![forks](https://img.shields.io/github/forks/mackosec47/CVE-2026-48907.svg)
 
 ## CVE-2026-48866
  Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in Rocketgenius Inc. Gravity Forms allows Path Traversal.
@@ -26020,6 +26037,8 @@ Users are recommended to upgrade to version 4.20.0, which fixes the issue. If us
 - [https://github.com/RockKingdom/Marimo-CVE-2026-39987](https://github.com/RockKingdom/Marimo-CVE-2026-39987) : ![starts](https://img.shields.io/github/stars/RockKingdom/Marimo-CVE-2026-39987.svg) ![forks](https://img.shields.io/github/forks/RockKingdom/Marimo-CVE-2026-39987.svg)
 
 - [https://github.com/Jonathan1010/CVE-2026-39987](https://github.com/Jonathan1010/CVE-2026-39987) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-39987.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-39987.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-39987](https://github.com/achrafzaryouh/CVE-2026-39987) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-39987.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-39987.svg)
 
 ## CVE-2026-39983
  basic-ftp is an FTP client for Node.js. Prior to 5.2.1, basic-ftp allows FTP command injection via CRLF sequences (\r\n) in file path parameters passed to high-level path APIs such as cd(), remove(), rename(), uploadFrom(), downloadTo(), list(), and removeDir(). The library's protectWhitespace() helper only handles leading spaces and returns other paths unchanged, while FtpContext.send() writes the resulting command string directly to the control socket with \r\n appended. This lets attacker-controlled path strings split one intended FTP command into multiple commands. This vulnerability is fixed in 5.2.1.

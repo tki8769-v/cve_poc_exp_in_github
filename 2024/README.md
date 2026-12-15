@@ -12032,6 +12032,8 @@ Through a series of complex obfuscations, the liblzma build process extracts a p
 
 - [https://github.com/yyerenburh/xz-cve-2024-3094-audit](https://github.com/yyerenburh/xz-cve-2024-3094-audit) : ![starts](https://img.shields.io/github/stars/yyerenburh/xz-cve-2024-3094-audit.svg) ![forks](https://img.shields.io/github/forks/yyerenburh/xz-cve-2024-3094-audit.svg)
 
+- [https://github.com/Cruxia-Labs/campanile](https://github.com/Cruxia-Labs/campanile) : ![starts](https://img.shields.io/github/stars/Cruxia-Labs/campanile.svg) ![forks](https://img.shields.io/github/forks/Cruxia-Labs/campanile.svg)
+
 ## CVE-2024-2997
  A vulnerability was found in Bdtask Multi-Store Inventory Management System up to 20240320. It has been declared as problematic. Affected by this vulnerability is an unknown functionality. The manipulation of the argument Category Name/Model Name/Brand Name/Unit Name leads to cross site scripting. The attack can be launched remotely. The exploit has been disclosed to the public and may be used. The associated identifier of this vulnerability is VDB-258199. NOTE: The vendor was contacted early about this disclosure but did not respond in any way.
 

@@ -392,6 +392,8 @@
 
 - [https://github.com/RainbowDynamix/FortiLOL](https://github.com/RainbowDynamix/FortiLOL) : ![starts](https://img.shields.io/github/stars/RainbowDynamix/FortiLOL.svg) ![forks](https://img.shields.io/github/forks/RainbowDynamix/FortiLOL.svg)
 
+- [https://github.com/00xAuto/FortiShield.sys-Full-Documentation-CVE-2015-5736](https://github.com/00xAuto/FortiShield.sys-Full-Documentation-CVE-2015-5736) : ![starts](https://img.shields.io/github/stars/00xAuto/FortiShield.sys-Full-Documentation-CVE-2015-5736.svg) ![forks](https://img.shields.io/github/forks/00xAuto/FortiShield.sys-Full-Documentation-CVE-2015-5736.svg)
+
 ## CVE-2015-5602
  sudoedit in Sudo before 1.8.15 allows local users to gain privileges via a symlink attack on a file whose full path is defined using multiple wildcards in /etc/sudoers, as demonstrated by "/home/*/*/file.txt."
 

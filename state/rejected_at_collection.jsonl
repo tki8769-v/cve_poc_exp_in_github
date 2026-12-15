@@ -5148,3 +5148,9 @@
 {"cve_id": "CVE-2026-13316", "reason": "prefix_conflict_evidenced", "ts": "2026-12-15T13:39:54Z", "url": "https://github.com/cveForge/CVE-2026-133168", "url_ids": ["CVE-2026-133168"]}
 {"cve_id": "CVE-2026-13318", "reason": "prefix_conflict_evidenced", "ts": "2026-12-15T13:39:54Z", "url": "https://github.com/cveForge/CVE-2026-133185", "url_ids": ["CVE-2026-133185"]}
 {"cve_id": "CVE-2026-13318", "reason": "prefix_conflict_evidenced", "ts": "2026-12-15T13:39:54Z", "url": "https://github.com/LLCForge/CVE-2026-133185", "url_ids": ["CVE-2026-133185"]}
+{"cve_id": "CVE-2025-4540", "reason": "prefix_conflict_evidenced", "ts": "2026-12-15T13:55:41Z", "url": "https://github.com/yallasec/CVE-2025-45407", "url_ids": ["CVE-2025-45407"]}
+{"cve_id": "CVE-2026-3533", "reason": "prefix_conflict_evidenced", "ts": "2026-12-15T13:56:48Z", "url": "https://github.com/JohannesLks/CVE-2026-35330", "url_ids": ["CVE-2026-35330"]}
+{"cve_id": "CVE-2026-3533", "reason": "prefix_conflict_evidenced", "ts": "2026-12-15T13:56:48Z", "url": "https://github.com/JohannesLks/CVE-2026-35333", "url_ids": ["CVE-2026-35333"]}
+{"cve_id": "CVE-2019-1279", "reason": "prefix_conflict_evidenced", "ts": "2026-12-15T13:57:41Z", "url": "https://github.com/PeterUpfold/CVE-2019-12796", "url_ids": ["CVE-2019-12796"]}
+{"cve_id": "CVE-2026-3869", "reason": "prefix_conflict_evidenced", "ts": "2026-12-15T13:59:43Z", "url": "https://github.com/vital-information-resource-under-siege/CVE-2026-38698-and-CVE-2026-38699", "url_ids": ["CVE-2026-38698", "CVE-2026-38699"]}
+{"cve_id": "CVE-2026-5177", "reason": "prefix_conflict_evidenced", "ts": "2026-12-15T14:00:59Z", "url": "https://github.com/sadandbset/CVE-2026-51772-CVE-2026-51773", "url_ids": ["CVE-2026-51772", "CVE-2026-51773"]}

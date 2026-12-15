@@ -3,18 +3,36 @@
 
 - [https://github.com/panopticdotcom/qmail](https://github.com/panopticdotcom/qmail) : ![starts](https://img.shields.io/github/stars/panopticdotcom/qmail.svg) ![forks](https://img.shields.io/github/forks/panopticdotcom/qmail.svg)
 
+## CVE-2015-5736
+
+- [https://github.com/00xAuto/FortiShield.sys-Full-Documentation-CVE-2015-5736](https://github.com/00xAuto/FortiShield.sys-Full-Documentation-CVE-2015-5736) : ![starts](https://img.shields.io/github/stars/00xAuto/FortiShield.sys-Full-Documentation-CVE-2015-5736.svg) ![forks](https://img.shields.io/github/forks/00xAuto/FortiShield.sys-Full-Documentation-CVE-2015-5736.svg)
+
 ## CVE-2018-1002200
 
 - [https://github.com/johnyProDev/CVE-2018-1002200-Plexus-Archiver-Study](https://github.com/johnyProDev/CVE-2018-1002200-Plexus-Archiver-Study) : ![starts](https://img.shields.io/github/stars/johnyProDev/CVE-2018-1002200-Plexus-Archiver-Study.svg) ![forks](https://img.shields.io/github/forks/johnyProDev/CVE-2018-1002200-Plexus-Archiver-Study.svg)
+
+## CVE-2021-41773
+
+- [https://github.com/mkyUt321/cve-2021-41773-docker-demo](https://github.com/mkyUt321/cve-2021-41773-docker-demo) : ![starts](https://img.shields.io/github/stars/mkyUt321/cve-2021-41773-docker-demo.svg) ![forks](https://img.shields.io/github/forks/mkyUt321/cve-2021-41773-docker-demo.svg)
 
 ## CVE-2022-46364
 
 - [https://github.com/um3b0shi/CVE-2022-46364](https://github.com/um3b0shi/CVE-2022-46364) : ![starts](https://img.shields.io/github/stars/um3b0shi/CVE-2022-46364.svg) ![forks](https://img.shields.io/github/forks/um3b0shi/CVE-2022-46364.svg)
 
+## CVE-2023-31902
+
+- [https://github.com/mahdiesta/CVE-2023-31902](https://github.com/mahdiesta/CVE-2023-31902) : ![starts](https://img.shields.io/github/stars/mahdiesta/CVE-2023-31902.svg) ![forks](https://img.shields.io/github/forks/mahdiesta/CVE-2023-31902.svg)
+
 ## CVE-2024-21762
 > A out-of-bounds write vulnerability in Fortinet FortiOS 7.4.0 through 7.4.2, FortiOS 7.2.0 through 7.2.6, FortiOS 7.0.0 through 7.0.13, FortiOS 6.4.0 through 6.4.14, FortiOS 6.2.0 through 6.2.15, FortiOS 6.0 all versions, FortiProxy 7.4.0 through 7.4.2, FortiProxy 7.2.0 through 7.2.8, FortiProxy 7.0.0 through 7.0.14, FortiProxy 2.0.0 through 2.0.13, FortiProxy 01.02 all versions, FortiProxy 1.2 all versions, FortiProxy 01.01 all versions, FortiProxy 1.1 all versions, FortiProxy 01.00 all version
 
 - [https://github.com/rightclickhack/CVE-2024-21762](https://github.com/rightclickhack/CVE-2024-21762) : ![starts](https://img.shields.io/github/stars/rightclickhack/CVE-2024-21762.svg) ![forks](https://img.shields.io/github/forks/rightclickhack/CVE-2024-21762.svg)
+
+## CVE-2024-3094
+> Malicious code was discovered in the upstream tarballs of xz, starting with version 5.6.0. 
+Through a series of complex obfuscations, the liblzma build process extracts a prebuilt object file from a disguised test file existing in the source code, which is then used to modify specific functions in the liblzma code. This results in a modified liblzma library that can be used by any software linked against this library, intercepting and modifying the data interaction with this library.
+
+- [https://github.com/Cruxia-Labs/campanile](https://github.com/Cruxia-Labs/campanile) : ![starts](https://img.shields.io/github/stars/Cruxia-Labs/campanile.svg) ![forks](https://img.shields.io/github/forks/Cruxia-Labs/campanile.svg)
 
 ## CVE-2025-57819
 
@@ -23,6 +41,11 @@
 ## CVE-2025-70849
 
 - [https://github.com/OmarllAli/CVE-2025-70849-Podinfo-Stored-XSS](https://github.com/OmarllAli/CVE-2025-70849-Podinfo-Stored-XSS) : ![starts](https://img.shields.io/github/stars/OmarllAli/CVE-2025-70849-Podinfo-Stored-XSS.svg) ![forks](https://img.shields.io/github/forks/OmarllAli/CVE-2025-70849-Podinfo-Stored-XSS.svg)
+
+## CVE-2026-101892
+> LibreOffice documents in ODF format can contain form controls, such as buttons and text fields, and each control names the component that implements it. The component a control named was created even when it was not a form control, and the settings stored with the control were applied to it, so a crafted document could change the configuration of LibreOffice in a way that led to code being run. In fixed versions a control whose component is not a form control is ignored.
+
+- [https://github.com/sickwell/CVE-2026-101892](https://github.com/sickwell/CVE-2026-101892) : ![starts](https://img.shields.io/github/stars/sickwell/CVE-2026-101892.svg) ![forks](https://img.shields.io/github/forks/sickwell/CVE-2026-101892.svg)
 
 ## CVE-2026-105519
 
@@ -90,6 +113,7 @@
 - [https://github.com/ITCS-GROUP-s-r-o/NemesIIS-CVE-2026-142748-](https://github.com/ITCS-GROUP-s-r-o/NemesIIS-CVE-2026-142748-) : ![starts](https://img.shields.io/github/stars/ITCS-GROUP-s-r-o/NemesIIS-CVE-2026-142748-.svg) ![forks](https://img.shields.io/github/forks/ITCS-GROUP-s-r-o/NemesIIS-CVE-2026-142748-.svg)
 - [https://github.com/L33t33L/nemesiis-autohunt](https://github.com/L33t33L/nemesiis-autohunt) : ![starts](https://img.shields.io/github/stars/L33t33L/nemesiis-autohunt.svg) ![forks](https://img.shields.io/github/forks/L33t33L/nemesiis-autohunt.svg)
 - [https://github.com/Luscious8/IISdead](https://github.com/Luscious8/IISdead) : ![starts](https://img.shields.io/github/stars/Luscious8/IISdead.svg) ![forks](https://img.shields.io/github/forks/Luscious8/IISdead.svg)
+- [https://github.com/SAMsploit1/nemesiis-wazuh](https://github.com/SAMsploit1/nemesiis-wazuh) : ![starts](https://img.shields.io/github/stars/SAMsploit1/nemesiis-wazuh.svg) ![forks](https://img.shields.io/github/forks/SAMsploit1/nemesiis-wazuh.svg)
 - [https://github.com/SecuritahGuy/IIS-Sentinel-CVE-2026-142748](https://github.com/SecuritahGuy/IIS-Sentinel-CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/SecuritahGuy/IIS-Sentinel-CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/SecuritahGuy/IIS-Sentinel-CVE-2026-142748.svg)
 - [https://github.com/SomeTech01/NemesIIS-CVE-2026-142748-parser](https://github.com/SomeTech01/NemesIIS-CVE-2026-142748-parser) : ![starts](https://img.shields.io/github/stars/SomeTech01/NemesIIS-CVE-2026-142748-parser.svg) ![forks](https://img.shields.io/github/forks/SomeTech01/NemesIIS-CVE-2026-142748-parser.svg)
 - [https://github.com/World-Zone-Tecnologia/nemesiis-weaxor](https://github.com/World-Zone-Tecnologia/nemesiis-weaxor) : ![starts](https://img.shields.io/github/stars/World-Zone-Tecnologia/nemesiis-weaxor.svg) ![forks](https://img.shields.io/github/forks/World-Zone-Tecnologia/nemesiis-weaxor.svg)
@@ -107,6 +131,10 @@
 ## CVE-2026-149771
 
 - [https://github.com/msoneri/CVE-2026-149771](https://github.com/msoneri/CVE-2026-149771) : ![starts](https://img.shields.io/github/stars/msoneri/CVE-2026-149771.svg) ![forks](https://img.shields.io/github/forks/msoneri/CVE-2026-149771.svg)
+
+## CVE-2026-150220
+
+- [https://github.com/dotlinux26/pathway-disclosure](https://github.com/dotlinux26/pathway-disclosure) : ![starts](https://img.shields.io/github/stars/dotlinux26/pathway-disclosure.svg) ![forks](https://img.shields.io/github/forks/dotlinux26/pathway-disclosure.svg)
 
 ## CVE-2026-151154
 
@@ -140,6 +168,10 @@ AD directly.
 
 - [https://github.com/OmarllAli/CVE-2026-33017-Langflow-RCE](https://github.com/OmarllAli/CVE-2026-33017-Langflow-RCE) : ![starts](https://img.shields.io/github/stars/OmarllAli/CVE-2026-33017-Langflow-RCE.svg) ![forks](https://img.shields.io/github/forks/OmarllAli/CVE-2026-33017-Langflow-RCE.svg)
 
+## CVE-2026-39987
+
+- [https://github.com/achrafzaryouh/CVE-2026-39987](https://github.com/achrafzaryouh/CVE-2026-39987) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-39987.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-39987.svg)
+
 ## CVE-2026-43499
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -160,6 +192,15 @@ problems:
 ## CVE-2026-43994
 
 - [https://github.com/DeeBumG/CVE-2026-43994-POC](https://github.com/DeeBumG/CVE-2026-43994-POC) : ![starts](https://img.shields.io/github/stars/DeeBumG/CVE-2026-43994-POC.svg) ![forks](https://img.shields.io/github/forks/DeeBumG/CVE-2026-43994-POC.svg)
+
+## CVE-2026-48907
+
+- [https://github.com/achrafzaryouh/CVE-2026-48907](https://github.com/achrafzaryouh/CVE-2026-48907) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-48907.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-48907.svg)
+- [https://github.com/mackosec47/CVE-2026-48907](https://github.com/mackosec47/CVE-2026-48907) : ![starts](https://img.shields.io/github/stars/mackosec47/CVE-2026-48907.svg) ![forks](https://img.shields.io/github/forks/mackosec47/CVE-2026-48907.svg)
+
+## CVE-2026-53435
+
+- [https://github.com/BigColaXD/CVE-2026-53435](https://github.com/BigColaXD/CVE-2026-53435) : ![starts](https://img.shields.io/github/stars/BigColaXD/CVE-2026-53435.svg) ![forks](https://img.shields.io/github/forks/BigColaXD/CVE-2026-53435.svg)
 
 ## CVE-2026-63077
 > In JetBrains TeamCity before 2026.1.3, 2025.11.7 unauthenticated remote code execution was possible via the agent polling protocol
