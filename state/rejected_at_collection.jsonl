@@ -5167,3 +5167,14 @@
 {"cve_id": "CVE-2026-10289", "reason": "prefix_conflict_evidenced", "ts": "2026-12-15T14:22:43Z", "url": "https://github.com/fixedbyreboot/CVE-2026-102895-POC", "url_ids": ["CVE-2026-102895"]}
 {"cve_id": "CVE-2026-4637", "reason": "prefix_conflict_evidenced", "ts": "2026-12-15T14:24:40Z", "url": "https://github.com/portbuster1337/CVE-2026-46376", "url_ids": ["CVE-2026-46376"]}
 {"cve_id": "CVE-2026-7504", "reason": "prefix_conflict_evidenced", "ts": "2026-12-15T14:25:43Z", "url": "https://github.com/LHeiakim/CVE-2026-75045-PoC", "url_ids": ["CVE-2026-75045"]}
+{"cve_id": "CVE-2021-4043", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T08:17:59Z", "url": "https://github.com/sixpacksecurity/CVE-2021-40438", "url_ids": ["CVE-2021-40438"]}
+{"cve_id": "CVE-2021-4043", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T08:17:59Z", "url": "https://github.com/sergiovks/CVE-2021-40438-Apache-2.4.48-SSRF-exploit", "url_ids": ["CVE-2021-40438"]}
+{"cve_id": "CVE-2021-4043", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T08:17:59Z", "url": "https://github.com/Cappricio-Securities/CVE-2021-40438", "url_ids": ["CVE-2021-40438"]}
+{"cve_id": "CVE-2021-4043", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T08:17:59Z", "url": "https://github.com/gassara-kys/CVE-2021-40438", "url_ids": ["CVE-2021-40438"]}
+{"cve_id": "CVE-2021-4043", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T08:17:59Z", "url": "https://github.com/pisut4152/Sigma-Rule-for-CVE-2021-40438-exploitation-attempt", "url_ids": ["CVE-2021-40438"]}
+{"cve_id": "CVE-2026-6460", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T08:18:46Z", "url": "https://github.com/achrafzaryouh/CVE-2026-64600", "url_ids": ["CVE-2026-64600"]}
+{"cve_id": "CVE-2026-6460", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T08:18:46Z", "url": "https://github.com/Debajyoti0-0/CVE-2026-64600", "url_ids": ["CVE-2026-64600"]}
+{"cve_id": "CVE-2026-6460", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T08:18:46Z", "url": "https://github.com/litosmartin/CVE-2026-64600-Refluxfs-PoC", "url_ids": ["CVE-2026-64600"]}
+{"cve_id": "CVE-2026-6460", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T08:18:46Z", "url": "https://github.com/HORKimhab/CVE-2026-64600", "url_ids": ["CVE-2026-64600"]}
+{"cve_id": "CVE-2025-5555", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T08:19:54Z", "url": "https://github.com/aydin5245/CVE-2025-55555-CVE", "url_ids": ["CVE-2025-55555"]}
+{"cve_id": "CVE-2023-3640", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T08:20:43Z", "url": "https://github.com/pwndorei/CVE-2023-36407", "url_ids": ["CVE-2023-36407"]}

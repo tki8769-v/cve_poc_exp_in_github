@@ -18,6 +18,14 @@
 
 - [https://github.com/SangSenimanWartefak/CVE-2026-490949](https://github.com/SangSenimanWartefak/CVE-2026-490949) : ![starts](https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-490949.svg) ![forks](https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-490949.svg)
 
+## CVE-2026-152809
+
+- [https://github.com/D7EAD/CVE-2026-152809](https://github.com/D7EAD/CVE-2026-152809) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-152809.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-152809.svg)
+
+## CVE-2026-152762
+
+- [https://github.com/googlesky/CVE-2026-152762](https://github.com/googlesky/CVE-2026-152762) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-152762.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-152762.svg)
+
 ## CVE-2026-151973
 
 - [https://github.com/googlesky/CVE-2026-151973](https://github.com/googlesky/CVE-2026-151973) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-151973.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-151973.svg)
@@ -206,6 +214,8 @@
 
 - [https://github.com/pppkz/cve-2026-146431-dropbear](https://github.com/pppkz/cve-2026-146431-dropbear) : ![starts](https://img.shields.io/github/stars/pppkz/cve-2026-146431-dropbear.svg) ![forks](https://img.shields.io/github/forks/pppkz/cve-2026-146431-dropbear.svg)
 
+- [https://github.com/dinosn/CVE-2026-146431-timing-validation](https://github.com/dinosn/CVE-2026-146431-timing-validation) : ![starts](https://img.shields.io/github/stars/dinosn/CVE-2026-146431-timing-validation.svg) ![forks](https://img.shields.io/github/forks/dinosn/CVE-2026-146431-timing-validation.svg)
+
 ## CVE-2026-145824
 
 - [https://github.com/D7EAD/CVE-2026-145824](https://github.com/D7EAD/CVE-2026-145824) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-145824.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-145824.svg)
@@ -296,6 +306,10 @@
 
 - [https://github.com/D7EAD/CVE-2026-145535](https://github.com/D7EAD/CVE-2026-145535) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-145535.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-145535.svg)
 
+## CVE-2026-145441
+
+- [https://github.com/spencerzach70-sketch/cve-2026-145441-appleavd](https://github.com/spencerzach70-sketch/cve-2026-145441-appleavd) : ![starts](https://img.shields.io/github/stars/spencerzach70-sketch/cve-2026-145441-appleavd.svg) ![forks](https://img.shields.io/github/forks/spencerzach70-sketch/cve-2026-145441-appleavd.svg)
+
 ## CVE-2026-145366
 
 - [https://github.com/googlesky/CVE-2026-145366](https://github.com/googlesky/CVE-2026-145366) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-145366.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-145366.svg)
@@ -317,6 +331,7 @@
 - [https://github.com/rahulreddykarne/CVE-2026-144944-dolibarr](https://github.com/rahulreddykarne/CVE-2026-144944-dolibarr) : ![starts](https://img.shields.io/github/stars/rahulreddykarne/CVE-2026-144944-dolibarr.svg) ![forks](https://img.shields.io/github/forks/rahulreddykarne/CVE-2026-144944-dolibarr.svg)
 
 ## CVE-2026-144509
+> A weakness has been identified in W3 Eden Premium Packages Plugin up to 7.3.0 on WordPress. The impacted element is an unknown function of the file src/Api/Endpoints/CheckoutEndpoint.php of the component Checkout REST API. Executing a manipulation of the argument order_id can lead to missing authorization. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks. Upgrading to version 7.3.1 is sufficient to resolve this issue. Y
 
 - [https://github.com/QiLiLab/wpdm-premium-packages-unauthenticated-subscription-activation](https://github.com/QiLiLab/wpdm-premium-packages-unauthenticated-subscription-activation) : ![starts](https://img.shields.io/github/stars/QiLiLab/wpdm-premium-packages-unauthenticated-subscription-activation.svg) ![forks](https://img.shields.io/github/forks/QiLiLab/wpdm-premium-packages-unauthenticated-subscription-activation.svg)
 
@@ -888,6 +903,28 @@ For example, five AH tunnel st
 
 - [https://github.com/aydinmesut1923/nemesiis-response-kit](https://github.com/aydinmesut1923/nemesiis-response-kit) : ![starts](https://img.shields.io/github/stars/aydinmesut1923/nemesiis-response-kit.svg) ![forks](https://img.shields.io/github/forks/aydinmesut1923/nemesiis-response-kit.svg)
 
+- [https://github.com/CaptainAI-Labs/CVE-2026-142748-public](https://github.com/CaptainAI-Labs/CVE-2026-142748-public) : ![starts](https://img.shields.io/github/stars/CaptainAI-Labs/CVE-2026-142748-public.svg) ![forks](https://img.shields.io/github/forks/CaptainAI-Labs/CVE-2026-142748-public.svg)
+
+- [https://github.com/0xG10D/CVE-2026-142748](https://github.com/0xG10D/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/0xG10D/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/0xG10D/CVE-2026-142748.svg)
+
+- [https://github.com/0xahmetcan/nemesiis-wazuh-detection-lab](https://github.com/0xahmetcan/nemesiis-wazuh-detection-lab) : ![starts](https://img.shields.io/github/stars/0xahmetcan/nemesiis-wazuh-detection-lab.svg) ![forks](https://img.shields.io/github/forks/0xahmetcan/nemesiis-wazuh-detection-lab.svg)
+
+- [https://github.com/1m1ssher/NemesIIS-CVE-2026-142748](https://github.com/1m1ssher/NemesIIS-CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/1m1ssher/NemesIIS-CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/1m1ssher/NemesIIS-CVE-2026-142748.svg)
+
+- [https://github.com/Cyber-Ninja-29/nemesiis-detections](https://github.com/Cyber-Ninja-29/nemesiis-detections) : ![starts](https://img.shields.io/github/stars/Cyber-Ninja-29/nemesiis-detections.svg) ![forks](https://img.shields.io/github/forks/Cyber-Ninja-29/nemesiis-detections.svg)
+
+- [https://github.com/P0nysauce/Check-NemesIIS](https://github.com/P0nysauce/Check-NemesIIS) : ![starts](https://img.shields.io/github/stars/P0nysauce/Check-NemesIIS.svg) ![forks](https://img.shields.io/github/forks/P0nysauce/Check-NemesIIS.svg)
+
+- [https://github.com/Sable-Research/CVE-2026-142748-Analysis](https://github.com/Sable-Research/CVE-2026-142748-Analysis) : ![starts](https://img.shields.io/github/stars/Sable-Research/CVE-2026-142748-Analysis.svg) ![forks](https://img.shields.io/github/forks/Sable-Research/CVE-2026-142748-Analysis.svg)
+
+- [https://github.com/amuting/f-2026121011204945898](https://github.com/amuting/f-2026121011204945898) : ![starts](https://img.shields.io/github/stars/amuting/f-2026121011204945898.svg) ![forks](https://img.shields.io/github/forks/amuting/f-2026121011204945898.svg)
+
+- [https://github.com/elmatador27/cve-2026-142748-nemesiis-check](https://github.com/elmatador27/cve-2026-142748-nemesiis-check) : ![starts](https://img.shields.io/github/stars/elmatador27/cve-2026-142748-nemesiis-check.svg) ![forks](https://img.shields.io/github/forks/elmatador27/cve-2026-142748-nemesiis-check.svg)
+
+- [https://github.com/navid-alizadeh-v/Velociraptor-NemesIIS-Inventory](https://github.com/navid-alizadeh-v/Velociraptor-NemesIIS-Inventory) : ![starts](https://img.shields.io/github/stars/navid-alizadeh-v/Velociraptor-NemesIIS-Inventory.svg) ![forks](https://img.shields.io/github/forks/navid-alizadeh-v/Velociraptor-NemesIIS-Inventory.svg)
+
+- [https://github.com/watchtowrlabs/nemesiis-cve-2026-142748-iocs](https://github.com/watchtowrlabs/nemesiis-cve-2026-142748-iocs) : ![starts](https://img.shields.io/github/stars/watchtowrlabs/nemesiis-cve-2026-142748-iocs.svg) ![forks](https://img.shields.io/github/forks/watchtowrlabs/nemesiis-cve-2026-142748-iocs.svg)
+
 ## CVE-2026-142700
 
 - [https://github.com/vaibhav1466/CVE-2026-142700](https://github.com/vaibhav1466/CVE-2026-142700) : ![starts](https://img.shields.io/github/stars/vaibhav1466/CVE-2026-142700.svg) ![forks](https://img.shields.io/github/forks/vaibhav1466/CVE-2026-142700.svg)
@@ -962,7 +999,8 @@ For example, five AH tunnel st
 - [https://github.com/himfatihoner/CVE-2026-142118](https://github.com/himfatihoner/CVE-2026-142118) : ![starts](https://img.shields.io/github/stars/himfatihoner/CVE-2026-142118.svg) ![forks](https://img.shields.io/github/forks/himfatihoner/CVE-2026-142118.svg)
 
 ## CVE-2026-142029
-> A vulnerability was found in TCL UnionTV R609. Impacted is an unknown function of the file /vendor/etc/tbrowser2/config/crt/client/client_cert_config.xml of the component tbrowser2 Client. Performing a manipulation results in use of hard-coded cryptographic key . Remote exploitation of the attack is possible. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.
+> A vulnerability was found in TCL UnionTV R609. Impacted is an unknown function of the file /vendor/etc/tbrowser2/config/crt/client/client_cert_config.xml of the component tbrowser2 Client. Performing a manipulation results in use of hard-coded cryptographic key
+ . Remote exploitation of the attack is possible. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.
 
 - [https://github.com/ohackercego/CVE-2026-142029](https://github.com/ohackercego/CVE-2026-142029) : ![starts](https://img.shields.io/github/stars/ohackercego/CVE-2026-142029.svg) ![forks](https://img.shields.io/github/forks/ohackercego/CVE-2026-142029.svg)
 
@@ -1075,6 +1113,8 @@ For example, five AH tunnel st
 - [https://github.com/achrafzaryouh/CVE-2026-140097](https://github.com/achrafzaryouh/CVE-2026-140097) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-140097.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-140097.svg)
 
 - [https://github.com/lazywack/vite-CVE-2026-140097-POC](https://github.com/lazywack/vite-CVE-2026-140097-POC) : ![starts](https://img.shields.io/github/stars/lazywack/vite-CVE-2026-140097-POC.svg) ![forks](https://img.shields.io/github/forks/lazywack/vite-CVE-2026-140097-POC.svg)
+
+- [https://github.com/elmatador27/cve-2026-140097-vite-check](https://github.com/elmatador27/cve-2026-140097-vite-check) : ![starts](https://img.shields.io/github/stars/elmatador27/cve-2026-140097-vite-check.svg) ![forks](https://img.shields.io/github/forks/elmatador27/cve-2026-140097-vite-check.svg)
 
 ## CVE-2026-140095
 > python-semver is a Python package for working with Semantic Versioning. Prior to 3.1.3, semver.Version.parse accepted an arbitrarily long alphabetic BUILD_IDENTIFIER and bump_build passed it through _increment_string to Version._LAST_NUMBER in src/semver/version.py. The expression contained ambiguous repeated non-digit quantifiers around a required digit run, causing super-quadratic backtracking when no digit was present and allowing an attacker-controlled valid version string to monopolize the 
@@ -1406,6 +1446,7 @@ Header field.
 - [https://github.com/googlesky/CVE-2026-136991](https://github.com/googlesky/CVE-2026-136991) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-136991.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-136991.svg)
 
 ## CVE-2026-136988
+> The Extra Product Options &amp; Add-Ons for WooCommerce plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 7.6.2 via the `upload_file()` function called through the `wc_bookings_calculate_costs` AJAX action. This is due to the plugin&#x27;s extension and MIME allow-list check existing exclusively inside the `woocommerce_add_to_cart_validation()` callback, which is never triggered when EPO&#x27;s `adjust_booking_cost()` method calls `tm_add_cart_item_data()` direc
 
 - [https://github.com/im0xfay/CVE-2026-136988](https://github.com/im0xfay/CVE-2026-136988) : ![starts](https://img.shields.io/github/stars/im0xfay/CVE-2026-136988.svg) ![forks](https://img.shields.io/github/forks/im0xfay/CVE-2026-136988.svg)
 
@@ -1841,6 +1882,10 @@ In affected versions of the camel-undertow component, the WebSocket handler scop
 > Trilium through 0.107.0 contains an sql injection vulnerability in updateNormalEntity() that allows malicious sync partners to inject SQL by supplying crafted entity names and column keys. Attackers can abuse /api/sync/changed or PUT /api/sync/update data to copy sessions, etapi_tokens and user_data into synced rows and write arbitrary database rows.
 
 - [https://github.com/cveForge/CVE-2026-135686](https://github.com/cveForge/CVE-2026-135686) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-135686.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-135686.svg)
+
+## CVE-2026-135648
+
+- [https://github.com/Nxploited/CVE-2026-135648](https://github.com/Nxploited/CVE-2026-135648) : ![starts](https://img.shields.io/github/stars/Nxploited/CVE-2026-135648.svg) ![forks](https://img.shields.io/github/forks/Nxploited/CVE-2026-135648.svg)
 
 ## CVE-2026-135626
 > The Simple Membership plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 4.9.0 This is due to the `SwpmLevelForm::role()` function applying only `sanitize_text_field()` to the user-supplied `role` parameter with no allowlist, permitting the `administrator` role to be stored verbatim into `swpm_membership_tbl` and subsequently applied to a member&#x27;s WordPress account via `$user-&gt;add_role()` inside `update_wp_user_role()` — also without any role allowli
@@ -3061,6 +3106,8 @@ System performance can degrade until the NGINX worker process is either forced t
 
 - [https://github.com/ecc521/CVE-2026-132412](https://github.com/ecc521/CVE-2026-132412) : ![starts](https://img.shields.io/github/stars/ecc521/CVE-2026-132412.svg) ![forks](https://img.shields.io/github/forks/ecc521/CVE-2026-132412.svg)
 
+- [https://github.com/liyansum/probe10](https://github.com/liyansum/probe10) : ![starts](https://img.shields.io/github/stars/liyansum/probe10.svg) ![forks](https://img.shields.io/github/forks/liyansum/probe10.svg)
+
 ## CVE-2026-132277
 > Inscriptis is a Python library for converting HTML to text. From 2.0.0 until 2.7.6, when the parent is block-level, table_end_handler() in model/tag/table_tag.py writes each sibling table through HtmlElement.write_verbatim_text() in model/html_element.py; Canvas.open_block() leaves the parent padding_inline prefix on the stack, Canvas.close_block() does not remove it, and only Canvas.close_tag() calls prefix.remove_last_prefix(). Each following sibling table therefore carries forward accumulated
 
@@ -3802,6 +3849,14 @@ The HTTP and FTP stream wrappers recognise URL schemes case-insensitively, but e
 
 - [https://github.com/protonnegativo/CVE-2026-127750](https://github.com/protonnegativo/CVE-2026-127750) : ![starts](https://img.shields.io/github/stars/protonnegativo/CVE-2026-127750.svg) ![forks](https://img.shields.io/github/forks/protonnegativo/CVE-2026-127750.svg)
 
+## CVE-2026-127507
+
+- [https://github.com/Masriyan/CVE-2026-127507](https://github.com/Masriyan/CVE-2026-127507) : ![starts](https://img.shields.io/github/stars/Masriyan/CVE-2026-127507.svg) ![forks](https://img.shields.io/github/forks/Masriyan/CVE-2026-127507.svg)
+
+## CVE-2026-127227
+
+- [https://github.com/Snizi/CVE-2026-127227-Exploitation-Guide](https://github.com/Snizi/CVE-2026-127227-Exploitation-Guide) : ![starts](https://img.shields.io/github/stars/Snizi/CVE-2026-127227-Exploitation-Guide.svg) ![forks](https://img.shields.io/github/forks/Snizi/CVE-2026-127227-Exploitation-Guide.svg)
+
 ## CVE-2026-127224
 > GFI HelpDesk before 4.99.13 contains an SQL injection vulnerability in the archiver export feature that allows authenticated attackers with administrator privileges to execute arbitrary SQL queries by supplying crafted itemid[] array values to /admin/index.php?/archiver/Manager/ExportAll. The Controller_Manager.ExportAll() method joins the itemid values with implode() and GetWhere() concatenates them into an IN() clause without sanitization or parameterization, and DumpTables() executes the resu
 
@@ -4082,6 +4137,10 @@ In an integration returning an OData result through the default servlet HTTP bin
 
 - [https://github.com/googlesky/CVE-2026-126473](https://github.com/googlesky/CVE-2026-126473) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-126473.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-126473.svg)
 
+## CVE-2026-126341
+
+- [https://github.com/12ahmed32/CVE-2026-126341](https://github.com/12ahmed32/CVE-2026-126341) : ![starts](https://img.shields.io/github/stars/12ahmed32/CVE-2026-126341.svg) ![forks](https://img.shields.io/github/forks/12ahmed32/CVE-2026-126341.svg)
+
 ## CVE-2026-126274
 > NocoDB before 2026.08.0 contains a stored cross-site scripting vulnerability that allows authenticated Creator users to inject script by embedding markup in column or table titles. The Delete.vue confirmation dialog renders these titles through an unescaped innerHTML binding, executing script when a victim deletes an external-source table to steal session tokens from localStorage.
 
@@ -4161,6 +4220,8 @@ This vulnerability was patched on 10 October 2026, and no customer action is nee
 - [https://github.com/Jonathan1010/CVE-2026-125812](https://github.com/Jonathan1010/CVE-2026-125812) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-125812.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-125812.svg)
 
 - [https://github.com/hashgraph-online/cve-2026-125812-wp-rocket-rce](https://github.com/hashgraph-online/cve-2026-125812-wp-rocket-rce) : ![starts](https://img.shields.io/github/stars/hashgraph-online/cve-2026-125812-wp-rocket-rce.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/cve-2026-125812-wp-rocket-rce.svg)
+
+- [https://github.com/h0tak88r/rmit-marker](https://github.com/h0tak88r/rmit-marker) : ![starts](https://img.shields.io/github/stars/h0tak88r/rmit-marker.svg) ![forks](https://img.shields.io/github/forks/h0tak88r/rmit-marker.svg)
 
 ## CVE-2026-125757
 > mailcow: dockerized before 2026-11 contains a server-side template injection vulnerability that allows domain administrators to execute commands in the shared rspamd container by storing a malicious domain-wide footer. Attackers can embed a Jinja macro with an os.execute default value, rendered by the rspamd MOO_FOOTER prefilter, to read or inject mail for every tenant and disable filtering.
@@ -6567,6 +6628,8 @@ The bugfix is released with iceoryx2 version 0.10.1 and on main branch (commi
 
 - [https://github.com/achrafzaryouh/CVE-2026-114938](https://github.com/achrafzaryouh/CVE-2026-114938) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-114938.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-114938.svg)
 
+- [https://github.com/sg-demo/java4shell-advisory](https://github.com/sg-demo/java4shell-advisory) : ![starts](https://img.shields.io/github/stars/sg-demo/java4shell-advisory.svg) ![forks](https://img.shields.io/github/forks/sg-demo/java4shell-advisory.svg)
+
 ## CVE-2026-114820
 
 - [https://github.com/joedayz/cve-2026-114820-java-scan](https://github.com/joedayz/cve-2026-114820-java-scan) : ![starts](https://img.shields.io/github/stars/joedayz/cve-2026-114820-java-scan.svg) ![forks](https://img.shields.io/github/forks/joedayz/cve-2026-114820-java-scan.svg)
@@ -7492,6 +7555,8 @@ The specific flaw exists within the processing of RTP payload elements. The issu
 - [https://github.com/dexteon/CVE-2026-111182-poc](https://github.com/dexteon/CVE-2026-111182-poc) : ![starts](https://img.shields.io/github/stars/dexteon/CVE-2026-111182-poc.svg) ![forks](https://img.shields.io/github/forks/dexteon/CVE-2026-111182-poc.svg)
 
 - [https://github.com/dexteon/cve-2026-111182-orjson-poc](https://github.com/dexteon/cve-2026-111182-orjson-poc) : ![starts](https://img.shields.io/github/stars/dexteon/cve-2026-111182-orjson-poc.svg) ![forks](https://img.shields.io/github/forks/dexteon/cve-2026-111182-orjson-poc.svg)
+
+- [https://github.com/elmatador27/cve-2026-111182-orjson-check](https://github.com/elmatador27/cve-2026-111182-orjson-check) : ![starts](https://img.shields.io/github/stars/elmatador27/cve-2026-111182-orjson-check.svg) ![forks](https://img.shields.io/github/forks/elmatador27/cve-2026-111182-orjson-check.svg)
 
 ## CVE-2026-111169
 > La Suite Docs through 6.0.1 contains an authorization bypass vulnerability that allows authenticated users to write comments into threads of documents they cannot access. Attackers who know a thread UUID can route a POST comment request through their own document&#x27;s resource_id, inserting comments into another document&#x27;s thread without access.
@@ -10013,6 +10078,10 @@ In camel-spring-ws, the configured HeaderFilterStrategy was not applied to outbo
 
 - [https://github.com/anoxhunterdump-ctrl/CVE-2026-103752-Authorizer-Privilege-Escalation](https://github.com/anoxhunterdump-ctrl/CVE-2026-103752-Authorizer-Privilege-Escalation) : ![starts](https://img.shields.io/github/stars/anoxhunterdump-ctrl/CVE-2026-103752-Authorizer-Privilege-Escalation.svg) ![forks](https://img.shields.io/github/forks/anoxhunterdump-ctrl/CVE-2026-103752-Authorizer-Privilege-Escalation.svg)
 
+## CVE-2026-103698
+
+- [https://github.com/Rayaauy/CVE-2026-103698](https://github.com/Rayaauy/CVE-2026-103698) : ![starts](https://img.shields.io/github/stars/Rayaauy/CVE-2026-103698.svg) ![forks](https://img.shields.io/github/forks/Rayaauy/CVE-2026-103698.svg)
+
 ## CVE-2026-103690
 > A flaw has been found in itsourcecode Leave Management System 1.0. This vulnerability affects unknown code of the file /module/leave/controller.php. Executing a manipulation of the argument LEAVEID can lead to sql injection. The attack may be performed from remote. The exploit has been published and may be used.
 
@@ -10715,6 +10784,10 @@ dereferences the freed pointer, leading to a Use-Afte
 
 - [https://github.com/dimashkrutoi88-lab/KSU_installer](https://github.com/dimashkrutoi88-lab/KSU_installer) : ![starts](https://img.shields.io/github/stars/dimashkrutoi88-lab/KSU_installer.svg) ![forks](https://img.shields.io/github/forks/dimashkrutoi88-lab/KSU_installer.svg)
 
+- [https://github.com/jonrazta89/1Root-S26](https://github.com/jonrazta89/1Root-S26) : ![starts](https://img.shields.io/github/stars/jonrazta89/1Root-S26.svg) ![forks](https://img.shields.io/github/forks/jonrazta89/1Root-S26.svg)
+
+- [https://github.com/LJ6776/HonorTempRoot](https://github.com/LJ6776/HonorTempRoot) : ![starts](https://img.shields.io/github/stars/LJ6776/HonorTempRoot.svg) ![forks](https://img.shields.io/github/forks/LJ6776/HonorTempRoot.svg)
+
 ## CVE-2026-99490
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -10922,6 +10995,8 @@ hist_data is not the histogram it creates. It is one that was al
 - [https://github.com/Subtle-profound/CVE-2026-99235](https://github.com/Subtle-profound/CVE-2026-99235) : ![starts](https://img.shields.io/github/stars/Subtle-profound/CVE-2026-99235.svg) ![forks](https://img.shields.io/github/forks/Subtle-profound/CVE-2026-99235.svg)
 
 - [https://github.com/AwesomeHyper/CVE-2026-99235](https://github.com/AwesomeHyper/CVE-2026-99235) : ![starts](https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-99235.svg) ![forks](https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-99235.svg)
+
+- [https://github.com/wmdhs12138/CVE-2026-99235-vivo-5.15.197](https://github.com/wmdhs12138/CVE-2026-99235-vivo-5.15.197) : ![starts](https://img.shields.io/github/stars/wmdhs12138/CVE-2026-99235-vivo-5.15.197.svg) ![forks](https://img.shields.io/github/forks/wmdhs12138/CVE-2026-99235-vivo-5.15.197.svg)
 
 ## CVE-2026-99233
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -16051,6 +16126,10 @@ WebhookUrlValidator classified a push notification webhook host in two places th
  Typemill before 2.26.0 contains an authorization bypass vulnerability in the media file download route that allows unauthenticated attackers to access restricted files by submitting path-equivalent URL variants. Attackers can substitute normalized path forms such as dot-slash prefixes, double slashes, or percent-encoded sequences to pass role-based restriction checks while the filesystem resolves the request to the protected file, enabling unauthorized file download without credentials.
 
 - [https://github.com/IlhomjonR/CVE-2026-71518](https://github.com/IlhomjonR/CVE-2026-71518) : ![starts](https://img.shields.io/github/stars/IlhomjonR/CVE-2026-71518.svg) ![forks](https://img.shields.io/github/forks/IlhomjonR/CVE-2026-71518.svg)
+
+## CVE-2026-71515
+
+- [https://github.com/Fazliddin2105/CVE-2026-71515](https://github.com/Fazliddin2105/CVE-2026-71515) : ![starts](https://img.shields.io/github/stars/Fazliddin2105/CVE-2026-71515.svg) ![forks](https://img.shields.io/github/forks/Fazliddin2105/CVE-2026-71515.svg)
 
 ## CVE-2026-71504
  Dolibarr before 24.0.0 contains an improper authorization vulnerability in the Members REST API that allows attackers with only member-creation rights to reset the password of any user account, including the system administrator, without verifying password-change permissions. Attackers can supply an arbitrary user account identifier and new password in the request body to overwrite credentials and immediately lock out the legitimate account holder.
@@ -24183,6 +24262,8 @@ remove_waiter() to cure those problems.
 
 - [https://github.com/caodaxian007/zybaibangos-ghostlock](https://github.com/caodaxian007/zybaibangos-ghostlock) : ![starts](https://img.shields.io/github/stars/caodaxian007/zybaibangos-ghostlock.svg) ![forks](https://img.shields.io/github/forks/caodaxian007/zybaibangos-ghostlock.svg)
 
+- [https://github.com/threegod3/ALN-AL00-43499](https://github.com/threegod3/ALN-AL00-43499) : ![starts](https://img.shields.io/github/stars/threegod3/ALN-AL00-43499.svg) ![forks](https://img.shields.io/github/forks/threegod3/ALN-AL00-43499.svg)
+
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:
 
@@ -24485,6 +24566,8 @@ destination-frag path or fall back to skb_cow_data().
 - [https://github.com/nmsglmg/temproot-tools-backup](https://github.com/nmsglmg/temproot-tools-backup) : ![starts](https://img.shields.io/github/stars/nmsglmg/temproot-tools-backup.svg) ![forks](https://img.shields.io/github/forks/nmsglmg/temproot-tools-backup.svg)
 
 - [https://github.com/Star-ZER0/DirtyFrag](https://github.com/Star-ZER0/DirtyFrag) : ![starts](https://img.shields.io/github/stars/Star-ZER0/DirtyFrag.svg) ![forks](https://img.shields.io/github/forks/Star-ZER0/DirtyFrag.svg)
+
+- [https://github.com/lyu323/v2301a-one-tap-root](https://github.com/lyu323/v2301a-one-tap-root) : ![starts](https://img.shields.io/github/stars/lyu323/v2301a-one-tap-root.svg) ![forks](https://img.shields.io/github/forks/lyu323/v2301a-one-tap-root.svg)
 
 ## CVE-2026-43074
  In the Linux kernel, the following vulnerability has been resolved:

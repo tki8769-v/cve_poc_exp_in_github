@@ -2327,6 +2327,8 @@
 
 - [https://github.com/hermanndiamond-jpg/certified-pdf-to-llm-dataset-engine](https://github.com/hermanndiamond-jpg/certified-pdf-to-llm-dataset-engine) : ![starts](https://img.shields.io/github/stars/hermanndiamond-jpg/certified-pdf-to-llm-dataset-engine.svg) ![forks](https://img.shields.io/github/forks/hermanndiamond-jpg/certified-pdf-to-llm-dataset-engine.svg)
 
+- [https://github.com/zoupeng-ai/gitguard](https://github.com/zoupeng-ai/gitguard) : ![starts](https://img.shields.io/github/stars/zoupeng-ai/gitguard.svg) ![forks](https://img.shields.io/github/forks/zoupeng-ai/gitguard.svg)
+
 ## CVE-2021-42562
  An issue was discovered in CALDERA 2.8.1. It does not properly segregate user privileges, resulting in non-admin users having access to read and modify configuration or other components that should only be accessible by admin users.
 

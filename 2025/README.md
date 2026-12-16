@@ -4593,6 +4593,8 @@ Adopt appropriate SMB Server hardening measures.
 
 - [https://github.com/zuwasi/rsc-demo-storefront](https://github.com/zuwasi/rsc-demo-storefront) : ![starts](https://img.shields.io/github/stars/zuwasi/rsc-demo-storefront.svg) ![forks](https://img.shields.io/github/forks/zuwasi/rsc-demo-storefront.svg)
 
+- [https://github.com/thiamyatma/CTF-Lab-ReactToShell](https://github.com/thiamyatma/CTF-Lab-ReactToShell) : ![starts](https://img.shields.io/github/stars/thiamyatma/CTF-Lab-ReactToShell.svg) ![forks](https://img.shields.io/github/forks/thiamyatma/CTF-Lab-ReactToShell.svg)
+
 ## CVE-2025-55177
  Incomplete authorization of linked device synchronization messages in WhatsApp for iOS prior to v2.25.21.73, WhatsApp Business for iOS v2.25.21.78, and WhatsApp for Mac v2.25.21.78 could have allowed an unrelated user to trigger processing of content from an arbitrary URL on a target’s device. We assess that this vulnerability, in combination with an OS-level vulnerability on Apple platforms (CVE-2025-43300), may have been exploited in a sophisticated attack against specific targeted users.
 
@@ -5718,6 +5720,10 @@ Users are recommended to upgrade to version 11.0.9, 10.1.43 or 9.0.107, which fi
  Authentication Bypass Using an Alternate Path or Channel vulnerability in quantumcloud Simple Link Directory qc-simple-link-directory allows Authentication Abuse.This issue affects Simple Link Directory: from n/a through  14.8.1.
 
 - [https://github.com/Nxploited/CVE-2025-49901](https://github.com/Nxploited/CVE-2025-49901) : ![starts](https://img.shields.io/github/stars/Nxploited/CVE-2025-49901.svg) ![forks](https://img.shields.io/github/forks/Nxploited/CVE-2025-49901.svg)
+
+## CVE-2025-49866
+
+- [https://github.com/CaioFelipel/kotas-poc](https://github.com/CaioFelipel/kotas-poc) : ![starts](https://img.shields.io/github/stars/CaioFelipel/kotas-poc.svg) ![forks](https://img.shields.io/github/forks/CaioFelipel/kotas-poc.svg)
 
 ## CVE-2025-49844
  Redis is an open source, in-memory database that persists on disk. Versions 8.2.1 and below allow an authenticated user to use a specially crafted Lua script to manipulate the garbage collector, trigger a use-after-free and potentially lead to remote code execution. The problem exists in all versions of Redis with Lua scripting. This issue is fixed in version 8.2.2. To workaround this issue without patching the redis-server executable is to prevent users from executing Lua scripts. This can be done using ACL to restrict EVAL and EVALSHA commands.
@@ -9464,6 +9470,10 @@ Users are recommended to upgrade to version 1.15.1, which fixes the issue.
 
 - [https://github.com/Hacck3y/CVE-2025-29927-POC](https://github.com/Hacck3y/CVE-2025-29927-POC) : ![starts](https://img.shields.io/github/stars/Hacck3y/CVE-2025-29927-POC.svg) ![forks](https://img.shields.io/github/forks/Hacck3y/CVE-2025-29927-POC.svg)
 
+- [https://github.com/Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927](https://github.com/Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927) : ![starts](https://img.shields.io/github/stars/Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927.svg) ![forks](https://img.shields.io/github/forks/Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927.svg)
+
+- [https://github.com/Renzo2812/ethical-hacking-grupo6](https://github.com/Renzo2812/ethical-hacking-grupo6) : ![starts](https://img.shields.io/github/stars/Renzo2812/ethical-hacking-grupo6.svg) ![forks](https://img.shields.io/github/forks/Renzo2812/ethical-hacking-grupo6.svg)
+
 ## CVE-2025-29824
  Use after free in Windows Common Log File System Driver allows an authorized attacker to elevate privileges locally.
 
@@ -12885,6 +12895,8 @@ The root cause is a combination of missing permissions for write operations in s
 - [https://github.com/Webpage-gh/CVE-2025-10184-PoC](https://github.com/Webpage-gh/CVE-2025-10184-PoC) : ![starts](https://img.shields.io/github/stars/Webpage-gh/CVE-2025-10184-PoC.svg) ![forks](https://img.shields.io/github/forks/Webpage-gh/CVE-2025-10184-PoC.svg)
 
 - [https://github.com/LimLLL/coloros-sms-guard](https://github.com/LimLLL/coloros-sms-guard) : ![starts](https://img.shields.io/github/stars/LimLLL/coloros-sms-guard.svg) ![forks](https://img.shields.io/github/forks/LimLLL/coloros-sms-guard.svg)
+
+- [https://github.com/anymine94/ColorOS-Helper](https://github.com/anymine94/ColorOS-Helper) : ![starts](https://img.shields.io/github/stars/anymine94/ColorOS-Helper.svg) ![forks](https://img.shields.io/github/forks/anymine94/ColorOS-Helper.svg)
 
 ## CVE-2025-10175
  The WP Links Page plugin for WordPress is vulnerable to SQL Injection via the 'id' parameter in all versions up to, and including, 4.9.6 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query.  This makes it possible for authenticated attackers, with Subscriber-level access and above, to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database.

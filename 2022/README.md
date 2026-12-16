@@ -5939,6 +5939,8 @@ The ping process runs in a capability mode sandbox on all affected versions of 
 
 - [https://github.com/CyberCTF/vulhub-spring-cve-2022-22963](https://github.com/CyberCTF/vulhub-spring-cve-2022-22963) : ![starts](https://img.shields.io/github/stars/CyberCTF/vulhub-spring-cve-2022-22963.svg) ![forks](https://img.shields.io/github/forks/CyberCTF/vulhub-spring-cve-2022-22963.svg)
 
+- [https://github.com/K3ysTr0K3R/CVE-2022-22963](https://github.com/K3ysTr0K3R/CVE-2022-22963) : ![starts](https://img.shields.io/github/stars/K3ysTr0K3R/CVE-2022-22963.svg) ![forks](https://img.shields.io/github/forks/K3ysTr0K3R/CVE-2022-22963.svg)
+
 ## CVE-2022-22960
  VMware Workspace ONE Access, Identity Manager and vRealize Automation contain a privilege escalation vulnerability due to improper permissions in support scripts. A malicious actor with local access can escalate privileges to 'root'.
 

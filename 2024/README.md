@@ -3699,6 +3699,8 @@ Some RewriteRules that capture and substitute unsafely will now fail unless rewr
 
 - [https://github.com/mrmtwoj/apache-vulnerability-testing](https://github.com/mrmtwoj/apache-vulnerability-testing) : ![starts](https://img.shields.io/github/stars/mrmtwoj/apache-vulnerability-testing.svg) ![forks](https://img.shields.io/github/forks/mrmtwoj/apache-vulnerability-testing.svg)
 
+- [https://github.com/d13-l1t3/cve-2024-38474](https://github.com/d13-l1t3/cve-2024-38474) : ![starts](https://img.shields.io/github/stars/d13-l1t3/cve-2024-38474.svg) ![forks](https://img.shields.io/github/forks/d13-l1t3/cve-2024-38474.svg)
+
 ## CVE-2024-38473
  Encoding problem in mod_proxy in Apache HTTP Server 2.4.59 and earlier allows request URLs with incorrect encoding to be sent to backend services, potentially bypassing authentication via crafted requests.
 Users are recommended to upgrade to version 2.4.60, which fixes this issue.

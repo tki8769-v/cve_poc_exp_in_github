@@ -2414,6 +2414,10 @@ The specific flaw exists within the smtp service, which listens on TCP port 25 b
 
 - [https://github.com/doaso/CVE-2023-42115](https://github.com/doaso/CVE-2023-42115) : ![starts](https://img.shields.io/github/stars/doaso/CVE-2023-42115.svg) ![forks](https://img.shields.io/github/forks/doaso/CVE-2023-42115.svg)
 
+## CVE-2023-42114
+
+- [https://github.com/drankwater1337/CVE-2023-42114-5-6-7-9](https://github.com/drankwater1337/CVE-2023-42114-5-6-7-9) : ![starts](https://img.shields.io/github/stars/drankwater1337/CVE-2023-42114-5-6-7-9.svg) ![forks](https://img.shields.io/github/forks/drankwater1337/CVE-2023-42114-5-6-7-9.svg)
+
 ## CVE-2023-41993
  The issue was addressed with improved checks. This issue is fixed in macOS Sonoma 14. Processing web content may lead to arbitrary code execution. Apple is aware of a report that this issue may have been actively exploited against versions of iOS before iOS 16.7.
 
@@ -8523,6 +8527,8 @@ A fix has been prepared and will appear in v2.39.2 v2.38.4 v2.37.6 v2.36.5 v2.35
 - [https://github.com/0xAtharv/CVE-2023-20938-Public](https://github.com/0xAtharv/CVE-2023-20938-Public) : ![starts](https://img.shields.io/github/stars/0xAtharv/CVE-2023-20938-Public.svg) ![forks](https://img.shields.io/github/forks/0xAtharv/CVE-2023-20938-Public.svg)
 
 - [https://github.com/byt3quester/CVE-2023-20938-poc](https://github.com/byt3quester/CVE-2023-20938-poc) : ![starts](https://img.shields.io/github/stars/byt3quester/CVE-2023-20938-poc.svg) ![forks](https://img.shields.io/github/forks/byt3quester/CVE-2023-20938-poc.svg)
+
+- [https://github.com/matesz44/CVE-2023-20938](https://github.com/matesz44/CVE-2023-20938) : ![starts](https://img.shields.io/github/stars/matesz44/CVE-2023-20938.svg) ![forks](https://img.shields.io/github/forks/matesz44/CVE-2023-20938.svg)
 
 ## CVE-2023-20933
  In several functions of MediaCodec.cpp, there is a possible way to corrupt memory due to a use after free. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.Product: AndroidVersions: Android-10 Android-11 Android-12 Android-12L Android-13Android ID: A-245860753

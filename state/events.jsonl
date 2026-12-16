@@ -17250,3 +17250,49 @@
 {"cve_id": "CVE-2026-142748", "ts": "2026-12-15T14:15:17Z", "type": "new_poc", "url": "https://github.com/aydinmesut1923/nemesiis-response-kit"}
 {"cve_id": "CVE-2026-31635", "ts": "2026-12-15T14:18:46Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-31635"}
 {"cve_id": "CVE-2026-4480", "ts": "2026-12-15T14:20:53Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-4480"}
+{"cve_id": "CVE-2016-20037", "ts": "2026-12-16T08:03:00Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-93558", "ts": "2026-12-16T08:06:00Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2016-20037", "ts": "2026-12-16T08:07:02Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-93558", "ts": "2026-12-16T08:09:53Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-99491", "ts": "2026-12-16T08:11:01Z", "type": "new_poc", "url": "https://github.com/jonrazta89/1Root-S26"}
+{"cve_id": "CVE-2026-146431", "ts": "2026-12-16T08:11:01Z", "type": "new_poc", "url": "https://github.com/dinosn/CVE-2026-146431-timing-validation"}
+{"cve_id": "CVE-2026-152809", "ts": "2026-12-16T08:11:02Z", "type": "new_poc", "url": "https://github.com/D7EAD/CVE-2026-152809"}
+{"cve_id": "CVE-2026-135648", "ts": "2026-12-16T08:11:04Z", "type": "new_poc", "url": "https://github.com/Nxploited/CVE-2026-135648"}
+{"cve_id": "CVE-2022-22963", "ts": "2026-12-16T08:11:05Z", "type": "new_poc", "url": "https://github.com/K3ysTr0K3R/CVE-2022-22963"}
+{"cve_id": "CVE-2026-71515", "ts": "2026-12-16T08:11:06Z", "type": "new_poc", "url": "https://github.com/Fazliddin2105/CVE-2026-71515"}
+{"cve_id": "CVE-2026-126341", "ts": "2026-12-16T08:11:06Z", "type": "new_poc", "url": "https://github.com/12ahmed32/CVE-2026-126341"}
+{"cve_id": "CVE-2026-152762", "ts": "2026-12-16T08:11:08Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-152762"}
+{"cve_id": "CVE-2023-42114", "ts": "2026-12-16T08:11:08Z", "type": "new_poc", "url": "https://github.com/drankwater1337/CVE-2023-42114-5-6-7-9"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-16T08:11:08Z", "type": "new_poc", "url": "https://github.com/Sable-Research/CVE-2026-142748-Analysis"}
+{"cve_id": "CVE-2026-145441", "ts": "2026-12-16T08:11:09Z", "type": "new_poc", "url": "https://github.com/spencerzach70-sketch/cve-2026-145441-appleavd"}
+{"cve_id": "CVE-2026-140097", "ts": "2026-12-16T08:11:10Z", "type": "new_poc", "url": "https://github.com/elmatador27/cve-2026-140097-vite-check"}
+{"cve_id": "CVE-2026-127227", "ts": "2026-12-16T08:11:10Z", "type": "new_poc", "url": "https://github.com/Snizi/CVE-2026-127227-Exploitation-Guide"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-16T08:11:10Z", "type": "new_poc", "url": "https://github.com/elmatador27/cve-2026-142748-nemesiis-check"}
+{"cve_id": "CVE-2026-111182", "ts": "2026-12-16T08:11:11Z", "type": "new_poc", "url": "https://github.com/elmatador27/cve-2026-111182-orjson-check"}
+{"cve_id": "CVE-2025-29927", "ts": "2026-12-16T08:11:12Z", "type": "new_poc", "url": "https://github.com/Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927"}
+{"cve_id": "CVE-2025-49866", "ts": "2026-12-16T08:11:12Z", "type": "new_poc", "url": "https://github.com/CaioFelipel/kotas-poc"}
+{"cve_id": "CVE-2026-125812", "ts": "2026-12-16T08:11:13Z", "type": "new_poc", "url": "https://github.com/h0tak88r/rmit-marker"}
+{"cve_id": "CVE-2026-114938", "ts": "2026-12-16T08:11:13Z", "type": "new_poc", "url": "https://github.com/sg-demo/java4shell-advisory"}
+{"cve_id": "CVE-2026-132412", "ts": "2026-12-16T08:11:14Z", "type": "new_poc", "url": "https://github.com/liyansum/probe10"}
+{"cve_id": "CVE-2026-99491", "ts": "2026-12-16T08:11:14Z", "type": "new_poc", "url": "https://github.com/LJ6776/HonorTempRoot"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-16T08:11:15Z", "type": "new_poc", "url": "https://github.com/navid-alizadeh-v/Velociraptor-NemesIIS-Inventory"}
+{"cve_id": "CVE-2021-42574", "ts": "2026-12-16T08:11:15Z", "type": "new_poc", "url": "https://github.com/zoupeng-ai/gitguard"}
+{"cve_id": "CVE-2026-43284", "ts": "2026-12-16T08:11:17Z", "type": "new_poc", "url": "https://github.com/lyu323/v2301a-one-tap-root"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-16T08:11:18Z", "type": "new_poc", "url": "https://github.com/threegod3/ALN-AL00-43499"}
+{"cve_id": "CVE-2025-10184", "ts": "2026-12-16T08:11:18Z", "type": "new_poc", "url": "https://github.com/anymine94/ColorOS-Helper"}
+{"cve_id": "CVE-2026-103698", "ts": "2026-12-16T08:11:19Z", "type": "new_poc", "url": "https://github.com/Rayaauy/CVE-2026-103698"}
+{"cve_id": "CVE-2026-127507", "ts": "2026-12-16T08:11:20Z", "type": "new_poc", "url": "https://github.com/Masriyan/CVE-2026-127507"}
+{"cve_id": "CVE-2024-38474", "ts": "2026-12-16T08:11:20Z", "type": "new_poc", "url": "https://github.com/d13-l1t3/cve-2024-38474"}
+{"cve_id": "CVE-2023-20938", "ts": "2026-12-16T08:11:20Z", "type": "new_poc", "url": "https://github.com/matesz44/CVE-2023-20938"}
+{"cve_id": "CVE-2025-29927", "ts": "2026-12-16T08:11:20Z", "type": "new_poc", "url": "https://github.com/Renzo2812/ethical-hacking-grupo6"}
+{"cve_id": "CVE-2026-99235", "ts": "2026-12-16T08:11:21Z", "type": "new_poc", "url": "https://github.com/wmdhs12138/CVE-2026-99235-vivo-5.15.197"}
+{"cve_id": "CVE-2025-55182", "ts": "2026-12-16T08:11:21Z", "type": "new_poc", "url": "https://github.com/thiamyatma/CTF-Lab-ReactToShell"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-16T08:11:22Z", "type": "new_poc", "url": "https://github.com/amuting/f-2026121011204945898"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-16T08:11:22Z", "type": "new_poc", "url": "https://github.com/0xahmetcan/nemesiis-wazuh-detection-lab"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-16T08:15:01Z", "type": "new_poc", "url": "https://github.com/CaptainAI-Labs/CVE-2026-142748-public"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-16T08:15:05Z", "type": "new_poc", "url": "https://github.com/0xG10D/CVE-2026-142748"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-16T08:15:07Z", "type": "new_poc", "url": "https://github.com/watchtowrlabs/nemesiis-cve-2026-142748-iocs"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-16T08:15:09Z", "type": "new_poc", "url": "https://github.com/1m1ssher/NemesIIS-CVE-2026-142748"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-16T08:15:12Z", "type": "new_poc", "url": "https://github.com/Cyber-Ninja-29/nemesiis-detections"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-16T08:15:17Z", "type": "new_poc", "url": "https://github.com/P0nysauce/Check-NemesIIS"}
+{"cve_id": "CVE-2020-13927", "ts": "2026-12-16T08:17:55Z", "type": "new_poc", "url": "https://github.com/ferralon-demo/airflow-experimental-api-rce"}
