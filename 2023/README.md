@@ -4900,6 +4900,8 @@ Enphase Envoy versions D7.0.88 is vulnerable to a command injection exploit that
 
 - [https://github.com/btar1gan/exploit_CVE-2023-33831](https://github.com/btar1gan/exploit_CVE-2023-33831) : ![starts](https://img.shields.io/github/stars/btar1gan/exploit_CVE-2023-33831.svg) ![forks](https://img.shields.io/github/forks/btar1gan/exploit_CVE-2023-33831.svg)
 
+- [https://github.com/tar1gan/exploit_CVE-2023-33831](https://github.com/tar1gan/exploit_CVE-2023-33831) : ![starts](https://img.shields.io/github/stars/tar1gan/exploit_CVE-2023-33831.svg) ![forks](https://img.shields.io/github/forks/tar1gan/exploit_CVE-2023-33831.svg)
+
 ## CVE-2023-33829
  A stored cross-site scripting (XSS) vulnerability in Cloudogu GmbH SCM Manager v1.2 to v1.60 allows attackers to execute arbitrary web scripts or HTML via a crafted payload injected into the Description text field.
 

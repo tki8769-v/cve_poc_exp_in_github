@@ -5178,3 +5178,4 @@
 {"cve_id": "CVE-2026-6460", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T08:18:46Z", "url": "https://github.com/HORKimhab/CVE-2026-64600", "url_ids": ["CVE-2026-64600"]}
 {"cve_id": "CVE-2025-5555", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T08:19:54Z", "url": "https://github.com/aydin5245/CVE-2025-55555-CVE", "url_ids": ["CVE-2025-55555"]}
 {"cve_id": "CVE-2023-3640", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T08:20:43Z", "url": "https://github.com/pwndorei/CVE-2023-36407", "url_ids": ["CVE-2023-36407"]}
+{"cve_id": "CVE-2024-3912", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T08:37:07Z", "url": "https://github.com/theexploiters/CVE-2024-39123-Exploit", "url_ids": ["CVE-2024-39123"]}

@@ -1988,6 +1988,10 @@ Django would like to thank Seokchan Yoon for reporting this issue.
 
 - [https://github.com/baktistr/cve-2025-62726-poc](https://github.com/baktistr/cve-2025-62726-poc) : ![starts](https://img.shields.io/github/stars/baktistr/cve-2025-62726-poc.svg) ![forks](https://img.shields.io/github/forks/baktistr/cve-2025-62726-poc.svg)
 
+## CVE-2025-62725
+
+- [https://github.com/Pierf22/docker-security-report](https://github.com/Pierf22/docker-security-report) : ![starts](https://img.shields.io/github/stars/Pierf22/docker-security-report.svg) ![forks](https://img.shields.io/github/forks/Pierf22/docker-security-report.svg)
+
 ## CVE-2025-62676
  An Improper Link Resolution Before File Access ('Link Following') vulnerability [CWE-59] vulnerability in Fortinet FortiClientWindows 7.4.0 through 7.4.4, FortiClientWindows 7.2.0 through 7.2.12, FortiClientWindows 7.0 all versions may allow a local low-privilege attacker to perform an arbitrary file write with elevated permissions via crafted named pipe messages.
 

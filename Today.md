@@ -16,6 +16,10 @@
 
 - [https://github.com/matesz44/CVE-2023-20938](https://github.com/matesz44/CVE-2023-20938) : ![starts](https://img.shields.io/github/stars/matesz44/CVE-2023-20938.svg) ![forks](https://img.shields.io/github/forks/matesz44/CVE-2023-20938.svg)
 
+## CVE-2023-33831
+
+- [https://github.com/tar1gan/exploit_CVE-2023-33831](https://github.com/tar1gan/exploit_CVE-2023-33831) : ![starts](https://img.shields.io/github/stars/tar1gan/exploit_CVE-2023-33831.svg) ![forks](https://img.shields.io/github/forks/tar1gan/exploit_CVE-2023-33831.svg)
+
 ## CVE-2023-42114
 
 - [https://github.com/drankwater1337/CVE-2023-42114-5-6-7-9](https://github.com/drankwater1337/CVE-2023-42114-5-6-7-9) : ![starts](https://img.shields.io/github/stars/drankwater1337/CVE-2023-42114-5-6-7-9.svg) ![forks](https://img.shields.io/github/forks/drankwater1337/CVE-2023-42114-5-6-7-9.svg)
@@ -42,6 +46,10 @@
 
 - [https://github.com/thiamyatma/CTF-Lab-ReactToShell](https://github.com/thiamyatma/CTF-Lab-ReactToShell) : ![starts](https://img.shields.io/github/stars/thiamyatma/CTF-Lab-ReactToShell.svg) ![forks](https://img.shields.io/github/forks/thiamyatma/CTF-Lab-ReactToShell.svg)
 
+## CVE-2025-62725
+
+- [https://github.com/Pierf22/docker-security-report](https://github.com/Pierf22/docker-security-report) : ![starts](https://img.shields.io/github/stars/Pierf22/docker-security-report.svg) ![forks](https://img.shields.io/github/forks/Pierf22/docker-security-report.svg)
+
 ## CVE-2026-103698
 
 - [https://github.com/Rayaauy/CVE-2026-103698](https://github.com/Rayaauy/CVE-2026-103698) : ![starts](https://img.shields.io/github/stars/Rayaauy/CVE-2026-103698.svg) ![forks](https://img.shields.io/github/forks/Rayaauy/CVE-2026-103698.svg)
@@ -49,6 +57,17 @@
 ## CVE-2026-111182
 
 - [https://github.com/elmatador27/cve-2026-111182-orjson-check](https://github.com/elmatador27/cve-2026-111182-orjson-check) : ![starts](https://img.shields.io/github/stars/elmatador27/cve-2026-111182-orjson-check.svg) ![forks](https://img.shields.io/github/forks/elmatador27/cve-2026-111182-orjson-check.svg)
+
+## CVE-2026-111497
+> A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.
+
+
+
+
+
+Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.0 to the latest available version: 1.0.10 or 1.1.1 or 1
+
+- [https://github.com/achrafzaryouh/CVE-2026-111497](https://github.com/achrafzaryouh/CVE-2026-111497) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-111497.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-111497.svg)
 
 ## CVE-2026-114938
 
@@ -71,6 +90,11 @@
 
 - [https://github.com/Masriyan/CVE-2026-127507](https://github.com/Masriyan/CVE-2026-127507) : ![starts](https://img.shields.io/github/stars/Masriyan/CVE-2026-127507.svg) ![forks](https://img.shields.io/github/forks/Masriyan/CVE-2026-127507.svg)
 
+## CVE-2026-132165
+> Missing Authentication for Critical Function vulnerability in Drupal Drupal core allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Drupal core versions: from 0.0.0 to 10.6.22, from 11.0.0 to 11.3.22, from 11.4.0 to 11.4.13.
+
+- [https://github.com/achrafzaryouh/CVE-2026-132165](https://github.com/achrafzaryouh/CVE-2026-132165) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-132165.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-132165.svg)
+
 ## CVE-2026-132412
 
 - [https://github.com/liyansum/probe10](https://github.com/liyansum/probe10) : ![starts](https://img.shields.io/github/stars/liyansum/probe10.svg) ![forks](https://img.shields.io/github/forks/liyansum/probe10.svg)
@@ -91,6 +115,7 @@
 - [https://github.com/1m1ssher/NemesIIS-CVE-2026-142748](https://github.com/1m1ssher/NemesIIS-CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/1m1ssher/NemesIIS-CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/1m1ssher/NemesIIS-CVE-2026-142748.svg)
 - [https://github.com/CaptainAI-Labs/CVE-2026-142748-public](https://github.com/CaptainAI-Labs/CVE-2026-142748-public) : ![starts](https://img.shields.io/github/stars/CaptainAI-Labs/CVE-2026-142748-public.svg) ![forks](https://img.shields.io/github/forks/CaptainAI-Labs/CVE-2026-142748-public.svg)
 - [https://github.com/Cyber-Ninja-29/nemesiis-detections](https://github.com/Cyber-Ninja-29/nemesiis-detections) : ![starts](https://img.shields.io/github/stars/Cyber-Ninja-29/nemesiis-detections.svg) ![forks](https://img.shields.io/github/forks/Cyber-Ninja-29/nemesiis-detections.svg)
+- [https://github.com/IAmLegionVaal/NemesIIS-CVE-2026-142748](https://github.com/IAmLegionVaal/NemesIIS-CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/IAmLegionVaal/NemesIIS-CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/IAmLegionVaal/NemesIIS-CVE-2026-142748.svg)
 - [https://github.com/P0nysauce/Check-NemesIIS](https://github.com/P0nysauce/Check-NemesIIS) : ![starts](https://img.shields.io/github/stars/P0nysauce/Check-NemesIIS.svg) ![forks](https://img.shields.io/github/forks/P0nysauce/Check-NemesIIS.svg)
 - [https://github.com/Sable-Research/CVE-2026-142748-Analysis](https://github.com/Sable-Research/CVE-2026-142748-Analysis) : ![starts](https://img.shields.io/github/stars/Sable-Research/CVE-2026-142748-Analysis.svg) ![forks](https://img.shields.io/github/forks/Sable-Research/CVE-2026-142748-Analysis.svg)
 - [https://github.com/amuting/f-2026121011204945898](https://github.com/amuting/f-2026121011204945898) : ![starts](https://img.shields.io/github/stars/amuting/f-2026121011204945898.svg) ![forks](https://img.shields.io/github/forks/amuting/f-2026121011204945898.svg)
