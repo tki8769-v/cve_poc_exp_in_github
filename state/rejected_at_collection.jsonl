@@ -5182,3 +5182,10 @@
 {"cve_id": "CVE-2019-1987", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T08:56:39Z", "url": "https://github.com/VDISEC/CVE-2019-19871-AuditGuide", "url_ids": ["CVE-2019-19871"]}
 {"cve_id": "CVE-2024-3196", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T09:00:57Z", "url": "https://github.com/d-Raco/CVE-2024-31964", "url_ids": ["CVE-2024-31964"]}
 {"cve_id": "CVE-2024-3196", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T09:00:57Z", "url": "https://github.com/gmh5225/CVE-2024-31969", "url_ids": ["CVE-2024-31969"]}
+{"cve_id": "CVE-2025-1426", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T19:38:24Z", "url": "https://github.com/r0binak/CVE-2025-14269", "url_ids": ["CVE-2025-14269"]}
+{"cve_id": "CVE-2026-14569", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T19:39:26Z", "url": "https://github.com/CVEs-Labs/CVE-2026-145693", "url_ids": ["CVE-2026-145693"]}
+{"cve_id": "CVE-2026-14569", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T19:39:26Z", "url": "https://github.com/ucanml/CVE-2026-145693-poc", "url_ids": ["CVE-2026-145693"]}
+{"cve_id": "CVE-2026-14569", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T19:39:26Z", "url": "https://github.com/hashgraph-online/cve-2026-145693-exchange-owa", "url_ids": ["CVE-2026-145693"]}
+{"cve_id": "CVE-2026-14569", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T19:39:26Z", "url": "https://github.com/fazilbaig1/CVE-2026-145693-PROD_PATCH", "url_ids": ["CVE-2026-145693"]}
+{"cve_id": "CVE-2026-14569", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T19:39:26Z", "url": "https://github.com/ubitquity/cve-2026-145693-exchange-virtual-patch", "url_ids": ["CVE-2026-145693"]}
+{"cve_id": "CVE-2026-4642", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T19:39:33Z", "url": "https://github.com/Jvr2022/CVE-2026-46420", "url_ids": ["CVE-2026-46420"]}

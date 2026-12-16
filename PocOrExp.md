@@ -19,6 +19,10 @@
 
 - [https://github.com/SangSenimanWartefak/CVE-2026-490949](https://github.com/SangSenimanWartefak/CVE-2026-490949) : ![starts](https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-490949.svg) ![forks](https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-490949.svg)
 
+## CVE-2026-154161
+
+- [https://github.com/googlesky/CVE-2026-154161](https://github.com/googlesky/CVE-2026-154161) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-154161.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-154161.svg)
+
 ## CVE-2026-152809
 
 - [https://github.com/D7EAD/CVE-2026-152809](https://github.com/D7EAD/CVE-2026-152809) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-152809.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-152809.svg)
@@ -128,6 +132,10 @@
 - [https://github.com/googlesky/CVE-2026-149483](https://github.com/googlesky/CVE-2026-149483) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-149483.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-149483.svg)
 
 - [https://github.com/hashgraph-online/cve-2026-149483-reposilite-ldap-bypass](https://github.com/hashgraph-online/cve-2026-149483-reposilite-ldap-bypass) : ![starts](https://img.shields.io/github/stars/hashgraph-online/cve-2026-149483-reposilite-ldap-bypass.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/cve-2026-149483-reposilite-ldap-bypass.svg)
+
+## CVE-2026-149431
+
+- [https://github.com/Fland0ru/CVE-2026-149431-Exploit](https://github.com/Fland0ru/CVE-2026-149431-Exploit) : ![starts](https://img.shields.io/github/stars/Fland0ru/CVE-2026-149431-Exploit.svg) ![forks](https://img.shields.io/github/forks/Fland0ru/CVE-2026-149431-Exploit.svg)
 
 ## CVE-2026-149254
 
@@ -328,6 +336,7 @@
 - [https://github.com/hashgraph-online/mint-144982-cert-validation](https://github.com/hashgraph-online/mint-144982-cert-validation) : ![starts](https://img.shields.io/github/stars/hashgraph-online/mint-144982-cert-validation.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/mint-144982-cert-validation.svg)
 
 ## CVE-2026-144944
+> Dolibarr ERP CRM versions 22.0.0 through 24.0.3 contain a broken object-level authorization vulnerability in the EventAttendees REST API that allows authenticated users with generic project permissions, but without access to all projects, to bypass project-level access checks. The create, update, and delete methods call the access check with a project ID of 0, which the check treats as authorized, instead of validating the attendee&#x27;s actual project. Attackers with a valid low-privilege API token
 
 - [https://github.com/rahulreddykarne/CVE-2026-144944-dolibarr](https://github.com/rahulreddykarne/CVE-2026-144944-dolibarr) : ![starts](https://img.shields.io/github/stars/rahulreddykarne/CVE-2026-144944-dolibarr.svg) ![forks](https://img.shields.io/github/forks/rahulreddykarne/CVE-2026-144944-dolibarr.svg)
 
@@ -353,6 +362,7 @@
 - [https://github.com/googlesky/CVE-2026-144419](https://github.com/googlesky/CVE-2026-144419) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-144419.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-144419.svg)
 
 ## CVE-2026-144409
+> Vue I18n is the internationalization plugin for Vue.js. From 7.0.0 until 11.4.14 and from 12.0.0-alpha.1 until 12.0.0-alpha.5, locale-indexed merge and setter APIs use attacker-controlled locale names without requiring own properties or rejecting names inherited from Object.prototype. In modern releases, mergeLocaleMessage() can write into Object.prototype through the special double-underscore proto accessor. The related setters can replace the prototype of shared message or format containers th
 
 - [https://github.com/googlesky/CVE-2026-144409](https://github.com/googlesky/CVE-2026-144409) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-144409.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-144409.svg)
 
@@ -365,6 +375,7 @@
 - [https://github.com/im0xfay/CVE-2026-144346](https://github.com/im0xfay/CVE-2026-144346) : ![starts](https://img.shields.io/github/stars/im0xfay/CVE-2026-144346.svg) ![forks](https://img.shields.io/github/forks/im0xfay/CVE-2026-144346.svg)
 
 ## CVE-2026-144337
+> osTicket before 1.17.9 and 1.18.0 before 1.18.5 contains an unauthenticated stored cross-site scripting vulnerability in email-derived collaborator display names. User::fromVars() applies Format::htmldecode() after Format::sanitize(), so a double-encoded HTML payload in a To or Cc display name survives sanitization and is stored as active markup. The staff ticket preview (ticket-preview.tmpl.php) then renders the name via getName() without escaping. Attackers can send a crafted inbound email to 
 
 - [https://github.com/rahulreddykarne/CVE-2026-144337-osticket](https://github.com/rahulreddykarne/CVE-2026-144337-osticket) : ![starts](https://img.shields.io/github/stars/rahulreddykarne/CVE-2026-144337-osticket.svg) ![forks](https://img.shields.io/github/forks/rahulreddykarne/CVE-2026-144337-osticket.svg)
 
@@ -415,6 +426,8 @@ let&#x27;s disallow
 - [https://github.com/hashgraph-online/cve-2026-143204-linux-kernel-use-after-rebirth](https://github.com/hashgraph-online/cve-2026-143204-linux-kernel-use-after-rebirth) : ![starts](https://img.shields.io/github/stars/hashgraph-online/cve-2026-143204-linux-kernel-use-after-rebirth.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/cve-2026-143204-linux-kernel-use-after-rebirth.svg)
 
 - [https://github.com/dexteon/cve-2026-143204-linux-socket-uaf-poc](https://github.com/dexteon/cve-2026-143204-linux-socket-uaf-poc) : ![starts](https://img.shields.io/github/stars/dexteon/cve-2026-143204-linux-socket-uaf-poc.svg) ![forks](https://img.shields.io/github/forks/dexteon/cve-2026-143204-linux-socket-uaf-poc.svg)
+
+- [https://github.com/xplicit-dev/RebirthRoot](https://github.com/xplicit-dev/RebirthRoot) : ![starts](https://img.shields.io/github/stars/xplicit-dev/RebirthRoot.svg) ![forks](https://img.shields.io/github/forks/xplicit-dev/RebirthRoot.svg)
 
 ## CVE-2026-143152
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -927,6 +940,10 @@ For example, five AH tunnel st
 - [https://github.com/watchtowrlabs/nemesiis-cve-2026-142748-iocs](https://github.com/watchtowrlabs/nemesiis-cve-2026-142748-iocs) : ![starts](https://img.shields.io/github/stars/watchtowrlabs/nemesiis-cve-2026-142748-iocs.svg) ![forks](https://img.shields.io/github/forks/watchtowrlabs/nemesiis-cve-2026-142748-iocs.svg)
 
 - [https://github.com/IAmLegionVaal/NemesIIS-CVE-2026-142748](https://github.com/IAmLegionVaal/NemesIIS-CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/IAmLegionVaal/NemesIIS-CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/IAmLegionVaal/NemesIIS-CVE-2026-142748.svg)
+
+- [https://github.com/LogBw/SOC_AI_Pro](https://github.com/LogBw/SOC_AI_Pro) : ![starts](https://img.shields.io/github/stars/LogBw/SOC_AI_Pro.svg) ![forks](https://img.shields.io/github/forks/LogBw/SOC_AI_Pro.svg)
+
+- [https://github.com/numoru-ia/nemesiis-iis-check](https://github.com/numoru-ia/nemesiis-iis-check) : ![starts](https://img.shields.io/github/stars/numoru-ia/nemesiis-iis-check.svg) ![forks](https://img.shields.io/github/forks/numoru-ia/nemesiis-iis-check.svg)
 
 ## CVE-2026-142700
 
@@ -3233,6 +3250,10 @@ The specific flaw exists within the main IPC endpoint exposed by the RustDesk se
 
 - [https://github.com/maxprog-svg/CVE-2026-131530](https://github.com/maxprog-svg/CVE-2026-131530) : ![starts](https://img.shields.io/github/stars/maxprog-svg/CVE-2026-131530.svg) ![forks](https://img.shields.io/github/forks/maxprog-svg/CVE-2026-131530.svg)
 
+## CVE-2026-131524
+
+- [https://github.com/Sable-Research/CVE-2026-131524-Private-Module](https://github.com/Sable-Research/CVE-2026-131524-Private-Module) : ![starts](https://img.shields.io/github/stars/Sable-Research/CVE-2026-131524-Private-Module.svg) ![forks](https://img.shields.io/github/forks/Sable-Research/CVE-2026-131524-Private-Module.svg)
+
 ## CVE-2026-130848
 > Dolibarr ERP CRM through 24.0.3 contains a code injection vulnerability in Website::importWebSite() that allows website editors without PHP permission to execute code by importing templates. Attackers can import a template zip whose javascript.js.php contains PHP code, which the public javascript.js.php endpoint includes, executing code as the web server user.
 
@@ -3860,9 +3881,21 @@ The HTTP and FTP stream wrappers recognise URL schemes case-insensitively, but e
 
 - [https://github.com/ProbiusOfficial/CVE-2026-127507](https://github.com/ProbiusOfficial/CVE-2026-127507) : ![starts](https://img.shields.io/github/stars/ProbiusOfficial/CVE-2026-127507.svg) ![forks](https://img.shields.io/github/forks/ProbiusOfficial/CVE-2026-127507.svg)
 
+- [https://github.com/dinosn/CVE-2026-127507](https://github.com/dinosn/CVE-2026-127507) : ![starts](https://img.shields.io/github/stars/dinosn/CVE-2026-127507.svg) ![forks](https://img.shields.io/github/forks/dinosn/CVE-2026-127507.svg)
+
+- [https://github.com/Quaerendir/cve-2026-127507-oracle24shell-audit](https://github.com/Quaerendir/cve-2026-127507-oracle24shell-audit) : ![starts](https://img.shields.io/github/stars/Quaerendir/cve-2026-127507-oracle24shell-audit.svg) ![forks](https://img.shields.io/github/forks/Quaerendir/cve-2026-127507-oracle24shell-audit.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-127507](https://github.com/achrafzaryouh/CVE-2026-127507) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-127507.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-127507.svg)
+
+- [https://github.com/bdziyi/CVE-2026-127507](https://github.com/bdziyi/CVE-2026-127507) : ![starts](https://img.shields.io/github/stars/bdziyi/CVE-2026-127507.svg) ![forks](https://img.shields.io/github/forks/bdziyi/CVE-2026-127507.svg)
+
+- [https://github.com/funwithscience-org/oracle24shell-checks](https://github.com/funwithscience-org/oracle24shell-checks) : ![starts](https://img.shields.io/github/stars/funwithscience-org/oracle24shell-checks.svg) ![forks](https://img.shields.io/github/forks/funwithscience-org/oracle24shell-checks.svg)
+
 ## CVE-2026-127227
 
 - [https://github.com/Snizi/CVE-2026-127227-Exploitation-Guide](https://github.com/Snizi/CVE-2026-127227-Exploitation-Guide) : ![starts](https://img.shields.io/github/stars/Snizi/CVE-2026-127227-Exploitation-Guide.svg) ![forks](https://img.shields.io/github/forks/Snizi/CVE-2026-127227-Exploitation-Guide.svg)
+
+- [https://github.com/dinosn/CVE-2026-127227](https://github.com/dinosn/CVE-2026-127227) : ![starts](https://img.shields.io/github/stars/dinosn/CVE-2026-127227.svg) ![forks](https://img.shields.io/github/forks/dinosn/CVE-2026-127227.svg)
 
 ## CVE-2026-127224
 > GFI HelpDesk before 4.99.13 contains an SQL injection vulnerability in the archiver export feature that allows authenticated attackers with administrator privileges to execute arbitrary SQL queries by supplying crafted itemid[] array values to /admin/index.php?/archiver/Manager/ExportAll. The Controller_Manager.ExportAll() method joins the itemid values with implode() and GetWhere() concatenates them into an IN() clause without sanitization or parameterization, and DumpTables() executes the resu
@@ -7030,6 +7063,8 @@ A remote unauthenticated attacker may crash an nginx worker process or corrupt i
 - [https://github.com/Rust505/CVE-2026-112477](https://github.com/Rust505/CVE-2026-112477) : ![starts](https://img.shields.io/github/stars/Rust505/CVE-2026-112477.svg) ![forks](https://img.shields.io/github/forks/Rust505/CVE-2026-112477.svg)
 
 - [https://github.com/lixue1228321-cmyk/iOS-Exploitation](https://github.com/lixue1228321-cmyk/iOS-Exploitation) : ![starts](https://img.shields.io/github/stars/lixue1228321-cmyk/iOS-Exploitation.svg) ![forks](https://img.shields.io/github/forks/lixue1228321-cmyk/iOS-Exploitation.svg)
+
+- [https://github.com/Szymon120000/ISRace](https://github.com/Szymon120000/ISRace) : ![starts](https://img.shields.io/github/stars/Szymon120000/ISRace.svg) ![forks](https://img.shields.io/github/forks/Szymon120000/ISRace.svg)
 
 ## CVE-2026-112445
 
@@ -10899,6 +10934,8 @@ SEQUENCE opcode but not the status word that foll
 
 - [https://github.com/hasan-Adibara/nfs2root-cve-2026-99362](https://github.com/hasan-Adibara/nfs2root-cve-2026-99362) : ![starts](https://img.shields.io/github/stars/hasan-Adibara/nfs2root-cve-2026-99362.svg) ![forks](https://img.shields.io/github/forks/hasan-Adibara/nfs2root-cve-2026-99362.svg)
 
+- [https://github.com/The-DevOps-Daily/nfs2root-check](https://github.com/The-DevOps-Daily/nfs2root-check) : ![starts](https://img.shields.io/github/stars/The-DevOps-Daily/nfs2root-check.svg) ![forks](https://img.shields.io/github/forks/The-DevOps-Daily/nfs2root-check.svg)
+
 ## CVE-2026-99320
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -13938,6 +13975,11 @@ unmarshal() verified the modification detection code only when the message was a
 
 - [https://github.com/csrXamfi/CVE-2026-84520](https://github.com/csrXamfi/CVE-2026-84520) : ![starts](https://img.shields.io/github/stars/csrXamfi/CVE-2026-84520.svg) ![forks](https://img.shields.io/github/forks/csrXamfi/CVE-2026-84520.svg)
 
+## CVE-2026-84494
+> An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, visionOS 27.2. An app may be able to cause unexpected system termination or write kernel memory.
+
+- [https://github.com/Rust505/CVE-2026-84494](https://github.com/Rust505/CVE-2026-84494) : ![starts](https://img.shields.io/github/stars/Rust505/CVE-2026-84494.svg) ![forks](https://img.shields.io/github/forks/Rust505/CVE-2026-84494.svg)
+
 ## CVE-2026-84473
 > Authentication Bypass / Missing Brute-Force Protection in remote.php/webdav/ in ownCloud ownCloud server 10.16.3 allows an unauthenticated remote attacker to perform unlimited online password guessing against WebDAV accounts via repeated HTTP Basic Authentication requests to the WebDAV endpoint.
 
@@ -14146,6 +14188,8 @@ The dynamic-router-control endpoint, introduced in 4.4.0, lets routing participa
 ## CVE-2026-83529
 
 - [https://github.com/im0xfay/CVE-2026-83529-FEU](https://github.com/im0xfay/CVE-2026-83529-FEU) : ![starts](https://img.shields.io/github/stars/im0xfay/CVE-2026-83529-FEU.svg) ![forks](https://img.shields.io/github/forks/im0xfay/CVE-2026-83529-FEU.svg)
+
+- [https://github.com/theopaid/Front-End-Users-CVE-2026-83529-Scanner-Exploit](https://github.com/theopaid/Front-End-Users-CVE-2026-83529-Scanner-Exploit) : ![starts](https://img.shields.io/github/stars/theopaid/Front-End-Users-CVE-2026-83529-Scanner-Exploit.svg) ![forks](https://img.shields.io/github/forks/theopaid/Front-End-Users-CVE-2026-83529-Scanner-Exploit.svg)
 
 ## CVE-2026-82957
 
@@ -24278,6 +24322,8 @@ remove_waiter() to cure those problems.
 
 - [https://github.com/threegod3/ALN-AL00-43499](https://github.com/threegod3/ALN-AL00-43499) : ![starts](https://img.shields.io/github/stars/threegod3/ALN-AL00-43499.svg) ![forks](https://img.shields.io/github/forks/threegod3/ALN-AL00-43499.svg)
 
+- [https://github.com/saberafk/CarRoot-IMX8QM](https://github.com/saberafk/CarRoot-IMX8QM) : ![starts](https://img.shields.io/github/stars/saberafk/CarRoot-IMX8QM.svg) ![forks](https://img.shields.io/github/forks/saberafk/CarRoot-IMX8QM.svg)
+
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:
 
@@ -24582,6 +24628,8 @@ destination-frag path or fall back to skb_cow_data().
 - [https://github.com/Star-ZER0/DirtyFrag](https://github.com/Star-ZER0/DirtyFrag) : ![starts](https://img.shields.io/github/stars/Star-ZER0/DirtyFrag.svg) ![forks](https://img.shields.io/github/forks/Star-ZER0/DirtyFrag.svg)
 
 - [https://github.com/lyu323/v2301a-one-tap-root](https://github.com/lyu323/v2301a-one-tap-root) : ![starts](https://img.shields.io/github/stars/lyu323/v2301a-one-tap-root.svg) ![forks](https://img.shields.io/github/forks/lyu323/v2301a-one-tap-root.svg)
+
+- [https://github.com/BluefishAIroot/BluefishLep](https://github.com/BluefishAIroot/BluefishLep) : ![starts](https://img.shields.io/github/stars/BluefishAIroot/BluefishLep.svg) ![forks](https://img.shields.io/github/forks/BluefishAIroot/BluefishLep.svg)
 
 ## CVE-2026-43074
  In the Linux kernel, the following vulnerability has been resolved:
@@ -25099,6 +25147,8 @@ This issue affects Apache HTTP Server: from 2.4.60 through 2.4.68.
 - [https://github.com/wangp0tato/poc_cve-2026-42208](https://github.com/wangp0tato/poc_cve-2026-42208) : ![starts](https://img.shields.io/github/stars/wangp0tato/poc_cve-2026-42208.svg) ![forks](https://img.shields.io/github/forks/wangp0tato/poc_cve-2026-42208.svg)
 
 - [https://github.com/Jonathan1010/CVE-2026-42208](https://github.com/Jonathan1010/CVE-2026-42208) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-42208.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-42208.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-42208](https://github.com/achrafzaryouh/CVE-2026-42208) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-42208.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-42208.svg)
 
 ## CVE-2026-42203
  LiteLLM is a proxy server (AI Gateway) to call LLM APIs in OpenAI (or native) format. From version 1.80.5 to before version 1.83.7, the POST /prompts/test endpoint accepted user-supplied prompt templates and rendered them without sandboxing. A crafted template could run arbitrary code inside the LiteLLM Proxy process. The endpoint only checks that the caller presents a valid proxy API key, so any authenticated user could reach it. Depending on how the proxy is deployed, this could expose secrets in the process environment (such as provider API keys or database credentials) and allow commands to be run on the host. This issue has been patched in version 1.83.7.
@@ -63583,6 +63633,8 @@ This package is EOL and will not receive any updates to address this issue. User
 
 - [https://github.com/lsr00ter/CVE-2024-21412_Water-Hydra](https://github.com/lsr00ter/CVE-2024-21412_Water-Hydra) : ![starts](https://img.shields.io/github/stars/lsr00ter/CVE-2024-21412_Water-Hydra.svg) ![forks](https://img.shields.io/github/forks/lsr00ter/CVE-2024-21412_Water-Hydra.svg)
 
+- [https://github.com/403F2E/CVE-2024-21412_Water-Hydra](https://github.com/403F2E/CVE-2024-21412_Water-Hydra) : ![starts](https://img.shields.io/github/stars/403F2E/CVE-2024-21412_Water-Hydra.svg) ![forks](https://img.shields.io/github/forks/403F2E/CVE-2024-21412_Water-Hydra.svg)
+
 ## CVE-2024-21410
  Microsoft Exchange Server Elevation of Privilege Vulnerability
 
@@ -69533,6 +69585,8 @@ which fixes this issue.
 - [https://github.com/Abdelhalim11/CyberDefenders-OpenWire](https://github.com/Abdelhalim11/CyberDefenders-OpenWire) : ![starts](https://img.shields.io/github/stars/Abdelhalim11/CyberDefenders-OpenWire.svg) ![forks](https://img.shields.io/github/forks/Abdelhalim11/CyberDefenders-OpenWire.svg)
 
 - [https://github.com/Bhavya2-4/Detection-rules-SOC](https://github.com/Bhavya2-4/Detection-rules-SOC) : ![starts](https://img.shields.io/github/stars/Bhavya2-4/Detection-rules-SOC.svg) ![forks](https://img.shields.io/github/forks/Bhavya2-4/Detection-rules-SOC.svg)
+
+- [https://github.com/Robzoly/alcad-activemq-cve-2023-46604-rce](https://github.com/Robzoly/alcad-activemq-cve-2023-46604-rce) : ![starts](https://img.shields.io/github/stars/Robzoly/alcad-activemq-cve-2023-46604-rce.svg) ![forks](https://img.shields.io/github/forks/Robzoly/alcad-activemq-cve-2023-46604-rce.svg)
 
 ## CVE-2023-46527
  TP-LINK TL-WR886N V7.0_3.0.14_Build_221115_Rel.56908n.bin and TL-WDR7660 2.0.30 was discovered to contain a stack overflow via the function bindRequestHandle.
@@ -76720,6 +76774,8 @@ A fix has been prepared and will appear in v2.39.2 v2.38.4 v2.37.6 v2.36.5 v2.35
 - [https://github.com/byt3quester/CVE-2023-20938-poc](https://github.com/byt3quester/CVE-2023-20938-poc) : ![starts](https://img.shields.io/github/stars/byt3quester/CVE-2023-20938-poc.svg) ![forks](https://img.shields.io/github/forks/byt3quester/CVE-2023-20938-poc.svg)
 
 - [https://github.com/matesz44/CVE-2023-20938](https://github.com/matesz44/CVE-2023-20938) : ![starts](https://img.shields.io/github/stars/matesz44/CVE-2023-20938.svg) ![forks](https://img.shields.io/github/forks/matesz44/CVE-2023-20938.svg)
+
+- [https://github.com/Cyb3rCr0wCC/cve-2023-20938-cleaner](https://github.com/Cyb3rCr0wCC/cve-2023-20938-cleaner) : ![starts](https://img.shields.io/github/stars/Cyb3rCr0wCC/cve-2023-20938-cleaner.svg) ![forks](https://img.shields.io/github/forks/Cyb3rCr0wCC/cve-2023-20938-cleaner.svg)
 
 ## CVE-2023-20933
  In several functions of MediaCodec.cpp, there is a possible way to corrupt memory due to a use after free. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.Product: AndroidVersions: Android-10 Android-11 Android-12 Android-12L Android-13Android ID: A-245860753
@@ -121391,6 +121447,10 @@ Only traffic directed to the affected system can be used to exploit this vulnera
  Adobe Reader and Acrobat 10.x before 10.1.10 and 11.x before 11.0.07 on Windows and OS X do not properly implement JavaScript APIs, which allows remote attackers to obtain sensitive information via a crafted PDF document.
 
 - [https://github.com/molnarg/cve-2014-0521](https://github.com/molnarg/cve-2014-0521) : ![starts](https://img.shields.io/github/stars/molnarg/cve-2014-0521.svg) ![forks](https://img.shields.io/github/forks/molnarg/cve-2014-0521.svg)
+
+## CVE-2014-0476
+
+- [https://github.com/sabbihossen/sedna-boot2root-kernel-cve-analysis](https://github.com/sabbihossen/sedna-boot2root-kernel-cve-analysis) : ![starts](https://img.shields.io/github/stars/sabbihossen/sedna-boot2root-kernel-cve-analysis.svg) ![forks](https://img.shields.io/github/forks/sabbihossen/sedna-boot2root-kernel-cve-analysis.svg)
 
 ## CVE-2014-0472
  The django.core.urlresolvers.reverse function in Django before 1.4.11, 1.5.x before 1.5.6, 1.6.x before 1.6.3, and 1.7.x before 1.7 beta 2 allows remote attackers to import and execute arbitrary Python modules by leveraging a view that constructs URLs using user input and a "dotted Python path."

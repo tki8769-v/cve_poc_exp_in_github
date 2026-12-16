@@ -8449,6 +8449,8 @@ This package is EOL and will not receive any updates to address this issue. User
 
 - [https://github.com/lsr00ter/CVE-2024-21412_Water-Hydra](https://github.com/lsr00ter/CVE-2024-21412_Water-Hydra) : ![starts](https://img.shields.io/github/stars/lsr00ter/CVE-2024-21412_Water-Hydra.svg) ![forks](https://img.shields.io/github/forks/lsr00ter/CVE-2024-21412_Water-Hydra.svg)
 
+- [https://github.com/403F2E/CVE-2024-21412_Water-Hydra](https://github.com/403F2E/CVE-2024-21412_Water-Hydra) : ![starts](https://img.shields.io/github/stars/403F2E/CVE-2024-21412_Water-Hydra.svg) ![forks](https://img.shields.io/github/forks/403F2E/CVE-2024-21412_Water-Hydra.svg)
+
 ## CVE-2024-21410
  Microsoft Exchange Server Elevation of Privilege Vulnerability
 

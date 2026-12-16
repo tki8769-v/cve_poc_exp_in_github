@@ -17319,3 +17319,47 @@
 {"cve_id": "CVE-2026-93558", "ts": "2026-12-16T08:53:01Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-127507", "ts": "2026-12-16T08:54:18Z", "type": "new_poc", "url": "https://github.com/ProbiusOfficial/CVE-2026-127507"}
 {"cve_id": "CVE-2026-120523", "ts": "2026-12-16T08:54:19Z", "type": "new_poc", "url": "https://github.com/im0xfay/CVE-2026-120523"}
+{"cve_id": "CVE-2016-20037", "ts": "2026-12-16T19:26:25Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135653", "ts": "2026-12-16T19:27:17Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136639", "ts": "2026-12-16T19:27:32Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136640", "ts": "2026-12-16T19:27:34Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136642", "ts": "2026-12-16T19:27:36Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136643", "ts": "2026-12-16T19:27:38Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136674", "ts": "2026-12-16T19:27:40Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-141072", "ts": "2026-12-16T19:28:02Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-141073", "ts": "2026-12-16T19:28:04Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-142787", "ts": "2026-12-16T19:28:15Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143789", "ts": "2026-12-16T19:29:00Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143790", "ts": "2026-12-16T19:29:02Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143791", "ts": "2026-12-16T19:29:04Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143792", "ts": "2026-12-16T19:29:06Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143793", "ts": "2026-12-16T19:29:08Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143794", "ts": "2026-12-16T19:29:10Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143795", "ts": "2026-12-16T19:29:11Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143796", "ts": "2026-12-16T19:29:13Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143797", "ts": "2026-12-16T19:29:15Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-19440", "ts": "2026-12-16T19:33:37Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-93558", "ts": "2026-12-16T19:34:27Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-127507", "ts": "2026-12-16T19:36:38Z", "type": "new_poc", "url": "https://github.com/dinosn/CVE-2026-127507"}
+{"cve_id": "CVE-2026-143204", "ts": "2026-12-16T19:36:38Z", "type": "new_poc", "url": "https://github.com/xplicit-dev/RebirthRoot"}
+{"cve_id": "CVE-2026-127227", "ts": "2026-12-16T19:36:39Z", "type": "new_poc", "url": "https://github.com/dinosn/CVE-2026-127227"}
+{"cve_id": "CVE-2026-83529", "ts": "2026-12-16T19:36:40Z", "type": "new_poc", "url": "https://github.com/theopaid/Front-End-Users-CVE-2026-83529-Scanner-Exploit"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-16T19:36:40Z", "type": "new_poc", "url": "https://github.com/saberafk/CarRoot-IMX8QM"}
+{"cve_id": "CVE-2026-127507", "ts": "2026-12-16T19:36:41Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-127507"}
+{"cve_id": "CVE-2026-127507", "ts": "2026-12-16T19:36:41Z", "type": "new_poc", "url": "https://github.com/bdziyi/CVE-2026-127507"}
+{"cve_id": "CVE-2026-84494", "ts": "2026-12-16T19:36:41Z", "type": "new_poc", "url": "https://github.com/Rust505/CVE-2026-84494"}
+{"cve_id": "CVE-2026-154161", "ts": "2026-12-16T19:36:42Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-154161"}
+{"cve_id": "CVE-2023-20938", "ts": "2026-12-16T19:36:42Z", "type": "new_poc", "url": "https://github.com/Cyb3rCr0wCC/cve-2023-20938-cleaner"}
+{"cve_id": "CVE-2026-149431", "ts": "2026-12-16T19:36:43Z", "type": "new_poc", "url": "https://github.com/Fland0ru/CVE-2026-149431-Exploit"}
+{"cve_id": "CVE-2026-131524", "ts": "2026-12-16T19:36:43Z", "type": "new_poc", "url": "https://github.com/Sable-Research/CVE-2026-131524-Private-Module"}
+{"cve_id": "CVE-2024-21412", "ts": "2026-12-16T19:36:44Z", "type": "new_poc", "url": "https://github.com/403F2E/CVE-2024-21412_Water-Hydra"}
+{"cve_id": "CVE-2023-46604", "ts": "2026-12-16T19:36:44Z", "type": "new_poc", "url": "https://github.com/Robzoly/alcad-activemq-cve-2023-46604-rce"}
+{"cve_id": "CVE-2014-0476", "ts": "2026-12-16T19:36:44Z", "type": "new_poc", "url": "https://github.com/sabbihossen/sedna-boot2root-kernel-cve-analysis"}
+{"cve_id": "CVE-2026-127507", "ts": "2026-12-16T19:36:45Z", "type": "new_poc", "url": "https://github.com/Quaerendir/cve-2026-127507-oracle24shell-audit"}
+{"cve_id": "CVE-2026-127507", "ts": "2026-12-16T19:36:45Z", "type": "new_poc", "url": "https://github.com/funwithscience-org/oracle24shell-checks"}
+{"cve_id": "CVE-2026-112477", "ts": "2026-12-16T19:36:45Z", "type": "new_poc", "url": "https://github.com/Szymon120000/ISRace"}
+{"cve_id": "CVE-2026-43284", "ts": "2026-12-16T19:36:46Z", "type": "new_poc", "url": "https://github.com/BluefishAIroot/BluefishLep"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-16T19:36:47Z", "type": "new_poc", "url": "https://github.com/numoru-ia/nemesiis-iis-check"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-16T19:36:47Z", "type": "new_poc", "url": "https://github.com/LogBw/SOC_AI_Pro"}
+{"cve_id": "CVE-2026-42208", "ts": "2026-12-16T19:43:28Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-42208"}
+{"cve_id": "CVE-2026-99362", "ts": "2026-12-16T19:44:27Z", "type": "new_poc", "url": "https://github.com/The-DevOps-Daily/nfs2root-check"}

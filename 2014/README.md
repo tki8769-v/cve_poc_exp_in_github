@@ -909,6 +909,10 @@
 
 - [https://github.com/molnarg/cve-2014-0521](https://github.com/molnarg/cve-2014-0521) : ![starts](https://img.shields.io/github/stars/molnarg/cve-2014-0521.svg) ![forks](https://img.shields.io/github/forks/molnarg/cve-2014-0521.svg)
 
+## CVE-2014-0476
+
+- [https://github.com/sabbihossen/sedna-boot2root-kernel-cve-analysis](https://github.com/sabbihossen/sedna-boot2root-kernel-cve-analysis) : ![starts](https://img.shields.io/github/stars/sabbihossen/sedna-boot2root-kernel-cve-analysis.svg) ![forks](https://img.shields.io/github/forks/sabbihossen/sedna-boot2root-kernel-cve-analysis.svg)
+
 ## CVE-2014-0472
  The django.core.urlresolvers.reverse function in Django before 1.4.11, 1.5.x before 1.5.6, 1.6.x before 1.6.3, and 1.7.x before 1.7 beta 2 allows remote attackers to import and execute arbitrary Python modules by leveraging a view that constructs URLs using user input and a "dotted Python path."
 

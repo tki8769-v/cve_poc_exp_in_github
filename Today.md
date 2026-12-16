@@ -1,4 +1,8 @@
 # Update 2026-12-16
+## CVE-2014-0476
+
+- [https://github.com/sabbihossen/sedna-boot2root-kernel-cve-analysis](https://github.com/sabbihossen/sedna-boot2root-kernel-cve-analysis) : ![starts](https://img.shields.io/github/stars/sabbihossen/sedna-boot2root-kernel-cve-analysis.svg) ![forks](https://img.shields.io/github/forks/sabbihossen/sedna-boot2root-kernel-cve-analysis.svg)
+
 ## CVE-2020-13927
 > The previous default setting for Airflow&#x27;s Experimental API was to allow all API requests without authentication, but this poses security risks to users who miss this fact. From Airflow 1.10.11 the default has been changed to deny all requests by default and is documented at https://airflow.apache.org/docs/1.10.11/security.html#api-authentication. Note this change fixes it for new installs but existing users need to change their config to default `[api]auth_backend = airflow.api.auth.backend.den
 
@@ -14,6 +18,7 @@
 
 ## CVE-2023-20938
 
+- [https://github.com/Cyb3rCr0wCC/cve-2023-20938-cleaner](https://github.com/Cyb3rCr0wCC/cve-2023-20938-cleaner) : ![starts](https://img.shields.io/github/stars/Cyb3rCr0wCC/cve-2023-20938-cleaner.svg) ![forks](https://img.shields.io/github/forks/Cyb3rCr0wCC/cve-2023-20938-cleaner.svg)
 - [https://github.com/matesz44/CVE-2023-20938](https://github.com/matesz44/CVE-2023-20938) : ![starts](https://img.shields.io/github/stars/matesz44/CVE-2023-20938.svg) ![forks](https://img.shields.io/github/forks/matesz44/CVE-2023-20938.svg)
 
 ## CVE-2023-33831
@@ -23,6 +28,14 @@
 ## CVE-2023-42114
 
 - [https://github.com/drankwater1337/CVE-2023-42114-5-6-7-9](https://github.com/drankwater1337/CVE-2023-42114-5-6-7-9) : ![starts](https://img.shields.io/github/stars/drankwater1337/CVE-2023-42114-5-6-7-9.svg) ![forks](https://img.shields.io/github/forks/drankwater1337/CVE-2023-42114-5-6-7-9.svg)
+
+## CVE-2023-46604
+
+- [https://github.com/Robzoly/alcad-activemq-cve-2023-46604-rce](https://github.com/Robzoly/alcad-activemq-cve-2023-46604-rce) : ![starts](https://img.shields.io/github/stars/Robzoly/alcad-activemq-cve-2023-46604-rce.svg) ![forks](https://img.shields.io/github/forks/Robzoly/alcad-activemq-cve-2023-46604-rce.svg)
+
+## CVE-2024-21412
+
+- [https://github.com/403F2E/CVE-2024-21412_Water-Hydra](https://github.com/403F2E/CVE-2024-21412_Water-Hydra) : ![starts](https://img.shields.io/github/stars/403F2E/CVE-2024-21412_Water-Hydra.svg) ![forks](https://img.shields.io/github/forks/403F2E/CVE-2024-21412_Water-Hydra.svg)
 
 ## CVE-2024-38474
 
@@ -69,6 +82,11 @@ Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.
 
 - [https://github.com/achrafzaryouh/CVE-2026-111497](https://github.com/achrafzaryouh/CVE-2026-111497) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-111497.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-111497.svg)
 
+## CVE-2026-112477
+> A race condition was addressed with improved locking. This issue is fixed in iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, macOS Sequoia 15.8.2, macOS Tahoe 26.7.2, tvOS 27.2, visionOS 27.2, watchOS 27.2. An app may be able to cause unexpected system termination or corrupt kernel memory.
+
+- [https://github.com/Szymon120000/ISRace](https://github.com/Szymon120000/ISRace) : ![starts](https://img.shields.io/github/stars/Szymon120000/ISRace.svg) ![forks](https://img.shields.io/github/forks/Szymon120000/ISRace.svg)
+
 ## CVE-2026-114938
 
 - [https://github.com/sg-demo/java4shell-advisory](https://github.com/sg-demo/java4shell-advisory) : ![starts](https://img.shields.io/github/stars/sg-demo/java4shell-advisory.svg) ![forks](https://img.shields.io/github/forks/sg-demo/java4shell-advisory.svg)
@@ -89,11 +107,21 @@ Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.
 ## CVE-2026-127227
 
 - [https://github.com/Snizi/CVE-2026-127227-Exploitation-Guide](https://github.com/Snizi/CVE-2026-127227-Exploitation-Guide) : ![starts](https://img.shields.io/github/stars/Snizi/CVE-2026-127227-Exploitation-Guide.svg) ![forks](https://img.shields.io/github/forks/Snizi/CVE-2026-127227-Exploitation-Guide.svg)
+- [https://github.com/dinosn/CVE-2026-127227](https://github.com/dinosn/CVE-2026-127227) : ![starts](https://img.shields.io/github/stars/dinosn/CVE-2026-127227.svg) ![forks](https://img.shields.io/github/forks/dinosn/CVE-2026-127227.svg)
 
 ## CVE-2026-127507
 
 - [https://github.com/Masriyan/CVE-2026-127507](https://github.com/Masriyan/CVE-2026-127507) : ![starts](https://img.shields.io/github/stars/Masriyan/CVE-2026-127507.svg) ![forks](https://img.shields.io/github/forks/Masriyan/CVE-2026-127507.svg)
 - [https://github.com/ProbiusOfficial/CVE-2026-127507](https://github.com/ProbiusOfficial/CVE-2026-127507) : ![starts](https://img.shields.io/github/stars/ProbiusOfficial/CVE-2026-127507.svg) ![forks](https://img.shields.io/github/forks/ProbiusOfficial/CVE-2026-127507.svg)
+- [https://github.com/Quaerendir/cve-2026-127507-oracle24shell-audit](https://github.com/Quaerendir/cve-2026-127507-oracle24shell-audit) : ![starts](https://img.shields.io/github/stars/Quaerendir/cve-2026-127507-oracle24shell-audit.svg) ![forks](https://img.shields.io/github/forks/Quaerendir/cve-2026-127507-oracle24shell-audit.svg)
+- [https://github.com/achrafzaryouh/CVE-2026-127507](https://github.com/achrafzaryouh/CVE-2026-127507) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-127507.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-127507.svg)
+- [https://github.com/bdziyi/CVE-2026-127507](https://github.com/bdziyi/CVE-2026-127507) : ![starts](https://img.shields.io/github/stars/bdziyi/CVE-2026-127507.svg) ![forks](https://img.shields.io/github/forks/bdziyi/CVE-2026-127507.svg)
+- [https://github.com/dinosn/CVE-2026-127507](https://github.com/dinosn/CVE-2026-127507) : ![starts](https://img.shields.io/github/stars/dinosn/CVE-2026-127507.svg) ![forks](https://img.shields.io/github/forks/dinosn/CVE-2026-127507.svg)
+- [https://github.com/funwithscience-org/oracle24shell-checks](https://github.com/funwithscience-org/oracle24shell-checks) : ![starts](https://img.shields.io/github/stars/funwithscience-org/oracle24shell-checks.svg) ![forks](https://img.shields.io/github/forks/funwithscience-org/oracle24shell-checks.svg)
+
+## CVE-2026-131524
+
+- [https://github.com/Sable-Research/CVE-2026-131524-Private-Module](https://github.com/Sable-Research/CVE-2026-131524-Private-Module) : ![starts](https://img.shields.io/github/stars/Sable-Research/CVE-2026-131524-Private-Module.svg) ![forks](https://img.shields.io/github/forks/Sable-Research/CVE-2026-131524-Private-Module.svg)
 
 ## CVE-2026-132165
 > Missing Authentication for Critical Function vulnerability in Drupal Drupal core allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Drupal core versions: from 0.0.0 to 10.6.22, from 11.0.0 to 11.3.22, from 11.4.0 to 11.4.13.
@@ -121,12 +149,33 @@ Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.
 - [https://github.com/CaptainAI-Labs/CVE-2026-142748-public](https://github.com/CaptainAI-Labs/CVE-2026-142748-public) : ![starts](https://img.shields.io/github/stars/CaptainAI-Labs/CVE-2026-142748-public.svg) ![forks](https://img.shields.io/github/forks/CaptainAI-Labs/CVE-2026-142748-public.svg)
 - [https://github.com/Cyber-Ninja-29/nemesiis-detections](https://github.com/Cyber-Ninja-29/nemesiis-detections) : ![starts](https://img.shields.io/github/stars/Cyber-Ninja-29/nemesiis-detections.svg) ![forks](https://img.shields.io/github/forks/Cyber-Ninja-29/nemesiis-detections.svg)
 - [https://github.com/IAmLegionVaal/NemesIIS-CVE-2026-142748](https://github.com/IAmLegionVaal/NemesIIS-CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/IAmLegionVaal/NemesIIS-CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/IAmLegionVaal/NemesIIS-CVE-2026-142748.svg)
+- [https://github.com/LogBw/SOC_AI_Pro](https://github.com/LogBw/SOC_AI_Pro) : ![starts](https://img.shields.io/github/stars/LogBw/SOC_AI_Pro.svg) ![forks](https://img.shields.io/github/forks/LogBw/SOC_AI_Pro.svg)
 - [https://github.com/P0nysauce/Check-NemesIIS](https://github.com/P0nysauce/Check-NemesIIS) : ![starts](https://img.shields.io/github/stars/P0nysauce/Check-NemesIIS.svg) ![forks](https://img.shields.io/github/forks/P0nysauce/Check-NemesIIS.svg)
 - [https://github.com/Sable-Research/CVE-2026-142748-Analysis](https://github.com/Sable-Research/CVE-2026-142748-Analysis) : ![starts](https://img.shields.io/github/stars/Sable-Research/CVE-2026-142748-Analysis.svg) ![forks](https://img.shields.io/github/forks/Sable-Research/CVE-2026-142748-Analysis.svg)
 - [https://github.com/amuting/f-2026121011204945898](https://github.com/amuting/f-2026121011204945898) : ![starts](https://img.shields.io/github/stars/amuting/f-2026121011204945898.svg) ![forks](https://img.shields.io/github/forks/amuting/f-2026121011204945898.svg)
 - [https://github.com/elmatador27/cve-2026-142748-nemesiis-check](https://github.com/elmatador27/cve-2026-142748-nemesiis-check) : ![starts](https://img.shields.io/github/stars/elmatador27/cve-2026-142748-nemesiis-check.svg) ![forks](https://img.shields.io/github/forks/elmatador27/cve-2026-142748-nemesiis-check.svg)
 - [https://github.com/navid-alizadeh-v/Velociraptor-NemesIIS-Inventory](https://github.com/navid-alizadeh-v/Velociraptor-NemesIIS-Inventory) : ![starts](https://img.shields.io/github/stars/navid-alizadeh-v/Velociraptor-NemesIIS-Inventory.svg) ![forks](https://img.shields.io/github/forks/navid-alizadeh-v/Velociraptor-NemesIIS-Inventory.svg)
+- [https://github.com/numoru-ia/nemesiis-iis-check](https://github.com/numoru-ia/nemesiis-iis-check) : ![starts](https://img.shields.io/github/stars/numoru-ia/nemesiis-iis-check.svg) ![forks](https://img.shields.io/github/forks/numoru-ia/nemesiis-iis-check.svg)
 - [https://github.com/watchtowrlabs/nemesiis-cve-2026-142748-iocs](https://github.com/watchtowrlabs/nemesiis-cve-2026-142748-iocs) : ![starts](https://img.shields.io/github/stars/watchtowrlabs/nemesiis-cve-2026-142748-iocs.svg) ![forks](https://img.shields.io/github/forks/watchtowrlabs/nemesiis-cve-2026-142748-iocs.svg)
+
+## CVE-2026-143204
+> In the Linux kernel, the following vulnerability has been resolved:
+
+tcp: Do not allow buggy transitions between ehash and lhash2.
+
+The following state transitions have long been a playground for
+syzbot, and recently AI joined in, reporting a lot more bugs.
+
+  * listen() + shutdown() + connect()
+  * connect() + connect(AF_UNSPEC) + listen()
+
+All the fix attempts would add more code to the fast path, which
+is not worth it.
+
+Instead of playing whack-a-mole with these edge-case bugs,
+let&#x27;s disallow
+
+- [https://github.com/xplicit-dev/RebirthRoot](https://github.com/xplicit-dev/RebirthRoot) : ![starts](https://img.shields.io/github/stars/xplicit-dev/RebirthRoot.svg) ![forks](https://img.shields.io/github/forks/xplicit-dev/RebirthRoot.svg)
 
 ## CVE-2026-145441
 
@@ -136,6 +185,10 @@ Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.
 
 - [https://github.com/dinosn/CVE-2026-146431-timing-validation](https://github.com/dinosn/CVE-2026-146431-timing-validation) : ![starts](https://img.shields.io/github/stars/dinosn/CVE-2026-146431-timing-validation.svg) ![forks](https://img.shields.io/github/forks/dinosn/CVE-2026-146431-timing-validation.svg)
 
+## CVE-2026-149431
+
+- [https://github.com/Fland0ru/CVE-2026-149431-Exploit](https://github.com/Fland0ru/CVE-2026-149431-Exploit) : ![starts](https://img.shields.io/github/stars/Fland0ru/CVE-2026-149431-Exploit.svg) ![forks](https://img.shields.io/github/forks/Fland0ru/CVE-2026-149431-Exploit.svg)
+
 ## CVE-2026-152762
 
 - [https://github.com/googlesky/CVE-2026-152762](https://github.com/googlesky/CVE-2026-152762) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-152762.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-152762.svg)
@@ -143,6 +196,14 @@ Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.
 ## CVE-2026-152809
 
 - [https://github.com/D7EAD/CVE-2026-152809](https://github.com/D7EAD/CVE-2026-152809) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-152809.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-152809.svg)
+
+## CVE-2026-154161
+
+- [https://github.com/googlesky/CVE-2026-154161](https://github.com/googlesky/CVE-2026-154161) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-154161.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-154161.svg)
+
+## CVE-2026-42208
+
+- [https://github.com/achrafzaryouh/CVE-2026-42208](https://github.com/achrafzaryouh/CVE-2026-42208) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-42208.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-42208.svg)
 
 ## CVE-2026-43284
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -158,6 +219,7 @@ splicing pages into UDP skbs.
 That leaves an ESP-in-UDP packet made from shared pipe pages looking
 
 
+- [https://github.com/BluefishAIroot/BluefishLep](https://github.com/BluefishAIroot/BluefishLep) : ![starts](https://img.shields.io/github/stars/BluefishAIroot/BluefishLep.svg) ![forks](https://img.shields.io/github/forks/BluefishAIroot/BluefishLep.svg)
 - [https://github.com/lyu323/v2301a-one-tap-root](https://github.com/lyu323/v2301a-one-tap-root) : ![starts](https://img.shields.io/github/stars/lyu323/v2301a-one-tap-root.svg) ![forks](https://img.shields.io/github/forks/lyu323/v2301a-one-tap-root.svg)
 
 ## CVE-2026-43499
@@ -175,11 +237,21 @@ problems:
 
   1) the rbtree dequeue happens without waiter::task::pi_l
 
+- [https://github.com/saberafk/CarRoot-IMX8QM](https://github.com/saberafk/CarRoot-IMX8QM) : ![starts](https://img.shields.io/github/stars/saberafk/CarRoot-IMX8QM.svg) ![forks](https://img.shields.io/github/forks/saberafk/CarRoot-IMX8QM.svg)
 - [https://github.com/threegod3/ALN-AL00-43499](https://github.com/threegod3/ALN-AL00-43499) : ![starts](https://img.shields.io/github/stars/threegod3/ALN-AL00-43499.svg) ![forks](https://img.shields.io/github/forks/threegod3/ALN-AL00-43499.svg)
 
 ## CVE-2026-71515
 
 - [https://github.com/Fazliddin2105/CVE-2026-71515](https://github.com/Fazliddin2105/CVE-2026-71515) : ![starts](https://img.shields.io/github/stars/Fazliddin2105/CVE-2026-71515.svg) ![forks](https://img.shields.io/github/forks/Fazliddin2105/CVE-2026-71515.svg)
+
+## CVE-2026-83529
+
+- [https://github.com/theopaid/Front-End-Users-CVE-2026-83529-Scanner-Exploit](https://github.com/theopaid/Front-End-Users-CVE-2026-83529-Scanner-Exploit) : ![starts](https://img.shields.io/github/stars/theopaid/Front-End-Users-CVE-2026-83529-Scanner-Exploit.svg) ![forks](https://img.shields.io/github/forks/theopaid/Front-End-Users-CVE-2026-83529-Scanner-Exploit.svg)
+
+## CVE-2026-84494
+> An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, visionOS 27.2. An app may be able to cause unexpected system termination or write kernel memory.
+
+- [https://github.com/Rust505/CVE-2026-84494](https://github.com/Rust505/CVE-2026-84494) : ![starts](https://img.shields.io/github/stars/Rust505/CVE-2026-84494.svg) ![forks](https://img.shields.io/github/forks/Rust505/CVE-2026-84494.svg)
 
 ## CVE-2026-99235
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -198,6 +270,20 @@ down later:
 hist_data is not the histogram it creates. It is one that was al
 
 - [https://github.com/wmdhs12138/CVE-2026-99235-vivo-5.15.197](https://github.com/wmdhs12138/CVE-2026-99235-vivo-5.15.197) : ![starts](https://img.shields.io/github/stars/wmdhs12138/CVE-2026-99235-vivo-5.15.197.svg) ![forks](https://img.shields.io/github/forks/wmdhs12138/CVE-2026-99235-vivo-5.15.197.svg)
+
+## CVE-2026-99362
+> In the Linux kernel, the following vulnerability has been resolved:
+
+nfsd: preflight SEQUENCE replies before accepting a slot
+
+nfsd4_sequence() narrows the reply buffer to the session&#x27;s cached
+reply limit before it accepts the slot seqid. A client may negotiate
+ca_maxresponsesize_cached down to NFSD_MIN_HDR_SEQ_SZ, and
+nfsd4_alloc_slot() then gives every slot a zero-length sl_data[]. A
+COMPOUND tag can fill that narrowed buffer until it holds the
+SEQUENCE opcode but not the status word that foll
+
+- [https://github.com/The-DevOps-Daily/nfs2root-check](https://github.com/The-DevOps-Daily/nfs2root-check) : ![starts](https://img.shields.io/github/stars/The-DevOps-Daily/nfs2root-check.svg) ![forks](https://img.shields.io/github/forks/The-DevOps-Daily/nfs2root-check.svg)
 
 ## CVE-2026-99491
 > In the Linux kernel, the following vulnerability has been resolved:
