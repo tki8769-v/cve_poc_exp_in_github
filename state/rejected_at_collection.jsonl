@@ -5192,3 +5192,18 @@
 {"cve_id": "CVE-2023-4622", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T20:06:52Z", "url": "https://github.com/JarvisDing-sdu/Yasa-CVE-2023-46229", "url_ids": ["CVE-2023-46229"]}
 {"cve_id": "CVE-2023-4622", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T20:06:52Z", "url": "https://github.com/dexteon/langchain-sitemap-ssrf-cve-2023-46229", "url_ids": ["CVE-2023-46229"]}
 {"cve_id": "CVE-2021-3679", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T20:07:43Z", "url": "https://github.com/M-Kings/CVE-2021-36798", "url_ids": ["CVE-2021-36798"]}
+{"cve_id": "CVE-2022-3942", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T20:27:56Z", "url": "https://github.com/bob11vrdp/CVE-2022-39425", "url_ids": ["CVE-2022-39425"]}
+{"cve_id": "CVE-2026-4350", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T20:28:04Z", "url": "https://github.com/achrafzaryouh/CVE-2026-43503", "url_ids": ["CVE-2026-43503"]}
+{"cve_id": "CVE-2026-4350", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T20:28:04Z", "url": "https://github.com/gagaltotal/CVE-2026-43284-CVE-2026-43500-scan", "url_ids": ["CVE-2026-43284", "CVE-2026-43500"]}
+{"cve_id": "CVE-2026-4350", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T20:28:04Z", "url": "https://github.com/attaattaatta/CVE-2026-43500", "url_ids": ["CVE-2026-43500"]}
+{"cve_id": "CVE-2026-4350", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T20:28:04Z", "url": "https://github.com/SecureWithUmer/CVE-2026-43503", "url_ids": ["CVE-2026-43503"]}
+{"cve_id": "CVE-2024-5037", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T20:28:09Z", "url": "https://github.com/SleepingBag945/CVE-2024-50379", "url_ids": ["CVE-2024-50379"]}
+{"cve_id": "CVE-2024-5037", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T20:28:09Z", "url": "https://github.com/iSee857/CVE-2024-50379-PoC", "url_ids": ["CVE-2024-50379"]}
+{"cve_id": "CVE-2024-5037", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T20:28:09Z", "url": "https://github.com/dragonked2/CVE-2024-50379-POC", "url_ids": ["CVE-2024-50379"]}
+{"cve_id": "CVE-2024-5037", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T20:28:09Z", "url": "https://github.com/pwnosec/CVE-2024-50379", "url_ids": ["CVE-2024-50379"]}
+{"cve_id": "CVE-2024-5037", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T20:28:09Z", "url": "https://github.com/JFOZ1010/Nuclei-Template-CVE-2024-50379", "url_ids": ["CVE-2024-50379"]}
+{"cve_id": "CVE-2024-5037", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T20:28:09Z", "url": "https://github.com/Alchemist3dot14/CVE-2024-50379", "url_ids": ["CVE-2024-50379"]}
+{"cve_id": "CVE-2024-5037", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T20:28:09Z", "url": "https://github.com/dear-cell/CVE-2024-50379", "url_ids": ["CVE-2024-50379"]}
+{"cve_id": "CVE-2024-5037", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T20:28:09Z", "url": "https://github.com/Lux-J/CVE-2024-50379-exp", "url_ids": ["CVE-2024-50379"]}
+{"cve_id": "CVE-2024-5037", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T20:28:09Z", "url": "https://github.com/azilRababe/CVE-2024-50379", "url_ids": ["CVE-2024-50379"]}
+{"cve_id": "CVE-2024-5037", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T20:28:09Z", "url": "https://github.com/dkstar11q/CVE-2024-50379-nuclei", "url_ids": ["CVE-2024-50379"]}

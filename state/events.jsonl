@@ -17391,3 +17391,37 @@
 {"cve_id": "CVE-2025-55182", "ts": "2026-12-16T20:06:33Z", "type": "new_poc", "url": "https://github.com/penthoryn/CVE-2025-55182-research"}
 {"cve_id": "CVE-2025-55182", "ts": "2026-12-16T20:06:36Z", "type": "new_poc", "url": "https://github.com/BxOne1/React2Shell-Post-Exploitation-Shenanigans"}
 {"cve_id": "CVE-2026-147577", "ts": "2026-12-16T20:06:40Z", "type": "new_poc", "url": "https://github.com/Sable-Research/CVE-2026-147577"}
+{"cve_id": "CVE-2016-20037", "ts": "2026-12-16T20:10:34Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135642", "ts": "2026-12-16T20:12:27Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135653", "ts": "2026-12-16T20:12:29Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136639", "ts": "2026-12-16T20:12:44Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136640", "ts": "2026-12-16T20:12:46Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136642", "ts": "2026-12-16T20:12:48Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136643", "ts": "2026-12-16T20:12:49Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136674", "ts": "2026-12-16T20:12:51Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-141072", "ts": "2026-12-16T20:13:14Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-141073", "ts": "2026-12-16T20:13:15Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-141424", "ts": "2026-12-16T20:13:20Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-142787", "ts": "2026-12-16T20:13:29Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143789", "ts": "2026-12-16T20:14:14Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143790", "ts": "2026-12-16T20:14:16Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143791", "ts": "2026-12-16T20:14:18Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143792", "ts": "2026-12-16T20:14:20Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143793", "ts": "2026-12-16T20:14:22Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143794", "ts": "2026-12-16T20:14:23Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143795", "ts": "2026-12-16T20:14:25Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143796", "ts": "2026-12-16T20:14:27Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143797", "ts": "2026-12-16T20:14:29Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-19440", "ts": "2026-12-16T20:18:26Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-93558", "ts": "2026-12-16T20:19:19Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-140097", "ts": "2026-12-16T20:22:02Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-140097"}
+{"cve_id": "CVE-2026-142487", "ts": "2026-12-16T20:22:03Z", "type": "new_poc", "url": "https://github.com/elmatador27/cve-2026-142487-joinly-check"}
+{"cve_id": "CVE-2026-150232", "ts": "2026-12-16T20:22:04Z", "type": "new_poc", "url": "https://github.com/elmatador27/cve-2026-150232-context-mode-check"}
+{"cve_id": "CVE-2025-29927", "ts": "2026-12-16T20:22:04Z", "type": "new_poc", "url": "https://github.com/elmatador27/cve-2025-29927-nextjs-check"}
+{"cve_id": "CVE-2026-115499", "ts": "2026-12-16T20:22:05Z", "type": "new_poc", "url": "https://github.com/elmatador27/cve-2026-115499-gcloud-mcp-check"}
+{"cve_id": "CVE-2026-152634", "ts": "2026-12-16T20:22:05Z", "type": "new_poc", "url": "https://github.com/elmatador27/cve-2026-152634-orbit-mcp-check"}
+{"cve_id": "CVE-2026-135413", "ts": "2026-12-16T20:22:06Z", "type": "new_poc", "url": "https://github.com/elmatador27/cve-2026-135413-okta-mcp-check"}
+{"cve_id": "CVE-2026-152932", "ts": "2026-12-16T20:22:06Z", "type": "new_poc", "url": "https://github.com/elmatador27/cve-2026-152932-mcp-atlassian-check"}
+{"cve_id": "CVE-2023-33246", "ts": "2026-12-16T20:25:07Z", "type": "new_poc", "url": "https://github.com/CKevens/CVE-2023-33246"}
+{"cve_id": "CVE-2026-142383", "ts": "2026-12-16T20:25:59Z", "type": "new_poc", "url": "https://github.com/I3IT/CVE-2026-142383_FG-IR-26-280"}
+{"cve_id": "CVE-2025-21479", "ts": "2026-12-16T20:27:04Z", "type": "new_poc", "url": "https://github.com/xianwan1314/cheese-app"}
