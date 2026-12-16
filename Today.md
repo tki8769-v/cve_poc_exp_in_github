@@ -73,6 +73,10 @@ Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.
 
 - [https://github.com/sg-demo/java4shell-advisory](https://github.com/sg-demo/java4shell-advisory) : ![starts](https://img.shields.io/github/stars/sg-demo/java4shell-advisory.svg) ![forks](https://img.shields.io/github/forks/sg-demo/java4shell-advisory.svg)
 
+## CVE-2026-120523
+
+- [https://github.com/im0xfay/CVE-2026-120523](https://github.com/im0xfay/CVE-2026-120523) : ![starts](https://img.shields.io/github/stars/im0xfay/CVE-2026-120523.svg) ![forks](https://img.shields.io/github/forks/im0xfay/CVE-2026-120523.svg)
+
 ## CVE-2026-125812
 > Improper Limitation of a Pathname to a Restricted Directory (&#x27;Path Traversal&#x27;) vulnerability in WP Media WP Rocket wp-rocket allows Path Traversal.This issue affects WP Rocket: from n/a before 3.24.2.
 
@@ -89,6 +93,7 @@ Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.
 ## CVE-2026-127507
 
 - [https://github.com/Masriyan/CVE-2026-127507](https://github.com/Masriyan/CVE-2026-127507) : ![starts](https://img.shields.io/github/stars/Masriyan/CVE-2026-127507.svg) ![forks](https://img.shields.io/github/forks/Masriyan/CVE-2026-127507.svg)
+- [https://github.com/ProbiusOfficial/CVE-2026-127507](https://github.com/ProbiusOfficial/CVE-2026-127507) : ![starts](https://img.shields.io/github/stars/ProbiusOfficial/CVE-2026-127507.svg) ![forks](https://img.shields.io/github/forks/ProbiusOfficial/CVE-2026-127507.svg)
 
 ## CVE-2026-132165
 > Missing Authentication for Critical Function vulnerability in Drupal Drupal core allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Drupal core versions: from 0.0.0 to 10.6.22, from 11.0.0 to 11.3.22, from 11.4.0 to 11.4.13.

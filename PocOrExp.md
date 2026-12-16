@@ -3858,6 +3858,8 @@ The HTTP and FTP stream wrappers recognise URL schemes case-insensitively, but e
 
 - [https://github.com/Masriyan/CVE-2026-127507](https://github.com/Masriyan/CVE-2026-127507) : ![starts](https://img.shields.io/github/stars/Masriyan/CVE-2026-127507.svg) ![forks](https://img.shields.io/github/forks/Masriyan/CVE-2026-127507.svg)
 
+- [https://github.com/ProbiusOfficial/CVE-2026-127507](https://github.com/ProbiusOfficial/CVE-2026-127507) : ![starts](https://img.shields.io/github/stars/ProbiusOfficial/CVE-2026-127507.svg) ![forks](https://img.shields.io/github/forks/ProbiusOfficial/CVE-2026-127507.svg)
+
 ## CVE-2026-127227
 
 - [https://github.com/Snizi/CVE-2026-127227-Exploitation-Guide](https://github.com/Snizi/CVE-2026-127227-Exploitation-Guide) : ![starts](https://img.shields.io/github/stars/Snizi/CVE-2026-127227-Exploitation-Guide.svg) ![forks](https://img.shields.io/github/forks/Snizi/CVE-2026-127227-Exploitation-Guide.svg)
@@ -5069,6 +5071,7 @@ In Apache Camel camel-netty, when using Netty&#x27;s object codec (ObjectDecoder
 - [https://github.com/oscerd/CVE-2026-121883](https://github.com/oscerd/CVE-2026-121883) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-121883.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-121883.svg)
 
 ## CVE-2026-121827
+> ZohoCorp ManageEngine Applications Manager versions 182800 and below were affected by an remote command execution vulnerability in the management socket.
 
 - [https://github.com/Hann1bl3L3ct3r/CVE-2026-121827](https://github.com/Hann1bl3L3ct3r/CVE-2026-121827) : ![starts](https://img.shields.io/github/stars/Hann1bl3L3ct3r/CVE-2026-121827.svg) ![forks](https://img.shields.io/github/forks/Hann1bl3L3ct3r/CVE-2026-121827.svg)
 
@@ -5263,6 +5266,10 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 - [https://github.com/foxcornlab/buddypress-restrictions-scanner](https://github.com/foxcornlab/buddypress-restrictions-scanner) : ![starts](https://img.shields.io/github/stars/foxcornlab/buddypress-restrictions-scanner.svg) ![forks](https://img.shields.io/github/forks/foxcornlab/buddypress-restrictions-scanner.svg)
 
 - [https://github.com/cveForge/CVE-2026-120539](https://github.com/cveForge/CVE-2026-120539) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-120539.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-120539.svg)
+
+## CVE-2026-120523
+
+- [https://github.com/im0xfay/CVE-2026-120523](https://github.com/im0xfay/CVE-2026-120523) : ![starts](https://img.shields.io/github/stars/im0xfay/CVE-2026-120523.svg) ![forks](https://img.shields.io/github/forks/im0xfay/CVE-2026-120523.svg)
 
 ## CVE-2026-120491
 > Wing FTP Server before 8.2.6 contains a stored cross-site scripting vulnerability that allows authenticated web-client users to inject script by sending a crafted nowpath parameter to webclient/makethumb.html. Attackers can break out of the directory CDATA section in admin_get_lastconn.html XML to forge a connection id, which executes in administrators&#x27; browsers when admin_connection_list.html auto-refreshes, enabling Lua console abuse.

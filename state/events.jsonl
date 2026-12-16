@@ -17307,3 +17307,15 @@
 {"cve_id": "CVE-2026-111497", "ts": "2026-12-16T08:35:06Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-111497"}
 {"cve_id": "CVE-2026-132165", "ts": "2026-12-16T08:40:08Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-132165"}
 {"cve_id": "CVE-2023-33831", "ts": "2026-12-16T08:42:59Z", "type": "new_poc", "url": "https://github.com/tar1gan/exploit_CVE-2023-33831"}
+{"cve_id": "CVE-2016-20037", "ts": "2026-12-16T08:44:58Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-141072", "ts": "2026-12-16T08:45:51Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-141073", "ts": "2026-12-16T08:45:53Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-19440", "ts": "2026-12-16T08:47:53Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-93558", "ts": "2026-12-16T08:48:18Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2016-20037", "ts": "2026-12-16T08:49:33Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-141072", "ts": "2026-12-16T08:50:30Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-141073", "ts": "2026-12-16T08:50:32Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-19440", "ts": "2026-12-16T08:52:36Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-93558", "ts": "2026-12-16T08:53:01Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-127507", "ts": "2026-12-16T08:54:18Z", "type": "new_poc", "url": "https://github.com/ProbiusOfficial/CVE-2026-127507"}
+{"cve_id": "CVE-2026-120523", "ts": "2026-12-16T08:54:19Z", "type": "new_poc", "url": "https://github.com/im0xfay/CVE-2026-120523"}
