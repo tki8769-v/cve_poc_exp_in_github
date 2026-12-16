@@ -17363,3 +17363,31 @@
 {"cve_id": "CVE-2026-142748", "ts": "2026-12-16T19:36:47Z", "type": "new_poc", "url": "https://github.com/LogBw/SOC_AI_Pro"}
 {"cve_id": "CVE-2026-42208", "ts": "2026-12-16T19:43:28Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-42208"}
 {"cve_id": "CVE-2026-99362", "ts": "2026-12-16T19:44:27Z", "type": "new_poc", "url": "https://github.com/The-DevOps-Daily/nfs2root-check"}
+{"cve_id": "CVE-2016-20037", "ts": "2026-12-16T19:48:32Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135653", "ts": "2026-12-16T19:49:45Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136639", "ts": "2026-12-16T19:50:00Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136640", "ts": "2026-12-16T19:50:02Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136642", "ts": "2026-12-16T19:50:04Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136643", "ts": "2026-12-16T19:50:06Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136674", "ts": "2026-12-16T19:50:08Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-141072", "ts": "2026-12-16T19:50:29Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-141073", "ts": "2026-12-16T19:50:31Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-141424", "ts": "2026-12-16T19:50:36Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-142787", "ts": "2026-12-16T19:50:44Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143789", "ts": "2026-12-16T19:51:30Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143790", "ts": "2026-12-16T19:51:32Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143791", "ts": "2026-12-16T19:51:34Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143792", "ts": "2026-12-16T19:51:35Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143793", "ts": "2026-12-16T19:51:37Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143794", "ts": "2026-12-16T19:51:39Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143795", "ts": "2026-12-16T19:51:41Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143796", "ts": "2026-12-16T19:51:43Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143797", "ts": "2026-12-16T19:51:45Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-19440", "ts": "2026-12-16T19:55:34Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-93558", "ts": "2026-12-16T19:56:27Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2017-5753", "ts": "2026-12-16T19:58:58Z", "type": "new_poc", "url": "https://github.com/BH3GEI/bad-apple-spectre"}
+{"cve_id": "CVE-2026-42945", "ts": "2026-12-16T20:00:30Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-42945"}
+{"cve_id": "CVE-2025-56762", "ts": "2026-12-16T20:05:33Z", "type": "new_poc", "url": "https://github.com/sha25x/CVE-2025-56762"}
+{"cve_id": "CVE-2025-55182", "ts": "2026-12-16T20:06:33Z", "type": "new_poc", "url": "https://github.com/penthoryn/CVE-2025-55182-research"}
+{"cve_id": "CVE-2025-55182", "ts": "2026-12-16T20:06:36Z", "type": "new_poc", "url": "https://github.com/BxOne1/React2Shell-Post-Exploitation-Shenanigans"}
+{"cve_id": "CVE-2026-147577", "ts": "2026-12-16T20:06:40Z", "type": "new_poc", "url": "https://github.com/Sable-Research/CVE-2026-147577"}

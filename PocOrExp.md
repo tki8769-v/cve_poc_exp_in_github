@@ -195,6 +195,8 @@
 
 - [https://github.com/dexteon/CVE-2026-147577-poc](https://github.com/dexteon/CVE-2026-147577-poc) : ![starts](https://img.shields.io/github/stars/dexteon/CVE-2026-147577-poc.svg) ![forks](https://img.shields.io/github/forks/dexteon/CVE-2026-147577-poc.svg)
 
+- [https://github.com/Sable-Research/CVE-2026-147577](https://github.com/Sable-Research/CVE-2026-147577) : ![starts](https://img.shields.io/github/stars/Sable-Research/CVE-2026-147577.svg) ![forks](https://img.shields.io/github/forks/Sable-Research/CVE-2026-147577.svg)
+
 ## CVE-2026-147536
 
 - [https://github.com/mda1r/CVE-2026-147536](https://github.com/mda1r/CVE-2026-147536) : ![starts](https://img.shields.io/github/stars/mda1r/CVE-2026-147536.svg) ![forks](https://img.shields.io/github/forks/mda1r/CVE-2026-147536.svg)
@@ -14618,6 +14620,7 @@ The camel-netty-http security constraint compared the request path against the c
 - [https://github.com/oscerd/CVE-2026-80343](https://github.com/oscerd/CVE-2026-80343) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-80343.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-80343.svg)
 
 ## CVE-2026-80325
+> Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.
 
 - [https://github.com/Jonathan1010/CVE-2026-80325](https://github.com/Jonathan1010/CVE-2026-80325) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-80325.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-80325.svg)
 
@@ -17316,6 +17319,7 @@ This issue affects all versions of WordPress. Version 7.0.4 has been released, c
 - [https://github.com/zer0dayf/CVE-2026-65008](https://github.com/zer0dayf/CVE-2026-65008) : ![starts](https://img.shields.io/github/stars/zer0dayf/CVE-2026-65008.svg) ![forks](https://img.shields.io/github/forks/zer0dayf/CVE-2026-65008.svg)
 
 ## CVE-2026-64883
+> Path traversal in the WebDAV interface (DotWebdavHelper and the WebDAV temporary-file COPY and MOVE handling) in dotCMS versions before 26.10.19-01 (25.07.10 LTS before v21) allows any authenticated user, including a front-end-only account, to read and write files outside the WebDAV temporary directory with the privileges of the dotCMS service account. This exposes sensitive files such as signing keys and allows remote code execution, because plugins written to the OSGi upload folder are install
 
 - [https://github.com/Oramkz/CVE-2026-64883](https://github.com/Oramkz/CVE-2026-64883) : ![starts](https://img.shields.io/github/stars/Oramkz/CVE-2026-64883.svg) ![forks](https://img.shields.io/github/forks/Oramkz/CVE-2026-64883.svg)
 
@@ -24772,6 +24776,8 @@ Defer the kfree() to an RCU callback to prevent UAF.
 - [https://github.com/cveForge/CVE-2026-42945](https://github.com/cveForge/CVE-2026-42945) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-42945.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-42945.svg)
 
 - [https://github.com/Piacado/csis4450-nginx-rift](https://github.com/Piacado/csis4450-nginx-rift) : ![starts](https://img.shields.io/github/stars/Piacado/csis4450-nginx-rift.svg) ![forks](https://img.shields.io/github/forks/Piacado/csis4450-nginx-rift.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-42945](https://github.com/achrafzaryouh/CVE-2026-42945) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-42945.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-42945.svg)
 
 ## CVE-2026-42926
  When NGINX Open Source is configured to proxy HTTP/2 traffic by setting proxy_http_version to 2, and also uses proxy_set_body, an attacker may be able to inject frame headers and payload bytes to the upstream peer.  Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.
@@ -42256,6 +42262,8 @@ Users are recommended to upgrade to version 2.4.66, which fixes the issue.
 
 - [https://github.com/Shaunak-Chatterjee/CVE-2025-56762](https://github.com/Shaunak-Chatterjee/CVE-2025-56762) : ![starts](https://img.shields.io/github/stars/Shaunak-Chatterjee/CVE-2025-56762.svg) ![forks](https://img.shields.io/github/forks/Shaunak-Chatterjee/CVE-2025-56762.svg)
 
+- [https://github.com/sha25x/CVE-2025-56762](https://github.com/sha25x/CVE-2025-56762) : ![starts](https://img.shields.io/github/stars/sha25x/CVE-2025-56762.svg) ![forks](https://img.shields.io/github/forks/sha25x/CVE-2025-56762.svg)
+
 ## CVE-2025-56643
  Requarks Wiki.js 2.5.307 does not properly revoke or invalidate active JWT tokens when a user logs out. As a result, previously issued tokens remain valid and can be reused to access the system, even after logout. This behavior affects session integrity and may allow unauthorized access if a token is compromised. The issue is present in the authentication resolver logic and affects both the GraphQL endpoint and the logout mechanism.
 
@@ -43626,6 +43634,10 @@ Adopt appropriate SMB Server hardening measures.
 - [https://github.com/zuwasi/rsc-demo-storefront](https://github.com/zuwasi/rsc-demo-storefront) : ![starts](https://img.shields.io/github/stars/zuwasi/rsc-demo-storefront.svg) ![forks](https://img.shields.io/github/forks/zuwasi/rsc-demo-storefront.svg)
 
 - [https://github.com/thiamyatma/CTF-Lab-ReactToShell](https://github.com/thiamyatma/CTF-Lab-ReactToShell) : ![starts](https://img.shields.io/github/stars/thiamyatma/CTF-Lab-ReactToShell.svg) ![forks](https://img.shields.io/github/forks/thiamyatma/CTF-Lab-ReactToShell.svg)
+
+- [https://github.com/BxOne1/React2Shell-Post-Exploitation-Shenanigans](https://github.com/BxOne1/React2Shell-Post-Exploitation-Shenanigans) : ![starts](https://img.shields.io/github/stars/BxOne1/React2Shell-Post-Exploitation-Shenanigans.svg) ![forks](https://img.shields.io/github/forks/BxOne1/React2Shell-Post-Exploitation-Shenanigans.svg)
+
+- [https://github.com/penthoryn/CVE-2025-55182-research](https://github.com/penthoryn/CVE-2025-55182-research) : ![starts](https://img.shields.io/github/stars/penthoryn/CVE-2025-55182-research.svg) ![forks](https://img.shields.io/github/forks/penthoryn/CVE-2025-55182-research.svg)
 
 ## CVE-2025-55177
  Incomplete authorization of linked device synchronization messages in WhatsApp for iOS prior to v2.25.21.73, WhatsApp Business for iOS v2.25.21.78, and WhatsApp for Mac v2.25.21.78 could have allowed an unrelated user to trigger processing of content from an arbitrary URL on a target’s device. We assess that this vulnerability, in combination with an OS-level vulnerability on Apple platforms (CVE-2025-43300), may have been exploited in a sophisticated attack against specific targeted users.
@@ -116839,6 +116851,8 @@ Only traffic directed to the affected system can be used to exploit this vulnera
 - [https://github.com/GregAskew/SpeculativeExecutionAssessment](https://github.com/GregAskew/SpeculativeExecutionAssessment) : ![starts](https://img.shields.io/github/stars/GregAskew/SpeculativeExecutionAssessment.svg) ![forks](https://img.shields.io/github/forks/GregAskew/SpeculativeExecutionAssessment.svg)
 
 - [https://github.com/plyrthn/CiscoSpectreTakeover](https://github.com/plyrthn/CiscoSpectreTakeover) : ![starts](https://img.shields.io/github/stars/plyrthn/CiscoSpectreTakeover.svg) ![forks](https://img.shields.io/github/forks/plyrthn/CiscoSpectreTakeover.svg)
+
+- [https://github.com/BH3GEI/bad-apple-spectre](https://github.com/BH3GEI/bad-apple-spectre) : ![starts](https://img.shields.io/github/stars/BH3GEI/bad-apple-spectre.svg) ![forks](https://img.shields.io/github/forks/BH3GEI/bad-apple-spectre.svg)
 
 ## CVE-2017-5721
  Insufficient input validation in system firmware for Intel NUC7i3BNK, NUC7i3BNH, NUC7i5BNK, NUC7i5BNH, NUC7i7BNH versions BN0049 and below allows local attackers to execute arbitrary code via manipulation of memory.

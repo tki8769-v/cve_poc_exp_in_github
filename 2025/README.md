@@ -3228,6 +3228,8 @@ Users are recommended to upgrade to version 2.4.66, which fixes the issue.
 
 - [https://github.com/Shaunak-Chatterjee/CVE-2025-56762](https://github.com/Shaunak-Chatterjee/CVE-2025-56762) : ![starts](https://img.shields.io/github/stars/Shaunak-Chatterjee/CVE-2025-56762.svg) ![forks](https://img.shields.io/github/forks/Shaunak-Chatterjee/CVE-2025-56762.svg)
 
+- [https://github.com/sha25x/CVE-2025-56762](https://github.com/sha25x/CVE-2025-56762) : ![starts](https://img.shields.io/github/stars/sha25x/CVE-2025-56762.svg) ![forks](https://img.shields.io/github/forks/sha25x/CVE-2025-56762.svg)
+
 ## CVE-2025-56643
  Requarks Wiki.js 2.5.307 does not properly revoke or invalidate active JWT tokens when a user logs out. As a result, previously issued tokens remain valid and can be reused to access the system, even after logout. This behavior affects session integrity and may allow unauthorized access if a token is compromised. The issue is present in the authentication resolver logic and affects both the GraphQL endpoint and the logout mechanism.
 
@@ -4598,6 +4600,10 @@ Adopt appropriate SMB Server hardening measures.
 - [https://github.com/zuwasi/rsc-demo-storefront](https://github.com/zuwasi/rsc-demo-storefront) : ![starts](https://img.shields.io/github/stars/zuwasi/rsc-demo-storefront.svg) ![forks](https://img.shields.io/github/forks/zuwasi/rsc-demo-storefront.svg)
 
 - [https://github.com/thiamyatma/CTF-Lab-ReactToShell](https://github.com/thiamyatma/CTF-Lab-ReactToShell) : ![starts](https://img.shields.io/github/stars/thiamyatma/CTF-Lab-ReactToShell.svg) ![forks](https://img.shields.io/github/forks/thiamyatma/CTF-Lab-ReactToShell.svg)
+
+- [https://github.com/BxOne1/React2Shell-Post-Exploitation-Shenanigans](https://github.com/BxOne1/React2Shell-Post-Exploitation-Shenanigans) : ![starts](https://img.shields.io/github/stars/BxOne1/React2Shell-Post-Exploitation-Shenanigans.svg) ![forks](https://img.shields.io/github/forks/BxOne1/React2Shell-Post-Exploitation-Shenanigans.svg)
+
+- [https://github.com/penthoryn/CVE-2025-55182-research](https://github.com/penthoryn/CVE-2025-55182-research) : ![starts](https://img.shields.io/github/stars/penthoryn/CVE-2025-55182-research.svg) ![forks](https://img.shields.io/github/forks/penthoryn/CVE-2025-55182-research.svg)
 
 ## CVE-2025-55177
  Incomplete authorization of linked device synchronization messages in WhatsApp for iOS prior to v2.25.21.73, WhatsApp Business for iOS v2.25.21.78, and WhatsApp for Mac v2.25.21.78 could have allowed an unrelated user to trigger processing of content from an arbitrary URL on a target’s device. We assess that this vulnerability, in combination with an OS-level vulnerability on Apple platforms (CVE-2025-43300), may have been exploited in a sophisticated attack against specific targeted users.

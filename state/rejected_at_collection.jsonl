@@ -5189,3 +5189,6 @@
 {"cve_id": "CVE-2026-14569", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T19:39:26Z", "url": "https://github.com/fazilbaig1/CVE-2026-145693-PROD_PATCH", "url_ids": ["CVE-2026-145693"]}
 {"cve_id": "CVE-2026-14569", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T19:39:26Z", "url": "https://github.com/ubitquity/cve-2026-145693-exchange-virtual-patch", "url_ids": ["CVE-2026-145693"]}
 {"cve_id": "CVE-2026-4642", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T19:39:33Z", "url": "https://github.com/Jvr2022/CVE-2026-46420", "url_ids": ["CVE-2026-46420"]}
+{"cve_id": "CVE-2023-4622", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T20:06:52Z", "url": "https://github.com/JarvisDing-sdu/Yasa-CVE-2023-46229", "url_ids": ["CVE-2023-46229"]}
+{"cve_id": "CVE-2023-4622", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T20:06:52Z", "url": "https://github.com/dexteon/langchain-sitemap-ssrf-cve-2023-46229", "url_ids": ["CVE-2023-46229"]}
+{"cve_id": "CVE-2021-3679", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T20:07:43Z", "url": "https://github.com/M-Kings/CVE-2021-36798", "url_ids": ["CVE-2021-36798"]}

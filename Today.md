@@ -3,6 +3,10 @@
 
 - [https://github.com/sabbihossen/sedna-boot2root-kernel-cve-analysis](https://github.com/sabbihossen/sedna-boot2root-kernel-cve-analysis) : ![starts](https://img.shields.io/github/stars/sabbihossen/sedna-boot2root-kernel-cve-analysis.svg) ![forks](https://img.shields.io/github/forks/sabbihossen/sedna-boot2root-kernel-cve-analysis.svg)
 
+## CVE-2017-5753
+
+- [https://github.com/BH3GEI/bad-apple-spectre](https://github.com/BH3GEI/bad-apple-spectre) : ![starts](https://img.shields.io/github/stars/BH3GEI/bad-apple-spectre.svg) ![forks](https://img.shields.io/github/forks/BH3GEI/bad-apple-spectre.svg)
+
 ## CVE-2020-13927
 > The previous default setting for Airflow&#x27;s Experimental API was to allow all API requests without authentication, but this poses security risks to users who miss this fact. From Airflow 1.10.11 the default has been changed to deny all requests by default and is documented at https://airflow.apache.org/docs/1.10.11/security.html#api-authentication. Note this change fixes it for new installs but existing users need to change their config to default `[api]auth_backend = airflow.api.auth.backend.den
 
@@ -57,7 +61,13 @@
 ## CVE-2025-55182
 > A pre-authentication remote code execution vulnerability exists in React Server Components versions 19.0.0, 19.1.0, 19.1.1, and 19.2.0 including the following packages: react-server-dom-parcel, react-server-dom-turbopack, and react-server-dom-webpack. The vulnerable code unsafely deserializes payloads from HTTP requests to Server Function endpoints.
 
+- [https://github.com/BxOne1/React2Shell-Post-Exploitation-Shenanigans](https://github.com/BxOne1/React2Shell-Post-Exploitation-Shenanigans) : ![starts](https://img.shields.io/github/stars/BxOne1/React2Shell-Post-Exploitation-Shenanigans.svg) ![forks](https://img.shields.io/github/forks/BxOne1/React2Shell-Post-Exploitation-Shenanigans.svg)
+- [https://github.com/penthoryn/CVE-2025-55182-research](https://github.com/penthoryn/CVE-2025-55182-research) : ![starts](https://img.shields.io/github/stars/penthoryn/CVE-2025-55182-research.svg) ![forks](https://img.shields.io/github/forks/penthoryn/CVE-2025-55182-research.svg)
 - [https://github.com/thiamyatma/CTF-Lab-ReactToShell](https://github.com/thiamyatma/CTF-Lab-ReactToShell) : ![starts](https://img.shields.io/github/stars/thiamyatma/CTF-Lab-ReactToShell.svg) ![forks](https://img.shields.io/github/forks/thiamyatma/CTF-Lab-ReactToShell.svg)
+
+## CVE-2025-56762
+
+- [https://github.com/sha25x/CVE-2025-56762](https://github.com/sha25x/CVE-2025-56762) : ![starts](https://img.shields.io/github/stars/sha25x/CVE-2025-56762.svg) ![forks](https://img.shields.io/github/forks/sha25x/CVE-2025-56762.svg)
 
 ## CVE-2025-62725
 
@@ -185,6 +195,10 @@ let&#x27;s disallow
 
 - [https://github.com/dinosn/CVE-2026-146431-timing-validation](https://github.com/dinosn/CVE-2026-146431-timing-validation) : ![starts](https://img.shields.io/github/stars/dinosn/CVE-2026-146431-timing-validation.svg) ![forks](https://img.shields.io/github/forks/dinosn/CVE-2026-146431-timing-validation.svg)
 
+## CVE-2026-147577
+
+- [https://github.com/Sable-Research/CVE-2026-147577](https://github.com/Sable-Research/CVE-2026-147577) : ![starts](https://img.shields.io/github/stars/Sable-Research/CVE-2026-147577.svg) ![forks](https://img.shields.io/github/forks/Sable-Research/CVE-2026-147577.svg)
+
 ## CVE-2026-149431
 
 - [https://github.com/Fland0ru/CVE-2026-149431-Exploit](https://github.com/Fland0ru/CVE-2026-149431-Exploit) : ![starts](https://img.shields.io/github/stars/Fland0ru/CVE-2026-149431-Exploit.svg) ![forks](https://img.shields.io/github/forks/Fland0ru/CVE-2026-149431-Exploit.svg)
@@ -204,6 +218,10 @@ let&#x27;s disallow
 ## CVE-2026-42208
 
 - [https://github.com/achrafzaryouh/CVE-2026-42208](https://github.com/achrafzaryouh/CVE-2026-42208) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-42208.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-42208.svg)
+
+## CVE-2026-42945
+
+- [https://github.com/achrafzaryouh/CVE-2026-42945](https://github.com/achrafzaryouh/CVE-2026-42945) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-42945.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-42945.svg)
 
 ## CVE-2026-43284
 > In the Linux kernel, the following vulnerability has been resolved:

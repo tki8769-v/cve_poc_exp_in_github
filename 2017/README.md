@@ -2694,6 +2694,8 @@ Only traffic directed to the affected system can be used to exploit this vulnera
 
 - [https://github.com/plyrthn/CiscoSpectreTakeover](https://github.com/plyrthn/CiscoSpectreTakeover) : ![starts](https://img.shields.io/github/stars/plyrthn/CiscoSpectreTakeover.svg) ![forks](https://img.shields.io/github/forks/plyrthn/CiscoSpectreTakeover.svg)
 
+- [https://github.com/BH3GEI/bad-apple-spectre](https://github.com/BH3GEI/bad-apple-spectre) : ![starts](https://img.shields.io/github/stars/BH3GEI/bad-apple-spectre.svg) ![forks](https://img.shields.io/github/forks/BH3GEI/bad-apple-spectre.svg)
+
 ## CVE-2017-5721
  Insufficient input validation in system firmware for Intel NUC7i3BNK, NUC7i3BNH, NUC7i5BNK, NUC7i5BNH, NUC7i7BNH versions BN0049 and below allows local attackers to execute arbitrary code via manipulation of memory.
 
