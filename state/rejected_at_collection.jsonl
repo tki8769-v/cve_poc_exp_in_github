@@ -5214,3 +5214,9 @@
 {"cve_id": "CVE-2026-2586", "reason": "prefix_conflict_evidenced", "ts": "2026-12-17T02:22:36Z", "url": "https://github.com/partywavesec/CVE-2026-25860", "url_ids": ["CVE-2026-25860"]}
 {"cve_id": "CVE-2026-12400", "reason": "prefix_conflict_evidenced", "ts": "2026-12-17T02:32:57Z", "url": "https://github.com/fixedbyreboot/CVE-2026-124002-POC", "url_ids": ["CVE-2026-124002"]}
 {"cve_id": "CVE-2022-2586", "reason": "prefix_conflict_evidenced", "ts": "2026-12-17T02:40:59Z", "url": "https://github.com/neverendingsupport/angularjs-poc-cve-2022-25869", "url_ids": ["CVE-2022-25869"]}
+{"cve_id": "CVE-2022-3564", "reason": "prefix_conflict_evidenced", "ts": "2026-12-17T11:48:20Z", "url": "https://github.com/antoinenguyen-09/CVE-2022-35649", "url_ids": ["CVE-2022-35649"]}
+{"cve_id": "CVE-2024-3605", "reason": "prefix_conflict_evidenced", "ts": "2026-12-17T11:51:31Z", "url": "https://github.com/hacklantic/CVE-2024-36058", "url_ids": ["CVE-2024-36058"]}
+{"cve_id": "CVE-2024-3605", "reason": "prefix_conflict_evidenced", "ts": "2026-12-17T11:51:31Z", "url": "https://github.com/hacklantic/CVE-2024-36057", "url_ids": ["CVE-2024-36057"]}
+{"cve_id": "CVE-2026-11837", "reason": "prefix_conflict_evidenced", "ts": "2026-12-17T11:52:22Z", "url": "https://github.com/squeeze440/CVE-2026-118378-tabularis-PoC", "url_ids": ["CVE-2026-118378"]}
+{"cve_id": "CVE-2026-1056", "reason": "prefix_conflict_evidenced", "ts": "2026-12-17T11:53:33Z", "url": "https://github.com/fixedbyreboot/CVE-2026-105642-POC", "url_ids": ["CVE-2026-105642"]}
+{"cve_id": "CVE-2026-1056", "reason": "prefix_conflict_evidenced", "ts": "2026-12-17T11:53:33Z", "url": "https://github.com/PersiaF04/hacktheheck-cve-2026-105697", "url_ids": ["CVE-2026-105697"]}

@@ -17446,3 +17446,38 @@
 {"cve_id": "CVE-2026-109618", "ts": "2026-12-17T02:31:45Z", "type": "new_poc", "url": "https://github.com/marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit"}
 {"cve_id": "CVE-2021-33560", "ts": "2026-12-17T02:32:23Z", "type": "new_poc", "url": "https://github.com/IBM-Labs/PGP-client-checker-CVE-2021-33560"}
 {"cve_id": "CVE-2022-35914", "ts": "2026-12-17T02:40:06Z", "type": "new_poc", "url": "https://github.com/tar1gan/exploit_CVE-2022-35914"}
+{"cve_id": "CVE-2026-135657", "ts": "2026-12-17T11:39:55Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136885", "ts": "2026-12-17T11:40:49Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-137103", "ts": "2026-12-17T11:40:54Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-145930", "ts": "2026-12-17T11:46:11Z", "type": "new_poc", "url": "https://github.com/davidwkr/CVE-2026-145930"}
+{"cve_id": "CVE-2026-154269", "ts": "2026-12-17T11:46:12Z", "type": "new_poc", "url": "https://github.com/dinosn/CVE-2026-154269"}
+{"cve_id": "CVE-2026-143204", "ts": "2026-12-17T11:46:12Z", "type": "new_poc", "url": "https://github.com/xplicit-dev/CVE-2026-143204-UAR-Android"}
+{"cve_id": "CVE-2026-142142", "ts": "2026-12-17T11:46:12Z", "type": "new_poc", "url": "https://github.com/im0xfay/CVE-2026-142142"}
+{"cve_id": "CVE-2026-127507", "ts": "2026-12-17T11:46:13Z", "type": "new_poc", "url": "https://github.com/turturikaboy87/ORACLE24SHELL"}
+{"cve_id": "CVE-2026-145930", "ts": "2026-12-17T11:46:13Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-145930"}
+{"cve_id": "CVE-2026-154269", "ts": "2026-12-17T11:46:13Z", "type": "new_poc", "url": "https://github.com/tkocon95/CVE-2026-154269"}
+{"cve_id": "CVE-2026-113929", "ts": "2026-12-17T11:46:14Z", "type": "new_poc", "url": "https://github.com/leos733/CVE-2026-113929"}
+{"cve_id": "CVE-2026-130526", "ts": "2026-12-17T11:46:14Z", "type": "new_poc", "url": "https://github.com/Fland0ru/CVE-2026-130526-Exploit"}
+{"cve_id": "CVE-2026-20961", "ts": "2026-12-17T11:46:15Z", "type": "new_poc", "url": "https://github.com/Fland0ru/CVE-2026-20961-Exploit"}
+{"cve_id": "CVE-2026-135352", "ts": "2026-12-17T11:46:15Z", "type": "new_poc", "url": "https://github.com/Fland0ru/CVE-2026-135352-Exploit"}
+{"cve_id": "CVE-2026-99235", "ts": "2026-12-17T11:46:16Z", "type": "new_poc", "url": "https://github.com/Type010/tracing-cve-2026-99235"}
+{"cve_id": "CVE-2025-2026", "ts": "2026-12-17T11:46:16Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/iis-cve-2025-2026"}
+{"cve_id": "CVE-2026-133325", "ts": "2026-12-17T11:46:16Z", "type": "new_poc", "url": "https://github.com/Fland0ru/CVE-2026-133325-Exploit"}
+{"cve_id": "CVE-2026-143204", "ts": "2026-12-17T11:46:17Z", "type": "new_poc", "url": "https://github.com/villager1314/CVE-2026-143204-Analysis"}
+{"cve_id": "CVE-2026-142383", "ts": "2026-12-17T11:46:17Z", "type": "new_poc", "url": "https://github.com/ansonhsu-ai/fortiweb-cve-2026-142383-ste"}
+{"cve_id": "CVE-2018-1002200", "ts": "2026-12-17T11:46:17Z", "type": "new_poc", "url": "https://github.com/johnyProDev/CVE-2018-1002200-PoC"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-17T11:46:18Z", "type": "new_poc", "url": "https://github.com/melillopietro/NemesIIS-Inspector-per-CVE-2026-142748"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-17T11:46:19Z", "type": "new_poc", "url": "https://github.com/Mydxx/NemesIIS-Sentinel"}
+{"cve_id": "CVE-2026-99491", "ts": "2026-12-17T11:46:19Z", "type": "new_poc", "url": "https://github.com/YOUIMARK/cve-2026-99491-vivo-x100s-temproot"}
+{"cve_id": "CVE-2026-112445", "ts": "2026-12-17T11:46:19Z", "type": "new_poc", "url": "https://github.com/andrewschreiber/uscwoap"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-17T11:46:20Z", "type": "new_poc", "url": "https://github.com/y0uls/Audit-NemesIIS"}
+{"cve_id": "CVE-2026-115487", "ts": "2026-12-17T11:46:20Z", "type": "new_poc", "url": "https://github.com/foxcornlab/mcp-toolbox-scanner"}
+{"cve_id": "CVE-2026-107412", "ts": "2026-12-17T11:46:21Z", "type": "new_poc", "url": "https://github.com/Oviainc/netscaler-check-ovia-inc"}
+{"cve_id": "CVE-2026-146431", "ts": "2026-12-17T11:46:21Z", "type": "new_poc", "url": "https://github.com/Oviainc/router-exposure-check-ovia-inc"}
+{"cve_id": "CVE-2023-33107", "ts": "2026-12-17T11:46:21Z", "type": "new_poc", "url": "https://github.com/Lenoired/RootMyA52S"}
+{"cve_id": "CVE-2026-127507", "ts": "2026-12-17T11:46:22Z", "type": "new_poc", "url": "https://github.com/Jinxia62/Oracle24Shell-Detector"}
+{"cve_id": "CVE-2026-131524", "ts": "2026-12-17T11:46:47Z", "type": "new_poc", "url": "https://github.com/Sable-Research/CVE-2026-131524-Exploit"}
+{"cve_id": "CVE-2026-98432", "ts": "2026-12-17T11:46:47Z", "type": "new_poc", "url": "https://github.com/zakinko/kpatch-cve-2026-98432"}
+{"cve_id": "CVE-2026-99999", "ts": "2026-12-17T11:46:48Z", "type": "new_poc", "url": "https://github.com/zakinko/kpatch-rocky-cve-2026-99999"}
+{"cve_id": "CVE-2025-64446", "ts": "2026-12-17T11:48:14Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2025-64446"}
+{"cve_id": "CVE-2023-1454", "ts": "2026-12-17T11:51:16Z", "type": "new_poc", "url": "https://github.com/CKevens/CVE-2023-1454-EXP"}

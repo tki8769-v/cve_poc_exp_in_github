@@ -1752,6 +1752,8 @@ Django would like to thank Seokchan Yoon for reporting this issue.
 
 - [https://github.com/ashrafzaryouh/CVE-2025-64446](https://github.com/ashrafzaryouh/CVE-2025-64446) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2025-64446.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2025-64446.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2025-64446](https://github.com/achrafzaryouh/CVE-2025-64446) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2025-64446.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2025-64446.svg)
+
 ## CVE-2025-64424
  Coolify is an open-source and self-hostable tool for managing servers, applications, and databases. In Coolify versions up to and including v4.0.0-beta.434, a command injection vulnerability exists in the git source input fields of a resource, allowing a low privileged user (member) to execute system commands as root on the Coolify instance. As of time of publication, it is unclear if a patch is available.
 
@@ -15636,6 +15638,8 @@ The specific flaw exists within the VCSEC module. By manipulating the certificat
 An authenticated remote attacker with web read-only privileges can exploit the vulnerable API to inject malicious input. Successful exploitation may cause the device to reboot, disrupting normal operations and causing a temporary denial of service.
 
 - [https://github.com/magercode/List-CVE-2025-2026](https://github.com/magercode/List-CVE-2025-2026) : ![starts](https://img.shields.io/github/stars/magercode/List-CVE-2025-2026.svg) ![forks](https://img.shields.io/github/forks/magercode/List-CVE-2025-2026.svg)
+
+- [https://github.com/sweetpotatohack/iis-cve-2025-2026](https://github.com/sweetpotatohack/iis-cve-2025-2026) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/iis-cve-2025-2026.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/iis-cve-2025-2026.svg)
 
 ## CVE-2025-2011
  The Slider & Popup Builder by Depicter plugin for WordPress is vulnerable to generic SQL Injection via the ‘s' parameter in all versions up to, and including, 3.6.1 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query.  This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database.
