@@ -20,9 +20,18 @@
 
 - [https://github.com/tar1gan/exploit_CVE-2022-35914](https://github.com/tar1gan/exploit_CVE-2022-35914) : ![starts](https://img.shields.io/github/stars/tar1gan/exploit_CVE-2022-35914.svg) ![forks](https://img.shields.io/github/forks/tar1gan/exploit_CVE-2022-35914.svg)
 
+## CVE-2023-0297
+
+- [https://github.com/tar1gan/exploit_CVE-2023-0297](https://github.com/tar1gan/exploit_CVE-2023-0297) : ![starts](https://img.shields.io/github/stars/tar1gan/exploit_CVE-2023-0297.svg) ![forks](https://img.shields.io/github/forks/tar1gan/exploit_CVE-2023-0297.svg)
+
 ## CVE-2023-1454
 
 - [https://github.com/CKevens/CVE-2023-1454-EXP](https://github.com/CKevens/CVE-2023-1454-EXP) : ![starts](https://img.shields.io/github/stars/CKevens/CVE-2023-1454-EXP.svg) ![forks](https://img.shields.io/github/forks/CKevens/CVE-2023-1454-EXP.svg)
+
+## CVE-2023-22809
+
+- [https://github.com/CKevens/CVE-2023-22809-sudo-POC](https://github.com/CKevens/CVE-2023-22809-sudo-POC) : ![starts](https://img.shields.io/github/stars/CKevens/CVE-2023-22809-sudo-POC.svg) ![forks](https://img.shields.io/github/forks/CKevens/CVE-2023-22809-sudo-POC.svg)
+- [https://github.com/s3mPr1linux/SUDO-privilege-escalation](https://github.com/s3mPr1linux/SUDO-privilege-escalation) : ![starts](https://img.shields.io/github/stars/s3mPr1linux/SUDO-privilege-escalation.svg) ![forks](https://img.shields.io/github/forks/s3mPr1linux/SUDO-privilege-escalation.svg)
 
 ## CVE-2023-24329
 > An issue in the urllib.parse component of Python before 3.11.4 allows attackers to bypass blocklisting methods by supplying a URL that starts with blank characters.
@@ -84,12 +93,22 @@
 
 - [https://github.com/1337or420/cve-2026-119948-windows-ad-rce](https://github.com/1337or420/cve-2026-119948-windows-ad-rce) : ![starts](https://img.shields.io/github/stars/1337or420/cve-2026-119948-windows-ad-rce.svg) ![forks](https://img.shields.io/github/forks/1337or420/cve-2026-119948-windows-ad-rce.svg)
 
+## CVE-2026-123158
+> sshd in OpenSSH before 10.6p2 on Linux, when musl libc is used without PAM, lacks a workaround for a password authentication bypass (related to misinterpretation of whether a string is intended to be a password hash). For some configurations of accounts, any password between 256 and 1024 characters succeeds. An example of a platform using musl libc without PAM is Alpine Linux.
+
+- [https://github.com/Fland0ru/CVE-2026-123158-Exploit](https://github.com/Fland0ru/CVE-2026-123158-Exploit) : ![starts](https://img.shields.io/github/stars/Fland0ru/CVE-2026-123158-Exploit.svg) ![forks](https://img.shields.io/github/forks/Fland0ru/CVE-2026-123158-Exploit.svg)
+
 ## CVE-2026-123890
 > VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service.
 Affected versions: 9.1.x (fixed in 9.1.1.0200); 9.0.x (fixed in 9.0.2.0200); 8.0 (fixed in 8.0 U3m); 5.x (fixed in 5.2.5).
 Telco Cloud Platform 3.0, 4.x, 5.0.x, 5.1.x, 5.2 and Telco Cloud Infrastructure 3.0 are also affected (see KB463116).
 
 - [https://github.com/boryslavdeputat/vcenter-auth-bypass-cve-2026-123890](https://github.com/boryslavdeputat/vcenter-auth-bypass-cve-2026-123890) : ![starts](https://img.shields.io/github/stars/boryslavdeputat/vcenter-auth-bypass-cve-2026-123890.svg) ![forks](https://img.shields.io/github/forks/boryslavdeputat/vcenter-auth-bypass-cve-2026-123890.svg)
+
+## CVE-2026-124194
+
+- [https://github.com/Starla4u/CVE-2026-124194-poc](https://github.com/Starla4u/CVE-2026-124194-poc) : ![starts](https://img.shields.io/github/stars/Starla4u/CVE-2026-124194-poc.svg) ![forks](https://img.shields.io/github/forks/Starla4u/CVE-2026-124194-poc.svg)
+- [https://github.com/zyntechnologies/cve-2026-124194-outlook-ntlm-hash-leak](https://github.com/zyntechnologies/cve-2026-124194-outlook-ntlm-hash-leak) : ![starts](https://img.shields.io/github/stars/zyntechnologies/cve-2026-124194-outlook-ntlm-hash-leak.svg) ![forks](https://img.shields.io/github/forks/zyntechnologies/cve-2026-124194-outlook-ntlm-hash-leak.svg)
 
 ## CVE-2026-127507
 
@@ -159,16 +178,25 @@ let&#x27;s disallow
 - [https://github.com/villager1314/CVE-2026-143204-Analysis](https://github.com/villager1314/CVE-2026-143204-Analysis) : ![starts](https://img.shields.io/github/stars/villager1314/CVE-2026-143204-Analysis.svg) ![forks](https://img.shields.io/github/forks/villager1314/CVE-2026-143204-Analysis.svg)
 - [https://github.com/xplicit-dev/CVE-2026-143204-UAR-Android](https://github.com/xplicit-dev/CVE-2026-143204-UAR-Android) : ![starts](https://img.shields.io/github/stars/xplicit-dev/CVE-2026-143204-UAR-Android.svg) ![forks](https://img.shields.io/github/forks/xplicit-dev/CVE-2026-143204-UAR-Android.svg)
 
+## CVE-2026-145693
+
+- [https://github.com/Fland0ru/CVE-2026-145693-Exploit](https://github.com/Fland0ru/CVE-2026-145693-Exploit) : ![starts](https://img.shields.io/github/stars/Fland0ru/CVE-2026-145693-Exploit.svg) ![forks](https://img.shields.io/github/forks/Fland0ru/CVE-2026-145693-Exploit.svg)
+
 ## CVE-2026-145930
 
 - [https://github.com/AwesomeHyper/CVE-2026-145930](https://github.com/AwesomeHyper/CVE-2026-145930) : ![starts](https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-145930.svg) ![forks](https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-145930.svg)
 - [https://github.com/achrafzaryouh/CVE-2026-145930](https://github.com/achrafzaryouh/CVE-2026-145930) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-145930.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-145930.svg)
 - [https://github.com/davidwkr/CVE-2026-145930](https://github.com/davidwkr/CVE-2026-145930) : ![starts](https://img.shields.io/github/stars/davidwkr/CVE-2026-145930.svg) ![forks](https://img.shields.io/github/forks/davidwkr/CVE-2026-145930.svg)
+- [https://github.com/suominen/CVE-2026-145930](https://github.com/suominen/CVE-2026-145930) : ![starts](https://img.shields.io/github/stars/suominen/CVE-2026-145930.svg) ![forks](https://img.shields.io/github/forks/suominen/CVE-2026-145930.svg)
 - [https://github.com/sweetpotatohack/CVE-2026-145930](https://github.com/sweetpotatohack/CVE-2026-145930) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-145930.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-145930.svg)
 
 ## CVE-2026-146431
 
 - [https://github.com/Oviainc/router-exposure-check-ovia-inc](https://github.com/Oviainc/router-exposure-check-ovia-inc) : ![starts](https://img.shields.io/github/stars/Oviainc/router-exposure-check-ovia-inc.svg) ![forks](https://img.shields.io/github/forks/Oviainc/router-exposure-check-ovia-inc.svg)
+
+## CVE-2026-147577
+
+- [https://github.com/Fland0ru/CVE-2026-147577-Exploit](https://github.com/Fland0ru/CVE-2026-147577-Exploit) : ![starts](https://img.shields.io/github/stars/Fland0ru/CVE-2026-147577-Exploit.svg) ![forks](https://img.shields.io/github/forks/Fland0ru/CVE-2026-147577-Exploit.svg)
 
 ## CVE-2026-154269
 
@@ -211,6 +239,14 @@ frag descriptors, but that helper only carries over gso_{size,segs,
 type} and never 
 
 - [https://github.com/bluekachina2/Shark-CVE-2026-43503](https://github.com/bluekachina2/Shark-CVE-2026-43503) : ![starts](https://img.shields.io/github/stars/bluekachina2/Shark-CVE-2026-43503.svg) ![forks](https://img.shields.io/github/forks/bluekachina2/Shark-CVE-2026-43503.svg)
+
+## CVE-2026-5027
+
+- [https://github.com/achrafzaryouh/CVE-2026-5027](https://github.com/achrafzaryouh/CVE-2026-5027) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-5027.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-5027.svg)
+
+## CVE-2026-76461
+
+- [https://github.com/achrafzaryouh/CVE-2026-76461](https://github.com/achrafzaryouh/CVE-2026-76461) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-76461.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-76461.svg)
 
 ## CVE-2026-88821
 

@@ -214,6 +214,8 @@
 
 - [https://github.com/Sable-Research/CVE-2026-147577](https://github.com/Sable-Research/CVE-2026-147577) : ![starts](https://img.shields.io/github/stars/Sable-Research/CVE-2026-147577.svg) ![forks](https://img.shields.io/github/forks/Sable-Research/CVE-2026-147577.svg)
 
+- [https://github.com/Fland0ru/CVE-2026-147577-Exploit](https://github.com/Fland0ru/CVE-2026-147577-Exploit) : ![starts](https://img.shields.io/github/stars/Fland0ru/CVE-2026-147577-Exploit.svg) ![forks](https://img.shields.io/github/forks/Fland0ru/CVE-2026-147577-Exploit.svg)
+
 ## CVE-2026-147536
 
 - [https://github.com/mda1r/CVE-2026-147536](https://github.com/mda1r/CVE-2026-147536) : ![starts](https://img.shields.io/github/stars/mda1r/CVE-2026-147536.svg) ![forks](https://img.shields.io/github/forks/mda1r/CVE-2026-147536.svg)
@@ -255,6 +257,8 @@
 - [https://github.com/AwesomeHyper/CVE-2026-145930](https://github.com/AwesomeHyper/CVE-2026-145930) : ![starts](https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-145930.svg) ![forks](https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-145930.svg)
 
 - [https://github.com/sweetpotatohack/CVE-2026-145930](https://github.com/sweetpotatohack/CVE-2026-145930) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-145930.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-145930.svg)
+
+- [https://github.com/suominen/CVE-2026-145930](https://github.com/suominen/CVE-2026-145930) : ![starts](https://img.shields.io/github/stars/suominen/CVE-2026-145930.svg) ![forks](https://img.shields.io/github/forks/suominen/CVE-2026-145930.svg)
 
 ## CVE-2026-145824
 
@@ -333,6 +337,8 @@
 - [https://github.com/hashgraph-online/cve-2026-145693-exchange-owa](https://github.com/hashgraph-online/cve-2026-145693-exchange-owa) : ![starts](https://img.shields.io/github/stars/hashgraph-online/cve-2026-145693-exchange-owa.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/cve-2026-145693-exchange-owa.svg)
 
 - [https://github.com/ucanml/CVE-2026-145693-poc](https://github.com/ucanml/CVE-2026-145693-poc) : ![starts](https://img.shields.io/github/stars/ucanml/CVE-2026-145693-poc.svg) ![forks](https://img.shields.io/github/forks/ucanml/CVE-2026-145693-poc.svg)
+
+- [https://github.com/Fland0ru/CVE-2026-145693-Exploit](https://github.com/Fland0ru/CVE-2026-145693-Exploit) : ![starts](https://img.shields.io/github/stars/Fland0ru/CVE-2026-145693-Exploit.svg) ![forks](https://img.shields.io/github/forks/Fland0ru/CVE-2026-145693-Exploit.svg)
 
 ## CVE-2026-145672
 
@@ -4581,6 +4587,10 @@ When a server sends no Certificate message and a ServerKeyExchange without a sig
 
 - [https://github.com/cveForge/CVE-2026-124194](https://github.com/cveForge/CVE-2026-124194) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-124194.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-124194.svg)
 
+- [https://github.com/Starla4u/CVE-2026-124194-poc](https://github.com/Starla4u/CVE-2026-124194-poc) : ![starts](https://img.shields.io/github/stars/Starla4u/CVE-2026-124194-poc.svg) ![forks](https://img.shields.io/github/forks/Starla4u/CVE-2026-124194-poc.svg)
+
+- [https://github.com/zyntechnologies/cve-2026-124194-outlook-ntlm-hash-leak](https://github.com/zyntechnologies/cve-2026-124194-outlook-ntlm-hash-leak) : ![starts](https://img.shields.io/github/stars/zyntechnologies/cve-2026-124194-outlook-ntlm-hash-leak.svg) ![forks](https://img.shields.io/github/forks/zyntechnologies/cve-2026-124194-outlook-ntlm-hash-leak.svg)
+
 ## CVE-2026-124079
 > rConfig Core 8.0.0 before 8.2.19 and rConfig Pro before 8.4.1 contain a deserialization of untrusted data vulnerability that allows unauthenticated network attackers to execute arbitrary code by pushing a crafted serialized job onto the Redis-backed Laravel Horizon queue, which runs without authentication in affected deployments. Laravel&#x27;s CallQueuedHandler unserializes the job without class restrictions, allowing attackers to instantiate the existing App\\Jobs\\TaskDownloadRun class and invoke 
 
@@ -4935,6 +4945,8 @@ This vulnerability may allow remote attackers to cause a denial-of-service (D
 - [https://github.com/PatyManuCryBone/CVE-2026-123158-SSHole](https://github.com/PatyManuCryBone/CVE-2026-123158-SSHole) : ![starts](https://img.shields.io/github/stars/PatyManuCryBone/CVE-2026-123158-SSHole.svg) ![forks](https://img.shields.io/github/forks/PatyManuCryBone/CVE-2026-123158-SSHole.svg)
 
 - [https://github.com/araizcorp/CVE-2026-123158-SALTPHANTOM-SSH](https://github.com/araizcorp/CVE-2026-123158-SALTPHANTOM-SSH) : ![starts](https://img.shields.io/github/stars/araizcorp/CVE-2026-123158-SALTPHANTOM-SSH.svg) ![forks](https://img.shields.io/github/forks/araizcorp/CVE-2026-123158-SALTPHANTOM-SSH.svg)
+
+- [https://github.com/Fland0ru/CVE-2026-123158-Exploit](https://github.com/Fland0ru/CVE-2026-123158-Exploit) : ![starts](https://img.shields.io/github/stars/Fland0ru/CVE-2026-123158-Exploit.svg) ![forks](https://img.shields.io/github/forks/Fland0ru/CVE-2026-123158-Exploit.svg)
 
 ## CVE-2026-123039
 > The Gaia OS DynamicCLI daemon runs as root and listens on a world-writable local socket (/tmp/dynamic_socket) without authenticating connecting processes. An authenticated local user can send a command to the socket and have it executed as root.
@@ -15548,6 +15560,8 @@ This vulnerability is due to insufficient validation in the email parsing logic.
 - [https://github.com/fevar54/CVE-2026-76461-Detection-Kit-](https://github.com/fevar54/CVE-2026-76461-Detection-Kit-) : ![starts](https://img.shields.io/github/stars/fevar54/CVE-2026-76461-Detection-Kit-.svg) ![forks](https://img.shields.io/github/forks/fevar54/CVE-2026-76461-Detection-Kit-.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-76461](https://github.com/ashrafzaryouh/CVE-2026-76461) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-76461.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-76461.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-76461](https://github.com/achrafzaryouh/CVE-2026-76461) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-76461.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-76461.svg)
 
 ## CVE-2026-76460
  A vulnerability in an API of Cisco Identity Services Engine (ISE) could allow an unauthenticated, remote attacker to bypass authentication.
@@ -37235,6 +37249,8 @@ The specific flaw exists within the handling of the allowed commands list. The i
 - [https://github.com/yym8538/CVE-2026-5027](https://github.com/yym8538/CVE-2026-5027) : ![starts](https://img.shields.io/github/stars/yym8538/CVE-2026-5027.svg) ![forks](https://img.shields.io/github/forks/yym8538/CVE-2026-5027.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-5027](https://github.com/ashrafzaryouh/CVE-2026-5027) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-5027.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-5027.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-5027](https://github.com/achrafzaryouh/CVE-2026-5027) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-5027.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-5027.svg)
 
 ## CVE-2026-5006
  A vulnerability was identified in HashiCorp Vault and Vault Enterprise (“Vault”) such that an authenticated attacker may manipulate an identity value referenced by a templated policy path to gain unintended access to Vault paths.

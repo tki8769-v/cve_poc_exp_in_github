@@ -7890,6 +7890,10 @@ This issue affects Apache Dubbo 2.7.x version 2.7.21 and prior versions; Apache 
 
 - [https://github.com/hello4r1end/patch_CVE-2023-22809](https://github.com/hello4r1end/patch_CVE-2023-22809) : ![starts](https://img.shields.io/github/stars/hello4r1end/patch_CVE-2023-22809.svg) ![forks](https://img.shields.io/github/forks/hello4r1end/patch_CVE-2023-22809.svg)
 
+- [https://github.com/CKevens/CVE-2023-22809-sudo-POC](https://github.com/CKevens/CVE-2023-22809-sudo-POC) : ![starts](https://img.shields.io/github/stars/CKevens/CVE-2023-22809-sudo-POC.svg) ![forks](https://img.shields.io/github/forks/CKevens/CVE-2023-22809-sudo-POC.svg)
+
+- [https://github.com/s3mPr1linux/SUDO-privilege-escalation](https://github.com/s3mPr1linux/SUDO-privilege-escalation) : ![starts](https://img.shields.io/github/stars/s3mPr1linux/SUDO-privilege-escalation.svg) ![forks](https://img.shields.io/github/forks/s3mPr1linux/SUDO-privilege-escalation.svg)
+
 ## CVE-2023-22622
  WordPress through 6.1.1 depends on unpredictable client visits to cause wp-cron.php execution and the resulting security updates, and the source code describes "the scenario where a site may not receive enough visits to execute scheduled tasks in a timely manner," but neither the installation guide nor the security guide mentions this default behavior, or alerts the user about security risks on installations with very few visits.
 
@@ -10879,6 +10883,8 @@ The protection bypass vulnerability in DLP for Windows 11.9.x is addressed in ve
 - [https://github.com/btar1gan/exploit_CVE-2023-0297](https://github.com/btar1gan/exploit_CVE-2023-0297) : ![starts](https://img.shields.io/github/stars/btar1gan/exploit_CVE-2023-0297.svg) ![forks](https://img.shields.io/github/forks/btar1gan/exploit_CVE-2023-0297.svg)
 
 - [https://github.com/ferralon-demo/pyload-js2py-rce](https://github.com/ferralon-demo/pyload-js2py-rce) : ![starts](https://img.shields.io/github/stars/ferralon-demo/pyload-js2py-rce.svg) ![forks](https://img.shields.io/github/forks/ferralon-demo/pyload-js2py-rce.svg)
+
+- [https://github.com/tar1gan/exploit_CVE-2023-0297](https://github.com/tar1gan/exploit_CVE-2023-0297) : ![starts](https://img.shields.io/github/stars/tar1gan/exploit_CVE-2023-0297.svg) ![forks](https://img.shields.io/github/forks/tar1gan/exploit_CVE-2023-0297.svg)
 
 ## CVE-2023-0286
 > There is a type confusion vulnerability relating to X.400 address processing

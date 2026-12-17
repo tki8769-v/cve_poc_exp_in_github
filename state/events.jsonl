@@ -17489,3 +17489,17 @@
 {"cve_id": "CVE-2026-27876", "ts": "2026-12-17T12:10:24Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-27876"}
 {"cve_id": "CVE-2026-111760", "ts": "2026-12-17T12:11:29Z", "type": "new_poc", "url": "https://github.com/mxxnknght/cve-2026-111760-git-submodule-symlink-rce"}
 {"cve_id": "CVE-2026-119948", "ts": "2026-12-17T12:14:30Z", "type": "new_poc", "url": "https://github.com/1337or420/cve-2026-119948-windows-ad-rce"}
+{"cve_id": "CVE-2026-135657", "ts": "2026-12-17T12:17:02Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136885", "ts": "2026-12-17T12:18:06Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-137103", "ts": "2026-12-17T12:18:11Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-145930", "ts": "2026-12-17T12:24:32Z", "type": "new_poc", "url": "https://github.com/suominen/CVE-2026-145930"}
+{"cve_id": "CVE-2026-147577", "ts": "2026-12-17T12:24:33Z", "type": "new_poc", "url": "https://github.com/Fland0ru/CVE-2026-147577-Exploit"}
+{"cve_id": "CVE-2026-145693", "ts": "2026-12-17T12:24:34Z", "type": "new_poc", "url": "https://github.com/Fland0ru/CVE-2026-145693-Exploit"}
+{"cve_id": "CVE-2026-123158", "ts": "2026-12-17T12:24:36Z", "type": "new_poc", "url": "https://github.com/Fland0ru/CVE-2026-123158-Exploit"}
+{"cve_id": "CVE-2023-22809", "ts": "2026-12-17T12:27:54Z", "type": "new_poc", "url": "https://github.com/CKevens/CVE-2023-22809-sudo-POC"}
+{"cve_id": "CVE-2023-22809", "ts": "2026-12-17T12:27:54Z", "type": "new_poc", "url": "https://github.com/s3mPr1linux/SUDO-privilege-escalation"}
+{"cve_id": "CVE-2026-5027", "ts": "2026-12-17T12:30:42Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-5027"}
+{"cve_id": "CVE-2023-0297", "ts": "2026-12-17T12:30:49Z", "type": "new_poc", "url": "https://github.com/tar1gan/exploit_CVE-2023-0297"}
+{"cve_id": "CVE-2026-124194", "ts": "2026-12-17T12:32:53Z", "type": "new_poc", "url": "https://github.com/Starla4u/CVE-2026-124194-poc"}
+{"cve_id": "CVE-2026-124194", "ts": "2026-12-17T12:32:53Z", "type": "new_poc", "url": "https://github.com/zyntechnologies/cve-2026-124194-outlook-ntlm-hash-leak"}
+{"cve_id": "CVE-2026-76461", "ts": "2026-12-17T12:33:43Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-76461"}
