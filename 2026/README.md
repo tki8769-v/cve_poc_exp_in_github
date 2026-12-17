@@ -961,6 +961,8 @@ For example, five AH tunnel st
 
 - [https://github.com/K3ysTr0K3R/CVE-2026-142748](https://github.com/K3ysTr0K3R/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/K3ysTr0K3R/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/K3ysTr0K3R/CVE-2026-142748.svg)
 
+- [https://github.com/marcusvinisantos/CVE-2026-142748-NemesIIS-Exploit](https://github.com/marcusvinisantos/CVE-2026-142748-NemesIIS-Exploit) : ![starts](https://img.shields.io/github/stars/marcusvinisantos/CVE-2026-142748-NemesIIS-Exploit.svg) ![forks](https://img.shields.io/github/forks/marcusvinisantos/CVE-2026-142748-NemesIIS-Exploit.svg)
+
 ## CVE-2026-142700
 
 - [https://github.com/vaibhav1466/CVE-2026-142700](https://github.com/vaibhav1466/CVE-2026-142700) : ![starts](https://img.shields.io/github/stars/vaibhav1466/CVE-2026-142700.svg) ![forks](https://img.shields.io/github/forks/vaibhav1466/CVE-2026-142700.svg)
@@ -1257,6 +1259,7 @@ Header field.
 - [https://github.com/muba76ma/cve-2026-139281-linux-ipv6-firewall-bypass](https://github.com/muba76ma/cve-2026-139281-linux-ipv6-firewall-bypass) : ![starts](https://img.shields.io/github/stars/muba76ma/cve-2026-139281-linux-ipv6-firewall-bypass.svg) ![forks](https://img.shields.io/github/forks/muba76ma/cve-2026-139281-linux-ipv6-firewall-bypass.svg)
 
 ## CVE-2026-138480
+> Improper Neutralization of Special Elements used in an SQL Command (&#x27;SQL Injection&#x27;) vulnerability in Booknetic Booknetic booknetic allows SQL Injection.This issue affects Booknetic: from n/a before 6.2.0.
 
 - [https://github.com/rxsklife/CVE-2026-138480](https://github.com/rxsklife/CVE-2026-138480) : ![starts](https://img.shields.io/github/stars/rxsklife/CVE-2026-138480.svg) ![forks](https://img.shields.io/github/forks/rxsklife/CVE-2026-138480.svg)
 
@@ -8905,6 +8908,8 @@ This issue has been fixed in version 2.5.
 - [https://github.com/AlbertoJAMA/albertojama.github.io](https://github.com/AlbertoJAMA/albertojama.github.io) : ![starts](https://img.shields.io/github/stars/AlbertoJAMA/albertojama.github.io.svg) ![forks](https://img.shields.io/github/forks/AlbertoJAMA/albertojama.github.io.svg)
 
 - [https://github.com/zarguell/php2shell-scanner](https://github.com/zarguell/php2shell-scanner) : ![starts](https://img.shields.io/github/stars/zarguell/php2shell-scanner.svg) ![forks](https://img.shields.io/github/forks/zarguell/php2shell-scanner.svg)
+
+- [https://github.com/marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit](https://github.com/marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit) : ![starts](https://img.shields.io/github/stars/marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit.svg) ![forks](https://img.shields.io/github/forks/marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit.svg)
 
 ## CVE-2026-109566
 > Rapyd Admin from 9.0.0 before 9.20.0 contains a hard-coded credentials vulnerability that allows remote unauthenticated attackers to gain super-admin access through an AuthSeeder-created admin@laravel account with password admin. The account is seeded by the setup installer and silently re-created on every rpd:make run, letting attackers log in as a global super admin bypassing per-record authorization and tenant scoping.

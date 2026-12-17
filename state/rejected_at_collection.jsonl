@@ -5212,3 +5212,5 @@
 {"cve_id": "CVE-2026-2222", "reason": "prefix_conflict_evidenced", "ts": "2026-12-17T01:56:43Z", "url": "https://github.com/LucasVanHaaren/CVE-2026-22226", "url_ids": ["CVE-2026-22226"]}
 {"cve_id": "CVE-2026-6925", "reason": "prefix_conflict_evidenced", "ts": "2026-12-17T02:16:37Z", "url": "https://github.com/CompleteTech-Security/flowise-cve-2026-69254-check", "url_ids": ["CVE-2026-69254"]}
 {"cve_id": "CVE-2026-2586", "reason": "prefix_conflict_evidenced", "ts": "2026-12-17T02:22:36Z", "url": "https://github.com/partywavesec/CVE-2026-25860", "url_ids": ["CVE-2026-25860"]}
+{"cve_id": "CVE-2026-12400", "reason": "prefix_conflict_evidenced", "ts": "2026-12-17T02:32:57Z", "url": "https://github.com/fixedbyreboot/CVE-2026-124002-POC", "url_ids": ["CVE-2026-124002"]}
+{"cve_id": "CVE-2022-2586", "reason": "prefix_conflict_evidenced", "ts": "2026-12-17T02:40:59Z", "url": "https://github.com/neverendingsupport/angularjs-poc-cve-2022-25869", "url_ids": ["CVE-2022-25869"]}

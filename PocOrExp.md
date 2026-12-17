@@ -962,6 +962,8 @@ For example, five AH tunnel st
 
 - [https://github.com/K3ysTr0K3R/CVE-2026-142748](https://github.com/K3ysTr0K3R/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/K3ysTr0K3R/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/K3ysTr0K3R/CVE-2026-142748.svg)
 
+- [https://github.com/marcusvinisantos/CVE-2026-142748-NemesIIS-Exploit](https://github.com/marcusvinisantos/CVE-2026-142748-NemesIIS-Exploit) : ![starts](https://img.shields.io/github/stars/marcusvinisantos/CVE-2026-142748-NemesIIS-Exploit.svg) ![forks](https://img.shields.io/github/forks/marcusvinisantos/CVE-2026-142748-NemesIIS-Exploit.svg)
+
 ## CVE-2026-142700
 
 - [https://github.com/vaibhav1466/CVE-2026-142700](https://github.com/vaibhav1466/CVE-2026-142700) : ![starts](https://img.shields.io/github/stars/vaibhav1466/CVE-2026-142700.svg) ![forks](https://img.shields.io/github/forks/vaibhav1466/CVE-2026-142700.svg)
@@ -1258,6 +1260,7 @@ Header field.
 - [https://github.com/muba76ma/cve-2026-139281-linux-ipv6-firewall-bypass](https://github.com/muba76ma/cve-2026-139281-linux-ipv6-firewall-bypass) : ![starts](https://img.shields.io/github/stars/muba76ma/cve-2026-139281-linux-ipv6-firewall-bypass.svg) ![forks](https://img.shields.io/github/forks/muba76ma/cve-2026-139281-linux-ipv6-firewall-bypass.svg)
 
 ## CVE-2026-138480
+> Improper Neutralization of Special Elements used in an SQL Command (&#x27;SQL Injection&#x27;) vulnerability in Booknetic Booknetic booknetic allows SQL Injection.This issue affects Booknetic: from n/a before 6.2.0.
 
 - [https://github.com/rxsklife/CVE-2026-138480](https://github.com/rxsklife/CVE-2026-138480) : ![starts](https://img.shields.io/github/stars/rxsklife/CVE-2026-138480.svg) ![forks](https://img.shields.io/github/forks/rxsklife/CVE-2026-138480.svg)
 
@@ -8906,6 +8909,8 @@ This issue has been fixed in version 2.5.
 - [https://github.com/AlbertoJAMA/albertojama.github.io](https://github.com/AlbertoJAMA/albertojama.github.io) : ![starts](https://img.shields.io/github/stars/AlbertoJAMA/albertojama.github.io.svg) ![forks](https://img.shields.io/github/forks/AlbertoJAMA/albertojama.github.io.svg)
 
 - [https://github.com/zarguell/php2shell-scanner](https://github.com/zarguell/php2shell-scanner) : ![starts](https://img.shields.io/github/stars/zarguell/php2shell-scanner.svg) ![forks](https://img.shields.io/github/forks/zarguell/php2shell-scanner.svg)
+
+- [https://github.com/marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit](https://github.com/marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit) : ![starts](https://img.shields.io/github/stars/marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit.svg) ![forks](https://img.shields.io/github/forks/marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit.svg)
 
 ## CVE-2026-109566
 > Rapyd Admin from 9.0.0 before 9.20.0 contains a hard-coded credentials vulnerability that allows remote unauthenticated attackers to gain super-admin access through an AuthSeeder-created admin@laravel account with password admin. The account is seeded by the setup installer and silently re-created on every rpd:make run, letting attackers log in as a global super admin bypassing per-record authorization and tenant scoping.
@@ -81667,6 +81672,8 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 
 - [https://github.com/btar1gan/exploit_CVE-2022-35914](https://github.com/btar1gan/exploit_CVE-2022-35914) : ![starts](https://img.shields.io/github/stars/btar1gan/exploit_CVE-2022-35914.svg) ![forks](https://img.shields.io/github/forks/btar1gan/exploit_CVE-2022-35914.svg)
 
+- [https://github.com/tar1gan/exploit_CVE-2022-35914](https://github.com/tar1gan/exploit_CVE-2022-35914) : ![starts](https://img.shields.io/github/stars/tar1gan/exploit_CVE-2022-35914.svg) ![forks](https://img.shields.io/github/forks/tar1gan/exploit_CVE-2022-35914.svg)
+
 ## CVE-2022-35899
  There is an unquoted service path in ASUSTeK Aura Ready Game SDK service (GameSDK.exe) 1.0.0.4. This might allow a local user to escalate privileges by creating a %PROGRAMFILES(X86)%\ASUS\GameSDK.exe file.
 
@@ -92589,6 +92596,8 @@ UPDATE August 10, 2021: Microsoft has completed the investigation and has releas
  Libgcrypt before 1.8.8 and 1.9.x before 1.9.3 mishandles ElGamal encryption because it lacks exponent blinding to address a side-channel attack against mpi_powm, and the window size is not chosen appropriately. This, for example, affects use of ElGamal in OpenPGP.
 
 - [https://github.com/IBM/PGP-client-checker-CVE-2021-33560](https://github.com/IBM/PGP-client-checker-CVE-2021-33560) : ![starts](https://img.shields.io/github/stars/IBM/PGP-client-checker-CVE-2021-33560.svg) ![forks](https://img.shields.io/github/forks/IBM/PGP-client-checker-CVE-2021-33560.svg)
+
+- [https://github.com/IBM-Labs/PGP-client-checker-CVE-2021-33560](https://github.com/IBM-Labs/PGP-client-checker-CVE-2021-33560) : ![starts](https://img.shields.io/github/stars/IBM-Labs/PGP-client-checker-CVE-2021-33560.svg) ![forks](https://img.shields.io/github/forks/IBM-Labs/PGP-client-checker-CVE-2021-33560.svg)
 
 ## CVE-2021-33558
  Boa 0.94.13 allows remote attackers to obtain sensitive information via a misconfiguration involving backup.html, preview.html, js/log.js, log.html, email.html, online-users.html, and config.js. NOTE: multiple third parties report that this is a site-specific issue because those files are not part of Boa.

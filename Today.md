@@ -3,9 +3,18 @@
 
 - [https://github.com/achrafzaryouh/CVE-2017-0144](https://github.com/achrafzaryouh/CVE-2017-0144) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2017-0144.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2017-0144.svg)
 
+## CVE-2021-33560
+> Libgcrypt before 1.8.8 and 1.9.x before 1.9.3 mishandles ElGamal encryption because it lacks exponent blinding to address a side-channel attack against mpi_powm, and the window size is not chosen appropriately. This, for example, affects use of ElGamal in OpenPGP.
+
+- [https://github.com/IBM-Labs/PGP-client-checker-CVE-2021-33560](https://github.com/IBM-Labs/PGP-client-checker-CVE-2021-33560) : ![starts](https://img.shields.io/github/stars/IBM-Labs/PGP-client-checker-CVE-2021-33560.svg) ![forks](https://img.shields.io/github/forks/IBM-Labs/PGP-client-checker-CVE-2021-33560.svg)
+
 ## CVE-2021-44228
 
 - [https://github.com/s-papanya/Log4j-Demo](https://github.com/s-papanya/Log4j-Demo) : ![starts](https://img.shields.io/github/stars/s-papanya/Log4j-Demo.svg) ![forks](https://img.shields.io/github/forks/s-papanya/Log4j-Demo.svg)
+
+## CVE-2022-35914
+
+- [https://github.com/tar1gan/exploit_CVE-2022-35914](https://github.com/tar1gan/exploit_CVE-2022-35914) : ![starts](https://img.shields.io/github/stars/tar1gan/exploit_CVE-2022-35914.svg) ![forks](https://img.shields.io/github/forks/tar1gan/exploit_CVE-2022-35914.svg)
 
 ## CVE-2023-24329
 > An issue in the urllib.parse component of Python before 3.11.4 allows attackers to bypass blocklisting methods by supplying a URL that starts with blank characters.
@@ -23,6 +32,11 @@
 ## CVE-2025-68645
 
 - [https://github.com/achrafzaryouh/CVE-2025-68645](https://github.com/achrafzaryouh/CVE-2025-68645) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2025-68645.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2025-68645.svg)
+
+## CVE-2026-109618
+> PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling of the request. Some contexts may not properly account for this scenario and leave request memory in an uninitialized state before performing an allocation. The subsequent request cleanup procedure may read or branch on this memory. Multiple OOM strategies can consistently trigger this condition and lead to remote code execution (RCE).
+
+- [https://github.com/marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit](https://github.com/marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit) : ![starts](https://img.shields.io/github/stars/marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit.svg) ![forks](https://img.shields.io/github/forks/marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit.svg)
 
 ## CVE-2026-123890
 > VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service.
@@ -42,6 +56,7 @@ Telco Cloud Platform 3.0, 4.x, 5.0.x, 5.1.x, 5.2 and Telco Cloud Infrastructure 
 ## CVE-2026-142748
 
 - [https://github.com/K3ysTr0K3R/CVE-2026-142748](https://github.com/K3ysTr0K3R/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/K3ysTr0K3R/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/K3ysTr0K3R/CVE-2026-142748.svg)
+- [https://github.com/marcusvinisantos/CVE-2026-142748-NemesIIS-Exploit](https://github.com/marcusvinisantos/CVE-2026-142748-NemesIIS-Exploit) : ![starts](https://img.shields.io/github/stars/marcusvinisantos/CVE-2026-142748-NemesIIS-Exploit.svg) ![forks](https://img.shields.io/github/forks/marcusvinisantos/CVE-2026-142748-NemesIIS-Exploit.svg)
 
 ## CVE-2026-15976
 

@@ -17440,3 +17440,9 @@
 {"cve_id": "CVE-2021-44228", "ts": "2026-12-17T02:13:52Z", "type": "new_poc", "url": "https://github.com/s-papanya/Log4j-Demo"}
 {"cve_id": "CVE-2026-38945", "ts": "2026-12-17T02:22:42Z", "type": "new_poc", "url": "https://github.com/Var-Group-Iberia/CVE-2026-38945"}
 {"cve_id": "CVE-2025-68645", "ts": "2026-12-17T02:23:49Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2025-68645"}
+{"cve_id": "CVE-2026-136885", "ts": "2026-12-17T02:29:07Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-137103", "ts": "2026-12-17T02:29:10Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-17T02:31:45Z", "type": "new_poc", "url": "https://github.com/marcusvinisantos/CVE-2026-142748-NemesIIS-Exploit"}
+{"cve_id": "CVE-2026-109618", "ts": "2026-12-17T02:31:45Z", "type": "new_poc", "url": "https://github.com/marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit"}
+{"cve_id": "CVE-2021-33560", "ts": "2026-12-17T02:32:23Z", "type": "new_poc", "url": "https://github.com/IBM-Labs/PGP-client-checker-CVE-2021-33560"}
+{"cve_id": "CVE-2022-35914", "ts": "2026-12-17T02:40:06Z", "type": "new_poc", "url": "https://github.com/tar1gan/exploit_CVE-2022-35914"}
