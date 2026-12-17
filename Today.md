@@ -63,6 +63,11 @@
 
 - [https://github.com/marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit](https://github.com/marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit) : ![starts](https://img.shields.io/github/stars/marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit.svg) ![forks](https://img.shields.io/github/forks/marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit.svg)
 
+## CVE-2026-111760
+> Git is a fast, scalable, distributed revision control system with an unusually rich command set that provides both high-level operations and full access to internals. Prior to 2.50.2, 2.51.3, 2.52.1, 2.53.1, 2.54.1, 2.55.1, and 2.56.1, an attacker-controlled repository hosted by the attacker rather than on a normal forge site can exploit git clone --recurse-submodules by causing Git to overwrite a submodule gitfile with a symbolic link. The symbolic link can point to a directory containing attac
+
+- [https://github.com/mxxnknght/cve-2026-111760-git-submodule-symlink-rce](https://github.com/mxxnknght/cve-2026-111760-git-submodule-symlink-rce) : ![starts](https://img.shields.io/github/stars/mxxnknght/cve-2026-111760-git-submodule-symlink-rce.svg) ![forks](https://img.shields.io/github/forks/mxxnknght/cve-2026-111760-git-submodule-symlink-rce.svg)
+
 ## CVE-2026-112445
 
 - [https://github.com/andrewschreiber/uscwoap](https://github.com/andrewschreiber/uscwoap) : ![starts](https://img.shields.io/github/stars/andrewschreiber/uscwoap.svg) ![forks](https://img.shields.io/github/forks/andrewschreiber/uscwoap.svg)
@@ -74,6 +79,10 @@
 ## CVE-2026-115487
 
 - [https://github.com/foxcornlab/mcp-toolbox-scanner](https://github.com/foxcornlab/mcp-toolbox-scanner) : ![starts](https://img.shields.io/github/stars/foxcornlab/mcp-toolbox-scanner.svg) ![forks](https://img.shields.io/github/forks/foxcornlab/mcp-toolbox-scanner.svg)
+
+## CVE-2026-119948
+
+- [https://github.com/1337or420/cve-2026-119948-windows-ad-rce](https://github.com/1337or420/cve-2026-119948-windows-ad-rce) : ![starts](https://img.shields.io/github/stars/1337or420/cve-2026-119948-windows-ad-rce.svg) ![forks](https://img.shields.io/github/forks/1337or420/cve-2026-119948-windows-ad-rce.svg)
 
 ## CVE-2026-123890
 > VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service.
@@ -152,8 +161,10 @@ let&#x27;s disallow
 
 ## CVE-2026-145930
 
+- [https://github.com/AwesomeHyper/CVE-2026-145930](https://github.com/AwesomeHyper/CVE-2026-145930) : ![starts](https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-145930.svg) ![forks](https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-145930.svg)
 - [https://github.com/achrafzaryouh/CVE-2026-145930](https://github.com/achrafzaryouh/CVE-2026-145930) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-145930.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-145930.svg)
 - [https://github.com/davidwkr/CVE-2026-145930](https://github.com/davidwkr/CVE-2026-145930) : ![starts](https://img.shields.io/github/stars/davidwkr/CVE-2026-145930.svg) ![forks](https://img.shields.io/github/forks/davidwkr/CVE-2026-145930.svg)
+- [https://github.com/sweetpotatohack/CVE-2026-145930](https://github.com/sweetpotatohack/CVE-2026-145930) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-145930.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-145930.svg)
 
 ## CVE-2026-146431
 
@@ -171,6 +182,17 @@ let&#x27;s disallow
 ## CVE-2026-20961
 
 - [https://github.com/Fland0ru/CVE-2026-20961-Exploit](https://github.com/Fland0ru/CVE-2026-20961-Exploit) : ![starts](https://img.shields.io/github/stars/Fland0ru/CVE-2026-20961-Exploit.svg) ![forks](https://img.shields.io/github/forks/Fland0ru/CVE-2026-20961-Exploit.svg)
+
+## CVE-2026-27876
+> A chained attack via SQL Expressions and a Grafana Enterprise plugin can lead to a remote arbitrary code execution impact (RCE). This is enabled by a feature in Grafana (OSS), so all users are always recommended to update to avoid future attack vectors going this path.
+
+Only instances with the sqlExpressions feature toggle enabled are vulnerable.
+
+Only instances in the following version ranges are affected:
+
+- 11.6.0 (inclusive) to 11.6.14 (exclusive): 11.6.14 has the fix. 11.5 and below are not
+
+- [https://github.com/achrafzaryouh/CVE-2026-27876](https://github.com/achrafzaryouh/CVE-2026-27876) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-27876.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-27876.svg)
 
 ## CVE-2026-38945
 

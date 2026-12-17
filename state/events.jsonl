@@ -17481,3 +17481,11 @@
 {"cve_id": "CVE-2026-99999", "ts": "2026-12-17T11:46:48Z", "type": "new_poc", "url": "https://github.com/zakinko/kpatch-rocky-cve-2026-99999"}
 {"cve_id": "CVE-2025-64446", "ts": "2026-12-17T11:48:14Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2025-64446"}
 {"cve_id": "CVE-2023-1454", "ts": "2026-12-17T11:51:16Z", "type": "new_poc", "url": "https://github.com/CKevens/CVE-2023-1454-EXP"}
+{"cve_id": "CVE-2026-135657", "ts": "2026-12-17T11:57:37Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136885", "ts": "2026-12-17T11:58:41Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-137103", "ts": "2026-12-17T11:58:46Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-145930", "ts": "2026-12-17T12:05:07Z", "type": "new_poc", "url": "https://github.com/AwesomeHyper/CVE-2026-145930"}
+{"cve_id": "CVE-2026-145930", "ts": "2026-12-17T12:05:09Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-145930"}
+{"cve_id": "CVE-2026-27876", "ts": "2026-12-17T12:10:24Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-27876"}
+{"cve_id": "CVE-2026-111760", "ts": "2026-12-17T12:11:29Z", "type": "new_poc", "url": "https://github.com/mxxnknght/cve-2026-111760-git-submodule-symlink-rce"}
+{"cve_id": "CVE-2026-119948", "ts": "2026-12-17T12:14:30Z", "type": "new_poc", "url": "https://github.com/1337or420/cve-2026-119948-windows-ad-rce"}
