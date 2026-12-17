@@ -17577,3 +17577,13 @@
 {"cve_id": "CVE-2026-145930", "ts": "2026-12-17T18:36:40Z", "type": "new_poc", "url": "https://github.com/guanting112/ubuntu-dirty-wrap-fix"}
 {"cve_id": "CVE-2026-142748", "ts": "2026-12-17T18:36:40Z", "type": "new_poc", "url": "https://github.com/KonjikiNoYami1991/NemesIIS-Mitigation-Playbook"}
 {"cve_id": "CVE-2014-6271", "ts": "2026-12-17T18:41:37Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2014-6271"}
+{"cve_id": "CVE-2026-135657", "ts": "2026-12-17T18:47:49Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136885", "ts": "2026-12-17T18:48:28Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-137103", "ts": "2026-12-17T18:48:32Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135657", "ts": "2026-12-17T18:53:26Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136885", "ts": "2026-12-17T18:54:05Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-137103", "ts": "2026-12-17T18:54:09Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2024-46886", "ts": "2026-12-17T18:58:42Z", "type": "new_poc", "url": "https://github.com/F13eldbus/Do_Reconhecimento-ao-impacto"}
+{"cve_id": "CVE-2024-39091", "ts": "2026-12-17T18:58:57Z", "type": "new_poc", "url": "https://github.com/robot00f/MIPC-Camera-Audit"}
+{"cve_id": "CVE-2026-98432", "ts": "2026-12-17T19:03:51Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-98432"}
+{"cve_id": "CVE-2026-98432", "ts": "2026-12-17T19:03:54Z", "type": "new_poc", "url": "https://github.com/vanpersiexp/cve-2026-98432-linux-tcp-uaf"}

@@ -46,6 +46,14 @@
 
 - [https://github.com/Lenoired/RootMyA52S](https://github.com/Lenoired/RootMyA52S) : ![starts](https://img.shields.io/github/stars/Lenoired/RootMyA52S.svg) ![forks](https://img.shields.io/github/forks/Lenoired/RootMyA52S.svg)
 
+## CVE-2024-39091
+
+- [https://github.com/robot00f/MIPC-Camera-Audit](https://github.com/robot00f/MIPC-Camera-Audit) : ![starts](https://img.shields.io/github/stars/robot00f/MIPC-Camera-Audit.svg) ![forks](https://img.shields.io/github/forks/robot00f/MIPC-Camera-Audit.svg)
+
+## CVE-2024-46886
+
+- [https://github.com/F13eldbus/Do_Reconhecimento-ao-impacto](https://github.com/F13eldbus/Do_Reconhecimento-ao-impacto) : ![starts](https://img.shields.io/github/stars/F13eldbus/Do_Reconhecimento-ao-impacto.svg) ![forks](https://img.shields.io/github/forks/F13eldbus/Do_Reconhecimento-ao-impacto.svg)
+
 ## CVE-2024-58258
 
 - [https://github.com/mrserializer/CVE-2024-58258](https://github.com/mrserializer/CVE-2024-58258) : ![starts](https://img.shields.io/github/stars/mrserializer/CVE-2024-58258.svg) ![forks](https://img.shields.io/github/forks/mrserializer/CVE-2024-58258.svg)
@@ -660,6 +668,8 @@ request socket, and send a SYNACK from tcp_check_req().
 tcp_v4_send_synack() and inet_csk_route_req() read ireq-&gt;ireq_opt
 under rcu_read_lock() only, and ip_build_and_send_pkt() a
 
+- [https://github.com/achrafzaryouh/CVE-2026-98432](https://github.com/achrafzaryouh/CVE-2026-98432) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-98432.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-98432.svg)
+- [https://github.com/vanpersiexp/cve-2026-98432-linux-tcp-uaf](https://github.com/vanpersiexp/cve-2026-98432-linux-tcp-uaf) : ![starts](https://img.shields.io/github/stars/vanpersiexp/cve-2026-98432-linux-tcp-uaf.svg) ![forks](https://img.shields.io/github/forks/vanpersiexp/cve-2026-98432-linux-tcp-uaf.svg)
 - [https://github.com/zakinko/kpatch-cve-2026-98432](https://github.com/zakinko/kpatch-cve-2026-98432) : ![starts](https://img.shields.io/github/stars/zakinko/kpatch-cve-2026-98432.svg) ![forks](https://img.shields.io/github/forks/zakinko/kpatch-cve-2026-98432.svg)
 
 ## CVE-2026-99235

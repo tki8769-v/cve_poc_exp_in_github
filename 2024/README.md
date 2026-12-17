@@ -2125,6 +2125,10 @@ Users are recommended to upgrade to version 2.14.0 or later, which fixes the iss
 
 - [https://github.com/xsshk/CVE-2024-46981](https://github.com/xsshk/CVE-2024-46981) : ![starts](https://img.shields.io/github/stars/xsshk/CVE-2024-46981.svg) ![forks](https://img.shields.io/github/forks/xsshk/CVE-2024-46981.svg)
 
+## CVE-2024-46886
+
+- [https://github.com/F13eldbus/Do_Reconhecimento-ao-impacto](https://github.com/F13eldbus/Do_Reconhecimento-ao-impacto) : ![starts](https://img.shields.io/github/stars/F13eldbus/Do_Reconhecimento-ao-impacto.svg) ![forks](https://img.shields.io/github/forks/F13eldbus/Do_Reconhecimento-ao-impacto.svg)
+
 ## CVE-2024-46879
  A Reflected Cross-Site Scripting (XSS) vulnerability exists in the POST request data zipPath of tiki-admin_system.php in Tiki version 21.2. This vulnerability allows attackers to execute arbitrary JavaScript code via a crafted payload, leading to potential access to sensitive information or unauthorized actions.
 
@@ -3508,6 +3512,10 @@ Users are recommended to upgrade to version 2.4.60, which fixes this issue.
  idccms v1.35 was discovered to contain a Cross-Site Request Forgery (CSRF) via admin/info_deal.php?mudi=rev&nohrefStr=close.
 
 - [https://github.com/phtcloud-dev/CVE-2024-39199](https://github.com/phtcloud-dev/CVE-2024-39199) : ![starts](https://img.shields.io/github/stars/phtcloud-dev/CVE-2024-39199.svg) ![forks](https://img.shields.io/github/forks/phtcloud-dev/CVE-2024-39199.svg)
+
+## CVE-2024-39091
+
+- [https://github.com/robot00f/MIPC-Camera-Audit](https://github.com/robot00f/MIPC-Camera-Audit) : ![starts](https://img.shields.io/github/stars/robot00f/MIPC-Camera-Audit.svg) ![forks](https://img.shields.io/github/forks/robot00f/MIPC-Camera-Audit.svg)
 
 ## CVE-2024-39090
  The PHPGurukul Online Shopping Portal Project version 2.0 contains a vulnerability that allows Cross-Site Request Forgery (CSRF) to lead to Stored Cross-Site Scripting (XSS). An attacker can exploit this vulnerability to execute arbitrary JavaScript code in the context of a user's session, potentially leading to account takeover.

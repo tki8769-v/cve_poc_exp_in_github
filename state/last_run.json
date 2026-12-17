@@ -15,7 +15,7 @@
     },
     "clean_apply": {
       "affected_years": [],
-      "applied_at": "2026-12-17T18:46:59Z",
+      "applied_at": "2026-12-17T19:09:08Z",
       "applied_rejected": 0,
       "revoked_accepted": 0,
       "revoked_rejected": 0,
@@ -25,36 +25,32 @@
     "official_refs": {
       "accepted": 0,
       "candidates_total": 36500,
-      "kept_for_review": 2,
-      "meta_fetched": 2,
-      "patchlike_skipped": 27,
+      "kept_for_review": 0,
+      "meta_fetched": 0,
+      "patchlike_skipped": 0,
       "pending_after": 0,
-      "pending_before": 29,
-      "pending_by_kind": {
-        "advisory": 23,
-        "patch": 4,
-        "poc": 2
-      },
+      "pending_before": 0,
+      "pending_by_kind": {},
       "pending_by_kind_after": {},
-      "processed": 2,
+      "processed": 0,
       "rejected_lead": 0,
-      "requests_used": 2,
+      "requests_used": 0,
       "stop_reason": null
     },
     "queue": {
       "due_by_priority": {
-        "0": 6498,
-        "5": 9181,
-        "8": 45296
+        "0": 6350,
+        "5": 9091,
+        "8": 45236
       },
-      "due_now": 60975,
-      "oldest_due": "2026-10-31T07:54:57Z",
+      "due_now": 60677,
+      "oldest_due": "2026-10-31T15:47:05Z",
       "oldest_due_by_priority": {
         "0": "2026-12-12T22:32:49Z",
-        "5": "2026-11-29T17:56:02Z",
-        "8": "2026-10-31T07:54:57Z"
+        "5": "2026-11-29T22:36:33Z",
+        "8": "2026-10-31T15:47:05Z"
       },
-      "tasks_total": 71021
+      "tasks_total": 71023
     },
     "recheck": {
       "conflict_evidenced": 166,
@@ -65,7 +61,7 @@
       "rule_version": "2"
     },
     "render": {
-      "changed_files": 5
+      "changed_files": 4
     },
     "repo_pushed": {
       "accepted_existing": 36,
@@ -87,33 +83,33 @@
       "windows_pending": 0
     },
     "repo_watch": {
-      "accepted_existing": 36,
+      "accepted_existing": 103,
       "blocked": 0,
       "complete": true,
       "cursor_advanced": true,
-      "cves_hit": 84,
+      "cves_hit": 86,
       "invalid_ids": 0,
       "needs_review": 14,
-      "new_relations": 67,
+      "new_relations": 2,
       "partial_days_dropped": 0,
       "partial_days_pending": 0,
       "rejected_at_collection": 0,
-      "repos_seen": 175,
+      "repos_seen": 176,
       "requests_used": 2,
       "warning": null,
       "window": "2026-12-17..2026-12-17"
     },
     "scan": {
-      "blocked": 1,
+      "blocked": 0,
       "budget_stopped": true,
       "incomplete": 0,
       "invalid_id_skipped": 0,
-      "needs_review": 12,
-      "new_relations": 1,
+      "needs_review": 9,
+      "new_relations": 2,
       "rejected_at_collection": 0,
-      "scanned": 299,
+      "scanned": 300,
       "scanned_by_priority": {
-        "0": 150,
+        "0": 151,
         "5": 90,
         "8": 60
       },
@@ -125,26 +121,26 @@
       "continuity_warning": true,
       "cves_seen": 780,
       "floor_tag": "cve_2026-09-24_0700Z",
-      "last_tag": "cve_2026-12-05_2000Z",
-      "new_tasks": 30,
-      "ref_candidates_added": 29,
+      "last_tag": "cve_2026-12-05_2200Z",
+      "new_tasks": 0,
+      "ref_candidates_added": 0,
       "rejected": 6,
       "releases_processed": 2,
       "releases_seen": 300
     },
     "timing": {
-      "backfill_conflicts": 18.92,
-      "backfill_queue": 0.184,
-      "clean_apply": 0.239,
-      "official_refs": 3.929,
-      "queue": 0.268,
-      "recheck": 0.15,
-      "render": 0.869,
-      "repo_pushed": 19.367,
-      "repo_watch": 34.091,
-      "scan": 568.748,
-      "sync": 670.895,
-      "verify": 0.583
+      "backfill_conflicts": 18.908,
+      "backfill_queue": 0.182,
+      "clean_apply": 0.234,
+      "official_refs": 0.149,
+      "queue": 0.25,
+      "recheck": 0.149,
+      "render": 0.831,
+      "repo_pushed": 18.194,
+      "repo_watch": 25.007,
+      "scan": 570.03,
+      "sync": 682.517,
+      "verify": 0.539
     },
     "verify": {
       "downstream_checked": true,
@@ -153,5 +149,5 @@
       "problems": []
     }
   },
-  "ts": "2026-12-17T18:47:01Z"
+  "ts": "2026-12-17T19:09:10Z"
 }

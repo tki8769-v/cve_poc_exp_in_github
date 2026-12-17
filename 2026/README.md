@@ -11672,6 +11672,10 @@ under rcu_read_lock() only, and ip_build_and_send_pkt() a
 
 - [https://github.com/zakinko/kpatch-cve-2026-98432](https://github.com/zakinko/kpatch-cve-2026-98432) : ![starts](https://img.shields.io/github/stars/zakinko/kpatch-cve-2026-98432.svg) ![forks](https://img.shields.io/github/forks/zakinko/kpatch-cve-2026-98432.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-98432](https://github.com/achrafzaryouh/CVE-2026-98432) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-98432.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-98432.svg)
+
+- [https://github.com/vanpersiexp/cve-2026-98432-linux-tcp-uaf](https://github.com/vanpersiexp/cve-2026-98432-linux-tcp-uaf) : ![starts](https://img.shields.io/github/stars/vanpersiexp/cve-2026-98432-linux-tcp-uaf.svg) ![forks](https://img.shields.io/github/forks/vanpersiexp/cve-2026-98432-linux-tcp-uaf.svg)
+
 ## CVE-2026-98385
 > In the Linux kernel, the following vulnerability has been resolved:
 
