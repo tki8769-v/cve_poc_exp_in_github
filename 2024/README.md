@@ -12,6 +12,8 @@
 
 - [https://github.com/Web3-Serializer/CVE-2024-58258](https://github.com/Web3-Serializer/CVE-2024-58258) : ![starts](https://img.shields.io/github/stars/Web3-Serializer/CVE-2024-58258.svg) ![forks](https://img.shields.io/github/forks/Web3-Serializer/CVE-2024-58258.svg)
 
+- [https://github.com/mrserializer/CVE-2024-58258](https://github.com/mrserializer/CVE-2024-58258) : ![starts](https://img.shields.io/github/stars/mrserializer/CVE-2024-58258.svg) ![forks](https://img.shields.io/github/forks/mrserializer/CVE-2024-58258.svg)
+
 ## CVE-2024-58239
  In the Linux kernel, the following vulnerability has been resolved:
 

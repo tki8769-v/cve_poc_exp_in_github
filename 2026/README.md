@@ -959,11 +959,14 @@ For example, five AH tunnel st
 
 - [https://github.com/numoru-ia/nemesiis-iis-check](https://github.com/numoru-ia/nemesiis-iis-check) : ![starts](https://img.shields.io/github/stars/numoru-ia/nemesiis-iis-check.svg) ![forks](https://img.shields.io/github/forks/numoru-ia/nemesiis-iis-check.svg)
 
+- [https://github.com/K3ysTr0K3R/CVE-2026-142748](https://github.com/K3ysTr0K3R/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/K3ysTr0K3R/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/K3ysTr0K3R/CVE-2026-142748.svg)
+
 ## CVE-2026-142700
 
 - [https://github.com/vaibhav1466/CVE-2026-142700](https://github.com/vaibhav1466/CVE-2026-142700) : ![starts](https://img.shields.io/github/stars/vaibhav1466/CVE-2026-142700.svg) ![forks](https://img.shields.io/github/forks/vaibhav1466/CVE-2026-142700.svg)
 
 ## CVE-2026-142699
+> ModStartCMS before 10.2.0 contains a stored cross-site scripting vulnerability that allows unauthenticated attackers to upload unsanitized SVG files through the member_data/ueditor_guest endpoint. Attackers can upload SVGs with script elements or event handlers, then lure administrators to the public URL to run script with their session.
 
 - [https://github.com/vaibhav1466/CVE-2026-142699](https://github.com/vaibhav1466/CVE-2026-142699) : ![starts](https://img.shields.io/github/stars/vaibhav1466/CVE-2026-142699.svg) ![forks](https://img.shields.io/github/forks/vaibhav1466/CVE-2026-142699.svg)
 
@@ -1056,6 +1059,7 @@ For example, five AH tunnel st
 - [https://github.com/googlesky/CVE-2026-141468](https://github.com/googlesky/CVE-2026-141468) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-141468.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-141468.svg)
 
 ## CVE-2026-141416
+> Bootstrap is the most popular HTML, CSS, and JavaScript framework for developing responsive, mobile-first projects on the web. From version 6.0.0-alpha.1 until 6.0.0-alpha.2, the Bootstrap Datepicker data API accepts attacker-controlled data-bs-vcp-options or data-bs-config attributes that an application may preserve while sanitizing untrusted rich HTML with DOMPurify&#x27;s default configuration. The Datepicker decodes the JSON configuration and passes vcpOptions.layouts from js/src/datepicker.ts to
 
 - [https://github.com/googlesky/CVE-2026-141416](https://github.com/googlesky/CVE-2026-141416) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-141416.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-141416.svg)
 
@@ -1118,6 +1122,7 @@ For example, five AH tunnel st
 - [https://github.com/googlesky/CVE-2026-140240](https://github.com/googlesky/CVE-2026-140240) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-140240.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-140240.svg)
 
 ## CVE-2026-140239
+> node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, a PAX Global Extended Header containing linkpath can populate entry.linkpath on every entry returned by tar.Parser without a strict-mode warning. Direct tar.Parser or tar.list consumers that trust this value can create paths or symlinks outside their intended directory, resulting in arbitrary file read or write. Node-tar&#x27;s own tar.x and tar.extract operations are not affected because Unpack separately rejects an escaping
 
 - [https://github.com/googlesky/CVE-2026-140239](https://github.com/googlesky/CVE-2026-140239) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-140239.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-140239.svg)
 
@@ -1126,6 +1131,7 @@ For example, five AH tunnel st
 - [https://github.com/googlesky/CVE-2026-140238](https://github.com/googlesky/CVE-2026-140238) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-140238.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-140238.svg)
 
 ## CVE-2026-140235
+> node-tar is a tar archive manipulation library for Node.js. From 7.5.0 until 8.0.0, parseKV splits length-delimited PAX records on newline characters, so a newline inside a record value can drop the original field and turn a trailing fragment into a forged path, size, linkpath, or other entry attribute. Default extraction confines a forged path to the extraction root. When preservePaths is enabled, the forged path may instead be absolute or contain a parent-directory component. This issue is fix
 
 - [https://github.com/googlesky/CVE-2026-140235](https://github.com/googlesky/CVE-2026-140235) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-140235.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-140235.svg)
 
@@ -3281,6 +3287,8 @@ The specific flaw exists within the main IPC endpoint exposed by the RustDesk se
 
 - [https://github.com/Sable-Research/CVE-2026-131524-Private-Module](https://github.com/Sable-Research/CVE-2026-131524-Private-Module) : ![starts](https://img.shields.io/github/stars/Sable-Research/CVE-2026-131524-Private-Module.svg) ![forks](https://img.shields.io/github/forks/Sable-Research/CVE-2026-131524-Private-Module.svg)
 
+- [https://github.com/pjcampbe11/asaftd-vpn-detection](https://github.com/pjcampbe11/asaftd-vpn-detection) : ![starts](https://img.shields.io/github/stars/pjcampbe11/asaftd-vpn-detection.svg) ![forks](https://img.shields.io/github/forks/pjcampbe11/asaftd-vpn-detection.svg)
+
 ## CVE-2026-130848
 > Dolibarr ERP CRM through 24.0.3 contains a code injection vulnerability in Website::importWebSite() that allows website editors without PHP permission to execute code by importing templates. Attackers can import a template zip whose javascript.js.php contains PHP code, which the public javascript.js.php endpoint includes, executing code as the web server user.
 
@@ -3917,6 +3925,8 @@ The HTTP and FTP stream wrappers recognise URL schemes case-insensitively, but e
 - [https://github.com/bdziyi/CVE-2026-127507](https://github.com/bdziyi/CVE-2026-127507) : ![starts](https://img.shields.io/github/stars/bdziyi/CVE-2026-127507.svg) ![forks](https://img.shields.io/github/forks/bdziyi/CVE-2026-127507.svg)
 
 - [https://github.com/funwithscience-org/oracle24shell-checks](https://github.com/funwithscience-org/oracle24shell-checks) : ![starts](https://img.shields.io/github/stars/funwithscience-org/oracle24shell-checks.svg) ![forks](https://img.shields.io/github/forks/funwithscience-org/oracle24shell-checks.svg)
+
+- [https://github.com/duy-31/CVE-2026-127507](https://github.com/duy-31/CVE-2026-127507) : ![starts](https://img.shields.io/github/stars/duy-31/CVE-2026-127507.svg) ![forks](https://img.shields.io/github/forks/duy-31/CVE-2026-127507.svg)
 
 ## CVE-2026-127227
 
@@ -4599,6 +4609,8 @@ Telco Cloud Platform 3.0, 4.x, 5.0.x, 5.1.x, 5.2 and Telco Cloud Infrastructure 
 - [https://github.com/cveForge/CVE-2026-123890](https://github.com/cveForge/CVE-2026-123890) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-123890.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-123890.svg)
 
 - [https://github.com/mehmet-emir-eroglu/CVE-2026-123890](https://github.com/mehmet-emir-eroglu/CVE-2026-123890) : ![starts](https://img.shields.io/github/stars/mehmet-emir-eroglu/CVE-2026-123890.svg) ![forks](https://img.shields.io/github/forks/mehmet-emir-eroglu/CVE-2026-123890.svg)
+
+- [https://github.com/boryslavdeputat/vcenter-auth-bypass-cve-2026-123890](https://github.com/boryslavdeputat/vcenter-auth-bypass-cve-2026-123890) : ![starts](https://img.shields.io/github/stars/boryslavdeputat/vcenter-auth-bypass-cve-2026-123890.svg) ![forks](https://img.shields.io/github/forks/boryslavdeputat/vcenter-auth-bypass-cve-2026-123890.svg)
 
 ## CVE-2026-123886
 > Spring Data Elasticsearch replaces positional placeholders in string-based @Query methods with the method arguments before it evaluates SpEL expressions in the resulting query string.
@@ -11658,6 +11670,8 @@ but the node is still queued on tsk, which
 
 - [https://github.com/arpangl/CVE-2026-98260-poc-vivo-x300-pro](https://github.com/arpangl/CVE-2026-98260-poc-vivo-x300-pro) : ![starts](https://img.shields.io/github/stars/arpangl/CVE-2026-98260-poc-vivo-x300-pro.svg) ![forks](https://img.shields.io/github/forks/arpangl/CVE-2026-98260-poc-vivo-x300-pro.svg)
 
+- [https://github.com/cailuoli520/o3root](https://github.com/cailuoli520/o3root) : ![starts](https://img.shields.io/github/stars/cailuoli520/o3root.svg) ![forks](https://img.shields.io/github/forks/cailuoli520/o3root.svg)
+
 ## CVE-2026-98258
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -12626,6 +12640,11 @@ arbitrary code as LocalSystem.
 
 - [https://github.com/isukasanuj/CVE-2026-92744](https://github.com/isukasanuj/CVE-2026-92744) : ![starts](https://img.shields.io/github/stars/isukasanuj/CVE-2026-92744.svg) ![forks](https://img.shields.io/github/forks/isukasanuj/CVE-2026-92744.svg)
 
+## CVE-2026-92728
+> A heap out-of-bounds write flaw was found in GRUB2&#x27;s DNS response parser. In recv_hook() (grub-core/net/dns.c), the address array is allocated from the DNS answer count (ancount), but A/AAAA appends across CNAME-triggered reparses do not check that capacity. The power-of-two CNAME cycle detector can lag for non-power-of-two cycle periods, allowing naddresses to exceed ancount and write past the allocated heap buffer when GRUB performs DNS resolution during boot.
+
+- [https://github.com/aniziki/grub2boot](https://github.com/aniziki/grub2boot) : ![starts](https://img.shields.io/github/stars/aniziki/grub2boot.svg) ![forks](https://img.shields.io/github/forks/aniziki/grub2boot.svg)
+
 ## CVE-2026-92702
  Cocos AI is a confidential computing system for running AI workloads inside trusted execution environments. In versions up to and including 0.8.2, the intra-handshake attested TLS (aTLS) AMD SEV-SNP verification path does not enforce attestation freshness when the expected reportData value is nil, empty, or omitted, leaving the SEV-SNP policy ReportData unset so the verifier accepts unrelated or stale Evidence not bound to the current connection. A relying party that uses this path without an expected reportData as a trust or authorization decision can be induced to trust an unintended attestation context; a supplied non-empty reportData is still validated. The issue is fixed in version 0.9.0.
 
@@ -13141,6 +13160,10 @@ JGroupsEndpoint.createExchange(Message), which CamelJGroupsReceiver calls for ev
  Joomla Extension - OrdaSoft.com - Unauthenticated SQL Injection in OrdaSoft Joomla Gallery extension for Joomla  6.2.7 - The extensions showSearchResult() and showSearchResultAjax() read the textsearch/searchText request parameter with $input-getVar(), which is not a real Joomla filter method and falls through to a filter that strips HTML tags but does not touch quotes or SQL syntax. The value is concatenated directly into a LIKE clause with no escaping. The endpoint requires no login of any kind: mod_osgallery_search is a public, commonly-published search box. Any anonymous site visitor can inject a UNION SELECT and read arbitrary database content.
 
 - [https://github.com/murrez/CVE-2026-88854](https://github.com/murrez/CVE-2026-88854) : ![starts](https://img.shields.io/github/stars/murrez/CVE-2026-88854.svg) ![forks](https://img.shields.io/github/forks/murrez/CVE-2026-88854.svg)
+
+## CVE-2026-88821
+
+- [https://github.com/googlesky/CVE-2026-88821](https://github.com/googlesky/CVE-2026-88821) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-88821.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-88821.svg)
 
 ## CVE-2026-88804
 > An unauthenticated update of public UI settings could be used by remote attackers to execute a stored cross-site scripting attack in the Rancher UI, in SUSE Rancher 2.15 before 2.15.2, 2.14 before 2.14.6, 2.13 before 2.13.10, 2.12 before 2.12.14 and 2.11 before 2.11.18.
@@ -34421,6 +34444,10 @@ Successful exploitation may enable persistent backdoors, credential theft, LAN r
 - [https://github.com/Nxploited/CVE-2026-15981](https://github.com/Nxploited/CVE-2026-15981) : ![starts](https://img.shields.io/github/stars/Nxploited/CVE-2026-15981.svg) ![forks](https://img.shields.io/github/forks/Nxploited/CVE-2026-15981.svg)
 
 - [https://github.com/katranSefa/CVE-2026-15981](https://github.com/katranSefa/CVE-2026-15981) : ![starts](https://img.shields.io/github/stars/katranSefa/CVE-2026-15981.svg) ![forks](https://img.shields.io/github/forks/katranSefa/CVE-2026-15981.svg)
+
+## CVE-2026-15976
+
+- [https://github.com/elmatador27/cve-2026-15976-sglang-check](https://github.com/elmatador27/cve-2026-15976-sglang-check) : ![starts](https://img.shields.io/github/stars/elmatador27/cve-2026-15976-sglang-check.svg) ![forks](https://img.shields.io/github/forks/elmatador27/cve-2026-15976-sglang-check.svg)
 
 ## CVE-2026-15964
  The Single Sign On For TNG plugin for WordPress is vulnerable to Authentication Bypass via unauthenticated password reset in all versions up to, and including, 2.0.0. This is due to the `ssoprocess_ajax()` function — registered on `wp_ajax_nopriv_ssoprocess_ajax` and therefore reachable without authentication — accepting an attacker-supplied `email` parameter with the `setnewpassword` operation and calling `reset_password()` on the resolved account without any ownership token, email confirmation link, or capability check. The sole guard is a call to `check_ajax_referer()`, which provides no authorization barrier because the `ssoajaxnonce` nonce is publicly broadcast on every front-end page via `wp_localize_script()` into the `SSOPWDREQUIREMENT` JavaScript object; since WordPress computes nonces for logged-out visitors against a shared anonymous session context, any unauthenticated visitor can scrape a valid nonce from the homepage and use it to authenticate the request. This makes it possible for unauthenticated attackers to change the password of any WordPress account, including administrator accounts, enabling complete site takeover.

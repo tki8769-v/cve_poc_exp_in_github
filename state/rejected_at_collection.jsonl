@@ -5207,3 +5207,6 @@
 {"cve_id": "CVE-2024-5037", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T20:28:09Z", "url": "https://github.com/Lux-J/CVE-2024-50379-exp", "url_ids": ["CVE-2024-50379"]}
 {"cve_id": "CVE-2024-5037", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T20:28:09Z", "url": "https://github.com/azilRababe/CVE-2024-50379", "url_ids": ["CVE-2024-50379"]}
 {"cve_id": "CVE-2024-5037", "reason": "prefix_conflict_evidenced", "ts": "2026-12-16T20:28:09Z", "url": "https://github.com/dkstar11q/CVE-2024-50379-nuclei", "url_ids": ["CVE-2024-50379"]}
+{"cve_id": "CVE-2023-3144", "reason": "prefix_conflict_evidenced", "ts": "2026-12-17T01:55:38Z", "url": "https://github.com/Dodge-MPTC/CVE-2023-31446-Remote-Code-Execution", "url_ids": ["CVE-2023-31446"]}
+{"cve_id": "CVE-2023-3144", "reason": "prefix_conflict_evidenced", "ts": "2026-12-17T01:55:38Z", "url": "https://github.com/Dodge-MPTC/CVE-2023-31445-Unprivileged-Information-Disclosure", "url_ids": ["CVE-2023-31445"]}
+{"cve_id": "CVE-2026-2222", "reason": "prefix_conflict_evidenced", "ts": "2026-12-17T01:56:43Z", "url": "https://github.com/LucasVanHaaren/CVE-2026-22226", "url_ids": ["CVE-2026-22226"]}

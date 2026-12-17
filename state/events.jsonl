@@ -17425,3 +17425,13 @@
 {"cve_id": "CVE-2023-33246", "ts": "2026-12-16T20:25:07Z", "type": "new_poc", "url": "https://github.com/CKevens/CVE-2023-33246"}
 {"cve_id": "CVE-2026-142383", "ts": "2026-12-16T20:25:59Z", "type": "new_poc", "url": "https://github.com/I3IT/CVE-2026-142383_FG-IR-26-280"}
 {"cve_id": "CVE-2025-21479", "ts": "2026-12-16T20:27:04Z", "type": "new_poc", "url": "https://github.com/xianwan1314/cheese-app"}
+{"cve_id": "CVE-2026-131524", "ts": "2026-12-17T01:53:15Z", "type": "new_poc", "url": "https://github.com/pjcampbe11/asaftd-vpn-detection"}
+{"cve_id": "CVE-2026-88821", "ts": "2026-12-17T01:53:16Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-88821"}
+{"cve_id": "CVE-2026-127507", "ts": "2026-12-17T01:53:17Z", "type": "new_poc", "url": "https://github.com/duy-31/CVE-2026-127507"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-17T01:53:17Z", "type": "new_poc", "url": "https://github.com/K3ysTr0K3R/CVE-2026-142748"}
+{"cve_id": "CVE-2025-1974", "ts": "2026-12-17T01:53:17Z", "type": "new_poc", "url": "https://github.com/y0gesh-verma/Blackash-CVE-2025-1974"}
+{"cve_id": "CVE-2026-15976", "ts": "2026-12-17T01:53:18Z", "type": "new_poc", "url": "https://github.com/elmatador27/cve-2026-15976-sglang-check"}
+{"cve_id": "CVE-2026-98260", "ts": "2026-12-17T01:53:20Z", "type": "new_poc", "url": "https://github.com/cailuoli520/o3root"}
+{"cve_id": "CVE-2026-123890", "ts": "2026-12-17T01:53:22Z", "type": "new_poc", "url": "https://github.com/boryslavdeputat/vcenter-auth-bypass-cve-2026-123890"}
+{"cve_id": "CVE-2017-0144", "ts": "2026-12-17T01:56:51Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2017-0144"}
+{"cve_id": "CVE-2024-58258", "ts": "2026-12-17T02:03:58Z", "type": "new_poc", "url": "https://github.com/mrserializer/CVE-2024-58258"}
