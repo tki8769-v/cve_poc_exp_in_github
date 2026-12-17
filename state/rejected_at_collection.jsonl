@@ -5210,3 +5210,5 @@
 {"cve_id": "CVE-2023-3144", "reason": "prefix_conflict_evidenced", "ts": "2026-12-17T01:55:38Z", "url": "https://github.com/Dodge-MPTC/CVE-2023-31446-Remote-Code-Execution", "url_ids": ["CVE-2023-31446"]}
 {"cve_id": "CVE-2023-3144", "reason": "prefix_conflict_evidenced", "ts": "2026-12-17T01:55:38Z", "url": "https://github.com/Dodge-MPTC/CVE-2023-31445-Unprivileged-Information-Disclosure", "url_ids": ["CVE-2023-31445"]}
 {"cve_id": "CVE-2026-2222", "reason": "prefix_conflict_evidenced", "ts": "2026-12-17T01:56:43Z", "url": "https://github.com/LucasVanHaaren/CVE-2026-22226", "url_ids": ["CVE-2026-22226"]}
+{"cve_id": "CVE-2026-6925", "reason": "prefix_conflict_evidenced", "ts": "2026-12-17T02:16:37Z", "url": "https://github.com/CompleteTech-Security/flowise-cve-2026-69254-check", "url_ids": ["CVE-2026-69254"]}
+{"cve_id": "CVE-2026-2586", "reason": "prefix_conflict_evidenced", "ts": "2026-12-17T02:22:36Z", "url": "https://github.com/partywavesec/CVE-2026-25860", "url_ids": ["CVE-2026-25860"]}

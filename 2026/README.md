@@ -975,6 +975,7 @@ For example, five AH tunnel st
 - [https://github.com/vaibhav1466/CVE-2026-142698](https://github.com/vaibhav1466/CVE-2026-142698) : ![starts](https://img.shields.io/github/stars/vaibhav1466/CVE-2026-142698.svg) ![forks](https://img.shields.io/github/forks/vaibhav1466/CVE-2026-142698.svg)
 
 ## CVE-2026-142685
+> The Essential Widgets plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.2.1 This is due to the `ew_tags_render_shortcode()` function in `includes/ew-block/blocks/ew-tags/index.php` copying the attacker-supplied `topic_count_scale_callback` shortcode attribute directly into the argument array passed to `wp_tag_cloud()` without any `function_exists()`, `is_callable()`, or allowlist check — a validation step that is
 
 - [https://github.com/Nxploited/CVE-2026-142685](https://github.com/Nxploited/CVE-2026-142685) : ![starts](https://img.shields.io/github/stars/Nxploited/CVE-2026-142685.svg) ![forks](https://img.shields.io/github/forks/Nxploited/CVE-2026-142685.svg)
 
@@ -987,6 +988,7 @@ For example, five AH tunnel st
 - [https://github.com/googlesky/CVE-2026-142651](https://github.com/googlesky/CVE-2026-142651) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-142651.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-142651.svg)
 
 ## CVE-2026-142640
+> The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin &amp; Cart Abandonment plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.1.17 This is due to the `[fboxNavigationMenu]` and `[firebox.navigationMenu]` shortcode handler, `Shortcodes::NavigationMenu()`, applying only `sanitize_text_field()` to the attacker-supplied `fallback_cb` attribute — which strips HTML tags but preserves bare WordPress funct
 
 - [https://github.com/Nxploited/CVE-2026-142640](https://github.com/Nxploited/CVE-2026-142640) : ![starts](https://img.shields.io/github/stars/Nxploited/CVE-2026-142640.svg) ![forks](https://img.shields.io/github/forks/Nxploited/CVE-2026-142640.svg)
 
@@ -23661,6 +23663,8 @@ so segments drawing frags from frag_list members carry the marker.
 
 - [https://github.com/ashrafzaryouh/CVE-2026-43503](https://github.com/ashrafzaryouh/CVE-2026-43503) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-43503.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-43503.svg)
 
+- [https://github.com/bluekachina2/Shark-CVE-2026-43503](https://github.com/bluekachina2/Shark-CVE-2026-43503) : ![starts](https://img.shields.io/github/stars/bluekachina2/Shark-CVE-2026-43503.svg) ![forks](https://img.shields.io/github/forks/bluekachina2/Shark-CVE-2026-43503.svg)
+
 ## CVE-2026-43502
  In the Linux kernel, the following vulnerability has been resolved:
 
@@ -26453,6 +26457,8 @@ Users are recommended to upgrade to version 4.20.0, which fixes the issue. If us
  Command injection in Raynet rvia version 12.6 Update 8 and previous versions allows adversaries to execute arbitrary code via a crafted path that matches the improperly terminated search criteria of rvia's Java search using the find command.
 
 - [https://github.com/Wise-Security/CVE-2026-38945](https://github.com/Wise-Security/CVE-2026-38945) : ![starts](https://img.shields.io/github/stars/Wise-Security/CVE-2026-38945.svg) ![forks](https://img.shields.io/github/forks/Wise-Security/CVE-2026-38945.svg)
+
+- [https://github.com/Var-Group-Iberia/CVE-2026-38945](https://github.com/Var-Group-Iberia/CVE-2026-38945) : ![starts](https://img.shields.io/github/stars/Var-Group-Iberia/CVE-2026-38945.svg) ![forks](https://img.shields.io/github/forks/Var-Group-Iberia/CVE-2026-38945.svg)
 
 ## CVE-2026-38936
  A reflected cross-site scripting (XSS) vulnerability exists in diskover-community = 2.3.5 in public/selectindices.php via the namecontains parameter

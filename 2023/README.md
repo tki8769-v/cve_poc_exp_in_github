@@ -7413,6 +7413,8 @@ Note that, like all of the file upload limits, the
 
 - [https://github.com/GotUrBack-Public/CVE-2023-24329](https://github.com/GotUrBack-Public/CVE-2023-24329) : ![starts](https://img.shields.io/github/stars/GotUrBack-Public/CVE-2023-24329.svg) ![forks](https://img.shields.io/github/forks/GotUrBack-Public/CVE-2023-24329.svg)
 
+- [https://github.com/aerbeleite/CVE-2023-24329-Project](https://github.com/aerbeleite/CVE-2023-24329-Project) : ![starts](https://img.shields.io/github/stars/aerbeleite/CVE-2023-24329-Project.svg) ![forks](https://img.shields.io/github/forks/aerbeleite/CVE-2023-24329-Project.svg)
+
 ## CVE-2023-24317
  Judging Management System 1.0 was discovered to contain an arbitrary file upload vulnerability via the component edit_organizer.php.
 

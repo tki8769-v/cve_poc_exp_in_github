@@ -17435,3 +17435,8 @@
 {"cve_id": "CVE-2026-123890", "ts": "2026-12-17T01:53:22Z", "type": "new_poc", "url": "https://github.com/boryslavdeputat/vcenter-auth-bypass-cve-2026-123890"}
 {"cve_id": "CVE-2017-0144", "ts": "2026-12-17T01:56:51Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2017-0144"}
 {"cve_id": "CVE-2024-58258", "ts": "2026-12-17T02:03:58Z", "type": "new_poc", "url": "https://github.com/mrserializer/CVE-2024-58258"}
+{"cve_id": "CVE-2026-43503", "ts": "2026-12-17T02:13:50Z", "type": "new_poc", "url": "https://github.com/bluekachina2/Shark-CVE-2026-43503"}
+{"cve_id": "CVE-2023-24329", "ts": "2026-12-17T02:13:50Z", "type": "new_poc", "url": "https://github.com/aerbeleite/CVE-2023-24329-Project"}
+{"cve_id": "CVE-2021-44228", "ts": "2026-12-17T02:13:52Z", "type": "new_poc", "url": "https://github.com/s-papanya/Log4j-Demo"}
+{"cve_id": "CVE-2026-38945", "ts": "2026-12-17T02:22:42Z", "type": "new_poc", "url": "https://github.com/Var-Group-Iberia/CVE-2026-38945"}
+{"cve_id": "CVE-2025-68645", "ts": "2026-12-17T02:23:49Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2025-68645"}

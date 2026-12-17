@@ -3,6 +3,15 @@
 
 - [https://github.com/achrafzaryouh/CVE-2017-0144](https://github.com/achrafzaryouh/CVE-2017-0144) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2017-0144.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2017-0144.svg)
 
+## CVE-2021-44228
+
+- [https://github.com/s-papanya/Log4j-Demo](https://github.com/s-papanya/Log4j-Demo) : ![starts](https://img.shields.io/github/stars/s-papanya/Log4j-Demo.svg) ![forks](https://img.shields.io/github/forks/s-papanya/Log4j-Demo.svg)
+
+## CVE-2023-24329
+> An issue in the urllib.parse component of Python before 3.11.4 allows attackers to bypass blocklisting methods by supplying a URL that starts with blank characters.
+
+- [https://github.com/aerbeleite/CVE-2023-24329-Project](https://github.com/aerbeleite/CVE-2023-24329-Project) : ![starts](https://img.shields.io/github/stars/aerbeleite/CVE-2023-24329-Project.svg) ![forks](https://img.shields.io/github/forks/aerbeleite/CVE-2023-24329-Project.svg)
+
 ## CVE-2024-58258
 
 - [https://github.com/mrserializer/CVE-2024-58258](https://github.com/mrserializer/CVE-2024-58258) : ![starts](https://img.shields.io/github/stars/mrserializer/CVE-2024-58258.svg) ![forks](https://img.shields.io/github/forks/mrserializer/CVE-2024-58258.svg)
@@ -10,6 +19,10 @@
 ## CVE-2025-1974
 
 - [https://github.com/y0gesh-verma/Blackash-CVE-2025-1974](https://github.com/y0gesh-verma/Blackash-CVE-2025-1974) : ![starts](https://img.shields.io/github/stars/y0gesh-verma/Blackash-CVE-2025-1974.svg) ![forks](https://img.shields.io/github/forks/y0gesh-verma/Blackash-CVE-2025-1974.svg)
+
+## CVE-2025-68645
+
+- [https://github.com/achrafzaryouh/CVE-2025-68645](https://github.com/achrafzaryouh/CVE-2025-68645) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2025-68645.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2025-68645.svg)
 
 ## CVE-2026-123890
 > VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service.
@@ -33,6 +46,24 @@ Telco Cloud Platform 3.0, 4.x, 5.0.x, 5.1.x, 5.2 and Telco Cloud Infrastructure 
 ## CVE-2026-15976
 
 - [https://github.com/elmatador27/cve-2026-15976-sglang-check](https://github.com/elmatador27/cve-2026-15976-sglang-check) : ![starts](https://img.shields.io/github/stars/elmatador27/cve-2026-15976-sglang-check.svg) ![forks](https://img.shields.io/github/forks/elmatador27/cve-2026-15976-sglang-check.svg)
+
+## CVE-2026-38945
+
+- [https://github.com/Var-Group-Iberia/CVE-2026-38945](https://github.com/Var-Group-Iberia/CVE-2026-38945) : ![starts](https://img.shields.io/github/stars/Var-Group-Iberia/CVE-2026-38945.svg) ![forks](https://img.shields.io/github/forks/Var-Group-Iberia/CVE-2026-38945.svg)
+
+## CVE-2026-43503
+> In the Linux kernel, the following vulnerability has been resolved:
+
+net: skbuff: propagate shared-frag marker through frag-transfer helpers
+
+Two frag-transfer helpers (__pskb_copy_fclone() and skb_shift()) fail
+to propagate the SKBFL_SHARED_FRAG bit in skb_shinfo()-&gt;flags when
+moving frags from source to destination.  __pskb_copy_fclone() defers
+the rest of the shinfo metadata to skb_copy_header() after copying
+frag descriptors, but that helper only carries over gso_{size,segs,
+type} and never 
+
+- [https://github.com/bluekachina2/Shark-CVE-2026-43503](https://github.com/bluekachina2/Shark-CVE-2026-43503) : ![starts](https://img.shields.io/github/stars/bluekachina2/Shark-CVE-2026-43503.svg) ![forks](https://img.shields.io/github/forks/bluekachina2/Shark-CVE-2026-43503.svg)
 
 ## CVE-2026-88821
 
