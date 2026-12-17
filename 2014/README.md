@@ -479,6 +479,8 @@
 
 - [https://github.com/edyekomu/CVE-2014-6271-PoC](https://github.com/edyekomu/CVE-2014-6271-PoC) : ![starts](https://img.shields.io/github/stars/edyekomu/CVE-2014-6271-PoC.svg) ![forks](https://img.shields.io/github/forks/edyekomu/CVE-2014-6271-PoC.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2014-6271](https://github.com/achrafzaryouh/CVE-2014-6271) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2014-6271.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2014-6271.svg)
+
 ## CVE-2014-5460
  Unrestricted file upload vulnerability in the Tribulant Slideshow Gallery plugin before 1.4.7 for WordPress allows remote authenticated users to execute arbitrary code by uploading a PHP file, then accessing it via a direct request to the file in wp-content/uploads/slideshow-gallery/.
 

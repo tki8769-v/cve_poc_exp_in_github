@@ -17503,3 +17503,77 @@
 {"cve_id": "CVE-2026-124194", "ts": "2026-12-17T12:32:53Z", "type": "new_poc", "url": "https://github.com/Starla4u/CVE-2026-124194-poc"}
 {"cve_id": "CVE-2026-124194", "ts": "2026-12-17T12:32:53Z", "type": "new_poc", "url": "https://github.com/zyntechnologies/cve-2026-124194-outlook-ntlm-hash-leak"}
 {"cve_id": "CVE-2026-76461", "ts": "2026-12-17T12:33:43Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-76461"}
+{"cve_id": "CVE-2026-135657", "ts": "2026-12-17T18:25:39Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136885", "ts": "2026-12-17T18:26:20Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-137103", "ts": "2026-12-17T18:26:23Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135657", "ts": "2026-12-17T18:31:18Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136885", "ts": "2026-12-17T18:31:56Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-137103", "ts": "2026-12-17T18:31:59Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-145930", "ts": "2026-12-17T18:36:20Z", "type": "new_poc", "url": "https://github.com/moritakaaz/CVE-2026-145930"}
+{"cve_id": "CVE-2026-14593", "ts": "2026-12-17T18:36:20Z", "type": "new_poc", "url": "https://github.com/psauxwwf/CVE-2026-14593-DirtyWrap"}
+{"cve_id": "CVE-2026-150630", "ts": "2026-12-17T18:36:21Z", "type": "new_poc", "url": "https://github.com/Attack-Phantom/php-cve-2026-150630-150691-repro"}
+{"cve_id": "CVE-2026-142383", "ts": "2026-12-17T18:36:21Z", "type": "new_poc", "url": "https://github.com/gagaltotal/CVE-2026-142383-poc"}
+{"cve_id": "CVE-2026-143382", "ts": "2026-12-17T18:36:22Z", "type": "new_poc", "url": "https://github.com/llgsjsm/CVE-2026-143382"}
+{"cve_id": "CVE-2026-125883", "ts": "2026-12-17T18:36:22Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-125883"}
+{"cve_id": "CVE-2026-60137", "ts": "2026-12-17T18:36:22Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-60137"}
+{"cve_id": "CVE-2026-154719", "ts": "2026-12-17T18:36:22Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-154719"}
+{"cve_id": "CVE-2026-123007", "ts": "2026-12-17T18:36:22Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-123007"}
+{"cve_id": "CVE-2026-125878", "ts": "2026-12-17T18:36:23Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-125878"}
+{"cve_id": "CVE-2026-114938", "ts": "2026-12-17T18:36:23Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-114938"}
+{"cve_id": "CVE-2026-125880", "ts": "2026-12-17T18:36:23Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-125880"}
+{"cve_id": "CVE-2026-127147", "ts": "2026-12-17T18:36:23Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-127147"}
+{"cve_id": "CVE-2026-123633", "ts": "2026-12-17T18:36:24Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-123633"}
+{"cve_id": "CVE-2026-96652", "ts": "2026-12-17T18:36:24Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-96652"}
+{"cve_id": "CVE-2026-125881", "ts": "2026-12-17T18:36:24Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-125881"}
+{"cve_id": "CVE-2026-125879", "ts": "2026-12-17T18:36:24Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-125879"}
+{"cve_id": "CVE-2026-109618", "ts": "2026-12-17T18:36:25Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-109618"}
+{"cve_id": "CVE-2026-125882", "ts": "2026-12-17T18:36:25Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-125882"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-17T18:36:25Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-142748"}
+{"cve_id": "CVE-2026-96655", "ts": "2026-12-17T18:36:25Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-96655"}
+{"cve_id": "CVE-2026-90436", "ts": "2026-12-17T18:36:26Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-90436"}
+{"cve_id": "CVE-2026-123634", "ts": "2026-12-17T18:36:26Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-123634"}
+{"cve_id": "CVE-2026-93485", "ts": "2026-12-17T18:36:26Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-93485"}
+{"cve_id": "CVE-2026-91000", "ts": "2026-12-17T18:36:26Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-91000"}
+{"cve_id": "CVE-2025-8085", "ts": "2026-12-17T18:36:27Z", "type": "new_poc", "url": "https://github.com/TranVanDinh10072005/CVE-2025-8085"}
+{"cve_id": "CVE-2026-128988", "ts": "2026-12-17T18:36:27Z", "type": "new_poc", "url": "https://github.com/CyberTuz/CVE-2026-128988"}
+{"cve_id": "CVE-2026-127167", "ts": "2026-12-17T18:36:27Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-127167"}
+{"cve_id": "CVE-2026-64638", "ts": "2026-12-17T18:36:27Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-64638"}
+{"cve_id": "CVE-2026-127150", "ts": "2026-12-17T18:36:27Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-127150"}
+{"cve_id": "CVE-2026-98232", "ts": "2026-12-17T18:36:28Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-98232"}
+{"cve_id": "CVE-2026-127146", "ts": "2026-12-17T18:36:28Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-127146"}
+{"cve_id": "CVE-2026-129286", "ts": "2026-12-17T18:36:28Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-129286"}
+{"cve_id": "CVE-2026-63030", "ts": "2026-12-17T18:36:28Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-63030"}
+{"cve_id": "CVE-2026-129280", "ts": "2026-12-17T18:36:28Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-129280"}
+{"cve_id": "CVE-2026-66066", "ts": "2026-12-17T18:36:29Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-66066"}
+{"cve_id": "CVE-2026-113425", "ts": "2026-12-17T18:36:29Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-113425"}
+{"cve_id": "CVE-2026-109619", "ts": "2026-12-17T18:36:29Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-109619"}
+{"cve_id": "CVE-2026-111497", "ts": "2026-12-17T18:36:30Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-111497"}
+{"cve_id": "CVE-2026-137330", "ts": "2026-12-17T18:36:30Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-137330"}
+{"cve_id": "CVE-2026-129272", "ts": "2026-12-17T18:36:30Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-129272"}
+{"cve_id": "CVE-2026-96654", "ts": "2026-12-17T18:36:30Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-96654"}
+{"cve_id": "CVE-2026-127149", "ts": "2026-12-17T18:36:30Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-127149"}
+{"cve_id": "CVE-2026-121019", "ts": "2026-12-17T18:36:31Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-121019"}
+{"cve_id": "CVE-2026-121017", "ts": "2026-12-17T18:36:31Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-121017"}
+{"cve_id": "CVE-2026-121018", "ts": "2026-12-17T18:36:31Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-121018"}
+{"cve_id": "CVE-2026-121810", "ts": "2026-12-17T18:36:31Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-121810"}
+{"cve_id": "CVE-2026-65640", "ts": "2026-12-17T18:36:32Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-65640"}
+{"cve_id": "CVE-2026-53362", "ts": "2026-12-17T18:36:32Z", "type": "new_poc", "url": "https://github.com/matesz44/CVE-2026-53362"}
+{"cve_id": "CVE-2026-96656", "ts": "2026-12-17T18:36:32Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-96656"}
+{"cve_id": "CVE-2026-121016", "ts": "2026-12-17T18:36:32Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-121016"}
+{"cve_id": "CVE-2026-121529", "ts": "2026-12-17T18:36:32Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-121529"}
+{"cve_id": "CVE-2026-127168", "ts": "2026-12-17T18:36:33Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-127168"}
+{"cve_id": "CVE-2026-127148", "ts": "2026-12-17T18:36:33Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-127148"}
+{"cve_id": "CVE-2026-132825", "ts": "2026-12-17T18:36:33Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-132825"}
+{"cve_id": "CVE-2026-137328", "ts": "2026-12-17T18:36:33Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-137328"}
+{"cve_id": "CVE-2026-125396", "ts": "2026-12-17T18:36:34Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-125396"}
+{"cve_id": "CVE-2026-137329", "ts": "2026-12-17T18:36:34Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-137329"}
+{"cve_id": "CVE-2026-143204", "ts": "2026-12-17T18:36:34Z", "type": "new_poc", "url": "https://github.com/ChaYeWuu/XRING-CVE-2026-143204"}
+{"cve_id": "CVE-2026-151070", "ts": "2026-12-17T18:36:36Z", "type": "new_poc", "url": "https://github.com/0xVyper/CVE-2026-151070-PoC"}
+{"cve_id": "CVE-2026-145930", "ts": "2026-12-17T18:36:37Z", "type": "new_poc", "url": "https://github.com/naeemarsalan/cve-2026-145930-dirtywrap-openshift"}
+{"cve_id": "CVE-2026-143204", "ts": "2026-12-17T18:36:37Z", "type": "new_poc", "url": "https://github.com/muling0721/CVE-2026-143204-kernel4.19"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-17T18:36:39Z", "type": "new_poc", "url": "https://github.com/xccb666/tb322fc-kernel"}
+{"cve_id": "CVE-2026-73570", "ts": "2026-12-17T18:36:39Z", "type": "new_poc", "url": "https://github.com/Vidmah/Unauthenticated-OS-command-injection-in-Zimbra-Collaboration-Suite"}
+{"cve_id": "CVE-2026-151113", "ts": "2026-12-17T18:36:39Z", "type": "new_poc", "url": "https://github.com/TheGoauld/php-errdoc-check"}
+{"cve_id": "CVE-2026-145930", "ts": "2026-12-17T18:36:40Z", "type": "new_poc", "url": "https://github.com/guanting112/ubuntu-dirty-wrap-fix"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-17T18:36:40Z", "type": "new_poc", "url": "https://github.com/KonjikiNoYami1991/NemesIIS-Mitigation-Playbook"}
+{"cve_id": "CVE-2014-6271", "ts": "2026-12-17T18:41:37Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2014-6271"}

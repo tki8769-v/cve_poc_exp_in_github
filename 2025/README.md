@@ -13468,6 +13468,10 @@ This can lead to execution of a wide range of privileged commands to the engine 
 
 - [https://github.com/roof1948576qwd/CVE-2025-8088-WinRAR-PoC-3](https://github.com/roof1948576qwd/CVE-2025-8088-WinRAR-PoC-3) : ![starts](https://img.shields.io/github/stars/roof1948576qwd/CVE-2025-8088-WinRAR-PoC-3.svg) ![forks](https://img.shields.io/github/forks/roof1948576qwd/CVE-2025-8088-WinRAR-PoC-3.svg)
 
+## CVE-2025-8085
+
+- [https://github.com/TranVanDinh10072005/CVE-2025-8085](https://github.com/TranVanDinh10072005/CVE-2025-8085) : ![starts](https://img.shields.io/github/stars/TranVanDinh10072005/CVE-2025-8085.svg) ![forks](https://img.shields.io/github/forks/TranVanDinh10072005/CVE-2025-8085.svg)
+
 ## CVE-2025-8081
  The Elementor plugin for WordPress is vulnerable to Arbitrary File Read in all versions up to, and including, 3.30.2 via the Import_Images::import() function due to insufficient controls on the filename specified. This makes it possible for authenticated attackers, with administrator-level access and above, to read the contents of arbitrary files on the server, which can contain sensitive information.
 
