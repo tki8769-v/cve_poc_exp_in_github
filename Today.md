@@ -7,6 +7,10 @@
 
 - [https://github.com/achrafzaryouh/CVE-2017-0144](https://github.com/achrafzaryouh/CVE-2017-0144) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2017-0144.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2017-0144.svg)
 
+## CVE-2017-15944
+
+- [https://github.com/CKevens/PaloAlto_EXP](https://github.com/CKevens/PaloAlto_EXP) : ![starts](https://img.shields.io/github/stars/CKevens/PaloAlto_EXP.svg) ![forks](https://img.shields.io/github/forks/CKevens/PaloAlto_EXP.svg)
+
 ## CVE-2018-1002200
 
 - [https://github.com/johnyProDev/CVE-2018-1002200-PoC](https://github.com/johnyProDev/CVE-2018-1002200-PoC) : ![starts](https://img.shields.io/github/stars/johnyProDev/CVE-2018-1002200-PoC.svg) ![forks](https://img.shields.io/github/forks/johnyProDev/CVE-2018-1002200-PoC.svg)
@@ -384,6 +388,7 @@ Users are recommended to switch to TLS 1.2 and TLS-PSK or upgrade to version 11.
 - [https://github.com/K3ysTr0K3R/CVE-2026-142748](https://github.com/K3ysTr0K3R/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/K3ysTr0K3R/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/K3ysTr0K3R/CVE-2026-142748.svg)
 - [https://github.com/KonjikiNoYami1991/NemesIIS-Mitigation-Playbook](https://github.com/KonjikiNoYami1991/NemesIIS-Mitigation-Playbook) : ![starts](https://img.shields.io/github/stars/KonjikiNoYami1991/NemesIIS-Mitigation-Playbook.svg) ![forks](https://img.shields.io/github/forks/KonjikiNoYami1991/NemesIIS-Mitigation-Playbook.svg)
 - [https://github.com/Mydxx/NemesIIS-Sentinel](https://github.com/Mydxx/NemesIIS-Sentinel) : ![starts](https://img.shields.io/github/stars/Mydxx/NemesIIS-Sentinel.svg) ![forks](https://img.shields.io/github/forks/Mydxx/NemesIIS-Sentinel.svg)
+- [https://github.com/TCSI-Consulting/nemesiis-fleet-assessment](https://github.com/TCSI-Consulting/nemesiis-fleet-assessment) : ![starts](https://img.shields.io/github/stars/TCSI-Consulting/nemesiis-fleet-assessment.svg) ![forks](https://img.shields.io/github/forks/TCSI-Consulting/nemesiis-fleet-assessment.svg)
 - [https://github.com/marcusvinisantos/CVE-2026-142748-NemesIIS-Exploit](https://github.com/marcusvinisantos/CVE-2026-142748-NemesIIS-Exploit) : ![starts](https://img.shields.io/github/stars/marcusvinisantos/CVE-2026-142748-NemesIIS-Exploit.svg) ![forks](https://img.shields.io/github/forks/marcusvinisantos/CVE-2026-142748-NemesIIS-Exploit.svg)
 - [https://github.com/melillopietro/NemesIIS-Inspector-per-CVE-2026-142748](https://github.com/melillopietro/NemesIIS-Inspector-per-CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/melillopietro/NemesIIS-Inspector-per-CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/melillopietro/NemesIIS-Inspector-per-CVE-2026-142748.svg)
 - [https://github.com/sweetpotatohack/CVE-2026-142748](https://github.com/sweetpotatohack/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-142748.svg)

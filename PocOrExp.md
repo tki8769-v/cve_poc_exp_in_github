@@ -1042,6 +1042,8 @@ For example, five AH tunnel st
 
 - [https://github.com/sweetpotatohack/CVE-2026-142748](https://github.com/sweetpotatohack/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-142748.svg)
 
+- [https://github.com/TCSI-Consulting/nemesiis-fleet-assessment](https://github.com/TCSI-Consulting/nemesiis-fleet-assessment) : ![starts](https://img.shields.io/github/stars/TCSI-Consulting/nemesiis-fleet-assessment.svg) ![forks](https://img.shields.io/github/forks/TCSI-Consulting/nemesiis-fleet-assessment.svg)
+
 ## CVE-2026-142700
 
 - [https://github.com/vaibhav1466/CVE-2026-142700](https://github.com/vaibhav1466/CVE-2026-142700) : ![starts](https://img.shields.io/github/stars/vaibhav1466/CVE-2026-142700.svg) ![forks](https://img.shields.io/github/forks/vaibhav1466/CVE-2026-142700.svg)
@@ -115413,6 +115415,8 @@ There is a vulnerability in 21.328.01.00.00 version of the E5573Cs-322. Remote a
 - [https://github.com/yukar1z0e/CVE-2017-15944](https://github.com/yukar1z0e/CVE-2017-15944) : ![starts](https://img.shields.io/github/stars/yukar1z0e/CVE-2017-15944.svg) ![forks](https://img.shields.io/github/forks/yukar1z0e/CVE-2017-15944.svg)
 
 - [https://github.com/Jonathan1010/CVE-2017-15944](https://github.com/Jonathan1010/CVE-2017-15944) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2017-15944.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2017-15944.svg)
+
+- [https://github.com/CKevens/PaloAlto_EXP](https://github.com/CKevens/PaloAlto_EXP) : ![starts](https://img.shields.io/github/stars/CKevens/PaloAlto_EXP.svg) ![forks](https://img.shields.io/github/forks/CKevens/PaloAlto_EXP.svg)
 
 ## CVE-2017-15715
  In Apache httpd 2.4.0 to 2.4.29, the expression specified in FilesMatch could match '$' to a newline character in a malicious filename, rather than matching only the end of the filename. This could be exploited in environments where uploads of some files are are externally blocked, but only by matching the trailing portion of the filename.

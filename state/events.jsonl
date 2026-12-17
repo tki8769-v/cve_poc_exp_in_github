@@ -17587,3 +17587,11 @@
 {"cve_id": "CVE-2024-39091", "ts": "2026-12-17T18:58:57Z", "type": "new_poc", "url": "https://github.com/robot00f/MIPC-Camera-Audit"}
 {"cve_id": "CVE-2026-98432", "ts": "2026-12-17T19:03:51Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-98432"}
 {"cve_id": "CVE-2026-98432", "ts": "2026-12-17T19:03:54Z", "type": "new_poc", "url": "https://github.com/vanpersiexp/cve-2026-98432-linux-tcp-uaf"}
+{"cve_id": "CVE-2026-135657", "ts": "2026-12-17T19:09:58Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136885", "ts": "2026-12-17T19:10:37Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-137103", "ts": "2026-12-17T19:10:41Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135657", "ts": "2026-12-17T19:15:30Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136885", "ts": "2026-12-17T19:16:07Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-137103", "ts": "2026-12-17T19:16:10Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-17T19:20:56Z", "type": "new_poc", "url": "https://github.com/TCSI-Consulting/nemesiis-fleet-assessment"}
+{"cve_id": "CVE-2017-15944", "ts": "2026-12-17T19:24:50Z", "type": "new_poc", "url": "https://github.com/CKevens/PaloAlto_EXP"}
