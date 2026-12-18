@@ -6,6 +6,7 @@
 ## CVE-2026-114595
 > In EPICS Base release 7.0.10 and prior, an integer overflow in network request processing can cause memory to be allocated with an incorrect size. Subsequent handling of attacker supplied data may result in memory corruption, denial of service, or potential remote code execution.
 
+- [https://github.com/achrafzaryouh/CVE-2026-114595](https://github.com/achrafzaryouh/CVE-2026-114595) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-114595.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-114595.svg)
 - [https://github.com/carneirofc/epics-base-vulnerability-detection-study](https://github.com/carneirofc/epics-base-vulnerability-detection-study) : ![starts](https://img.shields.io/github/stars/carneirofc/epics-base-vulnerability-detection-study.svg) ![forks](https://img.shields.io/github/forks/carneirofc/epics-base-vulnerability-detection-study.svg)
 
 ## CVE-2026-115422

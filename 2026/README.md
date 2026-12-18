@@ -7070,6 +7070,8 @@ On an affected system, any authenticated user can gain operator privileges and m
 
 - [https://github.com/carneirofc/epics-base-vulnerability-detection-study](https://github.com/carneirofc/epics-base-vulnerability-detection-study) : ![starts](https://img.shields.io/github/stars/carneirofc/epics-base-vulnerability-detection-study.svg) ![forks](https://img.shields.io/github/forks/carneirofc/epics-base-vulnerability-detection-study.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-114595](https://github.com/achrafzaryouh/CVE-2026-114595) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-114595.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-114595.svg)
+
 ## CVE-2026-114552
 > MailEnable parseObjectResponse XML External Entity Processing Information Disclosure Vulnerability. This vulnerability allows remote attackers to disclose sensitive information on affected installations of MailEnable. Authentication is required to exploit this vulnerability.
 
