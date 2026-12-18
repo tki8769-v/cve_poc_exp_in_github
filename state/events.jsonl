@@ -17671,3 +17671,8 @@
 {"cve_id": "CVE-2026-85091", "ts": "2026-12-18T15:53:41Z", "type": "new_poc", "url": "https://github.com/coboliqcom/zlib-hardened-c"}
 {"cve_id": "CVE-2026-20841", "ts": "2026-12-18T16:00:40Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-20841"}
 {"cve_id": "CVE-2023-50465", "ts": "2026-12-18T16:02:44Z", "type": "new_poc", "url": "https://github.com/javaxcf/CVE-2023-50465"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-18T16:13:16Z", "type": "new_poc", "url": "https://github.com/Waynehck8/NemesIIS-CVE-2026-142748-safeline-POC"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-18T16:13:18Z", "type": "new_poc", "url": "https://github.com/Cyber-Ninja-29/ethersnake-sigma-detections"}
+{"cve_id": "CVE-2026-15409", "ts": "2026-12-18T16:16:16Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-15409"}
+{"cve_id": "CVE-2026-25089", "ts": "2026-12-18T16:16:22Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-25089"}
+{"cve_id": "CVE-2026-11645", "ts": "2026-12-18T16:22:29Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-11645"}

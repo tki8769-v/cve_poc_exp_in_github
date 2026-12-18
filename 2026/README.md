@@ -1120,6 +1120,10 @@ For example, five AH tunnel st
 
 - [https://github.com/SAIM28826/NemesIIS-CVE-2026-142748](https://github.com/SAIM28826/NemesIIS-CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/SAIM28826/NemesIIS-CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/SAIM28826/NemesIIS-CVE-2026-142748.svg)
 
+- [https://github.com/Cyber-Ninja-29/ethersnake-sigma-detections](https://github.com/Cyber-Ninja-29/ethersnake-sigma-detections) : ![starts](https://img.shields.io/github/stars/Cyber-Ninja-29/ethersnake-sigma-detections.svg) ![forks](https://img.shields.io/github/forks/Cyber-Ninja-29/ethersnake-sigma-detections.svg)
+
+- [https://github.com/Waynehck8/NemesIIS-CVE-2026-142748-safeline-POC](https://github.com/Waynehck8/NemesIIS-CVE-2026-142748-safeline-POC) : ![starts](https://img.shields.io/github/stars/Waynehck8/NemesIIS-CVE-2026-142748-safeline-POC.svg) ![forks](https://img.shields.io/github/forks/Waynehck8/NemesIIS-CVE-2026-142748-safeline-POC.svg)
+
 ## CVE-2026-142700
 
 - [https://github.com/vaibhav1466/CVE-2026-142700](https://github.com/vaibhav1466/CVE-2026-142700) : ![starts](https://img.shields.io/github/stars/vaibhav1466/CVE-2026-142700.svg) ![forks](https://img.shields.io/github/forks/vaibhav1466/CVE-2026-142700.svg)
@@ -31420,6 +31424,8 @@ This issue was fixed in 3.18.4.
 
 - [https://github.com/ashrafzaryouh/CVE-2026-25089](https://github.com/ashrafzaryouh/CVE-2026-25089) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-25089.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-25089.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-25089](https://github.com/achrafzaryouh/CVE-2026-25089) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-25089.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-25089.svg)
+
 ## CVE-2026-25075
  strongSwan versions 4.5.0 prior to 6.0.5 contain an integer underflow vulnerability in the EAP-TTLS AVP parser that allows unauthenticated remote attackers to cause a denial of service by sending crafted AVP data with invalid length fields during IKEv2 authentication. Attackers can exploit the failure to validate AVP length fields before subtraction to trigger excessive memory allocation or NULL pointer dereference, crashing the charon IKE daemon.
 
@@ -35094,6 +35100,8 @@ lsass.exe, and terminate PPL-protected security processes.
 
 - [https://github.com/Jonathan1010/CVE-2026-15409](https://github.com/Jonathan1010/CVE-2026-15409) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-15409.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-15409.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-15409](https://github.com/achrafzaryouh/CVE-2026-15409) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-15409.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-15409.svg)
+
 ## CVE-2026-15347
 
 - [https://github.com/rxsklife/CVE-2026-15347](https://github.com/rxsklife/CVE-2026-15347) : ![starts](https://img.shields.io/github/stars/rxsklife/CVE-2026-15347.svg) ![forks](https://img.shields.io/github/forks/rxsklife/CVE-2026-15347.svg)
@@ -35783,6 +35791,8 @@ compromise of the affected device and unauthorized administrative control.
 - [https://github.com/ashrafzaryouh/CVE-2026-11645](https://github.com/ashrafzaryouh/CVE-2026-11645) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-11645.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-11645.svg)
 
 - [https://github.com/dexteon/cve-2026-11645-poc](https://github.com/dexteon/cve-2026-11645-poc) : ![starts](https://img.shields.io/github/stars/dexteon/cve-2026-11645-poc.svg) ![forks](https://img.shields.io/github/forks/dexteon/cve-2026-11645-poc.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-11645](https://github.com/achrafzaryouh/CVE-2026-11645) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-11645.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-11645.svg)
 
 ## CVE-2026-11613
  The Divi Ajax Filter plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 5.1.2 via the 'custom_loop_template' parameter parameter. This makes it possible for unauthenticated attackers to include and execute arbitrary .php files on the server, allowing the execution of any PHP code in those files. This can be used to bypass access controls, obtain sensitive data, or achieve code execution in cases where .php file types can be uploaded and included. This vulnerability is only exploitable when the loop_templates parameter is set to 'custom-template'.

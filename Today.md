@@ -62,6 +62,10 @@ records byte-by-byte without requiring
 
 - [https://github.com/sweetpotatohack/CVE-2026-115423](https://github.com/sweetpotatohack/CVE-2026-115423) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-115423.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-115423.svg)
 
+## CVE-2026-11645
+
+- [https://github.com/achrafzaryouh/CVE-2026-11645](https://github.com/achrafzaryouh/CVE-2026-11645) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-11645.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-11645.svg)
+
 ## CVE-2026-117348
 
 - [https://github.com/GuiSchet/CVE-2026-117348-research](https://github.com/GuiSchet/CVE-2026-117348-research) : ![starts](https://img.shields.io/github/stars/GuiSchet/CVE-2026-117348-research.svg) ![forks](https://img.shields.io/github/forks/GuiSchet/CVE-2026-117348-research.svg)
@@ -99,7 +103,9 @@ records byte-by-byte without requiring
 
 ## CVE-2026-142748
 
+- [https://github.com/Cyber-Ninja-29/ethersnake-sigma-detections](https://github.com/Cyber-Ninja-29/ethersnake-sigma-detections) : ![starts](https://img.shields.io/github/stars/Cyber-Ninja-29/ethersnake-sigma-detections.svg) ![forks](https://img.shields.io/github/forks/Cyber-Ninja-29/ethersnake-sigma-detections.svg)
 - [https://github.com/SAIM28826/NemesIIS-CVE-2026-142748](https://github.com/SAIM28826/NemesIIS-CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/SAIM28826/NemesIIS-CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/SAIM28826/NemesIIS-CVE-2026-142748.svg)
+- [https://github.com/Waynehck8/NemesIIS-CVE-2026-142748-safeline-POC](https://github.com/Waynehck8/NemesIIS-CVE-2026-142748-safeline-POC) : ![starts](https://img.shields.io/github/stars/Waynehck8/NemesIIS-CVE-2026-142748-safeline-POC.svg) ![forks](https://img.shields.io/github/forks/Waynehck8/NemesIIS-CVE-2026-142748-safeline-POC.svg)
 - [https://github.com/alternat0r/nemesiis-detector](https://github.com/alternat0r/nemesiis-detector) : ![starts](https://img.shields.io/github/stars/alternat0r/nemesiis-detector.svg) ![forks](https://img.shields.io/github/forks/alternat0r/nemesiis-detector.svg)
 - [https://github.com/monzaviman/CVE-2026-142748](https://github.com/monzaviman/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/monzaviman/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/monzaviman/CVE-2026-142748.svg)
 - [https://github.com/raikoit/CVE-2026-142748-nemesiis-check](https://github.com/raikoit/CVE-2026-142748-nemesiis-check) : ![starts](https://img.shields.io/github/stars/raikoit/CVE-2026-142748-nemesiis-check.svg) ![forks](https://img.shields.io/github/forks/raikoit/CVE-2026-142748-nemesiis-check.svg)
@@ -174,6 +180,10 @@ let&#x27;s disallow
 
 - [https://github.com/ManoelVictorD/jira-sem-injecao-mcp](https://github.com/ManoelVictorD/jira-sem-injecao-mcp) : ![starts](https://img.shields.io/github/stars/ManoelVictorD/jira-sem-injecao-mcp.svg) ![forks](https://img.shields.io/github/forks/ManoelVictorD/jira-sem-injecao-mcp.svg)
 
+## CVE-2026-15409
+
+- [https://github.com/achrafzaryouh/CVE-2026-15409](https://github.com/achrafzaryouh/CVE-2026-15409) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-15409.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-15409.svg)
+
 ## CVE-2026-154253
 
 - [https://github.com/D7EAD/CVE-2026-154253](https://github.com/D7EAD/CVE-2026-154253) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-154253.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-154253.svg)
@@ -215,6 +225,10 @@ It should skip elements that
 > A flaw was found in Samba’s vfs_worm module. The module is intended to provide write-once, read-many (WORM) protections by preventing modification of files after a configurable grace period. Due to insufficient validation during rename operations, an authenticated user with write access to a share could overwrite a protected file by renaming a newly created file over the existing WORM-protected file.
 
 - [https://github.com/sweetpotatohack/CVE-2026-2340](https://github.com/sweetpotatohack/CVE-2026-2340) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-2340.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-2340.svg)
+
+## CVE-2026-25089
+
+- [https://github.com/achrafzaryouh/CVE-2026-25089](https://github.com/achrafzaryouh/CVE-2026-25089) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-25089.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-25089.svg)
 
 ## CVE-2026-3012
 > A flaw was found in Samba’s certificate auto-enrollment Group Policy handling. When certificate auto-enrollment is enabled, Samba may retrieve a CA certificate over an unencrypted HTTP connection and install it into the local trust store without proper verification. An attacker with the ability to intercept or redirect network traffic could exploit this behavior to supply a malicious certificate authority certificate, potentially allowing interception or spoofing of trusted communications.
