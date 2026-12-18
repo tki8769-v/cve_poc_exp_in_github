@@ -5429,3 +5429,4 @@
 {"cve_id": "CVE-2024-3806", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T16:40:27Z", "url": "https://github.com/FrancescoDiSalesGithub/quick-fix-cve-2024-38063", "url_ids": ["CVE-2024-38063"]}
 {"cve_id": "CVE-2024-3806", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T16:40:27Z", "url": "https://github.com/RohitMalik7/cve-2024-38063-detection-mitigation-system", "url_ids": ["CVE-2024-38063"]}
 {"cve_id": "CVE-2024-3806", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T16:40:27Z", "url": "https://github.com/almogopp/Disable-IPv6-CVE-2024-38063-Fix", "url_ids": ["CVE-2024-38063"]}
+{"cve_id": "CVE-2026-9090", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T21:22:51Z", "url": "https://github.com/aorozco-sys/CVE-2026-90907", "url_ids": ["CVE-2026-90907"]}

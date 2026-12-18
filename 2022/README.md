@@ -2339,6 +2339,10 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 
 - [https://github.com/ifulxploit/Minio-Security-Vulnerability-Checker](https://github.com/ifulxploit/Minio-Security-Vulnerability-Checker) : ![starts](https://img.shields.io/github/stars/ifulxploit/Minio-Security-Vulnerability-Checker.svg) ![forks](https://img.shields.io/github/forks/ifulxploit/Minio-Security-Vulnerability-Checker.svg)
 
+## CVE-2022-35918
+
+- [https://github.com/vmilekhin/streamlit-cve-2022-35918](https://github.com/vmilekhin/streamlit-cve-2022-35918) : ![starts](https://img.shields.io/github/stars/vmilekhin/streamlit-cve-2022-35918.svg) ![forks](https://img.shields.io/github/forks/vmilekhin/streamlit-cve-2022-35918.svg)
+
 ## CVE-2022-35914
  /vendor/htmlawed/htmlawed/htmLawedTest.php in the htmlawed module for GLPI through 10.0.2 allows PHP code injection.
 

@@ -1,3 +1,7 @@
+## CVE-2021-48030
+
+- [https://github.com/0xVyper/CVE-2021-48030-PoC](https://github.com/0xVyper/CVE-2021-48030-PoC) : ![starts](https://img.shields.io/github/stars/0xVyper/CVE-2021-48030-PoC.svg) ![forks](https://img.shields.io/github/forks/0xVyper/CVE-2021-48030-PoC.svg)
+
 ## CVE-2021-47881
  dataSIMS Avionics ARINC 664-1 version 4.5.3 contains a local buffer overflow vulnerability that allows attackers to overwrite memory by manipulating the milstd1553result.txt file. Attackers can craft a malicious file with carefully constructed payload and alignment sections to potentially execute arbitrary code on the Windows system.
 
@@ -7050,6 +7054,8 @@ UPDATE August 10, 2021: Microsoft has completed the investigation and has releas
 - [https://github.com/cyfrowesny/exiftool-7.44-12.23-exploit-CVE-2021-22204](https://github.com/cyfrowesny/exiftool-7.44-12.23-exploit-CVE-2021-22204) : ![starts](https://img.shields.io/github/stars/cyfrowesny/exiftool-7.44-12.23-exploit-CVE-2021-22204.svg) ![forks](https://img.shields.io/github/forks/cyfrowesny/exiftool-7.44-12.23-exploit-CVE-2021-22204.svg)
 
 - [https://github.com/la-padula/CVE-2021-22204](https://github.com/la-padula/CVE-2021-22204) : ![starts](https://img.shields.io/github/stars/la-padula/CVE-2021-22204.svg) ![forks](https://img.shields.io/github/forks/la-padula/CVE-2021-22204.svg)
+
+- [https://github.com/Exript/CVE-2021-22204-privesc](https://github.com/Exript/CVE-2021-22204-privesc) : ![starts](https://img.shields.io/github/stars/Exript/CVE-2021-22204-privesc.svg) ![forks](https://img.shields.io/github/forks/Exript/CVE-2021-22204-privesc.svg)
 
 ## CVE-2021-22201
  An issue has been discovered in GitLab CE/EE affecting all versions starting from 13.9. A specially crafted import file could read files on the server.

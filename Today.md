@@ -15,6 +15,18 @@
 
 - [https://github.com/jxfyouxiang/Redmi-note-7-root](https://github.com/jxfyouxiang/Redmi-note-7-root) : ![starts](https://img.shields.io/github/stars/jxfyouxiang/Redmi-note-7-root.svg) ![forks](https://img.shields.io/github/forks/jxfyouxiang/Redmi-note-7-root.svg)
 
+## CVE-2021-22204
+
+- [https://github.com/Exript/CVE-2021-22204-privesc](https://github.com/Exript/CVE-2021-22204-privesc) : ![starts](https://img.shields.io/github/stars/Exript/CVE-2021-22204-privesc.svg) ![forks](https://img.shields.io/github/forks/Exript/CVE-2021-22204-privesc.svg)
+
+## CVE-2021-48030
+
+- [https://github.com/0xVyper/CVE-2021-48030-PoC](https://github.com/0xVyper/CVE-2021-48030-PoC) : ![starts](https://img.shields.io/github/stars/0xVyper/CVE-2021-48030-PoC.svg) ![forks](https://img.shields.io/github/forks/0xVyper/CVE-2021-48030-PoC.svg)
+
+## CVE-2022-35918
+
+- [https://github.com/vmilekhin/streamlit-cve-2022-35918](https://github.com/vmilekhin/streamlit-cve-2022-35918) : ![starts](https://img.shields.io/github/stars/vmilekhin/streamlit-cve-2022-35918.svg) ![forks](https://img.shields.io/github/forks/vmilekhin/streamlit-cve-2022-35918.svg)
+
 ## CVE-2023-50465
 
 - [https://github.com/javaxcf/CVE-2023-50465](https://github.com/javaxcf/CVE-2023-50465) : ![starts](https://img.shields.io/github/stars/javaxcf/CVE-2023-50465.svg) ![forks](https://img.shields.io/github/forks/javaxcf/CVE-2023-50465.svg)
@@ -70,6 +82,13 @@ records byte-by-byte without requiring
 
 - [https://github.com/GuiSchet/CVE-2026-117348-research](https://github.com/GuiSchet/CVE-2026-117348-research) : ![starts](https://img.shields.io/github/stars/GuiSchet/CVE-2026-117348-research.svg) ![forks](https://img.shields.io/github/forks/GuiSchet/CVE-2026-117348-research.svg)
 
+## CVE-2026-123007
+> This issue affects NGINX Plus or NGINX Open Source configurations that use HTTP/2. When NGINX processes undisclosed traffic, the flow control window can exceed the allowed threshold, potentially resulting in a heap buffer overflow typically followed by an NGINX worker segmentation fault. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR.
+
+Impact: An attacker could leverage this vulnerability to crash t
+
+- [https://github.com/NafiGit/nginx-cve-2026-123007-checker](https://github.com/NafiGit/nginx-cve-2026-123007-checker) : ![starts](https://img.shields.io/github/stars/NafiGit/nginx-cve-2026-123007-checker.svg) ![forks](https://img.shields.io/github/forks/NafiGit/nginx-cve-2026-123007-checker.svg)
+
 ## CVE-2026-125148
 
 - [https://github.com/Fland0ru/CVE-2026-125148-Exploit](https://github.com/Fland0ru/CVE-2026-125148-Exploit) : ![starts](https://img.shields.io/github/stars/Fland0ru/CVE-2026-125148-Exploit.svg) ![forks](https://img.shields.io/github/forks/Fland0ru/CVE-2026-125148-Exploit.svg)
@@ -86,6 +105,7 @@ records byte-by-byte without requiring
 
 ## CVE-2026-127507
 
+- [https://github.com/l3tchupkt/Oracle24Shell-CVE-2026-127507](https://github.com/l3tchupkt/Oracle24Shell-CVE-2026-127507) : ![starts](https://img.shields.io/github/stars/l3tchupkt/Oracle24Shell-CVE-2026-127507.svg) ![forks](https://img.shields.io/github/forks/l3tchupkt/Oracle24Shell-CVE-2026-127507.svg)
 - [https://github.com/shanon00/CVE-2026-127507-oracle19c-lab](https://github.com/shanon00/CVE-2026-127507-oracle19c-lab) : ![starts](https://img.shields.io/github/stars/shanon00/CVE-2026-127507-oracle19c-lab.svg) ![forks](https://img.shields.io/github/forks/shanon00/CVE-2026-127507-oracle19c-lab.svg)
 
 ## CVE-2026-128988
@@ -94,8 +114,18 @@ records byte-by-byte without requiring
 
 ## CVE-2026-131524
 
+- [https://github.com/MrMusaaa/cve-2026-131524-recon](https://github.com/MrMusaaa/cve-2026-131524-recon) : ![starts](https://img.shields.io/github/stars/MrMusaaa/cve-2026-131524-recon.svg) ![forks](https://img.shields.io/github/forks/MrMusaaa/cve-2026-131524-recon.svg)
 - [https://github.com/raikoit/CVE-2026-131524-cisco-asa-check](https://github.com/raikoit/CVE-2026-131524-cisco-asa-check) : ![starts](https://img.shields.io/github/stars/raikoit/CVE-2026-131524-cisco-asa-check.svg) ![forks](https://img.shields.io/github/forks/raikoit/CVE-2026-131524-cisco-asa-check.svg)
 - [https://github.com/raikoit/security-tools](https://github.com/raikoit/security-tools) : ![starts](https://img.shields.io/github/stars/raikoit/security-tools.svg) ![forks](https://img.shields.io/github/forks/raikoit/security-tools.svg)
+
+## CVE-2026-132409
+
+- [https://github.com/VladekTw/tvos273-root](https://github.com/VladekTw/tvos273-root) : ![starts](https://img.shields.io/github/stars/VladekTw/tvos273-root.svg) ![forks](https://img.shields.io/github/forks/VladekTw/tvos273-root.svg)
+
+## CVE-2026-140097
+> Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external:&lt;suffix&gt; and __vite-optional-peer-dep:&lt;suffix&gt; virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to the server.fs module allow list and can
+
+- [https://github.com/numoru-ia/vite-host-check](https://github.com/numoru-ia/vite-host-check) : ![starts](https://img.shields.io/github/stars/numoru-ia/vite-host-check.svg) ![forks](https://img.shields.io/github/forks/numoru-ia/vite-host-check.svg)
 
 ## CVE-2026-142383
 
@@ -109,6 +139,7 @@ records byte-by-byte without requiring
 - [https://github.com/alternat0r/nemesiis-detector](https://github.com/alternat0r/nemesiis-detector) : ![starts](https://img.shields.io/github/stars/alternat0r/nemesiis-detector.svg) ![forks](https://img.shields.io/github/forks/alternat0r/nemesiis-detector.svg)
 - [https://github.com/monzaviman/CVE-2026-142748](https://github.com/monzaviman/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/monzaviman/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/monzaviman/CVE-2026-142748.svg)
 - [https://github.com/raikoit/CVE-2026-142748-nemesiis-check](https://github.com/raikoit/CVE-2026-142748-nemesiis-check) : ![starts](https://img.shields.io/github/stars/raikoit/CVE-2026-142748-nemesiis-check.svg) ![forks](https://img.shields.io/github/forks/raikoit/CVE-2026-142748-nemesiis-check.svg)
+- [https://github.com/th3usz1/NemesIIS-Checker](https://github.com/th3usz1/NemesIIS-Checker) : ![starts](https://img.shields.io/github/stars/th3usz1/NemesIIS-Checker.svg) ![forks](https://img.shields.io/github/forks/th3usz1/NemesIIS-Checker.svg)
 
 ## CVE-2026-143204
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -134,6 +165,7 @@ let&#x27;s disallow
 ## CVE-2026-143945
 
 - [https://github.com/badrelhouari/cve-2026-143945](https://github.com/badrelhouari/cve-2026-143945) : ![starts](https://img.shields.io/github/stars/badrelhouari/cve-2026-143945.svg) ![forks](https://img.shields.io/github/forks/badrelhouari/cve-2026-143945.svg)
+- [https://github.com/scriptssniper/CVE-2026-143945](https://github.com/scriptssniper/CVE-2026-143945) : ![starts](https://img.shields.io/github/stars/scriptssniper/CVE-2026-143945.svg) ![forks](https://img.shields.io/github/forks/scriptssniper/CVE-2026-143945.svg)
 
 ## CVE-2026-145705
 
@@ -143,6 +175,7 @@ let&#x27;s disallow
 
 - [https://github.com/34zY/DirtyWrap](https://github.com/34zY/DirtyWrap) : ![starts](https://img.shields.io/github/stars/34zY/DirtyWrap.svg) ![forks](https://img.shields.io/github/forks/34zY/DirtyWrap.svg)
 - [https://github.com/Anhydrite/dirtywrap](https://github.com/Anhydrite/dirtywrap) : ![starts](https://img.shields.io/github/stars/Anhydrite/dirtywrap.svg) ![forks](https://img.shields.io/github/forks/Anhydrite/dirtywrap.svg)
+- [https://github.com/BusyBox13/CVE-2026-145930](https://github.com/BusyBox13/CVE-2026-145930) : ![starts](https://img.shields.io/github/stars/BusyBox13/CVE-2026-145930.svg) ![forks](https://img.shields.io/github/forks/BusyBox13/CVE-2026-145930.svg)
 - [https://github.com/HoneyWhiteCloud/DirtyWrap-Android](https://github.com/HoneyWhiteCloud/DirtyWrap-Android) : ![starts](https://img.shields.io/github/stars/HoneyWhiteCloud/DirtyWrap-Android.svg) ![forks](https://img.shields.io/github/forks/HoneyWhiteCloud/DirtyWrap-Android.svg)
 - [https://github.com/MachoDrone/nosana-disable-ktls](https://github.com/MachoDrone/nosana-disable-ktls) : ![starts](https://img.shields.io/github/stars/MachoDrone/nosana-disable-ktls.svg) ![forks](https://img.shields.io/github/forks/MachoDrone/nosana-disable-ktls.svg)
 - [https://github.com/The-DevOps-Daily/dirty-wrap-check](https://github.com/The-DevOps-Daily/dirty-wrap-check) : ![starts](https://img.shields.io/github/stars/The-DevOps-Daily/dirty-wrap-check.svg) ![forks](https://img.shields.io/github/forks/The-DevOps-Daily/dirty-wrap-check.svg)
@@ -151,6 +184,14 @@ let&#x27;s disallow
 - [https://github.com/durck/dirtywrap-go](https://github.com/durck/dirtywrap-go) : ![starts](https://img.shields.io/github/stars/durck/dirtywrap-go.svg) ![forks](https://img.shields.io/github/forks/durck/dirtywrap-go.svg)
 - [https://github.com/gracecondition/CVE-2026-145930-POC](https://github.com/gracecondition/CVE-2026-145930-POC) : ![starts](https://img.shields.io/github/stars/gracecondition/CVE-2026-145930-POC.svg) ![forks](https://img.shields.io/github/forks/gracecondition/CVE-2026-145930-POC.svg)
 - [https://github.com/start-1024/cve-2026-145930-poc](https://github.com/start-1024/cve-2026-145930-poc) : ![starts](https://img.shields.io/github/stars/start-1024/cve-2026-145930-poc.svg) ![forks](https://img.shields.io/github/forks/start-1024/cve-2026-145930-poc.svg)
+
+## CVE-2026-148826
+
+- [https://github.com/hossamradwaneg87-max/cve-2026-148826](https://github.com/hossamradwaneg87-max/cve-2026-148826) : ![starts](https://img.shields.io/github/stars/hossamradwaneg87-max/cve-2026-148826.svg) ![forks](https://img.shields.io/github/forks/hossamradwaneg87-max/cve-2026-148826.svg)
+
+## CVE-2026-148969
+
+- [https://github.com/wawdaneshankar/CVE-2026-148969](https://github.com/wawdaneshankar/CVE-2026-148969) : ![starts](https://img.shields.io/github/stars/wawdaneshankar/CVE-2026-148969.svg) ![forks](https://img.shields.io/github/forks/wawdaneshankar/CVE-2026-148969.svg)
 
 ## CVE-2026-150239
 
@@ -192,6 +233,10 @@ let&#x27;s disallow
 
 - [https://github.com/fuckth3w0r1d/utfp-poc](https://github.com/fuckth3w0r1d/utfp-poc) : ![starts](https://img.shields.io/github/stars/fuckth3w0r1d/utfp-poc.svg) ![forks](https://img.shields.io/github/forks/fuckth3w0r1d/utfp-poc.svg)
 
+## CVE-2026-155645
+
+- [https://github.com/googlesky/CVE-2026-155645](https://github.com/googlesky/CVE-2026-155645) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-155645.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-155645.svg)
+
 ## CVE-2026-18147
 > A flaw was found in FreeIPA. An unauthenticated remote attacker could exploit a DOM Cross-Site Scripting (XSS) vulnerability in the FreeIPA/IdM Web UI password reset page. By enticing a victim to click a specially crafted link and complete a password reset, the attacker could inject and execute arbitrary JavaScript code. This allows the attacker to perform actions within the victim&#x27;s authenticated session, potentially leading to full administrative control if an IdM administrator is targeted.
 
@@ -201,6 +246,10 @@ let&#x27;s disallow
 > A flaw was found in Samba’s handling of NTFS-style reparse points on shares configured with read only = yes. Due to missing SMB-layer access checks, authenticated users with underlying filesystem write permissions may create or delete reparse point metadata through SMB operations even on read-only exports. This could allow modification of SMB-visible file behavior, including converting files into symbolic links or other reparse point types.
 
 - [https://github.com/sweetpotatohack/CVE-2026-1933](https://github.com/sweetpotatohack/CVE-2026-1933) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-1933.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-1933.svg)
+
+## CVE-2026-20131
+
+- [https://github.com/achrafzaryouh/CVE-2026-20131](https://github.com/achrafzaryouh/CVE-2026-20131) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-20131.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-20131.svg)
 
 ## CVE-2026-20841
 
@@ -230,6 +279,10 @@ It should skip elements that
 
 - [https://github.com/achrafzaryouh/CVE-2026-25089](https://github.com/achrafzaryouh/CVE-2026-25089) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-25089.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-25089.svg)
 
+## CVE-2026-2699
+
+- [https://github.com/achrafzaryouh/CVE-2026-2699](https://github.com/achrafzaryouh/CVE-2026-2699) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-2699.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-2699.svg)
+
 ## CVE-2026-27912
 
 - [https://github.com/0xStussz-eng/Kerberos-CVE-2026-27912](https://github.com/0xStussz-eng/Kerberos-CVE-2026-27912) : ![starts](https://img.shields.io/github/stars/0xStussz-eng/Kerberos-CVE-2026-27912.svg) ![forks](https://img.shields.io/github/forks/0xStussz-eng/Kerberos-CVE-2026-27912.svg)
@@ -238,6 +291,10 @@ It should skip elements that
 > A flaw was found in Samba’s certificate auto-enrollment Group Policy handling. When certificate auto-enrollment is enabled, Samba may retrieve a CA certificate over an unencrypted HTTP connection and install it into the local trust store without proper verification. An attacker with the ability to intercept or redirect network traffic could exploit this behavior to supply a malicious certificate authority certificate, potentially allowing interception or spoofing of trusted communications.
 
 - [https://github.com/sweetpotatohack/CVE-2026-3012](https://github.com/sweetpotatohack/CVE-2026-3012) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-3012.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-3012.svg)
+
+## CVE-2026-33825
+
+- [https://github.com/achrafzaryouh/CVE-2026-33825](https://github.com/achrafzaryouh/CVE-2026-33825) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-33825.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-33825.svg)
 
 ## CVE-2026-43499
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -262,6 +319,10 @@ problems:
 
 - [https://github.com/sweetpotatohack/CVE-2026-4408](https://github.com/sweetpotatohack/CVE-2026-4408) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-4408.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-4408.svg)
 
+## CVE-2026-44573
+
+- [https://github.com/CrashizVok/CVE-2026-44573](https://github.com/CrashizVok/CVE-2026-44573) : ![starts](https://img.shields.io/github/stars/CrashizVok/CVE-2026-44573.svg) ![forks](https://img.shields.io/github/forks/CrashizVok/CVE-2026-44573.svg)
+
 ## CVE-2026-4480
 > A flaw was found in the Samba printing subsystem. Samba passes the client-controlled job description string to the command configured with the &quot;print command&quot; setting via the &quot;%J&quot;
 substitution character without escaping shell meta characters. A remote attacker could exploit this vulnerability by sending a specially crafted print job description that contains unescaped shell characters. This could lead to remote code execution on the affected system.
@@ -271,6 +332,10 @@ substitution character without escaping shell meta characters. A remote attacker
 ## CVE-2026-53488
 
 - [https://github.com/eveloverlord-commits/cve-2026-53488](https://github.com/eveloverlord-commits/cve-2026-53488) : ![starts](https://img.shields.io/github/stars/eveloverlord-commits/cve-2026-53488.svg) ![forks](https://img.shields.io/github/forks/eveloverlord-commits/cve-2026-53488.svg)
+
+## CVE-2026-54121
+
+- [https://github.com/araizcorp/MORRIGAN-ADCS](https://github.com/araizcorp/MORRIGAN-ADCS) : ![starts](https://img.shields.io/github/stars/araizcorp/MORRIGAN-ADCS.svg) ![forks](https://img.shields.io/github/forks/araizcorp/MORRIGAN-ADCS.svg)
 
 ## CVE-2026-58221
 
@@ -300,6 +365,11 @@ substitution character without escaping shell meta characters. A remote attacker
 - [https://github.com/coboliqcom/cve-2026-85091-zlib-safe-rust](https://github.com/coboliqcom/cve-2026-85091-zlib-safe-rust) : ![starts](https://img.shields.io/github/stars/coboliqcom/cve-2026-85091-zlib-safe-rust.svg) ![forks](https://img.shields.io/github/forks/coboliqcom/cve-2026-85091-zlib-safe-rust.svg)
 - [https://github.com/coboliqcom/zlib-hardened-c](https://github.com/coboliqcom/zlib-hardened-c) : ![starts](https://img.shields.io/github/stars/coboliqcom/zlib-hardened-c.svg) ![forks](https://img.shields.io/github/forks/coboliqcom/zlib-hardened-c.svg)
 
+## CVE-2026-85259
+> A Code Injection vulnerability in automated triage workflows in Google Gemini CLI and run-gemini-cli GitHub Action versions prior to 2026-05-12 on GitHub Actions allows an unauthenticated remote attacker to execute arbitrary commands or read sensitive files using crafted GitHub issue inputs.
+
+- [https://github.com/numoru-ia/gemini-actions-check](https://github.com/numoru-ia/gemini-actions-check) : ![starts](https://img.shields.io/github/stars/numoru-ia/gemini-actions-check.svg) ![forks](https://img.shields.io/github/forks/numoru-ia/gemini-actions-check.svg)
+
 ## CVE-2026-8932
 
 - [https://github.com/achrafzaryouh/CVE-2026-8932](https://github.com/achrafzaryouh/CVE-2026-8932) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-8932.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-8932.svg)
@@ -318,6 +388,7 @@ that PID. pid_task(timer-&gt;it.cpu.pid, PIDTYPE_PID) then returns NULL,
 but the node is still queued on tsk, which
 
 - [https://github.com/Ser1-1y/rmg-next-s931b-source](https://github.com/Ser1-1y/rmg-next-s931b-source) : ![starts](https://img.shields.io/github/stars/Ser1-1y/rmg-next-s931b-source.svg) ![forks](https://img.shields.io/github/forks/Ser1-1y/rmg-next-s931b-source.svg)
+- [https://github.com/malachinum/SamTimerPrime](https://github.com/malachinum/SamTimerPrime) : ![starts](https://img.shields.io/github/stars/malachinum/SamTimerPrime.svg) ![forks](https://img.shields.io/github/forks/malachinum/SamTimerPrime.svg)
 
 ## CVE-2026-99490
 > In the Linux kernel, the following vulnerability has been resolved:
