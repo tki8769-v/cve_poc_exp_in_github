@@ -330,10 +330,12 @@
 - [https://github.com/D7EAD/CVE-2026-145822](https://github.com/D7EAD/CVE-2026-145822) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-145822.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-145822.svg)
 
 ## CVE-2026-145801
+> gensio 2.1.2 through 2.8.15 and 3.0.0 before 3.0.5 contains an integer underflow vulnerability in lib/gensio_mux.c that allows remote peers to read heap memory by closing a mux channel mid-write. Attackers can stall reading until a message is in flight then send MUX_CLOSE_CHANNEL, receiving up to 64 KB of heap memory before an assertion crash.
 
 - [https://github.com/D7EAD/CVE-2026-145801](https://github.com/D7EAD/CVE-2026-145801) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-145801.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-145801.svg)
 
 ## CVE-2026-145800
+> gensio 2.8.15 and 3.0.0 through 3.0.4 contain a heap buffer overflow vulnerability in the msgdelim filter in lib/gensio_msgdelim.c that allows unauthenticated remote peers to write past the read buffer due to a CRC size mismatch. Attackers can send a message 2 bytes longer than readbuf to overwrite heap chunk metadata before CRC validation, causing the process to abort when the filter is freed.
 
 - [https://github.com/D7EAD/CVE-2026-145800](https://github.com/D7EAD/CVE-2026-145800) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-145800.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-145800.svg)
 
@@ -36380,6 +36382,8 @@ the private key.
 - [https://github.com/nimaarek/CVE-2026-8932-PoC](https://github.com/nimaarek/CVE-2026-8932-PoC) : ![starts](https://img.shields.io/github/stars/nimaarek/CVE-2026-8932-PoC.svg) ![forks](https://img.shields.io/github/forks/nimaarek/CVE-2026-8932-PoC.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-8932](https://github.com/ashrafzaryouh/CVE-2026-8932) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-8932.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-8932.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-8932](https://github.com/achrafzaryouh/CVE-2026-8932) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-8932.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-8932.svg)
 
 ## CVE-2026-8899
  The Auto Thumbnail plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'thumbnails' shortcode in all versions up to, and including, 1.0. This is due to insufficient input sanitization and output escaping on the shortcode's 'width' and 'height' attributes in the athn_thumbnails() function, which are concatenated directly into an HTML img tag. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page.

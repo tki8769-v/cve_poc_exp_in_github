@@ -156,6 +156,10 @@ problems:
 
 - [https://github.com/googlesky/CVE-2026-74910](https://github.com/googlesky/CVE-2026-74910) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-74910.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-74910.svg)
 
+## CVE-2026-8932
+
+- [https://github.com/achrafzaryouh/CVE-2026-8932](https://github.com/achrafzaryouh/CVE-2026-8932) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-8932.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-8932.svg)
+
 ## CVE-2026-98260
 > In the Linux kernel, the following vulnerability has been resolved:
 

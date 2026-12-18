@@ -17632,3 +17632,4 @@
 {"cve_id": "CVE-2026-152976", "ts": "2026-12-18T06:40:35Z", "type": "new_poc", "url": "https://github.com/ManoelVictorD/jira-sem-injecao-mcp"}
 {"cve_id": "CVE-2026-99491", "ts": "2026-12-18T06:40:36Z", "type": "new_poc", "url": "https://github.com/Ff428/SM-S9480-OneUI9-TempRoot"}
 {"cve_id": "CVE-2017-0564", "ts": "2026-12-18T06:41:50Z", "type": "new_poc", "url": "https://github.com/outmains/CVE-2017-0564-ION-PoC"}
+{"cve_id": "CVE-2026-8932", "ts": "2026-12-18T07:05:07Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-8932"}
