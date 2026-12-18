@@ -122,6 +122,10 @@ Impact: An attacker could leverage this vulnerability to crash t
 
 - [https://github.com/VladekTw/tvos273-root](https://github.com/VladekTw/tvos273-root) : ![starts](https://img.shields.io/github/stars/VladekTw/tvos273-root.svg) ![forks](https://img.shields.io/github/forks/VladekTw/tvos273-root.svg)
 
+## CVE-2026-133866
+
+- [https://github.com/Leandro-Kogan/CVE-2026-133866](https://github.com/Leandro-Kogan/CVE-2026-133866) : ![starts](https://img.shields.io/github/stars/Leandro-Kogan/CVE-2026-133866.svg) ![forks](https://img.shields.io/github/forks/Leandro-Kogan/CVE-2026-133866.svg)
+
 ## CVE-2026-140097
 > Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external:&lt;suffix&gt; and __vite-optional-peer-dep:&lt;suffix&gt; virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to the server.fs module allow list and can
 
@@ -295,6 +299,14 @@ It should skip elements that
 ## CVE-2026-33825
 
 - [https://github.com/achrafzaryouh/CVE-2026-33825](https://github.com/achrafzaryouh/CVE-2026-33825) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-33825.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-33825.svg)
+
+## CVE-2026-40369
+
+- [https://github.com/achrafzaryouh/CVE-2026-40369](https://github.com/achrafzaryouh/CVE-2026-40369) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-40369.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-40369.svg)
+
+## CVE-2026-41089
+
+- [https://github.com/achrafzaryouh/CVE-2026-41089](https://github.com/achrafzaryouh/CVE-2026-41089) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-41089.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-41089.svg)
 
 ## CVE-2026-43499
 > In the Linux kernel, the following vulnerability has been resolved:

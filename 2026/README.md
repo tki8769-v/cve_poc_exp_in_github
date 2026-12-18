@@ -2960,6 +2960,10 @@ Upgrading to a secure version of pip should be done either by first upgrading Py
 
 - [https://github.com/cveForge/CVE-2026-133949](https://github.com/cveForge/CVE-2026-133949) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-133949.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-133949.svg)
 
+## CVE-2026-133866
+
+- [https://github.com/Leandro-Kogan/CVE-2026-133866](https://github.com/Leandro-Kogan/CVE-2026-133866) : ![starts](https://img.shields.io/github/stars/Leandro-Kogan/CVE-2026-133866.svg) ![forks](https://img.shields.io/github/forks/Leandro-Kogan/CVE-2026-133866.svg)
+
 ## CVE-2026-133780
 > The @symfony/stimulus-bridge npm package includes a Webpack loader called lazy-controller-loader that supports &quot;magic comments&quot; placed above a Stimulus controller import, for example /* stimulusFetch: &#x27;lazy&#x27; */, to control lazy loading behavior. To read those options, the loader extracted the raw text of any stimulus* comment and evaluated it as JavaScript using Node&#x27;s vm.runInNewContext(). The Node.js node:vm module is not a security sandbox, and a crafted comment can break out of the VM contex
 
@@ -26391,6 +26395,8 @@ Users are recommended to upgrade to version [FIXED_VERSION], which fixes the iss
 
 - [https://github.com/ashrafzaryouh/CVE-2026-41089](https://github.com/ashrafzaryouh/CVE-2026-41089) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-41089.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-41089.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-41089](https://github.com/achrafzaryouh/CVE-2026-41089) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-41089.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-41089.svg)
+
 ## CVE-2026-41044
  Improper Input Validation, Improper Control of Generation of Code ('Code Injection') vulnerability in Apache ActiveMQ, Apache ActiveMQ Broker, Apache ActiveMQ All.
 
@@ -26612,6 +26618,8 @@ Users are recommended to upgrade to version 4.20.0, which fixes the issue. If us
 - [https://github.com/ZeroDayEvil/CVE-2026-40369-EXPLOIT](https://github.com/ZeroDayEvil/CVE-2026-40369-EXPLOIT) : ![starts](https://img.shields.io/github/stars/ZeroDayEvil/CVE-2026-40369-EXPLOIT.svg) ![forks](https://img.shields.io/github/forks/ZeroDayEvil/CVE-2026-40369-EXPLOIT.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-40369](https://github.com/ashrafzaryouh/CVE-2026-40369) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-40369.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-40369.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-40369](https://github.com/achrafzaryouh/CVE-2026-40369) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-40369.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-40369.svg)
 
 ## CVE-2026-40345
  deepmerge-ts is a typescript library providing functionality to deep merging of javascript objects. Prior to 8.0.0, the deepmerge, deepmergeCustom, deepmergeInto, and deepmergeIntoCustom APIs do not track visited objects or object pairs when recursively merging records. When two input values contain self-references at the same property path, the merge logic repeatedly revisits the same pair until Node.js raises RangeError: Maximum call stack size exceeded. Applications that merge attacker-controlled recursive object graphs can synchronously crash the affected process or cause repeated worker restarts. Plain JSON input alone cannot create the recursive graph required to trigger the issue. This issue is fixed in version 8.0.0.
