@@ -2969,6 +2969,10 @@ Users are recommended to upgrade to version 2.4.66, which fixes the issue.
 
 - [https://github.com/quetuan03/CVE-2025-57926](https://github.com/quetuan03/CVE-2025-57926) : ![starts](https://img.shields.io/github/stars/quetuan03/CVE-2025-57926.svg) ![forks](https://img.shields.io/github/forks/quetuan03/CVE-2025-57926.svg)
 
+## CVE-2025-57870
+
+- [https://github.com/ek1l/CVE-2025-57870-PoC](https://github.com/ek1l/CVE-2025-57870-PoC) : ![starts](https://img.shields.io/github/stars/ek1l/CVE-2025-57870-PoC.svg) ![forks](https://img.shields.io/github/forks/ek1l/CVE-2025-57870-PoC.svg)
+
 ## CVE-2025-57833
  An issue was discovered in Django 4.2 before 4.2.24, 5.1 before 5.1.12, and 5.2 before 5.2.6. FilteredRelation is subject to SQL injection in column aliases, using a suitably crafted dictionary, with dictionary expansion, as the **kwargs passed QuerySet.annotate() or QuerySet.alias().
 

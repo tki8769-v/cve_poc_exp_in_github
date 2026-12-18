@@ -17595,3 +17595,18 @@
 {"cve_id": "CVE-2026-137103", "ts": "2026-12-17T19:16:10Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-142748", "ts": "2026-12-17T19:20:56Z", "type": "new_poc", "url": "https://github.com/TCSI-Consulting/nemesiis-fleet-assessment"}
 {"cve_id": "CVE-2017-15944", "ts": "2026-12-17T19:24:50Z", "type": "new_poc", "url": "https://github.com/CKevens/PaloAlto_EXP"}
+{"cve_id": "CVE-2026-150239", "ts": "2026-12-18T00:37:47Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-150239"}
+{"cve_id": "CVE-2026-143945", "ts": "2026-12-18T00:37:47Z", "type": "new_poc", "url": "https://github.com/badrelhouari/cve-2026-143945"}
+{"cve_id": "CVE-2025-57870", "ts": "2026-12-18T00:37:48Z", "type": "new_poc", "url": "https://github.com/ek1l/CVE-2025-57870-PoC"}
+{"cve_id": "CVE-2026-74910", "ts": "2026-12-18T00:37:51Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-74910"}
+{"cve_id": "CVE-2026-115422", "ts": "2026-12-18T00:37:52Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-115422"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-18T00:37:58Z", "type": "new_poc", "url": "https://github.com/monzaviman/CVE-2026-142748"}
+{"cve_id": "CVE-2026-151113", "ts": "2026-12-18T00:37:59Z", "type": "new_poc", "url": "https://github.com/CyberTuz/CVE-2026-151113"}
+{"cve_id": "CVE-2026-151070", "ts": "2026-12-18T00:38:05Z", "type": "new_poc", "url": "https://github.com/an00byss/php-CVE-2026-151070-checker"}
+{"cve_id": "CVE-2026-145930", "ts": "2026-12-18T00:38:07Z", "type": "new_poc", "url": "https://github.com/MachoDrone/nosana-disable-ktls"}
+{"cve_id": "CVE-2026-145930", "ts": "2026-12-18T00:38:08Z", "type": "new_poc", "url": "https://github.com/aymenkmar/dirtywrap-check"}
+{"cve_id": "CVE-2026-98260", "ts": "2026-12-18T00:38:08Z", "type": "new_poc", "url": "https://github.com/Ser1-1y/rmg-next-s931b-source"}
+{"cve_id": "CVE-2026-145930", "ts": "2026-12-18T00:38:09Z", "type": "new_poc", "url": "https://github.com/Anhydrite/dirtywrap"}
+{"cve_id": "CVE-2026-145930", "ts": "2026-12-18T00:38:09Z", "type": "new_poc", "url": "https://github.com/34zY/DirtyWrap"}
+{"cve_id": "CVE-2026-114595", "ts": "2026-12-18T00:38:10Z", "type": "new_poc", "url": "https://github.com/carneirofc/epics-base-vulnerability-detection-study"}
+{"cve_id": "CVE-2026-131524", "ts": "2026-12-18T00:38:11Z", "type": "new_poc", "url": "https://github.com/raikoit/security-tools"}
