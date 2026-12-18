@@ -3308,6 +3308,8 @@ Only traffic directed to the affected system can be used to exploit this vulnera
 
 - [https://github.com/guoygang/CVE-2017-0564-ION-PoC](https://github.com/guoygang/CVE-2017-0564-ION-PoC) : ![starts](https://img.shields.io/github/stars/guoygang/CVE-2017-0564-ION-PoC.svg) ![forks](https://img.shields.io/github/forks/guoygang/CVE-2017-0564-ION-PoC.svg)
 
+- [https://github.com/outmains/CVE-2017-0564-ION-PoC](https://github.com/outmains/CVE-2017-0564-ION-PoC) : ![starts](https://img.shields.io/github/stars/outmains/CVE-2017-0564-ION-PoC.svg) ![forks](https://img.shields.io/github/forks/outmains/CVE-2017-0564-ION-PoC.svg)
+
 ## CVE-2017-0554
  An elevation of privilege vulnerability in the Telephony component could enable a local malicious application to access capabilities outside of its permission levels. This issue is rated as Moderate because it could be used to gain access to elevated capabilities, which are not normally accessible to a third-party application. Product: Android. Versions: 4.4.4, 5.0.2, 5.1.1, 6.0, 6.0.1, 7.0, 7.1.1. Android ID: A-33815946.
 

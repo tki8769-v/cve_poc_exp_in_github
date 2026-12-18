@@ -5286,3 +5286,9 @@
 {"cve_id": "CVE-2026-1122", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T00:39:51Z", "url": "https://github.com/googlesky/CVE-2026-112212", "url_ids": ["CVE-2026-112212"]}
 {"cve_id": "CVE-2026-1122", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T00:39:51Z", "url": "https://github.com/Mor-Golan/CVE-2026-112222", "url_ids": ["CVE-2026-112222"]}
 {"cve_id": "CVE-2026-5078", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T01:05:04Z", "url": "https://github.com/brynax/CVE-2026-50787", "url_ids": ["CVE-2026-50787"]}
+{"cve_id": "CVE-2025-6358", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T06:41:40Z", "url": "https://github.com/NRTLOX/CVE-2025-63587", "url_ids": ["CVE-2025-63587"]}
+{"cve_id": "CVE-2026-3180", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T06:45:43Z", "url": "https://github.com/Recorded-texteditor120/CVE-2026-31802", "url_ids": ["CVE-2026-31802"]}
+{"cve_id": "CVE-2026-3180", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T06:45:43Z", "url": "https://github.com/Jvr2022/CVE-2026-31802", "url_ids": ["CVE-2026-31802"]}
+{"cve_id": "CVE-2025-6335", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T06:45:49Z", "url": "https://github.com/r0otk3r/CVE-2025-63353", "url_ids": ["CVE-2025-63353"]}
+{"cve_id": "CVE-2025-6335", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T06:45:49Z", "url": "https://github.com/0xA1M/CVE-2025-63353", "url_ids": ["CVE-2025-63353"]}
+{"cve_id": "CVE-2025-6335", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T06:45:49Z", "url": "https://github.com/zvckster/CVE-2025-63353", "url_ids": ["CVE-2025-63353"]}

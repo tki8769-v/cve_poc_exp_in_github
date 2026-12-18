@@ -33,9 +33,17 @@
 
 - [https://github.com/tkocon95/CVE-2026-154269](https://github.com/tkocon95/CVE-2026-154269) : ![starts](https://img.shields.io/github/stars/tkocon95/CVE-2026-154269.svg) ![forks](https://img.shields.io/github/forks/tkocon95/CVE-2026-154269.svg)
 
+## CVE-2026-154253
+
+- [https://github.com/D7EAD/CVE-2026-154253](https://github.com/D7EAD/CVE-2026-154253) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-154253.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-154253.svg)
+
 ## CVE-2026-154161
 
 - [https://github.com/googlesky/CVE-2026-154161](https://github.com/googlesky/CVE-2026-154161) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-154161.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-154161.svg)
+
+## CVE-2026-152976
+
+- [https://github.com/ManoelVictorD/jira-sem-injecao-mcp](https://github.com/ManoelVictorD/jira-sem-injecao-mcp) : ![starts](https://img.shields.io/github/stars/ManoelVictorD/jira-sem-injecao-mcp.svg) ![forks](https://img.shields.io/github/forks/ManoelVictorD/jira-sem-injecao-mcp.svg)
 
 ## CVE-2026-152932
 
@@ -307,6 +315,8 @@
 
 - [https://github.com/aymenkmar/dirtywrap-check](https://github.com/aymenkmar/dirtywrap-check) : ![starts](https://img.shields.io/github/stars/aymenkmar/dirtywrap-check.svg) ![forks](https://img.shields.io/github/forks/aymenkmar/dirtywrap-check.svg)
 
+- [https://github.com/start-1024/cve-2026-145930-poc](https://github.com/start-1024/cve-2026-145930-poc) : ![starts](https://img.shields.io/github/stars/start-1024/cve-2026-145930-poc.svg) ![forks](https://img.shields.io/github/forks/start-1024/cve-2026-145930-poc.svg)
+
 ## CVE-2026-145824
 
 - [https://github.com/D7EAD/CVE-2026-145824](https://github.com/D7EAD/CVE-2026-145824) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-145824.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-145824.svg)
@@ -368,6 +378,8 @@
 - [https://github.com/dexteon/cve-2026-145705-iis2bleed-poc](https://github.com/dexteon/cve-2026-145705-iis2bleed-poc) : ![starts](https://img.shields.io/github/stars/dexteon/cve-2026-145705-iis2bleed-poc.svg) ![forks](https://img.shields.io/github/forks/dexteon/cve-2026-145705-iis2bleed-poc.svg)
 
 - [https://github.com/hashgraph-online/cve-2026-145705-iis2bleed-machinekey-leak](https://github.com/hashgraph-online/cve-2026-145705-iis2bleed-machinekey-leak) : ![starts](https://img.shields.io/github/stars/hashgraph-online/cve-2026-145705-iis2bleed-machinekey-leak.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/cve-2026-145705-iis2bleed-machinekey-leak.svg)
+
+- [https://github.com/amitkr9119/iis2bleed-cve-2026-145705-analysis](https://github.com/amitkr9119/iis2bleed-cve-2026-145705-analysis) : ![starts](https://img.shields.io/github/stars/amitkr9119/iis2bleed-cve-2026-145705-analysis.svg) ![forks](https://img.shields.io/github/forks/amitkr9119/iis2bleed-cve-2026-145705-analysis.svg)
 
 ## CVE-2026-145693
 
@@ -539,6 +551,8 @@ let&#x27;s disallow
 - [https://github.com/ChaYeWuu/XRING-CVE-2026-143204](https://github.com/ChaYeWuu/XRING-CVE-2026-143204) : ![starts](https://img.shields.io/github/stars/ChaYeWuu/XRING-CVE-2026-143204.svg) ![forks](https://img.shields.io/github/forks/ChaYeWuu/XRING-CVE-2026-143204.svg)
 
 - [https://github.com/muling0721/CVE-2026-143204-kernel4.19](https://github.com/muling0721/CVE-2026-143204-kernel4.19) : ![starts](https://img.shields.io/github/stars/muling0721/CVE-2026-143204-kernel4.19.svg) ![forks](https://img.shields.io/github/forks/muling0721/CVE-2026-143204-kernel4.19.svg)
+
+- [https://github.com/Type010/CVE-2026-143204-vivo](https://github.com/Type010/CVE-2026-143204-vivo) : ![starts](https://img.shields.io/github/stars/Type010/CVE-2026-143204-vivo.svg) ![forks](https://img.shields.io/github/forks/Type010/CVE-2026-143204-vivo.svg)
 
 ## CVE-2026-143152
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -1074,6 +1088,10 @@ For example, five AH tunnel st
 
 - [https://github.com/monzaviman/CVE-2026-142748](https://github.com/monzaviman/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/monzaviman/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/monzaviman/CVE-2026-142748.svg)
 
+- [https://github.com/alternat0r/nemesiis-detector](https://github.com/alternat0r/nemesiis-detector) : ![starts](https://img.shields.io/github/stars/alternat0r/nemesiis-detector.svg) ![forks](https://img.shields.io/github/forks/alternat0r/nemesiis-detector.svg)
+
+- [https://github.com/raikoit/CVE-2026-142748-nemesiis-check](https://github.com/raikoit/CVE-2026-142748-nemesiis-check) : ![starts](https://img.shields.io/github/stars/raikoit/CVE-2026-142748-nemesiis-check.svg) ![forks](https://img.shields.io/github/forks/raikoit/CVE-2026-142748-nemesiis-check.svg)
+
 ## CVE-2026-142700
 
 - [https://github.com/vaibhav1466/CVE-2026-142700](https://github.com/vaibhav1466/CVE-2026-142700) : ![starts](https://img.shields.io/github/stars/vaibhav1466/CVE-2026-142700.svg) ![forks](https://img.shields.io/github/forks/vaibhav1466/CVE-2026-142700.svg)
@@ -1152,6 +1170,8 @@ For example, five AH tunnel st
 - [https://github.com/ansonhsu-ai/fortiweb-cve-2026-142383-ste](https://github.com/ansonhsu-ai/fortiweb-cve-2026-142383-ste) : ![starts](https://img.shields.io/github/stars/ansonhsu-ai/fortiweb-cve-2026-142383-ste.svg) ![forks](https://img.shields.io/github/forks/ansonhsu-ai/fortiweb-cve-2026-142383-ste.svg)
 
 - [https://github.com/gagaltotal/CVE-2026-142383-poc](https://github.com/gagaltotal/CVE-2026-142383-poc) : ![starts](https://img.shields.io/github/stars/gagaltotal/CVE-2026-142383-poc.svg) ![forks](https://img.shields.io/github/forks/gagaltotal/CVE-2026-142383-poc.svg)
+
+- [https://github.com/raikoit/CVE-2026-142383-fortiweb-admin-audit](https://github.com/raikoit/CVE-2026-142383-fortiweb-admin-audit) : ![starts](https://img.shields.io/github/stars/raikoit/CVE-2026-142383-fortiweb-admin-audit.svg) ![forks](https://img.shields.io/github/forks/raikoit/CVE-2026-142383-fortiweb-admin-audit.svg)
 
 ## CVE-2026-142142
 
@@ -3435,6 +3455,8 @@ The specific flaw exists within the main IPC endpoint exposed by the RustDesk se
 
 - [https://github.com/raikoit/security-tools](https://github.com/raikoit/security-tools) : ![starts](https://img.shields.io/github/stars/raikoit/security-tools.svg) ![forks](https://img.shields.io/github/forks/raikoit/security-tools.svg)
 
+- [https://github.com/raikoit/CVE-2026-131524-cisco-asa-check](https://github.com/raikoit/CVE-2026-131524-cisco-asa-check) : ![starts](https://img.shields.io/github/stars/raikoit/CVE-2026-131524-cisco-asa-check.svg) ![forks](https://img.shields.io/github/forks/raikoit/CVE-2026-131524-cisco-asa-check.svg)
+
 ## CVE-2026-130848
 > Dolibarr ERP CRM through 24.0.3 contains a code injection vulnerability in Website::importWebSite() that allows website editors without PHP permission to execute code by importing templates. Attackers can import a template zip whose javascript.js.php contains PHP code, which the public javascript.js.php endpoint includes, executing code as the web server user.
 
@@ -4101,11 +4123,15 @@ The HTTP and FTP stream wrappers recognise URL schemes case-insensitively, but e
 
 - [https://github.com/Jinxia62/Oracle24Shell-Detector](https://github.com/Jinxia62/Oracle24Shell-Detector) : ![starts](https://img.shields.io/github/stars/Jinxia62/Oracle24Shell-Detector.svg) ![forks](https://img.shields.io/github/forks/Jinxia62/Oracle24Shell-Detector.svg)
 
+- [https://github.com/shanon00/CVE-2026-127507-oracle19c-lab](https://github.com/shanon00/CVE-2026-127507-oracle19c-lab) : ![starts](https://img.shields.io/github/stars/shanon00/CVE-2026-127507-oracle19c-lab.svg) ![forks](https://img.shields.io/github/forks/shanon00/CVE-2026-127507-oracle19c-lab.svg)
+
 ## CVE-2026-127227
 
 - [https://github.com/Snizi/CVE-2026-127227-Exploitation-Guide](https://github.com/Snizi/CVE-2026-127227-Exploitation-Guide) : ![starts](https://img.shields.io/github/stars/Snizi/CVE-2026-127227-Exploitation-Guide.svg) ![forks](https://img.shields.io/github/forks/Snizi/CVE-2026-127227-Exploitation-Guide.svg)
 
 - [https://github.com/dinosn/CVE-2026-127227](https://github.com/dinosn/CVE-2026-127227) : ![starts](https://img.shields.io/github/stars/dinosn/CVE-2026-127227.svg) ![forks](https://img.shields.io/github/forks/dinosn/CVE-2026-127227.svg)
+
+- [https://github.com/moldabekov/cve-2026-127227](https://github.com/moldabekov/cve-2026-127227) : ![starts](https://img.shields.io/github/stars/moldabekov/cve-2026-127227.svg) ![forks](https://img.shields.io/github/forks/moldabekov/cve-2026-127227.svg)
 
 ## CVE-2026-127224
 > GFI HelpDesk before 4.99.13 contains an SQL injection vulnerability in the archiver export feature that allows authenticated attackers with administrator privileges to execute arbitrary SQL queries by supplying crafted itemid[] array values to /admin/index.php?/archiver/Manager/ExportAll. The Controller_Manager.ExportAll() method joins the itemid values with implode() and GetWhere() concatenates them into an IN() clause without sanitization or parameterization, and DumpTables() executes the resu
@@ -4696,6 +4722,10 @@ Note: Software versions which have reached End of Technical Support
 - [https://github.com/XChen446/cve-2026-125180-demo](https://github.com/XChen446/cve-2026-125180-demo) : ![starts](https://img.shields.io/github/stars/XChen446/cve-2026-125180-demo.svg) ![forks](https://img.shields.io/github/forks/XChen446/cve-2026-125180-demo.svg)
 
 - [https://github.com/XChen446/CVE-2026-125180-demo](https://github.com/XChen446/CVE-2026-125180-demo) : ![starts](https://img.shields.io/github/stars/XChen446/CVE-2026-125180-demo.svg) ![forks](https://img.shields.io/github/forks/XChen446/CVE-2026-125180-demo.svg)
+
+## CVE-2026-125148
+
+- [https://github.com/Fland0ru/CVE-2026-125148-Exploit](https://github.com/Fland0ru/CVE-2026-125148-Exploit) : ![starts](https://img.shields.io/github/stars/Fland0ru/CVE-2026-125148-Exploit.svg) ![forks](https://img.shields.io/github/forks/Fland0ru/CVE-2026-125148-Exploit.svg)
 
 ## CVE-2026-124997
 > The WP Remote Users Sync plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in versions up to, and including, 2.3.0. The `handle_notification()` function in the Password sync action resolves the target user exclusively by login string via `get_user_by(&#x27;login&#x27;, $data[&#x27;username&#x27;])` and performs no cross-site identity attestation — such as email, numeric ID, or UUID mapping — and no role parity check before passing the peer-supplied password to `wp_set_password()`, mean
@@ -11206,6 +11236,8 @@ dereferences the freed pointer, leading to a Use-Afte
 - [https://github.com/LJ6776/HonorTempRoot](https://github.com/LJ6776/HonorTempRoot) : ![starts](https://img.shields.io/github/stars/LJ6776/HonorTempRoot.svg) ![forks](https://img.shields.io/github/forks/LJ6776/HonorTempRoot.svg)
 
 - [https://github.com/YOUIMARK/cve-2026-99491-vivo-x100s-temproot](https://github.com/YOUIMARK/cve-2026-99491-vivo-x100s-temproot) : ![starts](https://img.shields.io/github/stars/YOUIMARK/cve-2026-99491-vivo-x100s-temproot.svg) ![forks](https://img.shields.io/github/forks/YOUIMARK/cve-2026-99491-vivo-x100s-temproot.svg)
+
+- [https://github.com/Ff428/SM-S9480-OneUI9-TempRoot](https://github.com/Ff428/SM-S9480-OneUI9-TempRoot) : ![starts](https://img.shields.io/github/stars/Ff428/SM-S9480-OneUI9-TempRoot.svg) ![forks](https://img.shields.io/github/forks/Ff428/SM-S9480-OneUI9-TempRoot.svg)
 
 ## CVE-2026-99490
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -24767,6 +24799,8 @@ remove_waiter() to cure those problems.
 - [https://github.com/saberafk/CarRoot-IMX8QM](https://github.com/saberafk/CarRoot-IMX8QM) : ![starts](https://img.shields.io/github/stars/saberafk/CarRoot-IMX8QM.svg) ![forks](https://img.shields.io/github/forks/saberafk/CarRoot-IMX8QM.svg)
 
 - [https://github.com/xccb666/tb322fc-kernel](https://github.com/xccb666/tb322fc-kernel) : ![starts](https://img.shields.io/github/stars/xccb666/tb322fc-kernel.svg) ![forks](https://img.shields.io/github/forks/xccb666/tb322fc-kernel.svg)
+
+- [https://github.com/67yttuyt/CVE-2026-43499-OCE-AN50-TempRoot](https://github.com/67yttuyt/CVE-2026-43499-OCE-AN50-TempRoot) : ![starts](https://img.shields.io/github/stars/67yttuyt/CVE-2026-43499-OCE-AN50-TempRoot.svg) ![forks](https://img.shields.io/github/forks/67yttuyt/CVE-2026-43499-OCE-AN50-TempRoot.svg)
 
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:
@@ -105433,6 +105467,8 @@ use after free.
 
 - [https://github.com/googlesky/CVE-2019-17558](https://github.com/googlesky/CVE-2019-17558) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2019-17558.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2019-17558.svg)
 
+- [https://github.com/komalprasadpandey241-cyber/cve-2019-17558](https://github.com/komalprasadpandey241-cyber/cve-2019-17558) : ![starts](https://img.shields.io/github/stars/komalprasadpandey241-cyber/cve-2019-17558.svg) ![forks](https://img.shields.io/github/forks/komalprasadpandey241-cyber/cve-2019-17558.svg)
+
 ## CVE-2019-17525
  The login page on D-Link DIR-615 T1 20.10 devices allows remote attackers to bypass the CAPTCHA protection mechanism and conduct brute-force attacks.
 
@@ -110227,6 +110263,8 @@ The security update addresses the vulnerability by correcting how Hyper-V valida
 - [https://github.com/johnyProDev/CVE-2018-1002200-Plexus-Archiver-Study](https://github.com/johnyProDev/CVE-2018-1002200-Plexus-Archiver-Study) : ![starts](https://img.shields.io/github/stars/johnyProDev/CVE-2018-1002200-Plexus-Archiver-Study.svg) ![forks](https://img.shields.io/github/forks/johnyProDev/CVE-2018-1002200-Plexus-Archiver-Study.svg)
 
 - [https://github.com/johnyProDev/CVE-2018-1002200-PoC](https://github.com/johnyProDev/CVE-2018-1002200-PoC) : ![starts](https://img.shields.io/github/stars/johnyProDev/CVE-2018-1002200-PoC.svg) ![forks](https://img.shields.io/github/forks/johnyProDev/CVE-2018-1002200-PoC.svg)
+
+- [https://github.com/johnyProDev/CVE-2018-1002200-Writeup](https://github.com/johnyProDev/CVE-2018-1002200-Writeup) : ![starts](https://img.shields.io/github/stars/johnyProDev/CVE-2018-1002200-Writeup.svg) ![forks](https://img.shields.io/github/forks/johnyProDev/CVE-2018-1002200-Writeup.svg)
 
 ## CVE-2018-1002105
  In all Kubernetes versions prior to v1.10.11, v1.11.5, and v1.12.3, incorrect handling of error responses to proxied upgrade requests in the kube-apiserver allowed specially crafted requests to establish a connection through the Kubernetes API server to backend servers, then send arbitrary requests over the same connection directly to the backend, authenticated with the Kubernetes API server's TLS credentials used to establish the backend connection.
@@ -117977,6 +118015,8 @@ Only traffic directed to the affected system can be used to exploit this vulnera
  An elevation of privilege vulnerability in the kernel ION subsystem could enable a local malicious application to execute arbitrary code within the context of the kernel. This issue is rated as Critical due to the possibility of a local permanent device compromise, which may require reflashing the operating system to repair the device. Product: Android. Versions: Kernel-3.10, Kernel-3.18. Android ID: A-34276203.
 
 - [https://github.com/guoygang/CVE-2017-0564-ION-PoC](https://github.com/guoygang/CVE-2017-0564-ION-PoC) : ![starts](https://img.shields.io/github/stars/guoygang/CVE-2017-0564-ION-PoC.svg) ![forks](https://img.shields.io/github/forks/guoygang/CVE-2017-0564-ION-PoC.svg)
+
+- [https://github.com/outmains/CVE-2017-0564-ION-PoC](https://github.com/outmains/CVE-2017-0564-ION-PoC) : ![starts](https://img.shields.io/github/stars/outmains/CVE-2017-0564-ION-PoC.svg) ![forks](https://img.shields.io/github/forks/outmains/CVE-2017-0564-ION-PoC.svg)
 
 ## CVE-2017-0554
  An elevation of privilege vulnerability in the Telephony component could enable a local malicious application to access capabilities outside of its permission levels. This issue is rated as Moderate because it could be used to gain access to elevated capabilities, which are not normally accessible to a third-party application. Product: Android. Versions: 4.4.4, 5.0.2, 5.1.1, 6.0, 6.0.1, 7.0, 7.1.1. Android ID: A-33815946.

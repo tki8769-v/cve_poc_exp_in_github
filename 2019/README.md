@@ -866,6 +866,8 @@ use after free.
 
 - [https://github.com/googlesky/CVE-2019-17558](https://github.com/googlesky/CVE-2019-17558) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2019-17558.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2019-17558.svg)
 
+- [https://github.com/komalprasadpandey241-cyber/cve-2019-17558](https://github.com/komalprasadpandey241-cyber/cve-2019-17558) : ![starts](https://img.shields.io/github/stars/komalprasadpandey241-cyber/cve-2019-17558.svg) ![forks](https://img.shields.io/github/forks/komalprasadpandey241-cyber/cve-2019-17558.svg)
+
 ## CVE-2019-17525
  The login page on D-Link DIR-615 T1 20.10 devices allows remote attackers to bypass the CAPTCHA protection mechanism and conduct brute-force attacks.
 
