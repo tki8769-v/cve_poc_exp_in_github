@@ -5285,3 +5285,4 @@
 {"cve_id": "CVE-2026-1122", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T00:39:51Z", "url": "https://github.com/oscerd/CVE-2026-112253", "url_ids": ["CVE-2026-112253"]}
 {"cve_id": "CVE-2026-1122", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T00:39:51Z", "url": "https://github.com/googlesky/CVE-2026-112212", "url_ids": ["CVE-2026-112212"]}
 {"cve_id": "CVE-2026-1122", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T00:39:51Z", "url": "https://github.com/Mor-Golan/CVE-2026-112222", "url_ids": ["CVE-2026-112222"]}
+{"cve_id": "CVE-2026-5078", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T01:05:04Z", "url": "https://github.com/brynax/CVE-2026-50787", "url_ids": ["CVE-2026-50787"]}

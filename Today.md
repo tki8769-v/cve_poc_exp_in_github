@@ -13,6 +13,10 @@
 
 - [https://github.com/sweetpotatohack/CVE-2026-115422](https://github.com/sweetpotatohack/CVE-2026-115422) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-115422.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-115422.svg)
 
+## CVE-2026-125526
+
+- [https://github.com/mallo-m/Lock2Win_CVE-2026-125526](https://github.com/mallo-m/Lock2Win_CVE-2026-125526) : ![starts](https://img.shields.io/github/stars/mallo-m/Lock2Win_CVE-2026-125526.svg) ![forks](https://img.shields.io/github/forks/mallo-m/Lock2Win_CVE-2026-125526.svg)
+
 ## CVE-2026-131524
 
 - [https://github.com/raikoit/security-tools](https://github.com/raikoit/security-tools) : ![starts](https://img.shields.io/github/stars/raikoit/security-tools.svg) ![forks](https://img.shields.io/github/forks/raikoit/security-tools.svg)
@@ -36,6 +40,10 @@
 
 - [https://github.com/googlesky/CVE-2026-150239](https://github.com/googlesky/CVE-2026-150239) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-150239.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-150239.svg)
 
+## CVE-2026-150796
+
+- [https://github.com/fuckth3w0r1d/nfdump-memory-leak](https://github.com/fuckth3w0r1d/nfdump-memory-leak) : ![starts](https://img.shields.io/github/stars/fuckth3w0r1d/nfdump-memory-leak.svg) ![forks](https://img.shields.io/github/forks/fuckth3w0r1d/nfdump-memory-leak.svg)
+
 ## CVE-2026-151070
 
 - [https://github.com/an00byss/php-CVE-2026-151070-checker](https://github.com/an00byss/php-CVE-2026-151070-checker) : ![starts](https://img.shields.io/github/stars/an00byss/php-CVE-2026-151070-checker.svg) ![forks](https://img.shields.io/github/forks/an00byss/php-CVE-2026-151070-checker.svg)
@@ -43,6 +51,25 @@
 ## CVE-2026-151113
 
 - [https://github.com/CyberTuz/CVE-2026-151113](https://github.com/CyberTuz/CVE-2026-151113) : ![starts](https://img.shields.io/github/stars/CyberTuz/CVE-2026-151113.svg) ![forks](https://img.shields.io/github/forks/CyberTuz/CVE-2026-151113.svg)
+
+## CVE-2026-154878
+
+- [https://github.com/fuckth3w0r1d/utfp-poc](https://github.com/fuckth3w0r1d/utfp-poc) : ![starts](https://img.shields.io/github/stars/fuckth3w0r1d/utfp-poc.svg) ![forks](https://img.shields.io/github/forks/fuckth3w0r1d/utfp-poc.svg)
+
+## CVE-2026-23111
+> In the Linux kernel, the following vulnerability has been resolved:
+
+netfilter: nf_tables: fix inverted genmask check in nft_map_catchall_activate()
+
+nft_map_catchall_activate() has an inverted element activity check
+compared to its non-catchall counterpart nft_mapelem_activate() and
+compared to what is logically required.
+
+nft_map_catchall_activate() is called from the abort path to re-activate
+catchall map elements that were deactivated during a failed transaction.
+It should skip elements that
+
+- [https://github.com/zzzxxxxxxxxxx/kata-kernel-dump](https://github.com/zzzxxxxxxxxxx/kata-kernel-dump) : ![starts](https://img.shields.io/github/stars/zzzxxxxxxxxxx/kata-kernel-dump.svg) ![forks](https://img.shields.io/github/forks/zzzxxxxxxxxxx/kata-kernel-dump.svg)
 
 ## CVE-2026-74910
 

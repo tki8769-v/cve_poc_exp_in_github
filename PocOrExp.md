@@ -19,6 +19,10 @@
 
 - [https://github.com/SangSenimanWartefak/CVE-2026-490949](https://github.com/SangSenimanWartefak/CVE-2026-490949) : ![starts](https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-490949.svg) ![forks](https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-490949.svg)
 
+## CVE-2026-154878
+
+- [https://github.com/fuckth3w0r1d/utfp-poc](https://github.com/fuckth3w0r1d/utfp-poc) : ![starts](https://img.shields.io/github/stars/fuckth3w0r1d/utfp-poc.svg) ![forks](https://img.shields.io/github/forks/fuckth3w0r1d/utfp-poc.svg)
+
 ## CVE-2026-154719
 
 - [https://github.com/googlesky/CVE-2026-154719](https://github.com/googlesky/CVE-2026-154719) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-154719.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-154719.svg)
@@ -80,6 +84,10 @@
 - [https://github.com/0xVyper/CVE-2026-151070-PoC](https://github.com/0xVyper/CVE-2026-151070-PoC) : ![starts](https://img.shields.io/github/stars/0xVyper/CVE-2026-151070-PoC.svg) ![forks](https://img.shields.io/github/forks/0xVyper/CVE-2026-151070-PoC.svg)
 
 - [https://github.com/an00byss/php-CVE-2026-151070-checker](https://github.com/an00byss/php-CVE-2026-151070-checker) : ![starts](https://img.shields.io/github/stars/an00byss/php-CVE-2026-151070-checker.svg) ![forks](https://img.shields.io/github/forks/an00byss/php-CVE-2026-151070-checker.svg)
+
+## CVE-2026-150796
+
+- [https://github.com/fuckth3w0r1d/nfdump-memory-leak](https://github.com/fuckth3w0r1d/nfdump-memory-leak) : ![starts](https://img.shields.io/github/stars/fuckth3w0r1d/nfdump-memory-leak.svg) ![forks](https://img.shields.io/github/forks/fuckth3w0r1d/nfdump-memory-leak.svg)
 
 ## CVE-2026-150704
 
@@ -4587,6 +4595,10 @@ This issue affects N-central: before 26.4.1.
 - [https://github.com/foxcornlab/movabletype-scanner](https://github.com/foxcornlab/movabletype-scanner) : ![starts](https://img.shields.io/github/stars/foxcornlab/movabletype-scanner.svg) ![forks](https://img.shields.io/github/forks/foxcornlab/movabletype-scanner.svg)
 
 - [https://github.com/Augmaster/POC-CVE-2026-125615](https://github.com/Augmaster/POC-CVE-2026-125615) : ![starts](https://img.shields.io/github/stars/Augmaster/POC-CVE-2026-125615.svg) ![forks](https://img.shields.io/github/forks/Augmaster/POC-CVE-2026-125615.svg)
+
+## CVE-2026-125526
+
+- [https://github.com/mallo-m/Lock2Win_CVE-2026-125526](https://github.com/mallo-m/Lock2Win_CVE-2026-125526) : ![starts](https://img.shields.io/github/stars/mallo-m/Lock2Win_CVE-2026-125526.svg) ![forks](https://img.shields.io/github/forks/mallo-m/Lock2Win_CVE-2026-125526.svg)
 
 ## CVE-2026-125440
 > Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Cristián Lávaque s2Member s2member allows Code Injection.This issue affects s2Member: from n/a through 261106.
@@ -32307,6 +32319,8 @@ skip active elements, process inactive ones.
 - [https://github.com/ashrafzaryouh/CVE-2026-23111](https://github.com/ashrafzaryouh/CVE-2026-23111) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-23111.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-23111.svg)
 
 - [https://github.com/achrafzaryouh/CVE-2026-23111](https://github.com/achrafzaryouh/CVE-2026-23111) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-23111.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-23111.svg)
+
+- [https://github.com/zzzxxxxxxxxxx/kata-kernel-dump](https://github.com/zzzxxxxxxxxxx/kata-kernel-dump) : ![starts](https://img.shields.io/github/stars/zzzxxxxxxxxxx/kata-kernel-dump.svg) ![forks](https://img.shields.io/github/forks/zzzxxxxxxxxxx/kata-kernel-dump.svg)
 
 ## CVE-2026-23010
  In the Linux kernel, the following vulnerability has been resolved:

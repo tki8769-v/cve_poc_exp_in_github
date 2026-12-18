@@ -17610,3 +17610,7 @@
 {"cve_id": "CVE-2026-145930", "ts": "2026-12-18T00:38:09Z", "type": "new_poc", "url": "https://github.com/34zY/DirtyWrap"}
 {"cve_id": "CVE-2026-114595", "ts": "2026-12-18T00:38:10Z", "type": "new_poc", "url": "https://github.com/carneirofc/epics-base-vulnerability-detection-study"}
 {"cve_id": "CVE-2026-131524", "ts": "2026-12-18T00:38:11Z", "type": "new_poc", "url": "https://github.com/raikoit/security-tools"}
+{"cve_id": "CVE-2026-150796", "ts": "2026-12-18T00:56:03Z", "type": "new_poc", "url": "https://github.com/fuckth3w0r1d/nfdump-memory-leak"}
+{"cve_id": "CVE-2026-154878", "ts": "2026-12-18T00:56:03Z", "type": "new_poc", "url": "https://github.com/fuckth3w0r1d/utfp-poc"}
+{"cve_id": "CVE-2026-125526", "ts": "2026-12-18T00:57:19Z", "type": "new_poc", "url": "https://github.com/mallo-m/Lock2Win_CVE-2026-125526"}
+{"cve_id": "CVE-2026-23111", "ts": "2026-12-18T00:57:21Z", "type": "new_poc", "url": "https://github.com/zzzxxxxxxxxxx/kata-kernel-dump"}
