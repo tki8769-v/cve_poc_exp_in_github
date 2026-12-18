@@ -26250,6 +26250,8 @@ This could allow a remote attacker to access arbitrary files on the device.
 
 - [https://github.com/ashrafzaryouh/CVE-2026-41462](https://github.com/ashrafzaryouh/CVE-2026-41462) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-41462.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-41462.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-41462](https://github.com/achrafzaryouh/CVE-2026-41462) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-41462.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-41462.svg)
+
 ## CVE-2026-41456
 > Bludit CMS prior to commit 6732dde contains a reflected cross-site scripting vulnerability in the search plugin that allows unauthenticated attackers to inject arbitrary JavaScript by crafting a malicious search query. Attackers can execute malicious scripts in the browsers of users who visit crafted URLs containing the payload, potentially stealing session cookies or performing actions on behalf of affected users.
 

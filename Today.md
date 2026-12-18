@@ -308,6 +308,10 @@ It should skip elements that
 
 - [https://github.com/achrafzaryouh/CVE-2026-41089](https://github.com/achrafzaryouh/CVE-2026-41089) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-41089.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-41089.svg)
 
+## CVE-2026-41462
+
+- [https://github.com/achrafzaryouh/CVE-2026-41462](https://github.com/achrafzaryouh/CVE-2026-41462) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-41462.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-41462.svg)
+
 ## CVE-2026-43499
 > In the Linux kernel, the following vulnerability has been resolved:
 

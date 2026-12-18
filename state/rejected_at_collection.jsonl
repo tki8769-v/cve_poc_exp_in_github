@@ -5431,3 +5431,12 @@
 {"cve_id": "CVE-2024-3806", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T16:40:27Z", "url": "https://github.com/almogopp/Disable-IPv6-CVE-2024-38063-Fix", "url_ids": ["CVE-2024-38063"]}
 {"cve_id": "CVE-2026-9090", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T21:22:51Z", "url": "https://github.com/aorozco-sys/CVE-2026-90907", "url_ids": ["CVE-2026-90907"]}
 {"cve_id": "CVE-2022-3317", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T21:40:36Z", "url": "https://github.com/open-flaw/CVE-2022-33171", "url_ids": ["CVE-2022-33171"]}
+{"cve_id": "CVE-2026-6837", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T22:03:53Z", "url": "https://github.com/gagaltotal/CVE-2026-68376-Ubuntu-7.0.0-30-Poc", "url_ids": ["CVE-2026-68376"]}
+{"cve_id": "CVE-2026-1459", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T22:04:55Z", "url": "https://github.com/AwesomeHyper/CVE-2026-145930", "url_ids": ["CVE-2026-145930"]}
+{"cve_id": "CVE-2026-1459", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T22:04:55Z", "url": "https://github.com/sweetpotatohack/CVE-2026-145930", "url_ids": ["CVE-2026-145930"]}
+{"cve_id": "CVE-2026-1459", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T22:04:55Z", "url": "https://github.com/moritakaaz/CVE-2026-145930", "url_ids": ["CVE-2026-145930"]}
+{"cve_id": "CVE-2026-1459", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T22:04:55Z", "url": "https://github.com/naeemarsalan/cve-2026-145930-dirtywrap-openshift", "url_ids": ["CVE-2026-145930"]}
+{"cve_id": "CVE-2026-1459", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T22:04:55Z", "url": "https://github.com/suominen/CVE-2026-145930", "url_ids": ["CVE-2026-145930"]}
+{"cve_id": "CVE-2026-1459", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T22:04:55Z", "url": "https://github.com/BusyBox13/CVE-2026-145930", "url_ids": ["CVE-2026-145930"]}
+{"cve_id": "CVE-2026-1459", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T22:04:55Z", "url": "https://github.com/achrafzaryouh/CVE-2026-145930", "url_ids": ["CVE-2026-145930"]}
+{"cve_id": "CVE-2026-1459", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T22:04:55Z", "url": "https://github.com/coboliqcom/cve-2026-145930-dirty-wrap-ktls-safe-rust", "url_ids": ["CVE-2026-145930"]}
