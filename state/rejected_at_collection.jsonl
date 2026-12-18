@@ -5397,3 +5397,4 @@
 {"cve_id": "CVE-2026-8932", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T07:05:07Z", "url": "https://github.com/im0xfay/CVE-2026-89324", "url_ids": ["CVE-2026-89324"]}
 {"cve_id": "CVE-2026-9216", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T07:05:22Z", "url": "https://github.com/0xSemizzz/CVE-2026-92162", "url_ids": ["CVE-2026-92162"]}
 {"cve_id": "CVE-2026-3652", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T07:05:22Z", "url": "https://github.com/deepwoodssec/CVE-2026-36522", "url_ids": ["CVE-2026-36522"]}
+{"cve_id": "CVE-2024-3435", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T07:26:14Z", "url": "https://github.com/God4n/nextjs-CVE-2024-34351-_exploit", "url_ids": ["CVE-2024-34351"]}

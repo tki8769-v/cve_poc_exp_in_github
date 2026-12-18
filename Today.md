@@ -11,6 +11,10 @@
 
 - [https://github.com/komalprasadpandey241-cyber/cve-2019-17558](https://github.com/komalprasadpandey241-cyber/cve-2019-17558) : ![starts](https://img.shields.io/github/stars/komalprasadpandey241-cyber/cve-2019-17558.svg) ![forks](https://img.shields.io/github/forks/komalprasadpandey241-cyber/cve-2019-17558.svg)
 
+## CVE-2025-47812
+
+- [https://github.com/0xrevers3r/CVE-2025-47812](https://github.com/0xrevers3r/CVE-2025-47812) : ![starts](https://img.shields.io/github/stars/0xrevers3r/CVE-2025-47812.svg) ![forks](https://img.shields.io/github/forks/0xrevers3r/CVE-2025-47812.svg)
+
 ## CVE-2025-57870
 
 - [https://github.com/ek1l/CVE-2025-57870-PoC](https://github.com/ek1l/CVE-2025-57870-PoC) : ![starts](https://img.shields.io/github/stars/ek1l/CVE-2025-57870-PoC.svg) ![forks](https://img.shields.io/github/forks/ek1l/CVE-2025-57870-PoC.svg)

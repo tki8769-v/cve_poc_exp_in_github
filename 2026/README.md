@@ -317,14 +317,17 @@
 - [https://github.com/start-1024/cve-2026-145930-poc](https://github.com/start-1024/cve-2026-145930-poc) : ![starts](https://img.shields.io/github/stars/start-1024/cve-2026-145930-poc.svg) ![forks](https://img.shields.io/github/forks/start-1024/cve-2026-145930-poc.svg)
 
 ## CVE-2026-145824
+> Red Star OS 3.0 contains a privilege escalation vulnerability in securityd, which listens on a world-writable Unix socket without checking callers. Local users can send an ExecuteWithPrivileges message naming a controlled script that the daemon executes as root.
 
 - [https://github.com/D7EAD/CVE-2026-145824](https://github.com/D7EAD/CVE-2026-145824) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-145824.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-145824.svg)
 
 ## CVE-2026-145823
+> Red Star OS 3.0 contains an os command injection vulnerability in the duid root daemon via a world-writable System V shared memory segment. Local attackers can write a mount-VDI command with a malicious image path containing quote-breaking command substitution to execute arbitrary commands as root.
 
 - [https://github.com/D7EAD/CVE-2026-145823](https://github.com/D7EAD/CVE-2026-145823) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-145823.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-145823.svg)
 
 ## CVE-2026-145822
+> Red Star OS 3.0 contains an os command injection vulnerability in the imagemount binary that allows local users to escalate to root by passing shell metacharacters in the directory argument. Attackers with passwordless sudo access to imagemount can inject commands via the unsanitized directory field processed by popen() as root to gain full system control.
 
 - [https://github.com/D7EAD/CVE-2026-145822](https://github.com/D7EAD/CVE-2026-145822) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-145822.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-145822.svg)
 

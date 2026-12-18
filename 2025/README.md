@@ -6413,6 +6413,8 @@ Users of the artifact org.apache.commons:commons-beanutils2
 
 - [https://github.com/d3vn0mi/CVE-2025-471812-POC](https://github.com/d3vn0mi/CVE-2025-471812-POC) : ![starts](https://img.shields.io/github/stars/d3vn0mi/CVE-2025-471812-POC.svg) ![forks](https://img.shields.io/github/forks/d3vn0mi/CVE-2025-471812-POC.svg)
 
+- [https://github.com/0xrevers3r/CVE-2025-47812](https://github.com/0xrevers3r/CVE-2025-47812) : ![starts](https://img.shields.io/github/stars/0xrevers3r/CVE-2025-47812.svg) ![forks](https://img.shields.io/github/forks/0xrevers3r/CVE-2025-47812.svg)
+
 ## CVE-2025-47646
  Weak Password Recovery Mechanism for Forgotten Password vulnerability in Gilblas Ngunte Possi PSW Front-end Login & Registration psw-login-and-registration allows Password Recovery Exploitation.This issue affects PSW Front-end Login & Registration: from n/a through = 1.13.
 
