@@ -17676,3 +17676,4 @@
 {"cve_id": "CVE-2026-15409", "ts": "2026-12-18T16:16:16Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-15409"}
 {"cve_id": "CVE-2026-25089", "ts": "2026-12-18T16:16:22Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-25089"}
 {"cve_id": "CVE-2026-11645", "ts": "2026-12-18T16:22:29Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-11645"}
+{"cve_id": "CVE-2026-27912", "ts": "2026-12-18T16:39:13Z", "type": "new_poc", "url": "https://github.com/0xStussz-eng/Kerberos-CVE-2026-27912"}

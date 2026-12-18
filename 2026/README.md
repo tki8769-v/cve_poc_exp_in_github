@@ -512,6 +512,18 @@
 - [https://github.com/badrelhouari/cve-2026-143945](https://github.com/badrelhouari/cve-2026-143945) : ![starts](https://img.shields.io/github/stars/badrelhouari/cve-2026-143945.svg) ![forks](https://img.shields.io/github/forks/badrelhouari/cve-2026-143945.svg)
 
 ## CVE-2026-143532
+> In the Linux kernel, the following vulnerability has been resolved:
+
+tcp: Fix the SO_REUSEPORT bind cache admitting a conflicting socket
+
+When the port is in the FASTREUSEPORT_STRICT state, inet_csk_get_port()
+skips the bind conflict check if sk_reuseport_match() finds the new
+socket&#x27;s address covered by the socket cached in tb-&gt;fast_*.
+
+This is only safe if both sockets match on everything
+inet_bind_conflict() reads. The cache misses some of it:
+
+- It does not record sk_bound_dev_if or sk_reuse
 
 - [https://github.com/suominen/CVE-2026-143532](https://github.com/suominen/CVE-2026-143532) : ![starts](https://img.shields.io/github/stars/suominen/CVE-2026-143532.svg) ![forks](https://img.shields.io/github/forks/suominen/CVE-2026-143532.svg)
 
@@ -520,6 +532,21 @@
 - [https://github.com/dexteon/CVE-2026-143532-poc](https://github.com/dexteon/CVE-2026-143532-poc) : ![starts](https://img.shields.io/github/stars/dexteon/CVE-2026-143532-poc.svg) ![forks](https://img.shields.io/github/forks/dexteon/CVE-2026-143532-poc.svg)
 
 ## CVE-2026-143466
+> In the Linux kernel, the following vulnerability has been resolved:
+
+ipv6: Remove IPV6_ADDRFORM.
+
+Recently, IPV6_ADDRFORM has received many AI-driven bug reports.
+Fixing them properly would needlessly churn the fast paths in TCP
+and UDP.
+
+IPV6_ADDRFORM was initially introduced in RFC 2133 in 1997,
+but only two years later, it was removed from RFC 2553 in 1999.
+
+In 2026, modern applications natively support dual-stack sockets;
+notably, systemd&#x27;s socket activation does not use IPV6_ADDRFORM.
+
+Also
 
 - [https://github.com/wnstify/cve-2026-143466-addrform-block](https://github.com/wnstify/cve-2026-143466-addrform-block) : ![starts](https://img.shields.io/github/stars/wnstify/cve-2026-143466-addrform-block.svg) ![forks](https://img.shields.io/github/forks/wnstify/cve-2026-143466-addrform-block.svg)
 
@@ -30563,6 +30590,8 @@ This issue affects Apache Ranger: from 0.6 through 2.8.
 - [https://github.com/mihat2/ResetNightmare-impacket](https://github.com/mihat2/ResetNightmare-impacket) : ![starts](https://img.shields.io/github/stars/mihat2/ResetNightmare-impacket.svg) ![forks](https://img.shields.io/github/forks/mihat2/ResetNightmare-impacket.svg)
 
 - [https://github.com/oxstussz-eng/Kerberos-CVE-2026-27912](https://github.com/oxstussz-eng/Kerberos-CVE-2026-27912) : ![starts](https://img.shields.io/github/stars/oxstussz-eng/Kerberos-CVE-2026-27912.svg) ![forks](https://img.shields.io/github/forks/oxstussz-eng/Kerberos-CVE-2026-27912.svg)
+
+- [https://github.com/0xStussz-eng/Kerberos-CVE-2026-27912](https://github.com/0xStussz-eng/Kerberos-CVE-2026-27912) : ![starts](https://img.shields.io/github/stars/0xStussz-eng/Kerberos-CVE-2026-27912.svg) ![forks](https://img.shields.io/github/forks/0xStussz-eng/Kerberos-CVE-2026-27912.svg)
 
 ## CVE-2026-27886
  Strapi is an open source headless content management system. Strapi versions starting in 4.0.0 and prior to 5.37.0 did not sufficiently sanitize query parameters when filtering content via relational fields. An unauthenticated attacker could use the `where` query parameter on any publicly-accessible content-type with an `updatedBy` (or other admin-relation) field to perform a boolean-oracle attack against private fields on the joined `admin_users` table, including the `resetPasswordToken` field. Extracting an admin reset token via this oracle made full administrative account takeover possible without authentication. When a filter such as `where[updatedBy][resetPasswordToken][$startsWith]=a` was applied to a public Content API endpoint, the underlying query generation performed a `LEFT JOIN` against the `admin_users` table and emitted a `WHERE` clause referencing the joined column. The query parameter sanitization layer did not block operator chains that traversed into relational target schemas the caller had no read permission on, allowing the response count to be used as a one-bit oracle on any admin-table field. The patch in version 5.37.0 introduces explicit query-parameter sanitization at the controller and service boundary via three new primitives: `strictParam`, `addQueryParams`, and `addBodyParams`. Operator chains that traverse into restricted relational targets are now rejected before reaching the database.

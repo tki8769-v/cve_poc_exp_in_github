@@ -230,6 +230,10 @@ It should skip elements that
 
 - [https://github.com/achrafzaryouh/CVE-2026-25089](https://github.com/achrafzaryouh/CVE-2026-25089) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-25089.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-25089.svg)
 
+## CVE-2026-27912
+
+- [https://github.com/0xStussz-eng/Kerberos-CVE-2026-27912](https://github.com/0xStussz-eng/Kerberos-CVE-2026-27912) : ![starts](https://img.shields.io/github/stars/0xStussz-eng/Kerberos-CVE-2026-27912.svg) ![forks](https://img.shields.io/github/forks/0xStussz-eng/Kerberos-CVE-2026-27912.svg)
+
 ## CVE-2026-3012
 > A flaw was found in Samba’s certificate auto-enrollment Group Policy handling. When certificate auto-enrollment is enabled, Samba may retrieve a CA certificate over an unencrypted HTTP connection and install it into the local trust store without proper verification. An attacker with the ability to intercept or redirect network traffic could exploit this behavior to supply a malicious certificate authority certificate, potentially allowing interception or spoofing of trusted communications.
 
