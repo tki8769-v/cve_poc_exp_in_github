@@ -12902,6 +12902,8 @@ The specific flaw exists within the handling of symbolic links in ZIP files. Cra
 
 - [https://github.com/marcostolosa/CVE-2025-10230](https://github.com/marcostolosa/CVE-2025-10230) : ![starts](https://img.shields.io/github/stars/marcostolosa/CVE-2025-10230.svg) ![forks](https://img.shields.io/github/forks/marcostolosa/CVE-2025-10230.svg)
 
+- [https://github.com/sweetpotatohack/CVE-2025-10230](https://github.com/sweetpotatohack/CVE-2025-10230) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2025-10230.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2025-10230.svg)
+
 ## CVE-2025-10200
  Use after free in Serviceworker in Google Chrome on Desktop prior to 140.0.7339.127 allowed a remote attacker to potentially exploit heap corruption via a crafted HTML page. (Chromium security severity: Critical)
 

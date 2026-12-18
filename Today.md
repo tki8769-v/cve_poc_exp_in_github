@@ -11,6 +11,19 @@
 
 - [https://github.com/komalprasadpandey241-cyber/cve-2019-17558](https://github.com/komalprasadpandey241-cyber/cve-2019-17558) : ![starts](https://img.shields.io/github/stars/komalprasadpandey241-cyber/cve-2019-17558.svg) ![forks](https://img.shields.io/github/forks/komalprasadpandey241-cyber/cve-2019-17558.svg)
 
+## CVE-2021-1905
+
+- [https://github.com/jxfyouxiang/Redmi-note-7-root](https://github.com/jxfyouxiang/Redmi-note-7-root) : ![starts](https://img.shields.io/github/stars/jxfyouxiang/Redmi-note-7-root.svg) ![forks](https://img.shields.io/github/forks/jxfyouxiang/Redmi-note-7-root.svg)
+
+## CVE-2023-50465
+
+- [https://github.com/javaxcf/CVE-2023-50465](https://github.com/javaxcf/CVE-2023-50465) : ![starts](https://img.shields.io/github/stars/javaxcf/CVE-2023-50465.svg) ![forks](https://img.shields.io/github/forks/javaxcf/CVE-2023-50465.svg)
+
+## CVE-2025-10230
+> A flaw was found in Samba, in the front-end WINS hook handling: NetBIOS names from registration packets are passed to a shell without proper validation or escaping. Unsanitized NetBIOS name data from WINS registration packets are inserted into a shell command and executed by the Samba Active Directory Domain Controller’s wins hook, allowing an unauthenticated network attacker to achieve remote command execution as the Samba process.
+
+- [https://github.com/sweetpotatohack/CVE-2025-10230](https://github.com/sweetpotatohack/CVE-2025-10230) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2025-10230.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2025-10230.svg)
+
 ## CVE-2025-47812
 
 - [https://github.com/0xrevers3r/CVE-2025-47812](https://github.com/0xrevers3r/CVE-2025-47812) : ![starts](https://img.shields.io/github/stars/0xrevers3r/CVE-2025-47812.svg) ![forks](https://img.shields.io/github/forks/0xrevers3r/CVE-2025-47812.svg)
@@ -18,6 +31,19 @@
 ## CVE-2025-57870
 
 - [https://github.com/ek1l/CVE-2025-57870-PoC](https://github.com/ek1l/CVE-2025-57870-PoC) : ![starts](https://img.shields.io/github/stars/ek1l/CVE-2025-57870-PoC.svg) ![forks](https://img.shields.io/github/forks/ek1l/CVE-2025-57870-PoC.svg)
+
+## CVE-2026-102498
+
+- [https://github.com/sweetpotatohack/CVE-2026-102498](https://github.com/sweetpotatohack/CVE-2026-102498) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-102498.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-102498.svg)
+
+## CVE-2026-105519
+
+- [https://github.com/secplayground/cve-2026-105519-scanner](https://github.com/secplayground/cve-2026-105519-scanner) : ![starts](https://img.shields.io/github/stars/secplayground/cve-2026-105519-scanner.svg) ![forks](https://img.shields.io/github/forks/secplayground/cve-2026-105519-scanner.svg)
+
+## CVE-2026-108122
+> A flaw was found in FreeIPA. When NT hash generation is disabled, the `ipaNTHash` attribute written on the next password change is a predictable all-zero value instead of being left unset. FreeIPA&#x27;s Samba passdb backend accepts this value without validating its contents, allowing a remote attacker who knows a valid username to authenticate as that user via Samba NTLM pass-the-hash, without a password. On servers configured for Active Directory trust, this can allow impersonation of privileged ac
+
+- [https://github.com/sweetpotatohack/CVE-2026-108122](https://github.com/sweetpotatohack/CVE-2026-108122) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-108122.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-108122.svg)
 
 ## CVE-2026-114595
 > In EPICS Base release 7.0.10 and prior, an integer overflow in network request processing can cause memory to be allocated with an incorrect size. Subsequent handling of attacker supplied data may result in memory corruption, denial of service, or potential remote code execution.
@@ -30,6 +56,16 @@
 
 - [https://github.com/sweetpotatohack/CVE-2026-115422](https://github.com/sweetpotatohack/CVE-2026-115422) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-115422.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-115422.svg)
 
+## CVE-2026-115423
+> A flaw was found in FreeIPA. An access control instruction (ACI) intended to allow presence-checking on password and Kerberos principal-key attributes grants unrestricted SEARCH rights on userPassword and krbPrincipalKey to all authenticated users. Because the SEARCH right in 389 Directory Server permits any filter type including explicit ordering filters, an ordinary authenticated user can reconstruct stored credential verifiers and encrypted principal-key
+records byte-by-byte without requiring
+
+- [https://github.com/sweetpotatohack/CVE-2026-115423](https://github.com/sweetpotatohack/CVE-2026-115423) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-115423.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-115423.svg)
+
+## CVE-2026-117348
+
+- [https://github.com/GuiSchet/CVE-2026-117348-research](https://github.com/GuiSchet/CVE-2026-117348-research) : ![starts](https://img.shields.io/github/stars/GuiSchet/CVE-2026-117348-research.svg) ![forks](https://img.shields.io/github/forks/GuiSchet/CVE-2026-117348-research.svg)
+
 ## CVE-2026-125148
 
 - [https://github.com/Fland0ru/CVE-2026-125148-Exploit](https://github.com/Fland0ru/CVE-2026-125148-Exploit) : ![starts](https://img.shields.io/github/stars/Fland0ru/CVE-2026-125148-Exploit.svg) ![forks](https://img.shields.io/github/forks/Fland0ru/CVE-2026-125148-Exploit.svg)
@@ -40,11 +76,17 @@
 
 ## CVE-2026-127227
 
+- [https://github.com/Dancan254/keycloak-cve-2026-127227](https://github.com/Dancan254/keycloak-cve-2026-127227) : ![starts](https://img.shields.io/github/stars/Dancan254/keycloak-cve-2026-127227.svg) ![forks](https://img.shields.io/github/forks/Dancan254/keycloak-cve-2026-127227.svg)
 - [https://github.com/moldabekov/cve-2026-127227](https://github.com/moldabekov/cve-2026-127227) : ![starts](https://img.shields.io/github/stars/moldabekov/cve-2026-127227.svg) ![forks](https://img.shields.io/github/forks/moldabekov/cve-2026-127227.svg)
+- [https://github.com/techdevfun/brokerreach](https://github.com/techdevfun/brokerreach) : ![starts](https://img.shields.io/github/stars/techdevfun/brokerreach.svg) ![forks](https://img.shields.io/github/forks/techdevfun/brokerreach.svg)
 
 ## CVE-2026-127507
 
 - [https://github.com/shanon00/CVE-2026-127507-oracle19c-lab](https://github.com/shanon00/CVE-2026-127507-oracle19c-lab) : ![starts](https://img.shields.io/github/stars/shanon00/CVE-2026-127507-oracle19c-lab.svg) ![forks](https://img.shields.io/github/forks/shanon00/CVE-2026-127507-oracle19c-lab.svg)
+
+## CVE-2026-128988
+
+- [https://github.com/achrafzaryouh/CVE-2026-128988](https://github.com/achrafzaryouh/CVE-2026-128988) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-128988.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-128988.svg)
 
 ## CVE-2026-131524
 
@@ -57,6 +99,7 @@
 
 ## CVE-2026-142748
 
+- [https://github.com/SAIM28826/NemesIIS-CVE-2026-142748](https://github.com/SAIM28826/NemesIIS-CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/SAIM28826/NemesIIS-CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/SAIM28826/NemesIIS-CVE-2026-142748.svg)
 - [https://github.com/alternat0r/nemesiis-detector](https://github.com/alternat0r/nemesiis-detector) : ![starts](https://img.shields.io/github/stars/alternat0r/nemesiis-detector.svg) ![forks](https://img.shields.io/github/forks/alternat0r/nemesiis-detector.svg)
 - [https://github.com/monzaviman/CVE-2026-142748](https://github.com/monzaviman/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/monzaviman/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/monzaviman/CVE-2026-142748.svg)
 - [https://github.com/raikoit/CVE-2026-142748-nemesiis-check](https://github.com/raikoit/CVE-2026-142748-nemesiis-check) : ![starts](https://img.shields.io/github/stars/raikoit/CVE-2026-142748-nemesiis-check.svg) ![forks](https://img.shields.io/github/forks/raikoit/CVE-2026-142748-nemesiis-check.svg)
@@ -78,6 +121,8 @@ is not worth it.
 Instead of playing whack-a-mole with these edge-case bugs,
 let&#x27;s disallow
 
+- [https://github.com/CrystalXYN/cve-2026-143204](https://github.com/CrystalXYN/cve-2026-143204) : ![starts](https://img.shields.io/github/stars/CrystalXYN/cve-2026-143204.svg) ![forks](https://img.shields.io/github/forks/CrystalXYN/cve-2026-143204.svg)
+- [https://github.com/Mrqjj/uar-CVE-2026-143204](https://github.com/Mrqjj/uar-CVE-2026-143204) : ![starts](https://img.shields.io/github/stars/Mrqjj/uar-CVE-2026-143204.svg) ![forks](https://img.shields.io/github/forks/Mrqjj/uar-CVE-2026-143204.svg)
 - [https://github.com/Type010/CVE-2026-143204-vivo](https://github.com/Type010/CVE-2026-143204-vivo) : ![starts](https://img.shields.io/github/stars/Type010/CVE-2026-143204-vivo.svg) ![forks](https://img.shields.io/github/forks/Type010/CVE-2026-143204-vivo.svg)
 
 ## CVE-2026-143945
@@ -92,17 +137,30 @@ let&#x27;s disallow
 
 - [https://github.com/34zY/DirtyWrap](https://github.com/34zY/DirtyWrap) : ![starts](https://img.shields.io/github/stars/34zY/DirtyWrap.svg) ![forks](https://img.shields.io/github/forks/34zY/DirtyWrap.svg)
 - [https://github.com/Anhydrite/dirtywrap](https://github.com/Anhydrite/dirtywrap) : ![starts](https://img.shields.io/github/stars/Anhydrite/dirtywrap.svg) ![forks](https://img.shields.io/github/forks/Anhydrite/dirtywrap.svg)
+- [https://github.com/HoneyWhiteCloud/DirtyWrap-Android](https://github.com/HoneyWhiteCloud/DirtyWrap-Android) : ![starts](https://img.shields.io/github/stars/HoneyWhiteCloud/DirtyWrap-Android.svg) ![forks](https://img.shields.io/github/forks/HoneyWhiteCloud/DirtyWrap-Android.svg)
 - [https://github.com/MachoDrone/nosana-disable-ktls](https://github.com/MachoDrone/nosana-disable-ktls) : ![starts](https://img.shields.io/github/stars/MachoDrone/nosana-disable-ktls.svg) ![forks](https://img.shields.io/github/forks/MachoDrone/nosana-disable-ktls.svg)
+- [https://github.com/The-DevOps-Daily/dirty-wrap-check](https://github.com/The-DevOps-Daily/dirty-wrap-check) : ![starts](https://img.shields.io/github/stars/The-DevOps-Daily/dirty-wrap-check.svg) ![forks](https://img.shields.io/github/forks/The-DevOps-Daily/dirty-wrap-check.svg)
 - [https://github.com/aymenkmar/dirtywrap-check](https://github.com/aymenkmar/dirtywrap-check) : ![starts](https://img.shields.io/github/stars/aymenkmar/dirtywrap-check.svg) ![forks](https://img.shields.io/github/forks/aymenkmar/dirtywrap-check.svg)
+- [https://github.com/coboliqcom/cve-2026-145930-dirty-wrap-ktls-safe-rust](https://github.com/coboliqcom/cve-2026-145930-dirty-wrap-ktls-safe-rust) : ![starts](https://img.shields.io/github/stars/coboliqcom/cve-2026-145930-dirty-wrap-ktls-safe-rust.svg) ![forks](https://img.shields.io/github/forks/coboliqcom/cve-2026-145930-dirty-wrap-ktls-safe-rust.svg)
+- [https://github.com/durck/dirtywrap-go](https://github.com/durck/dirtywrap-go) : ![starts](https://img.shields.io/github/stars/durck/dirtywrap-go.svg) ![forks](https://img.shields.io/github/forks/durck/dirtywrap-go.svg)
+- [https://github.com/gracecondition/CVE-2026-145930-POC](https://github.com/gracecondition/CVE-2026-145930-POC) : ![starts](https://img.shields.io/github/stars/gracecondition/CVE-2026-145930-POC.svg) ![forks](https://img.shields.io/github/forks/gracecondition/CVE-2026-145930-POC.svg)
 - [https://github.com/start-1024/cve-2026-145930-poc](https://github.com/start-1024/cve-2026-145930-poc) : ![starts](https://img.shields.io/github/stars/start-1024/cve-2026-145930-poc.svg) ![forks](https://img.shields.io/github/forks/start-1024/cve-2026-145930-poc.svg)
 
 ## CVE-2026-150239
 
 - [https://github.com/googlesky/CVE-2026-150239](https://github.com/googlesky/CVE-2026-150239) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-150239.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-150239.svg)
 
+## CVE-2026-150447
+
+- [https://github.com/0x5t4l1n/CVE-2026-150447](https://github.com/0x5t4l1n/CVE-2026-150447) : ![starts](https://img.shields.io/github/stars/0x5t4l1n/CVE-2026-150447.svg) ![forks](https://img.shields.io/github/forks/0x5t4l1n/CVE-2026-150447.svg)
+
 ## CVE-2026-150796
 
 - [https://github.com/fuckth3w0r1d/nfdump-memory-leak](https://github.com/fuckth3w0r1d/nfdump-memory-leak) : ![starts](https://img.shields.io/github/stars/fuckth3w0r1d/nfdump-memory-leak.svg) ![forks](https://img.shields.io/github/forks/fuckth3w0r1d/nfdump-memory-leak.svg)
+
+## CVE-2026-151056
+
+- [https://github.com/Saku0512/CVE-2026-151056-poc](https://github.com/Saku0512/CVE-2026-151056-poc) : ![starts](https://img.shields.io/github/stars/Saku0512/CVE-2026-151056-poc.svg) ![forks](https://img.shields.io/github/forks/Saku0512/CVE-2026-151056-poc.svg)
 
 ## CVE-2026-151070
 
@@ -124,6 +182,20 @@ let&#x27;s disallow
 
 - [https://github.com/fuckth3w0r1d/utfp-poc](https://github.com/fuckth3w0r1d/utfp-poc) : ![starts](https://img.shields.io/github/stars/fuckth3w0r1d/utfp-poc.svg) ![forks](https://img.shields.io/github/forks/fuckth3w0r1d/utfp-poc.svg)
 
+## CVE-2026-18147
+> A flaw was found in FreeIPA. An unauthenticated remote attacker could exploit a DOM Cross-Site Scripting (XSS) vulnerability in the FreeIPA/IdM Web UI password reset page. By enticing a victim to click a specially crafted link and complete a password reset, the attacker could inject and execute arbitrary JavaScript code. This allows the attacker to perform actions within the victim&#x27;s authenticated session, potentially leading to full administrative control if an IdM administrator is targeted.
+
+- [https://github.com/sweetpotatohack/CVE-2026-18147](https://github.com/sweetpotatohack/CVE-2026-18147) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-18147.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-18147.svg)
+
+## CVE-2026-1933
+> A flaw was found in Samba’s handling of NTFS-style reparse points on shares configured with read only = yes. Due to missing SMB-layer access checks, authenticated users with underlying filesystem write permissions may create or delete reparse point metadata through SMB operations even on read-only exports. This could allow modification of SMB-visible file behavior, including converting files into symbolic links or other reparse point types.
+
+- [https://github.com/sweetpotatohack/CVE-2026-1933](https://github.com/sweetpotatohack/CVE-2026-1933) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-1933.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-1933.svg)
+
+## CVE-2026-20841
+
+- [https://github.com/achrafzaryouh/CVE-2026-20841](https://github.com/achrafzaryouh/CVE-2026-20841) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-20841.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-20841.svg)
+
 ## CVE-2026-23111
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -138,6 +210,16 @@ catchall map elements that were deactivated during a failed transaction.
 It should skip elements that
 
 - [https://github.com/zzzxxxxxxxxxx/kata-kernel-dump](https://github.com/zzzxxxxxxxxxx/kata-kernel-dump) : ![starts](https://img.shields.io/github/stars/zzzxxxxxxxxxx/kata-kernel-dump.svg) ![forks](https://img.shields.io/github/forks/zzzxxxxxxxxxx/kata-kernel-dump.svg)
+
+## CVE-2026-2340
+> A flaw was found in Samba’s vfs_worm module. The module is intended to provide write-once, read-many (WORM) protections by preventing modification of files after a configurable grace period. Due to insufficient validation during rename operations, an authenticated user with write access to a share could overwrite a protected file by renaming a newly created file over the existing WORM-protected file.
+
+- [https://github.com/sweetpotatohack/CVE-2026-2340](https://github.com/sweetpotatohack/CVE-2026-2340) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-2340.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-2340.svg)
+
+## CVE-2026-3012
+> A flaw was found in Samba’s certificate auto-enrollment Group Policy handling. When certificate auto-enrollment is enabled, Samba may retrieve a CA certificate over an unencrypted HTTP connection and install it into the local trust store without proper verification. An attacker with the ability to intercept or redirect network traffic could exploit this behavior to supply a malicious certificate authority certificate, potentially allowing interception or spoofing of trusted communications.
+
+- [https://github.com/sweetpotatohack/CVE-2026-3012](https://github.com/sweetpotatohack/CVE-2026-3012) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-3012.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-3012.svg)
 
 ## CVE-2026-43499
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -155,10 +237,50 @@ problems:
   1) the rbtree dequeue happens without waiter::task::pi_l
 
 - [https://github.com/67yttuyt/CVE-2026-43499-OCE-AN50-TempRoot](https://github.com/67yttuyt/CVE-2026-43499-OCE-AN50-TempRoot) : ![starts](https://img.shields.io/github/stars/67yttuyt/CVE-2026-43499-OCE-AN50-TempRoot.svg) ![forks](https://img.shields.io/github/forks/67yttuyt/CVE-2026-43499-OCE-AN50-TempRoot.svg)
+- [https://github.com/jejhssy/redmi-k60-510-root](https://github.com/jejhssy/redmi-k60-510-root) : ![starts](https://img.shields.io/github/stars/jejhssy/redmi-k60-510-root.svg) ![forks](https://img.shields.io/github/forks/jejhssy/redmi-k60-510-root.svg)
+
+## CVE-2026-4408
+> A flaw was found in Samba. A remote attacker can exploit a misconfiguration in Samba file servers and classic domain controllers that use the &quot;check password script&quot; feature. If this script is configured with the %u substitution character, the client-controlled username is passed without proper escaping of shell meta-characters. This vulnerability allows an attacker to achieve remote command execution on the affected system. This issue primarily affects non-standard configurations where the &quot;che
+
+- [https://github.com/sweetpotatohack/CVE-2026-4408](https://github.com/sweetpotatohack/CVE-2026-4408) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-4408.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-4408.svg)
+
+## CVE-2026-4480
+> A flaw was found in the Samba printing subsystem. Samba passes the client-controlled job description string to the command configured with the &quot;print command&quot; setting via the &quot;%J&quot;
+substitution character without escaping shell meta characters. A remote attacker could exploit this vulnerability by sending a specially crafted print job description that contains unescaped shell characters. This could lead to remote code execution on the affected system.
+
+- [https://github.com/sweetpotatohack/CVE-2026-4480](https://github.com/sweetpotatohack/CVE-2026-4480) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-4480.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-4480.svg)
+
+## CVE-2026-53488
+
+- [https://github.com/eveloverlord-commits/cve-2026-53488](https://github.com/eveloverlord-commits/cve-2026-53488) : ![starts](https://img.shields.io/github/stars/eveloverlord-commits/cve-2026-53488.svg) ![forks](https://img.shields.io/github/forks/eveloverlord-commits/cve-2026-53488.svg)
+
+## CVE-2026-58221
+
+- [https://github.com/sweetpotatohack/CVE-2026-58221](https://github.com/sweetpotatohack/CVE-2026-58221) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-58221.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-58221.svg)
+
+## CVE-2026-58222
+
+- [https://github.com/sweetpotatohack/CVE-2026-58222](https://github.com/sweetpotatohack/CVE-2026-58222) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-58222.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-58222.svg)
+
+## CVE-2026-63077
+> In JetBrains TeamCity before 2026.1.3, 2025.11.7 unauthenticated remote code execution was possible via the agent polling protocol
+
+- [https://github.com/araizcorp/CVE-2026-63077-HADES-TC](https://github.com/araizcorp/CVE-2026-63077-HADES-TC) : ![starts](https://img.shields.io/github/stars/araizcorp/CVE-2026-63077-HADES-TC.svg) ![forks](https://img.shields.io/github/forks/araizcorp/CVE-2026-63077-HADES-TC.svg)
 
 ## CVE-2026-74910
 
 - [https://github.com/googlesky/CVE-2026-74910](https://github.com/googlesky/CVE-2026-74910) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-74910.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-74910.svg)
+
+## CVE-2026-76578
+> A flaw was found in FreeIPA. The self-managed OTP token ACI does not require authentication and does not restrict which attributes may be added alongside the token entry. An unauthenticated LDAP client can exploit this, combined with a related flaw in the underlying directory server&#x27;s ACI evaluation (tracked separately), to create an arbitrary attacker-controlled Kerberos principal and have it added to the administrators group. This allows a remote, unauthenticated attacker to obtain genuine Fre
+
+- [https://github.com/sweetpotatohack/CVE-2026-76578](https://github.com/sweetpotatohack/CVE-2026-76578) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-76578.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-76578.svg)
+
+## CVE-2026-85091
+> zlib 1.2.11 through 1.3.2 contains a heap buffer overflow: after an underlying write() fails, gz_write() returns without resetting strm.next_in, leaving it pointed at the caller&#x27;s buffer. A later gz* write call then derives a position from the stale pointer and writes past a heap allocation; any write() failure reaches it, including EPIPE on a blocking descriptor, and in versions before 1.3.1.2 the failed write must be followed by a gzclearerr() call.
+
+- [https://github.com/coboliqcom/cve-2026-85091-zlib-safe-rust](https://github.com/coboliqcom/cve-2026-85091-zlib-safe-rust) : ![starts](https://img.shields.io/github/stars/coboliqcom/cve-2026-85091-zlib-safe-rust.svg) ![forks](https://img.shields.io/github/forks/coboliqcom/cve-2026-85091-zlib-safe-rust.svg)
+- [https://github.com/coboliqcom/zlib-hardened-c](https://github.com/coboliqcom/zlib-hardened-c) : ![starts](https://img.shields.io/github/stars/coboliqcom/zlib-hardened-c.svg) ![forks](https://img.shields.io/github/forks/coboliqcom/zlib-hardened-c.svg)
 
 ## CVE-2026-8932
 
@@ -178,6 +300,24 @@ that PID. pid_task(timer-&gt;it.cpu.pid, PIDTYPE_PID) then returns NULL,
 but the node is still queued on tsk, which
 
 - [https://github.com/Ser1-1y/rmg-next-s931b-source](https://github.com/Ser1-1y/rmg-next-s931b-source) : ![starts](https://img.shields.io/github/stars/Ser1-1y/rmg-next-s931b-source.svg) ![forks](https://img.shields.io/github/forks/Ser1-1y/rmg-next-s931b-source.svg)
+
+## CVE-2026-99490
+> In the Linux kernel, the following vulnerability has been resolved:
+
+HID: wacom: Fix Use-After-Free in wacom_bamboo_pad
+
+wacom_bamboo_pad_pen_event() accesses wacom-&gt;shared-&gt;pen locklessly
+relative to wacom_remove_shared_data() which nullifies it.  This
+can lead to a Use-After-Free if the sibling device is removed while
+events are being processed.
+
+Resolve this by introducing RCU protection for pen and touch
+pointers:
+
+ - Annotate &#x27;pen&#x27; and &#x27;touch&#x27; in wacom_shared struct with __rcu.
+ - Wrap lock
+
+- [https://github.com/lcx266/xiaojing-root](https://github.com/lcx266/xiaojing-root) : ![starts](https://img.shields.io/github/stars/lcx266/xiaojing-root.svg) ![forks](https://img.shields.io/github/forks/lcx266/xiaojing-root.svg)
 
 ## CVE-2026-99491
 > In the Linux kernel, the following vulnerability has been resolved:

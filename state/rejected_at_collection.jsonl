@@ -5398,3 +5398,10 @@
 {"cve_id": "CVE-2026-9216", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T07:05:22Z", "url": "https://github.com/0xSemizzz/CVE-2026-92162", "url_ids": ["CVE-2026-92162"]}
 {"cve_id": "CVE-2026-3652", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T07:05:22Z", "url": "https://github.com/deepwoodssec/CVE-2026-36522", "url_ids": ["CVE-2026-36522"]}
 {"cve_id": "CVE-2024-3435", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T07:26:14Z", "url": "https://github.com/God4n/nextjs-CVE-2024-34351-_exploit", "url_ids": ["CVE-2024-34351"]}
+{"cve_id": "CVE-2026-14440", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T15:58:34Z", "url": "https://github.com/googlesky/CVE-2026-144408", "url_ids": ["CVE-2026-144408"]}
+{"cve_id": "CVE-2026-14440", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T15:58:34Z", "url": "https://github.com/googlesky/CVE-2026-144409", "url_ids": ["CVE-2026-144409"]}
+{"cve_id": "CVE-2021-3831", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T15:58:34Z", "url": "https://github.com/orangmuda/CVE-2021-38314", "url_ids": ["CVE-2021-38314"]}
+{"cve_id": "CVE-2021-3831", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T15:58:34Z", "url": "https://github.com/akhilkoradiya/CVE-2021-38314", "url_ids": ["CVE-2021-38314"]}
+{"cve_id": "CVE-2021-3831", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T15:58:34Z", "url": "https://github.com/twseptian/cve-2021-38314", "url_ids": ["CVE-2021-38314"]}
+{"cve_id": "CVE-2021-3831", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T15:58:34Z", "url": "https://github.com/0xGabe/CVE-2021-38314", "url_ids": ["CVE-2021-38314"]}
+{"cve_id": "CVE-2021-3831", "reason": "prefix_conflict_evidenced", "ts": "2026-12-18T15:58:34Z", "url": "https://github.com/c0ff33b34n/CVE-2021-38314", "url_ids": ["CVE-2021-38314"]}
