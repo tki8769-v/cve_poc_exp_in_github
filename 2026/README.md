@@ -18,6 +18,10 @@
 
 - [https://github.com/SangSenimanWartefak/CVE-2026-490949](https://github.com/SangSenimanWartefak/CVE-2026-490949) : ![starts](https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-490949.svg) ![forks](https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-490949.svg)
 
+## CVE-2026-155919
+
+- [https://github.com/Teycir/lightpanda-cve](https://github.com/Teycir/lightpanda-cve) : ![starts](https://img.shields.io/github/stars/Teycir/lightpanda-cve.svg) ![forks](https://img.shields.io/github/forks/Teycir/lightpanda-cve.svg)
+
 ## CVE-2026-155908
 
 - [https://github.com/googlesky/CVE-2026-155908](https://github.com/googlesky/CVE-2026-155908) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-155908.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-155908.svg)
@@ -1176,6 +1180,8 @@ For example, five AH tunnel st
 - [https://github.com/th3usz1/NemesIIS-Checker](https://github.com/th3usz1/NemesIIS-Checker) : ![starts](https://img.shields.io/github/stars/th3usz1/NemesIIS-Checker.svg) ![forks](https://img.shields.io/github/forks/th3usz1/NemesIIS-Checker.svg)
 
 - [https://github.com/JustDanz/CVE-2026-142748](https://github.com/JustDanz/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/JustDanz/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/JustDanz/CVE-2026-142748.svg)
+
+- [https://github.com/gam4er/NemesIIS-CVE-2026-142748](https://github.com/gam4er/NemesIIS-CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/gam4er/NemesIIS-CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/gam4er/NemesIIS-CVE-2026-142748.svg)
 
 ## CVE-2026-142700
 
@@ -36728,6 +36734,8 @@ This issue affects FFmpeg before version 8.1.2.
 - [https://github.com/se1ims/PixelSmash](https://github.com/se1ims/PixelSmash) : ![starts](https://img.shields.io/github/stars/se1ims/PixelSmash.svg) ![forks](https://img.shields.io/github/forks/se1ims/PixelSmash.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-8461](https://github.com/ashrafzaryouh/CVE-2026-8461) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-8461.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-8461.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-8461](https://github.com/achrafzaryouh/CVE-2026-8461) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-8461.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-8461.svg)
 
 ## CVE-2026-8452
  Memory overflow vulnerability NetScaler ADC and NetScaler Gateway leading to unpredictable or erroneous behavior and Denial of Service if the appliance is configured as a Gateway (SSL VPN, ICA Proxy, CVPN, RDP Proxy) or AAA virtual server

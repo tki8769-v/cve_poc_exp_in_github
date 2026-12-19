@@ -17724,3 +17724,20 @@
 {"cve_id": "CVE-2026-9198", "ts": "2026-12-19T00:36:25Z", "type": "new_poc", "url": "https://github.com/araizcorp/CVE-2026-9198-FLOWWEAVER"}
 {"cve_id": "CVE-2026-142748", "ts": "2026-12-19T00:36:31Z", "type": "new_poc", "url": "https://github.com/JustDanz/CVE-2026-142748"}
 {"cve_id": "CVE-2022-24112", "ts": "2026-12-19T00:40:32Z", "type": "new_poc", "url": "https://github.com/tar1gan/exploit_CVE-2022-24112"}
+{"cve_id": "CVE-2026-135110", "ts": "2026-12-19T00:47:19Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146467", "ts": "2026-12-19T00:49:36Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146468", "ts": "2026-12-19T00:49:37Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146469", "ts": "2026-12-19T00:49:38Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146470", "ts": "2026-12-19T00:49:39Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146471", "ts": "2026-12-19T00:49:41Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146472", "ts": "2026-12-19T00:49:42Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135110", "ts": "2026-12-19T00:51:23Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146467", "ts": "2026-12-19T00:53:42Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146468", "ts": "2026-12-19T00:53:43Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146469", "ts": "2026-12-19T00:53:45Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146470", "ts": "2026-12-19T00:53:46Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146471", "ts": "2026-12-19T00:53:47Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146472", "ts": "2026-12-19T00:53:48Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-19T00:55:53Z", "type": "new_poc", "url": "https://github.com/gam4er/NemesIIS-CVE-2026-142748"}
+{"cve_id": "CVE-2026-155919", "ts": "2026-12-19T00:55:54Z", "type": "new_poc", "url": "https://github.com/Teycir/lightpanda-cve"}
+{"cve_id": "CVE-2026-8461", "ts": "2026-12-19T00:59:35Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-8461"}
