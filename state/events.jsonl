@@ -17884,3 +17884,19 @@
 {"cve_id": "CVE-2026-29116", "ts": "2026-12-19T20:36:01Z", "type": "new_poc", "url": "https://github.com/bigbodytonka22282/CVE-2026-29116"}
 {"cve_id": "CVE-2026-3888", "ts": "2026-12-19T20:36:55Z", "type": "new_poc", "url": "https://github.com/bangaalderson/CVE-2026-3888-fixed"}
 {"cve_id": "CVE-2026-121529", "ts": "2026-12-19T20:37:57Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-121529"}
+{"cve_id": "CVE-2026-129265", "ts": "2026-12-19T20:43:09Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135110", "ts": "2026-12-19T20:43:26Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135952", "ts": "2026-12-19T20:43:32Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146467", "ts": "2026-12-19T20:51:22Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146468", "ts": "2026-12-19T20:51:24Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146469", "ts": "2026-12-19T20:51:26Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146470", "ts": "2026-12-19T20:51:28Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146471", "ts": "2026-12-19T20:51:29Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146472", "ts": "2026-12-19T20:51:31Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-15934", "ts": "2026-12-19T20:52:27Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-59331", "ts": "2026-12-19T21:03:09Z", "type": "new_poc", "url": "https://github.com/daehyuh/CVE-2026-59331"}
+{"cve_id": "CVE-2026-59336", "ts": "2026-12-19T21:03:11Z", "type": "new_poc", "url": "https://github.com/daehyuh/CVE-2026-59336"}
+{"cve_id": "CVE-2026-59392", "ts": "2026-12-19T21:05:25Z", "type": "new_poc", "url": "https://github.com/daehyuh/CVE-2026-59392"}
+{"cve_id": "CVE-2026-59398", "ts": "2026-12-19T21:05:27Z", "type": "new_poc", "url": "https://github.com/daehyuh/CVE-2026-59398"}
+{"cve_id": "CVE-2026-59415", "ts": "2026-12-19T21:06:28Z", "type": "new_poc", "url": "https://github.com/daehyuh/CVE-2026-59415"}
+{"cve_id": "CVE-2026-59417", "ts": "2026-12-19T21:07:13Z", "type": "new_poc", "url": "https://github.com/daehyuh/CVE-2026-59417"}

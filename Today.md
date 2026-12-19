@@ -274,6 +274,62 @@ of the leaf SPT
 
 - [https://github.com/achrafzaryouh/CVE-2026-53359](https://github.com/achrafzaryouh/CVE-2026-53359) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-53359.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-53359.svg)
 
+## CVE-2026-59331
+> Spring Security&#x27;s RSocket support includes BasicAuthenticationPayloadExchangeConverter , which decodes username and password metadata from a non-standard RSocket Basic Authentication frame.
+
+ The decoder read a length field from the incoming metadata and used it directly to size a memory allocation, without validating that the value was a reasonable, non-negative size relative to the data actually available. A single crafted authentication frame could therefore cause the server to attempt an ext
+
+- [https://github.com/daehyuh/CVE-2026-59331](https://github.com/daehyuh/CVE-2026-59331) : ![starts](https://img.shields.io/github/stars/daehyuh/CVE-2026-59331.svg) ![forks](https://img.shields.io/github/forks/daehyuh/CVE-2026-59331.svg)
+
+## CVE-2026-59336
+> Applications using spring-ai-bedrock-converse to build multi-modal chat requests for Amazon Bedrock are vulnerable to a Server-Side Request Forgery (SSRF)
+attack via media URLs. This is due to an incomplete blocklist in URLValidator.isBlockedAddress(InetAddress) , the shared predicate used by every SSRF
+defense layer in the media-fetching path. The predicate relies only on the JDK&#x27;s loopback, link-local, site-local, and any-local checks and does not
+recognize several non-globally-reachable addre
+
+- [https://github.com/daehyuh/CVE-2026-59336](https://github.com/daehyuh/CVE-2026-59336) : ![starts](https://img.shields.io/github/stars/daehyuh/CVE-2026-59336.svg) ![forks](https://img.shields.io/github/forks/daehyuh/CVE-2026-59336.svg)
+
+## CVE-2026-59392
+> Spring Framework&#x27;s STOMP over SockJS support can expose messages intended for
+one user to another user.
+
+ An application is affected if it uses STOMP messaging with the SockJS transport
+and sends messages to specific users, for example, with
+ SimpMessagingTemplate.convertAndSendToUser . In that case, an authenticated user can
+craft a SockJS session in a way that causes them to receive messages intended for
+another user&#x27;s active session.
+
+- [https://github.com/daehyuh/CVE-2026-59392](https://github.com/daehyuh/CVE-2026-59392) : ![starts](https://img.shields.io/github/stars/daehyuh/CVE-2026-59392.svg) ![forks](https://img.shields.io/github/forks/daehyuh/CVE-2026-59392.svg)
+
+## CVE-2026-59398
+> Spring MVC and Spring WebFlux applications that resolve the requested media type from a query parameter
+may be vulnerable to a denial of service attack.
+
+ Specifically, an application is vulnerable when all the following conditions are met:
+
+ 
+ The application is using Spring MVC or Spring WebFlux 
+ The application enables parameter-based content negotiation (for example, the format query parameter) 
+ For Spring MVC applications, content negotiation is not restricted to registered extensions onl
+
+- [https://github.com/daehyuh/CVE-2026-59398](https://github.com/daehyuh/CVE-2026-59398) : ![starts](https://img.shields.io/github/stars/daehyuh/CVE-2026-59398.svg) ![forks](https://img.shields.io/github/forks/daehyuh/CVE-2026-59398.svg)
+
+## CVE-2026-59415
+> TypesenseVectorStore is vulnerable to a document ID injection in its delete operation that can cause unintended documents to be deleted.
+
+
+
+ TypesenseVectorStore.doDelete(List&lt;String&gt;) builds a Typesense filter_by expression by raw string concatenation of caller-supplied document IDs into the form id: [id1,id2,...] . The Typesense id field uses bare (unquoted) values in this list form with no escaping mechanism. An ID containing characters with syntactic meaning in the Typesense filter grammar —
+
+- [https://github.com/daehyuh/CVE-2026-59415](https://github.com/daehyuh/CVE-2026-59415) : ![starts](https://img.shields.io/github/stars/daehyuh/CVE-2026-59415.svg) ![forks](https://img.shields.io/github/forks/daehyuh/CVE-2026-59415.svg)
+
+## CVE-2026-59417
+> Applications using spring-ai-redis-semantic-cache with a SemanticCacheAdvisor shared by more than one end user are vulnerable to cross-user information disclosure and cache poisoning. Cached responses were isolated only by the hash of the system prompt, with no user, session, or tenant dimension, so all users shared a single cache pool.
+
+ A cached response that contains one user&#x27;s data can be served to any other user who asks a similar question. An attacker can also prime a cache entry with atta
+
+- [https://github.com/daehyuh/CVE-2026-59417](https://github.com/daehyuh/CVE-2026-59417) : ![starts](https://img.shields.io/github/stars/daehyuh/CVE-2026-59417.svg) ![forks](https://img.shields.io/github/forks/daehyuh/CVE-2026-59417.svg)
+
 ## CVE-2026-60004
 
 - [https://github.com/achrafzaryouh/CVE-2026-60004](https://github.com/achrafzaryouh/CVE-2026-60004) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-60004.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-60004.svg)
