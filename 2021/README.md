@@ -592,6 +592,10 @@
 
 - [https://github.com/shoucheng3/alibaba__nacos_CVE-2021-44667_2-0-3](https://github.com/shoucheng3/alibaba__nacos_CVE-2021-44667_2-0-3) : ![starts](https://img.shields.io/github/stars/shoucheng3/alibaba__nacos_CVE-2021-44667_2-0-3.svg) ![forks](https://img.shields.io/github/forks/shoucheng3/alibaba__nacos_CVE-2021-44667_2-0-3.svg)
 
+## CVE-2021-44595
+
+- [https://github.com/hackpatato/cve-2021-44595](https://github.com/hackpatato/cve-2021-44595) : ![starts](https://img.shields.io/github/stars/hackpatato/cve-2021-44595.svg) ![forks](https://img.shields.io/github/forks/hackpatato/cve-2021-44595.svg)
+
 ## CVE-2021-44593
  Simple College Website 1.0 is vulnerable to unauthenticated file upload & remote code execution via UNION-based SQL injection in the username parameter on /admin/login.php.
 
@@ -2013,6 +2017,8 @@
 - [https://github.com/Wobomba/grafana-decrypt](https://github.com/Wobomba/grafana-decrypt) : ![starts](https://img.shields.io/github/stars/Wobomba/grafana-decrypt.svg) ![forks](https://img.shields.io/github/forks/Wobomba/grafana-decrypt.svg)
 
 - [https://github.com/Squ1shification/Grafana-Plugin-Enumerator](https://github.com/Squ1shification/Grafana-Plugin-Enumerator) : ![starts](https://img.shields.io/github/stars/Squ1shification/Grafana-Plugin-Enumerator.svg) ![forks](https://img.shields.io/github/forks/Squ1shification/Grafana-Plugin-Enumerator.svg)
+
+- [https://github.com/airou999/CVE-2021-43798-Grafana-Directory-Traversal-PoC](https://github.com/airou999/CVE-2021-43798-Grafana-Directory-Traversal-PoC) : ![starts](https://img.shields.io/github/stars/airou999/CVE-2021-43798-Grafana-Directory-Traversal-PoC.svg) ![forks](https://img.shields.io/github/forks/airou999/CVE-2021-43798-Grafana-Directory-Traversal-PoC.svg)
 
 ## CVE-2021-43789
  PrestaShop is an Open Source e-commerce web application. Versions of PrestaShop prior to 1.7.8.2 are vulnerable to blind SQL injection using search filters with `orderBy` and `sortOrder` parameters. The problem is fixed in version 1.7.8.2.

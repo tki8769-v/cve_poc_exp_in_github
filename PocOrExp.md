@@ -189,6 +189,10 @@
 
 - [https://github.com/hashgraph-online/cve-2026-149920-craft-cms-graphql-sqli](https://github.com/hashgraph-online/cve-2026-149920-craft-cms-graphql-sqli) : ![starts](https://img.shields.io/github/stars/hashgraph-online/cve-2026-149920-craft-cms-graphql-sqli.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/cve-2026-149920-craft-cms-graphql-sqli.svg)
 
+## CVE-2026-149818
+
+- [https://github.com/jeanmmiguel/CVE-2026-149818-POC](https://github.com/jeanmmiguel/CVE-2026-149818-POC) : ![starts](https://img.shields.io/github/stars/jeanmmiguel/CVE-2026-149818-POC.svg) ![forks](https://img.shields.io/github/forks/jeanmmiguel/CVE-2026-149818-POC.svg)
+
 ## CVE-2026-149781
 
 - [https://github.com/xuange-hu/typesmuggle](https://github.com/xuange-hu/typesmuggle) : ![starts](https://img.shields.io/github/stars/xuange-hu/typesmuggle.svg) ![forks](https://img.shields.io/github/forks/xuange-hu/typesmuggle.svg)
@@ -358,6 +362,8 @@
 - [https://github.com/gracecondition/CVE-2026-145930-POC](https://github.com/gracecondition/CVE-2026-145930-POC) : ![starts](https://img.shields.io/github/stars/gracecondition/CVE-2026-145930-POC.svg) ![forks](https://img.shields.io/github/forks/gracecondition/CVE-2026-145930-POC.svg)
 
 - [https://github.com/BusyBox13/CVE-2026-145930](https://github.com/BusyBox13/CVE-2026-145930) : ![starts](https://img.shields.io/github/stars/BusyBox13/CVE-2026-145930.svg) ![forks](https://img.shields.io/github/forks/BusyBox13/CVE-2026-145930.svg)
+
+- [https://github.com/gagaltotal/CVE-2026-145930-poc](https://github.com/gagaltotal/CVE-2026-145930-poc) : ![starts](https://img.shields.io/github/stars/gagaltotal/CVE-2026-145930-poc.svg) ![forks](https://img.shields.io/github/forks/gagaltotal/CVE-2026-145930-poc.svg)
 
 ## CVE-2026-145824
 > Red Star OS 3.0 contains a privilege escalation vulnerability in securityd, which listens on a world-writable Unix socket without checking callers. Local users can send an ExecuteWithPrivileges message naming a controlled script that the daemon executes as root.
@@ -1193,6 +1199,12 @@ For example, five AH tunnel st
 
 - [https://github.com/10021725/CVE-2026-142748-Toolkit-v3.1](https://github.com/10021725/CVE-2026-142748-Toolkit-v3.1) : ![starts](https://img.shields.io/github/stars/10021725/CVE-2026-142748-Toolkit-v3.1.svg) ![forks](https://img.shields.io/github/forks/10021725/CVE-2026-142748-Toolkit-v3.1.svg)
 
+- [https://github.com/johnlodan/nemesiis-rce](https://github.com/johnlodan/nemesiis-rce) : ![starts](https://img.shields.io/github/stars/johnlodan/nemesiis-rce.svg) ![forks](https://img.shields.io/github/forks/johnlodan/nemesiis-rce.svg)
+
+- [https://github.com/cybernerddd/NemesIIS-CVE-2026-142748-Exploit](https://github.com/cybernerddd/NemesIIS-CVE-2026-142748-Exploit) : ![starts](https://img.shields.io/github/stars/cybernerddd/NemesIIS-CVE-2026-142748-Exploit.svg) ![forks](https://img.shields.io/github/forks/cybernerddd/NemesIIS-CVE-2026-142748-Exploit.svg)
+
+- [https://github.com/rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH](https://github.com/rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH) : ![starts](https://img.shields.io/github/stars/rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH.svg) ![forks](https://img.shields.io/github/forks/rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH.svg)
+
 ## CVE-2026-142700
 
 - [https://github.com/vaibhav1466/CVE-2026-142700](https://github.com/vaibhav1466/CVE-2026-142700) : ![starts](https://img.shields.io/github/stars/vaibhav1466/CVE-2026-142700.svg) ![forks](https://img.shields.io/github/forks/vaibhav1466/CVE-2026-142700.svg)
@@ -1472,6 +1484,7 @@ For example, five AH tunnel st
 - [https://github.com/googlesky/CVE-2026-139996](https://github.com/googlesky/CVE-2026-139996) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-139996.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-139996.svg)
 
 ## CVE-2026-139995
+> React Router is a router for React. From 7.0.0 until 7.18.5 and 8.5.1, React Router applications performing server-side route discovery may consume excessive server resources when processing specially crafted requests, causing denial of service. In Framework mode, exposure requires server-side rendering with lazy route discovery enabled. In unstable RSC Data and unstable RSC Framework modes, affected processing can also occur while handling RSC data requests. This issue is fixed in versions 7.18
 
 - [https://github.com/googlesky/CVE-2026-139995](https://github.com/googlesky/CVE-2026-139995) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-139995.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-139995.svg)
 
@@ -10131,6 +10144,10 @@ configuration,
 > Ghost is a Node.js content management system. From 6.56.0 until 6.67.0, an image processing library bundled with Ghost contained a vulnerability in its SVG handling. Any staff user, including Contributors, could create a bookmark card for an attacker-controlled website, resulting in arbitrary commands being run on the Ghost server. This issue is fixed in version 6.67.0.
 
 - [https://github.com/fixedbyreboot/CVE-2026-105642-POC](https://github.com/fixedbyreboot/CVE-2026-105642-POC) : ![starts](https://img.shields.io/github/stars/fixedbyreboot/CVE-2026-105642-POC.svg) ![forks](https://img.shields.io/github/forks/fixedbyreboot/CVE-2026-105642-POC.svg)
+
+## CVE-2026-105537
+
+- [https://github.com/adilalperenciftci/msfs-cve-2026-105537](https://github.com/adilalperenciftci/msfs-cve-2026-105537) : ![starts](https://img.shields.io/github/stars/adilalperenciftci/msfs-cve-2026-105537.svg) ![forks](https://img.shields.io/github/forks/adilalperenciftci/msfs-cve-2026-105537.svg)
 
 ## CVE-2026-105519
 
@@ -24290,6 +24307,8 @@ so segments drawing frags from frag_list members carry the marker.
 
 - [https://github.com/bluekachina2/Shark-CVE-2026-43503](https://github.com/bluekachina2/Shark-CVE-2026-43503) : ![starts](https://img.shields.io/github/stars/bluekachina2/Shark-CVE-2026-43503.svg) ![forks](https://img.shields.io/github/forks/bluekachina2/Shark-CVE-2026-43503.svg)
 
+- [https://github.com/nu11thing/px4tmproot](https://github.com/nu11thing/px4tmproot) : ![starts](https://img.shields.io/github/stars/nu11thing/px4tmproot.svg) ![forks](https://img.shields.io/github/forks/nu11thing/px4tmproot.svg)
+
 ## CVE-2026-43502
  In the Linux kernel, the following vulnerability has been resolved:
 
@@ -25016,6 +25035,10 @@ remove_waiter() to cure those problems.
 - [https://github.com/jejhssy/redmi-k60-510-root](https://github.com/jejhssy/redmi-k60-510-root) : ![starts](https://img.shields.io/github/stars/jejhssy/redmi-k60-510-root.svg) ![forks](https://img.shields.io/github/forks/jejhssy/redmi-k60-510-root.svg)
 
 - [https://github.com/kknong/KernelSU-WLZ-AN00](https://github.com/kknong/KernelSU-WLZ-AN00) : ![starts](https://img.shields.io/github/stars/kknong/KernelSU-WLZ-AN00.svg) ![forks](https://img.shields.io/github/forks/kknong/KernelSU-WLZ-AN00.svg)
+
+- [https://github.com/PRTS168/nubia-Z40Pro-temproot](https://github.com/PRTS168/nubia-Z40Pro-temproot) : ![starts](https://img.shields.io/github/stars/PRTS168/nubia-Z40Pro-temproot.svg) ![forks](https://img.shields.io/github/forks/PRTS168/nubia-Z40Pro-temproot.svg)
+
+- [https://github.com/heyang1743/JAD-AL80-CVE-2026-43499](https://github.com/heyang1743/JAD-AL80-CVE-2026-43499) : ![starts](https://img.shields.io/github/stars/heyang1743/JAD-AL80-CVE-2026-43499.svg) ![forks](https://img.shields.io/github/forks/heyang1743/JAD-AL80-CVE-2026-43499.svg)
 
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:
@@ -26762,6 +26785,8 @@ Users are recommended to upgrade to version 4.20.0, which fixes the issue. If us
 - [https://github.com/LeeKangHyun/axios-security-guide](https://github.com/LeeKangHyun/axios-security-guide) : ![starts](https://img.shields.io/github/stars/LeeKangHyun/axios-security-guide.svg) ![forks](https://img.shields.io/github/forks/LeeKangHyun/axios-security-guide.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-40175](https://github.com/ashrafzaryouh/CVE-2026-40175) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-40175.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-40175.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-40175](https://github.com/achrafzaryouh/CVE-2026-40175) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-40175.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-40175.svg)
 
 ## CVE-2026-40083
  Cacti is an open source performance and fault management framework. Versions 1.2.30 and prior have SQL Injection through unsanitized unserialize+implode in managers.php.  At line 756 of managers.php, the application assigns $selected_items by calling cacti_unserialize(stripslashes(gnrv('selected_graphs_array'))). The  cacti_unserialize() function calls unserialize() with allowed_classes set to false, which prevents object injection but still allows arbitrary string  arrays to be deserialized. Then, at lines 760 to 766, the deserialized array values are passed directly into db_execute('DELETE FROM snmpagent_managers  WHERE id IN (' . implode(',', $selected_items) . ')'), where they are imploded into the SQL statement without any integer validation, resulting in SQL  Injection when using SNMP agent management permissions. This issue has been fixed in version 1.2.31.
@@ -33337,6 +33362,8 @@ Build 20260430.
  Enhancesoft osTicket versions 1.18.x prior to 1.18.3 and 1.17.x prior to 1.17.7 contain an arbitrary file read vulnerability in the ticket PDF export functionality. A remote attacker can submit a ticket containing crafted rich-text HTML that includes PHP filter expressions which are insufficiently sanitized before being processed by the mPDF PDF generator during export. When the attacker exports the ticket to PDF, the generated PDF can embed the contents of attacker-selected files from the server filesystem as bitmap images, allowing disclosure of sensitive local files in the context of the osTicket application user. This issue is exploitable in default configurations where guests may create tickets and access ticket status, or where self-registration is enabled.
 
 - [https://github.com/horizon3ai/CVE-2026-22200](https://github.com/horizon3ai/CVE-2026-22200) : ![starts](https://img.shields.io/github/stars/horizon3ai/CVE-2026-22200.svg) ![forks](https://img.shields.io/github/forks/horizon3ai/CVE-2026-22200.svg)
+
+- [https://github.com/araizcorp/CVE-2026-22200-THREADFALL](https://github.com/araizcorp/CVE-2026-22200-THREADFALL) : ![starts](https://img.shields.io/github/stars/araizcorp/CVE-2026-22200-THREADFALL.svg) ![forks](https://img.shields.io/github/forks/araizcorp/CVE-2026-22200-THREADFALL.svg)
 
 ## CVE-2026-22187
  Bio-Formats versions up to and including 8.3.0 perform unsafe Java deserialization of attacker-controlled memoization cache files (.bfmemo) during image processing. The loci.formats.Memoizer class automatically loads and deserializes memo files associated with images without validation, integrity checks, or trust enforcement. An attacker who can supply a crafted .bfmemo file alongside an image can trigger deserialization of untrusted data, which may result in denial of service, logic manipulation, or potentially remote code execution in environments where suitable gadget chains are present on the classpath.
@@ -89137,6 +89164,10 @@ Discovered by Eugene Lim of GovTech Singapore.
 
 - [https://github.com/shoucheng3/alibaba__nacos_CVE-2021-44667_2-0-3](https://github.com/shoucheng3/alibaba__nacos_CVE-2021-44667_2-0-3) : ![starts](https://img.shields.io/github/stars/shoucheng3/alibaba__nacos_CVE-2021-44667_2-0-3.svg) ![forks](https://img.shields.io/github/forks/shoucheng3/alibaba__nacos_CVE-2021-44667_2-0-3.svg)
 
+## CVE-2021-44595
+
+- [https://github.com/hackpatato/cve-2021-44595](https://github.com/hackpatato/cve-2021-44595) : ![starts](https://img.shields.io/github/stars/hackpatato/cve-2021-44595.svg) ![forks](https://img.shields.io/github/forks/hackpatato/cve-2021-44595.svg)
+
 ## CVE-2021-44593
  Simple College Website 1.0 is vulnerable to unauthenticated file upload & remote code execution via UNION-based SQL injection in the username parameter on /admin/login.php.
 
@@ -90558,6 +90589,8 @@ Discovered by Eugene Lim of GovTech Singapore.
 - [https://github.com/Wobomba/grafana-decrypt](https://github.com/Wobomba/grafana-decrypt) : ![starts](https://img.shields.io/github/stars/Wobomba/grafana-decrypt.svg) ![forks](https://img.shields.io/github/forks/Wobomba/grafana-decrypt.svg)
 
 - [https://github.com/Squ1shification/Grafana-Plugin-Enumerator](https://github.com/Squ1shification/Grafana-Plugin-Enumerator) : ![starts](https://img.shields.io/github/stars/Squ1shification/Grafana-Plugin-Enumerator.svg) ![forks](https://img.shields.io/github/forks/Squ1shification/Grafana-Plugin-Enumerator.svg)
+
+- [https://github.com/airou999/CVE-2021-43798-Grafana-Directory-Traversal-PoC](https://github.com/airou999/CVE-2021-43798-Grafana-Directory-Traversal-PoC) : ![starts](https://img.shields.io/github/stars/airou999/CVE-2021-43798-Grafana-Directory-Traversal-PoC.svg) ![forks](https://img.shields.io/github/forks/airou999/CVE-2021-43798-Grafana-Directory-Traversal-PoC.svg)
 
 ## CVE-2021-43789
  PrestaShop is an Open Source e-commerce web application. Versions of PrestaShop prior to 1.7.8.2 are vulnerable to blind SQL injection using search filters with `orderBy` and `sortOrder` parameters. The problem is fixed in version 1.7.8.2.
@@ -99752,6 +99785,10 @@ UPDATE August 10, 2021: Microsoft has completed the investigation and has releas
 - [https://github.com/a1665454764/CVE-2020-19360](https://github.com/a1665454764/CVE-2020-19360) : ![starts](https://img.shields.io/github/stars/a1665454764/CVE-2020-19360.svg) ![forks](https://img.shields.io/github/forks/a1665454764/CVE-2020-19360.svg)
 
 - [https://github.com/zzzz966/CVE-2020-19360](https://github.com/zzzz966/CVE-2020-19360) : ![starts](https://img.shields.io/github/stars/zzzz966/CVE-2020-19360.svg) ![forks](https://img.shields.io/github/forks/zzzz966/CVE-2020-19360.svg)
+
+## CVE-2020-19248
+
+- [https://github.com/six5coins/pbootcms-1x-ssti-research](https://github.com/six5coins/pbootcms-1x-ssti-research) : ![starts](https://img.shields.io/github/stars/six5coins/pbootcms-1x-ssti-research.svg) ![forks](https://img.shields.io/github/forks/six5coins/pbootcms-1x-ssti-research.svg)
 
 ## CVE-2020-18326
  Cross Site Request Forgery (CSRF) vulnerability exists in Intelliants Subrion CMS v4.2.1 via the Members administrator function, which could let a remote unauthenticated malicious user send an authorised request to victim and successfully create an arbitrary administrator user.

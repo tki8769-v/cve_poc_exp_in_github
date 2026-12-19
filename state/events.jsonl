@@ -17811,3 +17811,27 @@
 {"cve_id": "CVE-2026-35616", "ts": "2026-12-19T07:11:47Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-35616"}
 {"cve_id": "CVE-2025-31161", "ts": "2026-12-19T07:12:34Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2025-31161"}
 {"cve_id": "CVE-2007-2447", "ts": "2026-12-19T07:12:42Z", "type": "new_poc", "url": "https://github.com/seifeldienahmad/Penetration-Testing-on-Metasploitable2"}
+{"cve_id": "CVE-2026-129265", "ts": "2026-12-19T14:59:09Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135110", "ts": "2026-12-19T14:59:20Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135952", "ts": "2026-12-19T14:59:25Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146467", "ts": "2026-12-19T15:05:35Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146468", "ts": "2026-12-19T15:05:37Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146469", "ts": "2026-12-19T15:05:39Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146470", "ts": "2026-12-19T15:05:40Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146471", "ts": "2026-12-19T15:05:42Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146472", "ts": "2026-12-19T15:05:44Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-15934", "ts": "2026-12-19T15:06:27Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-19T15:10:36Z", "type": "new_poc", "url": "https://github.com/johnlodan/nemesiis-rce"}
+{"cve_id": "CVE-2021-44595", "ts": "2026-12-19T15:10:37Z", "type": "new_poc", "url": "https://github.com/hackpatato/cve-2021-44595"}
+{"cve_id": "CVE-2026-145930", "ts": "2026-12-19T15:10:37Z", "type": "new_poc", "url": "https://github.com/gagaltotal/CVE-2026-145930-poc"}
+{"cve_id": "CVE-2026-105537", "ts": "2026-12-19T15:10:38Z", "type": "new_poc", "url": "https://github.com/adilalperenciftci/msfs-cve-2026-105537"}
+{"cve_id": "CVE-2026-149818", "ts": "2026-12-19T15:10:38Z", "type": "new_poc", "url": "https://github.com/jeanmmiguel/CVE-2026-149818-POC"}
+{"cve_id": "CVE-2026-22200", "ts": "2026-12-19T15:10:38Z", "type": "new_poc", "url": "https://github.com/araizcorp/CVE-2026-22200-THREADFALL"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-19T15:10:39Z", "type": "new_poc", "url": "https://github.com/rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH"}
+{"cve_id": "CVE-2021-43798", "ts": "2026-12-19T15:10:40Z", "type": "new_poc", "url": "https://github.com/airou999/CVE-2021-43798-Grafana-Directory-Traversal-PoC"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-19T15:10:40Z", "type": "new_poc", "url": "https://github.com/heyang1743/JAD-AL80-CVE-2026-43499"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-19T15:10:41Z", "type": "new_poc", "url": "https://github.com/cybernerddd/NemesIIS-CVE-2026-142748-Exploit"}
+{"cve_id": "CVE-2026-43503", "ts": "2026-12-19T15:10:41Z", "type": "new_poc", "url": "https://github.com/nu11thing/px4tmproot"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-19T15:10:44Z", "type": "new_poc", "url": "https://github.com/PRTS168/nubia-Z40Pro-temproot"}
+{"cve_id": "CVE-2020-19248", "ts": "2026-12-19T15:10:44Z", "type": "new_poc", "url": "https://github.com/six5coins/pbootcms-1x-ssti-research"}
+{"cve_id": "CVE-2026-40175", "ts": "2026-12-19T15:14:47Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-40175"}

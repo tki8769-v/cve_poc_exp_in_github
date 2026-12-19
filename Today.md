@@ -12,9 +12,21 @@
 
 - [https://github.com/BegdeBekir/SMBVulnCheck](https://github.com/BegdeBekir/SMBVulnCheck) : ![starts](https://img.shields.io/github/stars/BegdeBekir/SMBVulnCheck.svg) ![forks](https://img.shields.io/github/forks/BegdeBekir/SMBVulnCheck.svg)
 
+## CVE-2020-19248
+
+- [https://github.com/six5coins/pbootcms-1x-ssti-research](https://github.com/six5coins/pbootcms-1x-ssti-research) : ![starts](https://img.shields.io/github/stars/six5coins/pbootcms-1x-ssti-research.svg) ![forks](https://img.shields.io/github/forks/six5coins/pbootcms-1x-ssti-research.svg)
+
 ## CVE-2021-41773
 
 - [https://github.com/Th3D4rkst4r/CVE-2021-41773](https://github.com/Th3D4rkst4r/CVE-2021-41773) : ![starts](https://img.shields.io/github/stars/Th3D4rkst4r/CVE-2021-41773.svg) ![forks](https://img.shields.io/github/forks/Th3D4rkst4r/CVE-2021-41773.svg)
+
+## CVE-2021-43798
+
+- [https://github.com/airou999/CVE-2021-43798-Grafana-Directory-Traversal-PoC](https://github.com/airou999/CVE-2021-43798-Grafana-Directory-Traversal-PoC) : ![starts](https://img.shields.io/github/stars/airou999/CVE-2021-43798-Grafana-Directory-Traversal-PoC.svg) ![forks](https://img.shields.io/github/forks/airou999/CVE-2021-43798-Grafana-Directory-Traversal-PoC.svg)
+
+## CVE-2021-44595
+
+- [https://github.com/hackpatato/cve-2021-44595](https://github.com/hackpatato/cve-2021-44595) : ![starts](https://img.shields.io/github/stars/hackpatato/cve-2021-44595.svg) ![forks](https://img.shields.io/github/forks/hackpatato/cve-2021-44595.svg)
 
 ## CVE-2022-24112
 
@@ -31,6 +43,10 @@
 ## CVE-2025-31161
 
 - [https://github.com/achrafzaryouh/CVE-2025-31161](https://github.com/achrafzaryouh/CVE-2025-31161) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2025-31161.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2025-31161.svg)
+
+## CVE-2026-105537
+
+- [https://github.com/adilalperenciftci/msfs-cve-2026-105537](https://github.com/adilalperenciftci/msfs-cve-2026-105537) : ![starts](https://img.shields.io/github/stars/adilalperenciftci/msfs-cve-2026-105537.svg) ![forks](https://img.shields.io/github/forks/adilalperenciftci/msfs-cve-2026-105537.svg)
 
 ## CVE-2026-108474
 > In JetBrains Exposed before 1.5.1 sQL injection was possible via unescaped string arguments of several SQL functions
@@ -61,7 +77,10 @@
 
 - [https://github.com/10021725/CVE-2026-142748-Toolkit-v3.1](https://github.com/10021725/CVE-2026-142748-Toolkit-v3.1) : ![starts](https://img.shields.io/github/stars/10021725/CVE-2026-142748-Toolkit-v3.1.svg) ![forks](https://img.shields.io/github/forks/10021725/CVE-2026-142748-Toolkit-v3.1.svg)
 - [https://github.com/JustDanz/CVE-2026-142748](https://github.com/JustDanz/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/JustDanz/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/JustDanz/CVE-2026-142748.svg)
+- [https://github.com/cybernerddd/NemesIIS-CVE-2026-142748-Exploit](https://github.com/cybernerddd/NemesIIS-CVE-2026-142748-Exploit) : ![starts](https://img.shields.io/github/stars/cybernerddd/NemesIIS-CVE-2026-142748-Exploit.svg) ![forks](https://img.shields.io/github/forks/cybernerddd/NemesIIS-CVE-2026-142748-Exploit.svg)
 - [https://github.com/gam4er/NemesIIS-CVE-2026-142748](https://github.com/gam4er/NemesIIS-CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/gam4er/NemesIIS-CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/gam4er/NemesIIS-CVE-2026-142748.svg)
+- [https://github.com/johnlodan/nemesiis-rce](https://github.com/johnlodan/nemesiis-rce) : ![starts](https://img.shields.io/github/stars/johnlodan/nemesiis-rce.svg) ![forks](https://img.shields.io/github/forks/johnlodan/nemesiis-rce.svg)
+- [https://github.com/rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH](https://github.com/rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH) : ![starts](https://img.shields.io/github/stars/rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH.svg) ![forks](https://img.shields.io/github/forks/rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH.svg)
 
 ## CVE-2026-143204
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -86,6 +105,14 @@ let&#x27;s disallow
 
 - [https://github.com/dringrayson/cve-2026-143945](https://github.com/dringrayson/cve-2026-143945) : ![starts](https://img.shields.io/github/stars/dringrayson/cve-2026-143945.svg) ![forks](https://img.shields.io/github/forks/dringrayson/cve-2026-143945.svg)
 
+## CVE-2026-145930
+
+- [https://github.com/gagaltotal/CVE-2026-145930-poc](https://github.com/gagaltotal/CVE-2026-145930-poc) : ![starts](https://img.shields.io/github/stars/gagaltotal/CVE-2026-145930-poc.svg) ![forks](https://img.shields.io/github/forks/gagaltotal/CVE-2026-145930-poc.svg)
+
+## CVE-2026-149818
+
+- [https://github.com/jeanmmiguel/CVE-2026-149818-POC](https://github.com/jeanmmiguel/CVE-2026-149818-POC) : ![starts](https://img.shields.io/github/stars/jeanmmiguel/CVE-2026-149818-POC.svg) ![forks](https://img.shields.io/github/forks/jeanmmiguel/CVE-2026-149818-POC.svg)
+
 ## CVE-2026-155908
 
 - [https://github.com/googlesky/CVE-2026-155908](https://github.com/googlesky/CVE-2026-155908) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-155908.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-155908.svg)
@@ -93,6 +120,11 @@ let&#x27;s disallow
 ## CVE-2026-155919
 
 - [https://github.com/Teycir/lightpanda-cve](https://github.com/Teycir/lightpanda-cve) : ![starts](https://img.shields.io/github/stars/Teycir/lightpanda-cve.svg) ![forks](https://img.shields.io/github/forks/Teycir/lightpanda-cve.svg)
+
+## CVE-2026-22200
+> Enhancesoft osTicket versions 1.18.x prior to 1.18.3 and 1.17.x prior to 1.17.7 contain an arbitrary file read vulnerability in the ticket PDF export functionality. A remote attacker can submit a ticket containing crafted rich-text HTML that includes PHP filter expressions which are insufficiently sanitized before being processed by the mPDF PDF generator during export. When the attacker exports the ticket to PDF, the generated PDF can embed the contents of attacker-selected files from the serve
+
+- [https://github.com/araizcorp/CVE-2026-22200-THREADFALL](https://github.com/araizcorp/CVE-2026-22200-THREADFALL) : ![starts](https://img.shields.io/github/stars/araizcorp/CVE-2026-22200-THREADFALL.svg) ![forks](https://img.shields.io/github/forks/araizcorp/CVE-2026-22200-THREADFALL.svg)
 
 ## CVE-2026-24061
 > telnetd in GNU Inetutils through 2.7 allows remote authentication bypass via a &quot;-f root&quot; value for the USER environment variable.
@@ -121,6 +153,10 @@ AD directly.
 
 - [https://github.com/achrafzaryouh/CVE-2026-35616](https://github.com/achrafzaryouh/CVE-2026-35616) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-35616.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-35616.svg)
 
+## CVE-2026-40175
+
+- [https://github.com/achrafzaryouh/CVE-2026-40175](https://github.com/achrafzaryouh/CVE-2026-40175) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-40175.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-40175.svg)
+
 ## CVE-2026-41940
 > cPanel and WHM versions after 11.40 contain an authentication bypass vulnerability in the login flow that allows unauthenticated remote attackers to gain unauthorized access to the control panel.
 
@@ -145,7 +181,23 @@ problems:
 
   1) the rbtree dequeue happens without waiter::task::pi_l
 
+- [https://github.com/PRTS168/nubia-Z40Pro-temproot](https://github.com/PRTS168/nubia-Z40Pro-temproot) : ![starts](https://img.shields.io/github/stars/PRTS168/nubia-Z40Pro-temproot.svg) ![forks](https://img.shields.io/github/forks/PRTS168/nubia-Z40Pro-temproot.svg)
+- [https://github.com/heyang1743/JAD-AL80-CVE-2026-43499](https://github.com/heyang1743/JAD-AL80-CVE-2026-43499) : ![starts](https://img.shields.io/github/stars/heyang1743/JAD-AL80-CVE-2026-43499.svg) ![forks](https://img.shields.io/github/forks/heyang1743/JAD-AL80-CVE-2026-43499.svg)
 - [https://github.com/kknong/KernelSU-WLZ-AN00](https://github.com/kknong/KernelSU-WLZ-AN00) : ![starts](https://img.shields.io/github/stars/kknong/KernelSU-WLZ-AN00.svg) ![forks](https://img.shields.io/github/forks/kknong/KernelSU-WLZ-AN00.svg)
+
+## CVE-2026-43503
+> In the Linux kernel, the following vulnerability has been resolved:
+
+net: skbuff: propagate shared-frag marker through frag-transfer helpers
+
+Two frag-transfer helpers (__pskb_copy_fclone() and skb_shift()) fail
+to propagate the SKBFL_SHARED_FRAG bit in skb_shinfo()-&gt;flags when
+moving frags from source to destination.  __pskb_copy_fclone() defers
+the rest of the shinfo metadata to skb_copy_header() after copying
+frag descriptors, but that helper only carries over gso_{size,segs,
+type} and never 
+
+- [https://github.com/nu11thing/px4tmproot](https://github.com/nu11thing/px4tmproot) : ![starts](https://img.shields.io/github/stars/nu11thing/px4tmproot.svg) ![forks](https://img.shields.io/github/forks/nu11thing/px4tmproot.svg)
 
 ## CVE-2026-60004
 
