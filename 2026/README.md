@@ -274,6 +274,10 @@
 
 - [https://github.com/YongSheng109/CVE-2026-147791](https://github.com/YongSheng109/CVE-2026-147791) : ![starts](https://img.shields.io/github/stars/YongSheng109/CVE-2026-147791.svg) ![forks](https://img.shields.io/github/forks/YongSheng109/CVE-2026-147791.svg)
 
+## CVE-2026-147579
+
+- [https://github.com/numoru-ia/aio-sandbox-gateway-check](https://github.com/numoru-ia/aio-sandbox-gateway-check) : ![starts](https://img.shields.io/github/stars/numoru-ia/aio-sandbox-gateway-check.svg) ![forks](https://img.shields.io/github/forks/numoru-ia/aio-sandbox-gateway-check.svg)
+
 ## CVE-2026-147577
 
 - [https://github.com/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste](https://github.com/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste) : ![starts](https://img.shields.io/github/stars/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste.svg) ![forks](https://img.shields.io/github/forks/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste.svg)
@@ -432,6 +436,8 @@
 - [https://github.com/hashgraph-online/cve-2026-145705-iis2bleed-machinekey-leak](https://github.com/hashgraph-online/cve-2026-145705-iis2bleed-machinekey-leak) : ![starts](https://img.shields.io/github/stars/hashgraph-online/cve-2026-145705-iis2bleed-machinekey-leak.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/cve-2026-145705-iis2bleed-machinekey-leak.svg)
 
 - [https://github.com/amitkr9119/iis2bleed-cve-2026-145705-analysis](https://github.com/amitkr9119/iis2bleed-cve-2026-145705-analysis) : ![starts](https://img.shields.io/github/stars/amitkr9119/iis2bleed-cve-2026-145705-analysis.svg) ![forks](https://img.shields.io/github/forks/amitkr9119/iis2bleed-cve-2026-145705-analysis.svg)
+
+- [https://github.com/cybernerddd/IIS2Bleed-CVE-2026-145705-PoC-Toolkit](https://github.com/cybernerddd/IIS2Bleed-CVE-2026-145705-PoC-Toolkit) : ![starts](https://img.shields.io/github/stars/cybernerddd/IIS2Bleed-CVE-2026-145705-PoC-Toolkit.svg) ![forks](https://img.shields.io/github/forks/cybernerddd/IIS2Bleed-CVE-2026-145705-PoC-Toolkit.svg)
 
 ## CVE-2026-145693
 
@@ -645,6 +651,8 @@ let&#x27;s disallow
 - [https://github.com/Mrqjj/uar-CVE-2026-143204](https://github.com/Mrqjj/uar-CVE-2026-143204) : ![starts](https://img.shields.io/github/stars/Mrqjj/uar-CVE-2026-143204.svg) ![forks](https://img.shields.io/github/forks/Mrqjj/uar-CVE-2026-143204.svg)
 
 - [https://github.com/evnrowa/vivo-x500-lpe](https://github.com/evnrowa/vivo-x500-lpe) : ![starts](https://img.shields.io/github/stars/evnrowa/vivo-x500-lpe.svg) ![forks](https://img.shields.io/github/forks/evnrowa/vivo-x500-lpe.svg)
+
+- [https://github.com/Ki123e/143204](https://github.com/Ki123e/143204) : ![starts](https://img.shields.io/github/stars/Ki123e/143204.svg) ![forks](https://img.shields.io/github/forks/Ki123e/143204.svg)
 
 ## CVE-2026-143152
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -1203,6 +1211,8 @@ For example, five AH tunnel st
 - [https://github.com/cybernerddd/NemesIIS-CVE-2026-142748-Exploit](https://github.com/cybernerddd/NemesIIS-CVE-2026-142748-Exploit) : ![starts](https://img.shields.io/github/stars/cybernerddd/NemesIIS-CVE-2026-142748-Exploit.svg) ![forks](https://img.shields.io/github/forks/cybernerddd/NemesIIS-CVE-2026-142748-Exploit.svg)
 
 - [https://github.com/rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH](https://github.com/rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH) : ![starts](https://img.shields.io/github/stars/rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH.svg) ![forks](https://img.shields.io/github/forks/rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH.svg)
+
+- [https://github.com/Thorarin/RotateMachineKeys](https://github.com/Thorarin/RotateMachineKeys) : ![starts](https://img.shields.io/github/stars/Thorarin/RotateMachineKeys.svg) ![forks](https://img.shields.io/github/forks/Thorarin/RotateMachineKeys.svg)
 
 ## CVE-2026-142700
 
@@ -5650,6 +5660,8 @@ This vulnerability may allow remote attackers to cause
 - [https://github.com/tc4dy/CVE-2026-121529-Toolkit](https://github.com/tc4dy/CVE-2026-121529-Toolkit) : ![starts](https://img.shields.io/github/stars/tc4dy/CVE-2026-121529-Toolkit.svg) ![forks](https://img.shields.io/github/forks/tc4dy/CVE-2026-121529-Toolkit.svg)
 
 - [https://github.com/sweetpotatohack/CVE-2026-121529](https://github.com/sweetpotatohack/CVE-2026-121529) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-121529.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-121529.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-121529](https://github.com/achrafzaryouh/CVE-2026-121529) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-121529.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-121529.svg)
 
 ## CVE-2026-121481
 > Calling EVP_EncodeBlock() with an input length close to INT_MAX may overflow the calculation of the encoded output size and write past the end of the caller-supplied output buffer.
@@ -11648,6 +11660,8 @@ hist_data is not the histogram it creates. It is one that was al
 
 - [https://github.com/xiaohainb666/cve-2026-99235-vivo6.12](https://github.com/xiaohainb666/cve-2026-99235-vivo6.12) : ![starts](https://img.shields.io/github/stars/xiaohainb666/cve-2026-99235-vivo6.12.svg) ![forks](https://img.shields.io/github/forks/xiaohainb666/cve-2026-99235-vivo6.12.svg)
 
+- [https://github.com/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra](https://github.com/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra) : ![starts](https://img.shields.io/github/stars/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra.svg) ![forks](https://img.shields.io/github/forks/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra.svg)
+
 ## CVE-2026-99233
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -14895,6 +14909,7 @@ The dynamic-router-control endpoint, introduced in 4.4.0, lets routing participa
 - [https://github.com/Jonathan1010/CVE-2026-82456](https://github.com/Jonathan1010/CVE-2026-82456) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-82456.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-82456.svg)
 
 ## CVE-2026-82401
+> Gogs is an open source self-hosted Git service. Prior to 0.14.4-rc.1, an authenticated user with repository write access can push a crafted branch and create a pull request through /:owner/:repo/compare, where ParseCompareInfo obtains the branch reference. DiffBinary in git-module/repo_diff.go passes the branch name to git diff without an option terminator. Git can interpret the branch name as an output option and write diff content to an attacker-selected path writable by the Gogs process. The 
 
 - [https://github.com/googlesky/CVE-2026-82401](https://github.com/googlesky/CVE-2026-82401) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-82401.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-82401.svg)
 
@@ -19053,6 +19068,7 @@ Users are advised to upgrade to Apache InLong's  2.4.0 or cherry-pick [1] to sol
 - [https://github.com/googlesky/CVE-2026-63012](https://github.com/googlesky/CVE-2026-63012) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-63012.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-63012.svg)
 
 ## CVE-2026-62970
+> Nextcloud MCP Server is a production-ready MCP server that connects AI assistants to a Nextcloud instance. Prior to 0.126.4, the management endpoints PATCH /api/v1/users/{user_id}/scopes and GET /api/v1/users/{user_id}/access use _extract_basic_auth to compare the Basic authentication username to the requested user ID without validating the password. The update_user_scopes and get_user_access handlers then proceed without credential validation. An unauthenticated caller who knows a victim&#x27;s user
 
 - [https://github.com/googlesky/CVE-2026-62970](https://github.com/googlesky/CVE-2026-62970) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-62970.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-62970.svg)
 
@@ -24173,6 +24189,8 @@ Users are recommended to upgrade to version 4.21.0, which fixes the issue. If us
 ## CVE-2026-43720
 
 - [https://github.com/qwecvw/ps5-unix](https://github.com/qwecvw/ps5-unix) : ![starts](https://img.shields.io/github/stars/qwecvw/ps5-unix.svg) ![forks](https://img.shields.io/github/forks/qwecvw/ps5-unix.svg)
+
+- [https://github.com/pinkythegawd/PS5-14.23-Research](https://github.com/pinkythegawd/PS5-14.23-Research) : ![starts](https://img.shields.io/github/stars/pinkythegawd/PS5-14.23-Research.svg) ![forks](https://img.shields.io/github/forks/pinkythegawd/PS5-14.23-Research.svg)
 
 ## CVE-2026-43715
 > A use-after-free issue was addressed with improved memory management. This issue is fixed in Safari 26.5.2, iOS 26.5.2 and iPadOS 26.5.2, iOS 26.7 and iPadOS 26.7, macOS Tahoe 26.5.2, tvOS 26.6, visionOS 26.6, watchOS 26.6. Processing maliciously crafted web content may lead to memory corruption.
@@ -30262,6 +30280,10 @@ correct response on the original request.
 
 - [https://github.com/0xN4no/CVE-2026-30048](https://github.com/0xN4no/CVE-2026-30048) : ![starts](https://img.shields.io/github/stars/0xN4no/CVE-2026-30048.svg) ![forks](https://img.shields.io/github/forks/0xN4no/CVE-2026-30048.svg)
 
+## CVE-2026-30007
+
+- [https://github.com/lordjerry0x01/nconvert-cve-2026-30007-rce-poc](https://github.com/lordjerry0x01/nconvert-cve-2026-30007-rce-poc) : ![starts](https://img.shields.io/github/stars/lordjerry0x01/nconvert-cve-2026-30007-rce-poc.svg) ![forks](https://img.shields.io/github/forks/lordjerry0x01/nconvert-cve-2026-30007-rce-poc.svg)
+
 ## CVE-2026-29971
  A reflected cross-site scripting (XSS) vulnerability exists in WebFileSys version before 2.32.0 and fixed in v.2.32.0. User-controlled input is reflected into HTML and JavaScript contexts without proper output encoding, allowing arbitrary JavaScript execution in the victim's browser via the ftpBackup functionality, authentication input handling, search functionality, and error message rendering components
 
@@ -30383,6 +30405,8 @@ triggering an exception that causes the system to reboot unexpectedly,
 resulting in a denial of service.
 
 - [https://github.com/CrimsonfiedOfficial/CVE-2026-29116](https://github.com/CrimsonfiedOfficial/CVE-2026-29116) : ![starts](https://img.shields.io/github/stars/CrimsonfiedOfficial/CVE-2026-29116.svg) ![forks](https://img.shields.io/github/forks/CrimsonfiedOfficial/CVE-2026-29116.svg)
+
+- [https://github.com/bigbodytonka22282/CVE-2026-29116](https://github.com/bigbodytonka22282/CVE-2026-29116) : ![starts](https://img.shields.io/github/stars/bigbodytonka22282/CVE-2026-29116.svg) ![forks](https://img.shields.io/github/forks/bigbodytonka22282/CVE-2026-29116.svg)
 
 ## CVE-2026-29115
  A vulnerability has been found in some Dahua products could allow an authenticated remote attacker to send a specially crafted packet, triggering an exception that causes the system to reboot unexpectedly, resulting in a denial of service.
@@ -32047,6 +32071,8 @@ Users are recommended to upgrade to version 2.4.67, which fixes this issue.
 - [https://github.com/hazartaspinar/CVE-2026-24061-scanner](https://github.com/hazartaspinar/CVE-2026-24061-scanner) : ![starts](https://img.shields.io/github/stars/hazartaspinar/CVE-2026-24061-scanner.svg) ![forks](https://img.shields.io/github/forks/hazartaspinar/CVE-2026-24061-scanner.svg)
 
 - [https://github.com/achrafzaryouh/CVE-2026-24061](https://github.com/achrafzaryouh/CVE-2026-24061) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-24061.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-24061.svg)
+
+- [https://github.com/araizcorp/CVE-2026-24061-ROOTLINE](https://github.com/araizcorp/CVE-2026-24061-ROOTLINE) : ![starts](https://img.shields.io/github/stars/araizcorp/CVE-2026-24061-ROOTLINE.svg) ![forks](https://img.shields.io/github/forks/araizcorp/CVE-2026-24061-ROOTLINE.svg)
 
 ## CVE-2026-24060
  Service information is not encrypted when transmitted as BACnet packets 
@@ -35773,6 +35799,10 @@ Security Update for ASUS Router Android App ' section on the ASUS Security Advi
 
 - [https://github.com/west-wind/Threat-Hunting-With-Splunk](https://github.com/west-wind/Threat-Hunting-With-Splunk) : ![starts](https://img.shields.io/github/stars/west-wind/Threat-Hunting-With-Splunk.svg) ![forks](https://img.shields.io/github/forks/west-wind/Threat-Hunting-With-Splunk.svg)
 
+## CVE-2026-12537
+
+- [https://github.com/intius/preagent-gate](https://github.com/intius/preagent-gate) : ![starts](https://img.shields.io/github/stars/intius/preagent-gate.svg) ![forks](https://img.shields.io/github/forks/intius/preagent-gate.svg)
+
 ## CVE-2026-12513
  The Shared Files  WordPress plugin before 1.7.67, shared-files-pro WordPress plugin before 1.7.68 do not properly sanitize a file path taken from a frontend file submission and their single-pass traversal filter is bypassable, allowing unauthenticated users to store a path that points outside the uploads directory. When the corresponding file entry is later permanently deleted, an arbitrary file on the server (such as wp-config.php) is deleted, leading to denial of service and potential site takeover.
 
@@ -38276,6 +38306,8 @@ Django would like to thank Tarek Nakkouch for reporting this issue.
 - [https://github.com/AlanNewberry/CVE-2026-3888-snap-confine-privilege-escalation](https://github.com/AlanNewberry/CVE-2026-3888-snap-confine-privilege-escalation) : ![starts](https://img.shields.io/github/stars/AlanNewberry/CVE-2026-3888-snap-confine-privilege-escalation.svg) ![forks](https://img.shields.io/github/forks/AlanNewberry/CVE-2026-3888-snap-confine-privilege-escalation.svg)
 
 - [https://github.com/alinpfan/CVE-2026-3888-PoC](https://github.com/alinpfan/CVE-2026-3888-PoC) : ![starts](https://img.shields.io/github/stars/alinpfan/CVE-2026-3888-PoC.svg) ![forks](https://img.shields.io/github/forks/alinpfan/CVE-2026-3888-PoC.svg)
+
+- [https://github.com/bangaalderson/CVE-2026-3888-fixed](https://github.com/bangaalderson/CVE-2026-3888-fixed) : ![starts](https://img.shields.io/github/stars/bangaalderson/CVE-2026-3888-fixed.svg) ![forks](https://img.shields.io/github/forks/bangaalderson/CVE-2026-3888-fixed.svg)
 
 ## CVE-2026-3854
  An improper neutralization of special elements vulnerability was identified in GitHub Enterprise Server that allowed an attacker with push access to a repository to achieve remote code execution on the instance. During a git push operation, user-supplied push option values were not properly sanitized before being included in internal service headers. Because the internal header format used a delimiter character that could also appear in user input, an attacker could inject additional metadata fields through crafted push option values. This vulnerability was reported via the GitHub Bug Bounty program and has been fixed in GitHub Enterprise Server versions 3.14.25, 3.15.20, 3.16.16, 3.17.13, 3.18.7 and 3.19.4.

@@ -17861,3 +17861,26 @@
 {"cve_id": "CVE-2026-15934", "ts": "2026-12-19T15:55:59Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2025-47916", "ts": "2026-12-19T16:09:16Z", "type": "new_poc", "url": "https://github.com/mrserializer/CVE-2025-47916"}
 {"cve_id": "CVE-2026-43786", "ts": "2026-12-19T16:11:26Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-43786"}
+{"cve_id": "CVE-2026-129265", "ts": "2026-12-19T20:16:27Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135110", "ts": "2026-12-19T20:16:41Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135952", "ts": "2026-12-19T20:16:47Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146467", "ts": "2026-12-19T20:24:10Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146468", "ts": "2026-12-19T20:24:12Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146469", "ts": "2026-12-19T20:24:14Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146470", "ts": "2026-12-19T20:24:16Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146471", "ts": "2026-12-19T20:24:18Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146472", "ts": "2026-12-19T20:24:20Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-15934", "ts": "2026-12-19T20:25:14Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2017-11882", "ts": "2026-12-19T20:30:41Z", "type": "new_poc", "url": "https://github.com/crycetmostesia/CVE-2017-11882-py3"}
+{"cve_id": "CVE-2026-12537", "ts": "2026-12-19T20:30:42Z", "type": "new_poc", "url": "https://github.com/intius/preagent-gate"}
+{"cve_id": "CVE-2026-24061", "ts": "2026-12-19T20:30:43Z", "type": "new_poc", "url": "https://github.com/araizcorp/CVE-2026-24061-ROOTLINE"}
+{"cve_id": "CVE-2026-30007", "ts": "2026-12-19T20:30:45Z", "type": "new_poc", "url": "https://github.com/lordjerry0x01/nconvert-cve-2026-30007-rce-poc"}
+{"cve_id": "CVE-2026-99235", "ts": "2026-12-19T20:30:47Z", "type": "new_poc", "url": "https://github.com/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra"}
+{"cve_id": "CVE-2026-145705", "ts": "2026-12-19T20:30:48Z", "type": "new_poc", "url": "https://github.com/cybernerddd/IIS2Bleed-CVE-2026-145705-PoC-Toolkit"}
+{"cve_id": "CVE-2026-143204", "ts": "2026-12-19T20:30:49Z", "type": "new_poc", "url": "https://github.com/Ki123e/143204"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-19T20:30:50Z", "type": "new_poc", "url": "https://github.com/Thorarin/RotateMachineKeys"}
+{"cve_id": "CVE-2026-43720", "ts": "2026-12-19T20:30:51Z", "type": "new_poc", "url": "https://github.com/pinkythegawd/PS5-14.23-Research"}
+{"cve_id": "CVE-2026-147579", "ts": "2026-12-19T20:30:52Z", "type": "new_poc", "url": "https://github.com/numoru-ia/aio-sandbox-gateway-check"}
+{"cve_id": "CVE-2026-29116", "ts": "2026-12-19T20:36:01Z", "type": "new_poc", "url": "https://github.com/bigbodytonka22282/CVE-2026-29116"}
+{"cve_id": "CVE-2026-3888", "ts": "2026-12-19T20:36:55Z", "type": "new_poc", "url": "https://github.com/bangaalderson/CVE-2026-3888-fixed"}
+{"cve_id": "CVE-2026-121529", "ts": "2026-12-19T20:37:57Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-121529"}

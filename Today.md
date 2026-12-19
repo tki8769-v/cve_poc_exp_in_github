@@ -3,6 +3,10 @@
 
 - [https://github.com/seifeldienahmad/Penetration-Testing-on-Metasploitable2](https://github.com/seifeldienahmad/Penetration-Testing-on-Metasploitable2) : ![starts](https://img.shields.io/github/stars/seifeldienahmad/Penetration-Testing-on-Metasploitable2.svg) ![forks](https://img.shields.io/github/forks/seifeldienahmad/Penetration-Testing-on-Metasploitable2.svg)
 
+## CVE-2017-11882
+
+- [https://github.com/crycetmostesia/CVE-2017-11882-py3](https://github.com/crycetmostesia/CVE-2017-11882-py3) : ![starts](https://img.shields.io/github/stars/crycetmostesia/CVE-2017-11882-py3.svg) ![forks](https://img.shields.io/github/forks/crycetmostesia/CVE-2017-11882-py3.svg)
+
 ## CVE-2019-0708
 
 - [https://github.com/fathimashaima-cyber/BlueKeep-VAPT](https://github.com/fathimashaima-cyber/BlueKeep-VAPT) : ![starts](https://img.shields.io/github/stars/fathimashaima-cyber/BlueKeep-VAPT.svg) ![forks](https://img.shields.io/github/forks/fathimashaima-cyber/BlueKeep-VAPT.svg)
@@ -71,6 +75,15 @@
 
 - [https://github.com/achrafzaryouh/CVE-2026-11499](https://github.com/achrafzaryouh/CVE-2026-11499) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-11499.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-11499.svg)
 
+## CVE-2026-121529
+> A origin validation error vulnerability in Fortinet FortiClientMac 7.4.0 through 7.4.7, FortiClientWindows 7.4.0 through 7.4.7, FortiClientWindows 7.2.0 through 7.2.14, FortiClientWindowsPAM 7.4.7, FortiClientWindowsPAM 7.2.14 may allow an unauthorized remote attacker to execute unauthorized code or commands. Successful exploitation requires interaction with the victim.
+
+- [https://github.com/achrafzaryouh/CVE-2026-121529](https://github.com/achrafzaryouh/CVE-2026-121529) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-121529.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-121529.svg)
+
+## CVE-2026-12537
+
+- [https://github.com/intius/preagent-gate](https://github.com/intius/preagent-gate) : ![starts](https://img.shields.io/github/stars/intius/preagent-gate.svg) ![forks](https://img.shields.io/github/forks/intius/preagent-gate.svg)
+
 ## CVE-2026-140097
 > Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external:&lt;suffix&gt; and __vite-optional-peer-dep:&lt;suffix&gt; virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to the server.fs module allow list and can
 
@@ -85,6 +98,7 @@
 
 - [https://github.com/10021725/CVE-2026-142748-Toolkit-v3.1](https://github.com/10021725/CVE-2026-142748-Toolkit-v3.1) : ![starts](https://img.shields.io/github/stars/10021725/CVE-2026-142748-Toolkit-v3.1.svg) ![forks](https://img.shields.io/github/forks/10021725/CVE-2026-142748-Toolkit-v3.1.svg)
 - [https://github.com/JustDanz/CVE-2026-142748](https://github.com/JustDanz/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/JustDanz/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/JustDanz/CVE-2026-142748.svg)
+- [https://github.com/Thorarin/RotateMachineKeys](https://github.com/Thorarin/RotateMachineKeys) : ![starts](https://img.shields.io/github/stars/Thorarin/RotateMachineKeys.svg) ![forks](https://img.shields.io/github/forks/Thorarin/RotateMachineKeys.svg)
 - [https://github.com/cybernerddd/NemesIIS-CVE-2026-142748-Exploit](https://github.com/cybernerddd/NemesIIS-CVE-2026-142748-Exploit) : ![starts](https://img.shields.io/github/stars/cybernerddd/NemesIIS-CVE-2026-142748-Exploit.svg) ![forks](https://img.shields.io/github/forks/cybernerddd/NemesIIS-CVE-2026-142748-Exploit.svg)
 - [https://github.com/gam4er/NemesIIS-CVE-2026-142748](https://github.com/gam4er/NemesIIS-CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/gam4er/NemesIIS-CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/gam4er/NemesIIS-CVE-2026-142748.svg)
 - [https://github.com/johnlodan/nemesiis-rce](https://github.com/johnlodan/nemesiis-rce) : ![starts](https://img.shields.io/github/stars/johnlodan/nemesiis-rce.svg) ![forks](https://img.shields.io/github/forks/johnlodan/nemesiis-rce.svg)
@@ -107,15 +121,24 @@ is not worth it.
 Instead of playing whack-a-mole with these edge-case bugs,
 let&#x27;s disallow
 
+- [https://github.com/Ki123e/143204](https://github.com/Ki123e/143204) : ![starts](https://img.shields.io/github/stars/Ki123e/143204.svg) ![forks](https://img.shields.io/github/forks/Ki123e/143204.svg)
 - [https://github.com/evnrowa/vivo-x500-lpe](https://github.com/evnrowa/vivo-x500-lpe) : ![starts](https://img.shields.io/github/stars/evnrowa/vivo-x500-lpe.svg) ![forks](https://img.shields.io/github/forks/evnrowa/vivo-x500-lpe.svg)
 
 ## CVE-2026-143945
 
 - [https://github.com/dringrayson/cve-2026-143945](https://github.com/dringrayson/cve-2026-143945) : ![starts](https://img.shields.io/github/stars/dringrayson/cve-2026-143945.svg) ![forks](https://img.shields.io/github/forks/dringrayson/cve-2026-143945.svg)
 
+## CVE-2026-145705
+
+- [https://github.com/cybernerddd/IIS2Bleed-CVE-2026-145705-PoC-Toolkit](https://github.com/cybernerddd/IIS2Bleed-CVE-2026-145705-PoC-Toolkit) : ![starts](https://img.shields.io/github/stars/cybernerddd/IIS2Bleed-CVE-2026-145705-PoC-Toolkit.svg) ![forks](https://img.shields.io/github/forks/cybernerddd/IIS2Bleed-CVE-2026-145705-PoC-Toolkit.svg)
+
 ## CVE-2026-145930
 
 - [https://github.com/gagaltotal/CVE-2026-145930-poc](https://github.com/gagaltotal/CVE-2026-145930-poc) : ![starts](https://img.shields.io/github/stars/gagaltotal/CVE-2026-145930-poc.svg) ![forks](https://img.shields.io/github/forks/gagaltotal/CVE-2026-145930-poc.svg)
+
+## CVE-2026-147579
+
+- [https://github.com/numoru-ia/aio-sandbox-gateway-check](https://github.com/numoru-ia/aio-sandbox-gateway-check) : ![starts](https://img.shields.io/github/stars/numoru-ia/aio-sandbox-gateway-check.svg) ![forks](https://img.shields.io/github/forks/numoru-ia/aio-sandbox-gateway-check.svg)
 
 ## CVE-2026-149818
 
@@ -142,6 +165,15 @@ let&#x27;s disallow
 > telnetd in GNU Inetutils through 2.7 allows remote authentication bypass via a &quot;-f root&quot; value for the USER environment variable.
 
 - [https://github.com/achrafzaryouh/CVE-2026-24061](https://github.com/achrafzaryouh/CVE-2026-24061) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-24061.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-24061.svg)
+- [https://github.com/araizcorp/CVE-2026-24061-ROOTLINE](https://github.com/araizcorp/CVE-2026-24061-ROOTLINE) : ![starts](https://img.shields.io/github/stars/araizcorp/CVE-2026-24061-ROOTLINE.svg) ![forks](https://img.shields.io/github/forks/araizcorp/CVE-2026-24061-ROOTLINE.svg)
+
+## CVE-2026-29116
+
+- [https://github.com/bigbodytonka22282/CVE-2026-29116](https://github.com/bigbodytonka22282/CVE-2026-29116) : ![starts](https://img.shields.io/github/stars/bigbodytonka22282/CVE-2026-29116.svg) ![forks](https://img.shields.io/github/forks/bigbodytonka22282/CVE-2026-29116.svg)
+
+## CVE-2026-30007
+
+- [https://github.com/lordjerry0x01/nconvert-cve-2026-30007-rce-poc](https://github.com/lordjerry0x01/nconvert-cve-2026-30007-rce-poc) : ![starts](https://img.shields.io/github/stars/lordjerry0x01/nconvert-cve-2026-30007-rce-poc.svg) ![forks](https://img.shields.io/github/forks/lordjerry0x01/nconvert-cve-2026-30007-rce-poc.svg)
 
 ## CVE-2026-31431
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -164,6 +196,10 @@ AD directly.
 ## CVE-2026-35616
 
 - [https://github.com/achrafzaryouh/CVE-2026-35616](https://github.com/achrafzaryouh/CVE-2026-35616) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-35616.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-35616.svg)
+
+## CVE-2026-3888
+
+- [https://github.com/bangaalderson/CVE-2026-3888-fixed](https://github.com/bangaalderson/CVE-2026-3888-fixed) : ![starts](https://img.shields.io/github/stars/bangaalderson/CVE-2026-3888-fixed.svg) ![forks](https://img.shields.io/github/forks/bangaalderson/CVE-2026-3888-fixed.svg)
 
 ## CVE-2026-40175
 
@@ -210,6 +246,10 @@ frag descriptors, but that helper only carries over gso_{size,segs,
 type} and never 
 
 - [https://github.com/nu11thing/px4tmproot](https://github.com/nu11thing/px4tmproot) : ![starts](https://img.shields.io/github/stars/nu11thing/px4tmproot.svg) ![forks](https://img.shields.io/github/forks/nu11thing/px4tmproot.svg)
+
+## CVE-2026-43720
+
+- [https://github.com/pinkythegawd/PS5-14.23-Research](https://github.com/pinkythegawd/PS5-14.23-Research) : ![starts](https://img.shields.io/github/stars/pinkythegawd/PS5-14.23-Research.svg) ![forks](https://img.shields.io/github/forks/pinkythegawd/PS5-14.23-Research.svg)
 
 ## CVE-2026-43786
 > This issue was addressed with additional entitlement checks. This issue is fixed in macOS Golden Gate 27, macOS Sequoia 15.8, macOS Tahoe 26.7. An app may be able to gain root privileges.
@@ -278,6 +318,7 @@ down later:
 
 hist_data is not the histogram it creates. It is one that was al
 
+- [https://github.com/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra](https://github.com/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra) : ![starts](https://img.shields.io/github/stars/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra.svg) ![forks](https://img.shields.io/github/forks/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra.svg)
 - [https://github.com/xiaohainb666/cve-2026-99235-vivo6.12](https://github.com/xiaohainb666/cve-2026-99235-vivo6.12) : ![starts](https://img.shields.io/github/stars/xiaohainb666/cve-2026-99235-vivo6.12.svg) ![forks](https://img.shields.io/github/forks/xiaohainb666/cve-2026-99235-vivo6.12.svg)
 
 ## CVE-2026-99491

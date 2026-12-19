@@ -1337,6 +1337,8 @@
 
 - [https://github.com/ugartificalg8djpg/SOC114-Phishing-Malware-Containment](https://github.com/ugartificalg8djpg/SOC114-Phishing-Malware-Containment) : ![starts](https://img.shields.io/github/stars/ugartificalg8djpg/SOC114-Phishing-Malware-Containment.svg) ![forks](https://img.shields.io/github/forks/ugartificalg8djpg/SOC114-Phishing-Malware-Containment.svg)
 
+- [https://github.com/crycetmostesia/CVE-2017-11882-py3](https://github.com/crycetmostesia/CVE-2017-11882-py3) : ![starts](https://img.shields.io/github/stars/crycetmostesia/CVE-2017-11882-py3.svg) ![forks](https://img.shields.io/github/forks/crycetmostesia/CVE-2017-11882-py3.svg)
+
 ## CVE-2017-11826
  Microsoft Office 2010, SharePoint Enterprise Server 2010, SharePoint Server 2010, Web Applications, Office Web Apps Server 2010 and 2013, Word Viewer, Word 2007, 2010, 2013 and 2016, Word Automation Services, and Office Online Server allow remote code execution when the software fails to properly handle objects in memory.
 
