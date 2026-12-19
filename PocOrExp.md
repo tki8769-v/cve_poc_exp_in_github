@@ -445,6 +445,7 @@
 - [https://github.com/Fland0ru/CVE-2026-145693-Exploit](https://github.com/Fland0ru/CVE-2026-145693-Exploit) : ![starts](https://img.shields.io/github/stars/Fland0ru/CVE-2026-145693-Exploit.svg) ![forks](https://img.shields.io/github/forks/Fland0ru/CVE-2026-145693-Exploit.svg)
 
 ## CVE-2026-145672
+> BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file read vulnerability on Enterprise-licensed proxies, where callback parameters such as gcs_path_service_account in requests to LLM routes control a local file path that the proxy reads and sends to an attacker-chosen URL. Remote attackers can exfiltrate /proc/self/environ to obtain LITELLM_MASTER_KEY and provider API keys, gaining full admin access to the pro
 
 - [https://github.com/markmini1234/CVE-2026-145672-poc](https://github.com/markmini1234/CVE-2026-145672-poc) : ![starts](https://img.shields.io/github/stars/markmini1234/CVE-2026-145672-poc.svg) ![forks](https://img.shields.io/github/forks/markmini1234/CVE-2026-145672-poc.svg)
 
@@ -469,6 +470,7 @@
 - [https://github.com/googlesky/CVE-2026-145364](https://github.com/googlesky/CVE-2026-145364) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-145364.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-145364.svg)
 
 ## CVE-2026-145240
+> Istio is an open platform to connect, manage, and secure microservices. From 1.30.0 until 1.30.8 and 1.31.4, sidecar TPROXY mode placed the RELATED,ESTABLISHED conntrack fast path in ISTIO_INBOUND before redirection to Envoy port 15006. Reusing the same source IP and port for a new connection to the same destination, and therefore the same full 4-tuple, while a closed connection remains under nf_conntrack_tcp_timeout_close makes the new SYN match the stale entry and jump to ISTIO_DIVERT, deliver
 
 - [https://github.com/googlesky/CVE-2026-145240](https://github.com/googlesky/CVE-2026-145240) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-145240.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-145240.svg)
 
@@ -7503,6 +7505,8 @@ A remote unauthenticated attacker may crash an nginx worker process or corrupt i
 - [https://github.com/MchinaMd57764/AVETemporalPoC-CVE-2026-112705](https://github.com/MchinaMd57764/AVETemporalPoC-CVE-2026-112705) : ![starts](https://img.shields.io/github/stars/MchinaMd57764/AVETemporalPoC-CVE-2026-112705.svg) ![forks](https://img.shields.io/github/forks/MchinaMd57764/AVETemporalPoC-CVE-2026-112705.svg)
 
 - [https://github.com/Lak453/CVE-2026-112705-poc](https://github.com/Lak453/CVE-2026-112705-poc) : ![starts](https://img.shields.io/github/stars/Lak453/CVE-2026-112705-poc.svg) ![forks](https://img.shields.io/github/forks/Lak453/CVE-2026-112705-poc.svg)
+
+- [https://github.com/Szymon120000/0x1Break](https://github.com/Szymon120000/0x1Break) : ![starts](https://img.shields.io/github/stars/Szymon120000/0x1Break.svg) ![forks](https://img.shields.io/github/forks/Szymon120000/0x1Break.svg)
 
 ## CVE-2026-112689
 > An out-of-bounds write issue was addressed with improved input validation. This issue is fixed in iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, macOS Sequoia 15.8.2, macOS Tahoe 26.7.2, tvOS 27.2. An app may be able to cause unexpected system termination or corrupt kernel memory.
@@ -91588,6 +91592,8 @@ Discovered by Eugene Lim of GovTech Singapore.
 - [https://github.com/Bl00dr4yne/cve-2021-41773-lab](https://github.com/Bl00dr4yne/cve-2021-41773-lab) : ![starts](https://img.shields.io/github/stars/Bl00dr4yne/cve-2021-41773-lab.svg) ![forks](https://img.shields.io/github/forks/Bl00dr4yne/cve-2021-41773-lab.svg)
 
 - [https://github.com/mkyUt321/cve-2021-41773-docker-demo](https://github.com/mkyUt321/cve-2021-41773-docker-demo) : ![starts](https://img.shields.io/github/stars/mkyUt321/cve-2021-41773-docker-demo.svg) ![forks](https://img.shields.io/github/forks/mkyUt321/cve-2021-41773-docker-demo.svg)
+
+- [https://github.com/Th3D4rkst4r/CVE-2021-41773](https://github.com/Th3D4rkst4r/CVE-2021-41773) : ![starts](https://img.shields.io/github/stars/Th3D4rkst4r/CVE-2021-41773.svg) ![forks](https://img.shields.io/github/forks/Th3D4rkst4r/CVE-2021-41773.svg)
 
 ## CVE-2021-41753
  A denial-of-service attack in WPA2, and WPA3-SAE authentication methods in D-Link DIR-X1560, v1.04B04, and DIR-X6060, v1.11B04 allows a remote unauthenticated attacker to disconnect a wireless client via sending specific spoofed SAE authentication frames.

@@ -1,7 +1,16 @@
 # Update 2026-12-19
+## CVE-2021-41773
+
+- [https://github.com/Th3D4rkst4r/CVE-2021-41773](https://github.com/Th3D4rkst4r/CVE-2021-41773) : ![starts](https://img.shields.io/github/stars/Th3D4rkst4r/CVE-2021-41773.svg) ![forks](https://img.shields.io/github/forks/Th3D4rkst4r/CVE-2021-41773.svg)
+
 ## CVE-2022-24112
 
 - [https://github.com/tar1gan/exploit_CVE-2022-24112](https://github.com/tar1gan/exploit_CVE-2022-24112) : ![starts](https://img.shields.io/github/stars/tar1gan/exploit_CVE-2022-24112.svg) ![forks](https://img.shields.io/github/forks/tar1gan/exploit_CVE-2022-24112.svg)
+
+## CVE-2026-112705
+> An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, macOS Sequoia 15.8.2, macOS Tahoe 26.7.2, tvOS 27.2. An app may be able to cause unexpected system termination.
+
+- [https://github.com/Szymon120000/0x1Break](https://github.com/Szymon120000/0x1Break) : ![starts](https://img.shields.io/github/stars/Szymon120000/0x1Break.svg) ![forks](https://img.shields.io/github/forks/Szymon120000/0x1Break.svg)
 
 ## CVE-2026-142748
 

@@ -17741,3 +17741,20 @@
 {"cve_id": "CVE-2026-142748", "ts": "2026-12-19T00:55:53Z", "type": "new_poc", "url": "https://github.com/gam4er/NemesIIS-CVE-2026-142748"}
 {"cve_id": "CVE-2026-155919", "ts": "2026-12-19T00:55:54Z", "type": "new_poc", "url": "https://github.com/Teycir/lightpanda-cve"}
 {"cve_id": "CVE-2026-8461", "ts": "2026-12-19T00:59:35Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-8461"}
+{"cve_id": "CVE-2026-135110", "ts": "2026-12-19T01:07:31Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146467", "ts": "2026-12-19T01:10:05Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146468", "ts": "2026-12-19T01:10:06Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146469", "ts": "2026-12-19T01:10:07Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146470", "ts": "2026-12-19T01:10:08Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146471", "ts": "2026-12-19T01:10:10Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146472", "ts": "2026-12-19T01:10:11Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135110", "ts": "2026-12-19T01:12:13Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146467", "ts": "2026-12-19T01:15:00Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146468", "ts": "2026-12-19T01:15:01Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146469", "ts": "2026-12-19T01:15:03Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146470", "ts": "2026-12-19T01:15:04Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146471", "ts": "2026-12-19T01:15:05Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146472", "ts": "2026-12-19T01:15:06Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-15934", "ts": "2026-12-19T01:15:12Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-112705", "ts": "2026-12-19T01:17:17Z", "type": "new_poc", "url": "https://github.com/Szymon120000/0x1Break"}
+{"cve_id": "CVE-2021-41773", "ts": "2026-12-19T01:18:01Z", "type": "new_poc", "url": "https://github.com/Th3D4rkst4r/CVE-2021-41773"}
