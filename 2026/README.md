@@ -463,6 +463,7 @@
 - [https://github.com/spencerzach70-sketch/cve-2026-145441-appleavd](https://github.com/spencerzach70-sketch/cve-2026-145441-appleavd) : ![starts](https://img.shields.io/github/stars/spencerzach70-sketch/cve-2026-145441-appleavd.svg) ![forks](https://img.shields.io/github/forks/spencerzach70-sketch/cve-2026-145441-appleavd.svg)
 
 ## CVE-2026-145366
+> Istio is an open platform to connect, manage, and secure microservices. From 1.30.0 until 1.30.9, 1.31.5, and 1.32.1, ExtractIDsFromSAN in security/pkg/pki/util/san.go matched GeneralName tag number 6 without checking the ASN.1 class or constructed bit and treated unmapped tags as DNS identities. With an external signer that authorizes the legitimate URI but copies the entire SAN into the leaf certificate, an application-class 0x46, constructed 0xa6, or spiffe:// value in a dNSName or rfc822Name
 
 - [https://github.com/googlesky/CVE-2026-145366](https://github.com/googlesky/CVE-2026-145366) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-145366.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-145366.svg)
 
@@ -9585,6 +9586,11 @@ When the Telegram bot token was configured on the camel-telegram component, the 
 
 - [https://github.com/Zombie-Kaiser/CVE-2026-108551-POC](https://github.com/Zombie-Kaiser/CVE-2026-108551-POC) : ![starts](https://img.shields.io/github/stars/Zombie-Kaiser/CVE-2026-108551-POC.svg) ![forks](https://img.shields.io/github/forks/Zombie-Kaiser/CVE-2026-108551-POC.svg)
 
+## CVE-2026-108474
+> In JetBrains Exposed before 1.5.1 sQL injection was possible via unescaped string arguments of several SQL functions
+
+- [https://github.com/DeeBumG/CVE-2026-108474-POC](https://github.com/DeeBumG/CVE-2026-108474-POC) : ![starts](https://img.shields.io/github/stars/DeeBumG/CVE-2026-108474-POC.svg) ![forks](https://img.shields.io/github/forks/DeeBumG/CVE-2026-108474-POC.svg)
+
 ## CVE-2026-108391
 
 - [https://github.com/googlesky/CVE-2026-108391](https://github.com/googlesky/CVE-2026-108391) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-108391.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-108391.svg)
@@ -12715,6 +12721,8 @@ root privileges resulting in complete compromise o
 > D-Link DAP-1360 firmware version 6.14 and earlier contains an unauthenticated remote code execution vulnerability that allows remote attackers to execute arbitrary commands as root by sending crafted requests to the device&#x27;s web management interface without valid credentials. Attackers can fully compromise the device to persistently modify its configuration and use it as a pivot point into the local network.
 
 - [https://github.com/d6fault/CVE-2026-95675](https://github.com/d6fault/CVE-2026-95675) : ![starts](https://img.shields.io/github/stars/d6fault/CVE-2026-95675.svg) ![forks](https://img.shields.io/github/forks/d6fault/CVE-2026-95675.svg)
+
+- [https://github.com/H1kBai/d6fault__cve-2026-95675](https://github.com/H1kBai/d6fault__cve-2026-95675) : ![starts](https://img.shields.io/github/stars/H1kBai/d6fault__cve-2026-95675.svg) ![forks](https://img.shields.io/github/forks/H1kBai/d6fault__cve-2026-95675.svg)
 
 ## CVE-2026-95664
 > Improper Neutralization of Special Elements used in an Expression Language Statement (&#x27;Expression Language Injection&#x27;) vulnerability in Apache Camel AWS2-s3 component.
@@ -35966,6 +35974,8 @@ This issue affects Apinizer: from 2026.04.0 before 2026.04.6.
 - [https://github.com/0xBlackash/CVE-2026-11499](https://github.com/0xBlackash/CVE-2026-11499) : ![starts](https://img.shields.io/github/stars/0xBlackash/CVE-2026-11499.svg) ![forks](https://img.shields.io/github/forks/0xBlackash/CVE-2026-11499.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-11499](https://github.com/ashrafzaryouh/CVE-2026-11499) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-11499.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-11499.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-11499](https://github.com/achrafzaryouh/CVE-2026-11499) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-11499.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-11499.svg)
 
 ## CVE-2026-11450
  A vulnerability was detected in GL.iNet GL-MT3000 4.4.5. This affects the function dlopen in the library /usr/lib/oui-httpd/rpc/ of the component Path Normalization Handler. Performing a manipulation of the argument dev_name results in command injection. It is possible to initiate the attack remotely. Upgrading to version 4.7 mitigates this issue. It is advisable to upgrade the affected component. The vendor confirms: " From version 4.7 onward, we have enabled method‑level validation at the HTTP /rpc layer. nas‑web.eject_disk is no longer in the whitelist of allowed methods. Consequently, directly calling eject_disk through the default /rpc endpoint returns Invalid params, preventing entry into subsequent dangerous functions and blocking the remote exploit chain described in the report."

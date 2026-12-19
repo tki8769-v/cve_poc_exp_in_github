@@ -17778,3 +17778,16 @@
 {"cve_id": "CVE-2026-41940", "ts": "2026-12-19T06:24:21Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-41940"}
 {"cve_id": "CVE-2020-0796", "ts": "2026-12-19T06:27:19Z", "type": "new_poc", "url": "https://github.com/BegdeBekir/SMBVulnCheck"}
 {"cve_id": "CVE-2026-63292", "ts": "2026-12-19T06:30:19Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-63292"}
+{"cve_id": "CVE-2026-135110", "ts": "2026-12-19T06:31:42Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135952", "ts": "2026-12-19T06:31:45Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146467", "ts": "2026-12-19T06:36:37Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146468", "ts": "2026-12-19T06:36:38Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146469", "ts": "2026-12-19T06:36:40Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146470", "ts": "2026-12-19T06:36:42Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146471", "ts": "2026-12-19T06:36:44Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146472", "ts": "2026-12-19T06:36:46Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-15934", "ts": "2026-12-19T06:37:28Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-95675", "ts": "2026-12-19T06:42:44Z", "type": "new_poc", "url": "https://github.com/H1kBai/d6fault__cve-2026-95675"}
+{"cve_id": "CVE-2026-108474", "ts": "2026-12-19T06:42:45Z", "type": "new_poc", "url": "https://github.com/DeeBumG/CVE-2026-108474-POC"}
+{"cve_id": "CVE-2026-11499", "ts": "2026-12-19T06:42:58Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-11499"}
+{"cve_id": "CVE-2023-23638", "ts": "2026-12-19T06:45:48Z", "type": "new_poc", "url": "https://github.com/CKevens/CVE-2023-23638-Tools"}
