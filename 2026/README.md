@@ -1385,6 +1385,11 @@ For example, five AH tunnel st
 
 - [https://github.com/googlesky/CVE-2026-140229](https://github.com/googlesky/CVE-2026-140229) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-140229.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-140229.svg)
 
+## CVE-2026-140128
+> A flaw has been found in Baison E3 Omni-Channel Retail Platform up to 2.5.1. Affected is an unknown function of the component KHATTACH Controller. Executing a manipulation of the argument retObjs can lead to sql injection. It is possible to launch the attack remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.
+
+- [https://github.com/SDshadow/CVE-2026-140128](https://github.com/SDshadow/CVE-2026-140128) : ![starts](https://img.shields.io/github/stars/SDshadow/CVE-2026-140128.svg) ![forks](https://img.shields.io/github/forks/SDshadow/CVE-2026-140128.svg)
+
 ## CVE-2026-140123
 
 - [https://github.com/begzaad/CVE-2026-140123-poc](https://github.com/begzaad/CVE-2026-140123-poc) : ![starts](https://img.shields.io/github/stars/begzaad/CVE-2026-140123-poc.svg) ![forks](https://img.shields.io/github/forks/begzaad/CVE-2026-140123-poc.svg)
@@ -19483,6 +19488,8 @@ Users are recommended to upgrade to version 4.22.0, which fixes the issue. If us
 
 - [https://github.com/Jonathan1010/CVE-2026-60004](https://github.com/Jonathan1010/CVE-2026-60004) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-60004.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-60004.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-60004](https://github.com/achrafzaryouh/CVE-2026-60004) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-60004.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-60004.svg)
+
 ## CVE-2026-60002
 
 - [https://github.com/PedroAugOliveira/CVE-2026-60002](https://github.com/PedroAugOliveira/CVE-2026-60002) : ![starts](https://img.shields.io/github/stars/PedroAugOliveira/CVE-2026-60002.svg) ![forks](https://img.shields.io/github/forks/PedroAugOliveira/CVE-2026-60002.svg)
@@ -27531,6 +27538,8 @@ Users are recommended to upgrade to version 4.20.0, which fixes the issue. If us
 
 - [https://github.com/ashrafzaryouh/CVE-2026-35616](https://github.com/ashrafzaryouh/CVE-2026-35616) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-35616.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-35616.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-35616](https://github.com/achrafzaryouh/CVE-2026-35616) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-35616.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-35616.svg)
+
 ## CVE-2026-35603
  Claude Code is an agentic coding tool. In versions prior to 2.1.75 on Windows, Claude Code loaded the system-wide default configuration from C:\ProgramData\ClaudeCode\managed-settings.json without validating directory ownership or access permissions. Because the ProgramData directory is writable by non-administrative users by default and the ClaudeCode subdirectory was not pre-created or access-restricted, a low-privileged local user could create this directory and place a malicious configuration file that would be automatically loaded for any user launching Claude Code on the same machine. Exploiting this would have required a shared multi-user Windows system and a victim user to launch Claude Code after the malicious configuration was placed. This issue has been fixed on version 2.1.75.
 
@@ -29897,6 +29906,14 @@ AD directly.
 - [https://github.com/KazekageSqueeze7/cve-2026-31431-vulnerability-scanner](https://github.com/KazekageSqueeze7/cve-2026-31431-vulnerability-scanner) : ![starts](https://img.shields.io/github/stars/KazekageSqueeze7/cve-2026-31431-vulnerability-scanner.svg) ![forks](https://img.shields.io/github/forks/KazekageSqueeze7/cve-2026-31431-vulnerability-scanner.svg)
 
 - [https://github.com/OmarllAli/CVE-2026-31431-CopyFail-Kernel-LPE](https://github.com/OmarllAli/CVE-2026-31431-CopyFail-Kernel-LPE) : ![starts](https://img.shields.io/github/stars/OmarllAli/CVE-2026-31431-CopyFail-Kernel-LPE.svg) ![forks](https://img.shields.io/github/forks/OmarllAli/CVE-2026-31431-CopyFail-Kernel-LPE.svg)
+
+- [https://github.com/k1shlabs/COPY-FAIL-Detection-with-Wazuh-4.14.4](https://github.com/k1shlabs/COPY-FAIL-Detection-with-Wazuh-4.14.4) : ![starts](https://img.shields.io/github/stars/k1shlabs/COPY-FAIL-Detection-with-Wazuh-4.14.4.svg) ![forks](https://img.shields.io/github/forks/k1shlabs/COPY-FAIL-Detection-with-Wazuh-4.14.4.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-31431](https://github.com/achrafzaryouh/CVE-2026-31431) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-31431.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-31431.svg)
+
+- [https://github.com/K3ysTr0K3R/CVE-2026-31431-EXPLOIT](https://github.com/K3ysTr0K3R/CVE-2026-31431-EXPLOIT) : ![starts](https://img.shields.io/github/stars/K3ysTr0K3R/CVE-2026-31431-EXPLOIT.svg) ![forks](https://img.shields.io/github/forks/K3ysTr0K3R/CVE-2026-31431-EXPLOIT.svg)
+
+- [https://github.com/timvmaudit-rgb/cve-2026-31431](https://github.com/timvmaudit-rgb/cve-2026-31431) : ![starts](https://img.shields.io/github/stars/timvmaudit-rgb/cve-2026-31431.svg) ![forks](https://img.shields.io/github/forks/timvmaudit-rgb/cve-2026-31431.svg)
 
 ## CVE-2026-31429
  In the Linux kernel, the following vulnerability has been resolved:

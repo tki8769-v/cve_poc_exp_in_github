@@ -6703,6 +6703,8 @@ Users are recommended to upgrade to version 1.26, which fixes the issue.
 
 - [https://github.com/OblivionDH/oblivion-cve-2024-25600-scanner](https://github.com/OblivionDH/oblivion-cve-2024-25600-scanner) : ![starts](https://img.shields.io/github/stars/OblivionDH/oblivion-cve-2024-25600-scanner.svg) ![forks](https://img.shields.io/github/forks/OblivionDH/oblivion-cve-2024-25600-scanner.svg)
 
+- [https://github.com/hunt0x110/php2SFScan](https://github.com/hunt0x110/php2SFScan) : ![starts](https://img.shields.io/github/stars/hunt0x110/php2SFScan.svg) ![forks](https://img.shields.io/github/forks/hunt0x110/php2SFScan.svg)
+
 ## CVE-2024-25503
  Cross Site Scripting (XSS) vulnerability in Advanced REST Client v.17.0.9 allows a remote attacker to execute arbitrary code and obtain sensitive information via a crafted script to the edit details parameter of the New Project function.
 

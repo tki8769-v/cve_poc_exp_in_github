@@ -17791,3 +17791,23 @@
 {"cve_id": "CVE-2026-108474", "ts": "2026-12-19T06:42:45Z", "type": "new_poc", "url": "https://github.com/DeeBumG/CVE-2026-108474-POC"}
 {"cve_id": "CVE-2026-11499", "ts": "2026-12-19T06:42:58Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-11499"}
 {"cve_id": "CVE-2023-23638", "ts": "2026-12-19T06:45:48Z", "type": "new_poc", "url": "https://github.com/CKevens/CVE-2023-23638-Tools"}
+{"cve_id": "CVE-2026-135110", "ts": "2026-12-19T06:52:21Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135952", "ts": "2026-12-19T06:52:26Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146467", "ts": "2026-12-19T06:58:36Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146468", "ts": "2026-12-19T06:58:38Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146469", "ts": "2026-12-19T06:58:40Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146470", "ts": "2026-12-19T06:58:42Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146471", "ts": "2026-12-19T06:58:44Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146472", "ts": "2026-12-19T06:58:46Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-15934", "ts": "2026-12-19T06:59:30Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2019-0708", "ts": "2026-12-19T07:03:23Z", "type": "new_poc", "url": "https://github.com/fathimashaima-cyber/BlueKeep-VAPT"}
+{"cve_id": "CVE-2026-140128", "ts": "2026-12-19T07:06:29Z", "type": "new_poc", "url": "https://github.com/SDshadow/CVE-2026-140128"}
+{"cve_id": "CVE-2024-25600", "ts": "2026-12-19T07:07:28Z", "type": "new_poc", "url": "https://github.com/hunt0x110/php2SFScan"}
+{"cve_id": "CVE-2026-31431", "ts": "2026-12-19T07:07:44Z", "type": "new_poc", "url": "https://github.com/k1shlabs/COPY-FAIL-Detection-with-Wazuh-4.14.4"}
+{"cve_id": "CVE-2026-31431", "ts": "2026-12-19T07:07:45Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-31431"}
+{"cve_id": "CVE-2026-31431", "ts": "2026-12-19T07:07:53Z", "type": "new_poc", "url": "https://github.com/timvmaudit-rgb/cve-2026-31431"}
+{"cve_id": "CVE-2026-31431", "ts": "2026-12-19T07:07:57Z", "type": "new_poc", "url": "https://github.com/K3ysTr0K3R/CVE-2026-31431-EXPLOIT"}
+{"cve_id": "CVE-2026-60004", "ts": "2026-12-19T07:10:39Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-60004"}
+{"cve_id": "CVE-2026-35616", "ts": "2026-12-19T07:11:47Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-35616"}
+{"cve_id": "CVE-2025-31161", "ts": "2026-12-19T07:12:34Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2025-31161"}
+{"cve_id": "CVE-2007-2447", "ts": "2026-12-19T07:12:42Z", "type": "new_poc", "url": "https://github.com/seifeldienahmad/Penetration-Testing-on-Metasploitable2"}

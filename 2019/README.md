@@ -5398,6 +5398,8 @@ The security update addresses the vulnerability by correcting how Hyper-V valida
 
 - [https://github.com/binddns/bluekeep_CVE-2019-0708_poc_to_exploit](https://github.com/binddns/bluekeep_CVE-2019-0708_poc_to_exploit) : ![starts](https://img.shields.io/github/stars/binddns/bluekeep_CVE-2019-0708_poc_to_exploit.svg) ![forks](https://img.shields.io/github/forks/binddns/bluekeep_CVE-2019-0708_poc_to_exploit.svg)
 
+- [https://github.com/fathimashaima-cyber/BlueKeep-VAPT](https://github.com/fathimashaima-cyber/BlueKeep-VAPT) : ![starts](https://img.shields.io/github/stars/fathimashaima-cyber/BlueKeep-VAPT.svg) ![forks](https://img.shields.io/github/forks/fathimashaima-cyber/BlueKeep-VAPT.svg)
+
 ## CVE-2019-0683
  An elevation of privilege vulnerability exists in Active Directory Forest trusts due to a default setting that lets an attacker in the trusting forest request delegation of a TGT for an identity from the trusted forest, aka 'Active Directory Elevation of Privilege Vulnerability'.
 

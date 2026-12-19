@@ -1386,6 +1386,11 @@ For example, five AH tunnel st
 
 - [https://github.com/googlesky/CVE-2026-140229](https://github.com/googlesky/CVE-2026-140229) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-140229.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-140229.svg)
 
+## CVE-2026-140128
+> A flaw has been found in Baison E3 Omni-Channel Retail Platform up to 2.5.1. Affected is an unknown function of the component KHATTACH Controller. Executing a manipulation of the argument retObjs can lead to sql injection. It is possible to launch the attack remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.
+
+- [https://github.com/SDshadow/CVE-2026-140128](https://github.com/SDshadow/CVE-2026-140128) : ![starts](https://img.shields.io/github/stars/SDshadow/CVE-2026-140128.svg) ![forks](https://img.shields.io/github/forks/SDshadow/CVE-2026-140128.svg)
+
 ## CVE-2026-140123
 
 - [https://github.com/begzaad/CVE-2026-140123-poc](https://github.com/begzaad/CVE-2026-140123-poc) : ![starts](https://img.shields.io/github/stars/begzaad/CVE-2026-140123-poc.svg) ![forks](https://img.shields.io/github/forks/begzaad/CVE-2026-140123-poc.svg)
@@ -19484,6 +19489,8 @@ Users are recommended to upgrade to version 4.22.0, which fixes the issue. If us
 
 - [https://github.com/Jonathan1010/CVE-2026-60004](https://github.com/Jonathan1010/CVE-2026-60004) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-60004.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-60004.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-60004](https://github.com/achrafzaryouh/CVE-2026-60004) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-60004.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-60004.svg)
+
 ## CVE-2026-60002
 
 - [https://github.com/PedroAugOliveira/CVE-2026-60002](https://github.com/PedroAugOliveira/CVE-2026-60002) : ![starts](https://img.shields.io/github/stars/PedroAugOliveira/CVE-2026-60002.svg) ![forks](https://img.shields.io/github/forks/PedroAugOliveira/CVE-2026-60002.svg)
@@ -27532,6 +27539,8 @@ Users are recommended to upgrade to version 4.20.0, which fixes the issue. If us
 
 - [https://github.com/ashrafzaryouh/CVE-2026-35616](https://github.com/ashrafzaryouh/CVE-2026-35616) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-35616.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-35616.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-35616](https://github.com/achrafzaryouh/CVE-2026-35616) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-35616.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-35616.svg)
+
 ## CVE-2026-35603
  Claude Code is an agentic coding tool. In versions prior to 2.1.75 on Windows, Claude Code loaded the system-wide default configuration from C:\ProgramData\ClaudeCode\managed-settings.json without validating directory ownership or access permissions. Because the ProgramData directory is writable by non-administrative users by default and the ClaudeCode subdirectory was not pre-created or access-restricted, a low-privileged local user could create this directory and place a malicious configuration file that would be automatically loaded for any user launching Claude Code on the same machine. Exploiting this would have required a shared multi-user Windows system and a victim user to launch Claude Code after the malicious configuration was placed. This issue has been fixed on version 2.1.75.
 
@@ -29898,6 +29907,14 @@ AD directly.
 - [https://github.com/KazekageSqueeze7/cve-2026-31431-vulnerability-scanner](https://github.com/KazekageSqueeze7/cve-2026-31431-vulnerability-scanner) : ![starts](https://img.shields.io/github/stars/KazekageSqueeze7/cve-2026-31431-vulnerability-scanner.svg) ![forks](https://img.shields.io/github/forks/KazekageSqueeze7/cve-2026-31431-vulnerability-scanner.svg)
 
 - [https://github.com/OmarllAli/CVE-2026-31431-CopyFail-Kernel-LPE](https://github.com/OmarllAli/CVE-2026-31431-CopyFail-Kernel-LPE) : ![starts](https://img.shields.io/github/stars/OmarllAli/CVE-2026-31431-CopyFail-Kernel-LPE.svg) ![forks](https://img.shields.io/github/forks/OmarllAli/CVE-2026-31431-CopyFail-Kernel-LPE.svg)
+
+- [https://github.com/k1shlabs/COPY-FAIL-Detection-with-Wazuh-4.14.4](https://github.com/k1shlabs/COPY-FAIL-Detection-with-Wazuh-4.14.4) : ![starts](https://img.shields.io/github/stars/k1shlabs/COPY-FAIL-Detection-with-Wazuh-4.14.4.svg) ![forks](https://img.shields.io/github/forks/k1shlabs/COPY-FAIL-Detection-with-Wazuh-4.14.4.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-31431](https://github.com/achrafzaryouh/CVE-2026-31431) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-31431.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-31431.svg)
+
+- [https://github.com/K3ysTr0K3R/CVE-2026-31431-EXPLOIT](https://github.com/K3ysTr0K3R/CVE-2026-31431-EXPLOIT) : ![starts](https://img.shields.io/github/stars/K3ysTr0K3R/CVE-2026-31431-EXPLOIT.svg) ![forks](https://img.shields.io/github/forks/K3ysTr0K3R/CVE-2026-31431-EXPLOIT.svg)
+
+- [https://github.com/timvmaudit-rgb/cve-2026-31431](https://github.com/timvmaudit-rgb/cve-2026-31431) : ![starts](https://img.shields.io/github/stars/timvmaudit-rgb/cve-2026-31431.svg) ![forks](https://img.shields.io/github/forks/timvmaudit-rgb/cve-2026-31431.svg)
 
 ## CVE-2026-31429
  In the Linux kernel, the following vulnerability has been resolved:
@@ -48742,6 +48759,8 @@ Users are recommended to upgrade to version 9.0.104, 10.1.40 or 11.0.6 which fix
 
 - [https://github.com/ashrafzaryouh/CVE-2025-31161](https://github.com/ashrafzaryouh/CVE-2025-31161) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2025-31161.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2025-31161.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2025-31161](https://github.com/achrafzaryouh/CVE-2025-31161) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2025-31161.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2025-31161.svg)
+
 ## CVE-2025-31137
  React Router is a multi-strategy router for React bridging the gap from React 18 to React 19. There is a vulnerability in Remix/React Router that affects all Remix 2 and React Router 7 consumers using the Express adapter. Basically, this vulnerability allows anyone to spoof the URL used in an incoming Request by putting a URL pathname in the port section of a URL that is part of a Host or X-Forwarded-Host header sent to a Remix/React Router request handler. This issue has been patched and released in Remix 2.16.3 and React Router 7.4.1.
 
@@ -62684,6 +62703,8 @@ Users are recommended to upgrade to version 1.26, which fixes the issue.
 - [https://github.com/eunbyulaakash/CVE-2024-25600-FOR-PYTHON-3.8-AND-ABOVE](https://github.com/eunbyulaakash/CVE-2024-25600-FOR-PYTHON-3.8-AND-ABOVE) : ![starts](https://img.shields.io/github/stars/eunbyulaakash/CVE-2024-25600-FOR-PYTHON-3.8-AND-ABOVE.svg) ![forks](https://img.shields.io/github/forks/eunbyulaakash/CVE-2024-25600-FOR-PYTHON-3.8-AND-ABOVE.svg)
 
 - [https://github.com/OblivionDH/oblivion-cve-2024-25600-scanner](https://github.com/OblivionDH/oblivion-cve-2024-25600-scanner) : ![starts](https://img.shields.io/github/stars/OblivionDH/oblivion-cve-2024-25600-scanner.svg) ![forks](https://img.shields.io/github/forks/OblivionDH/oblivion-cve-2024-25600-scanner.svg)
+
+- [https://github.com/hunt0x110/php2SFScan](https://github.com/hunt0x110/php2SFScan) : ![starts](https://img.shields.io/github/stars/hunt0x110/php2SFScan.svg) ![forks](https://img.shields.io/github/forks/hunt0x110/php2SFScan.svg)
 
 ## CVE-2024-25503
  Cross Site Scripting (XSS) vulnerability in Advanced REST Client v.17.0.9 allows a remote attacker to execute arbitrary code and obtain sensitive information via a crafted script to the edit details parameter of the New Project function.
@@ -110293,6 +110314,8 @@ The security update addresses the vulnerability by correcting how Hyper-V valida
 
 - [https://github.com/binddns/bluekeep_CVE-2019-0708_poc_to_exploit](https://github.com/binddns/bluekeep_CVE-2019-0708_poc_to_exploit) : ![starts](https://img.shields.io/github/stars/binddns/bluekeep_CVE-2019-0708_poc_to_exploit.svg) ![forks](https://img.shields.io/github/forks/binddns/bluekeep_CVE-2019-0708_poc_to_exploit.svg)
 
+- [https://github.com/fathimashaima-cyber/BlueKeep-VAPT](https://github.com/fathimashaima-cyber/BlueKeep-VAPT) : ![starts](https://img.shields.io/github/stars/fathimashaima-cyber/BlueKeep-VAPT.svg) ![forks](https://img.shields.io/github/forks/fathimashaima-cyber/BlueKeep-VAPT.svg)
+
 ## CVE-2019-0683
  An elevation of privilege vulnerability exists in Active Directory Forest trusts due to a default setting that lets an attacker in the trusting forest request delegation of a TGT for an identity from the trusted forest, aka 'Active Directory Elevation of Privilege Vulnerability'.
 
@@ -124617,6 +124640,8 @@ Exploitation of this vulnerability requires that a user or application run or in
 - [https://github.com/xsmorl/samba-usermap-script-exploit](https://github.com/xsmorl/samba-usermap-script-exploit) : ![starts](https://img.shields.io/github/stars/xsmorl/samba-usermap-script-exploit.svg) ![forks](https://img.shields.io/github/forks/xsmorl/samba-usermap-script-exploit.svg)
 
 - [https://github.com/JamariTorian/Samba-Vulnerability-Assessment-and-Security-Remediation-CVE-2007-2447](https://github.com/JamariTorian/Samba-Vulnerability-Assessment-and-Security-Remediation-CVE-2007-2447) : ![starts](https://img.shields.io/github/stars/JamariTorian/Samba-Vulnerability-Assessment-and-Security-Remediation-CVE-2007-2447.svg) ![forks](https://img.shields.io/github/forks/JamariTorian/Samba-Vulnerability-Assessment-and-Security-Remediation-CVE-2007-2447.svg)
+
+- [https://github.com/seifeldienahmad/Penetration-Testing-on-Metasploitable2](https://github.com/seifeldienahmad/Penetration-Testing-on-Metasploitable2) : ![starts](https://img.shields.io/github/stars/seifeldienahmad/Penetration-Testing-on-Metasploitable2.svg) ![forks](https://img.shields.io/github/forks/seifeldienahmad/Penetration-Testing-on-Metasploitable2.svg)
 
 ## CVE-2007-1858
  The default SSL cipher configuration in Apache Tomcat 4.1.28 through 4.1.31, 5.0.0 through 5.0.30, and 5.5.0 through 5.5.17 uses certain insecure ciphers, including the anonymous cipher, which allows remote attackers to obtain sensitive information or have other, unspecified impacts.
