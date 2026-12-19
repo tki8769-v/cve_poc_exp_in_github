@@ -305,6 +305,7 @@
 - [https://github.com/mbanyamer/CVE-2026-147017-MISP-Protected-Event-Integrity-Bypass-via-Feed](https://github.com/mbanyamer/CVE-2026-147017-MISP-Protected-Event-Integrity-Bypass-via-Feed) : ![starts](https://img.shields.io/github/stars/mbanyamer/CVE-2026-147017-MISP-Protected-Event-Integrity-Bypass-via-Feed.svg) ![forks](https://img.shields.io/github/forks/mbanyamer/CVE-2026-147017-MISP-Protected-Event-Integrity-Bypass-via-Feed.svg)
 
 ## CVE-2026-146825
+> GNU libcdio 0.93 through 2.4.0 contains a NULL pointer dereference vulnerability in udf_ff_traverse() that allows attackers to crash applications via malformed UDF filenames. Attackers can induce users to open a crafted UDF image with an invalid UCS-2BE File Identifier Descriptor filename, causing strcmp() on a NULL psz_name and denial of service.
 
 - [https://github.com/Try2Take/CVE-2026-146825](https://github.com/Try2Take/CVE-2026-146825) : ![starts](https://img.shields.io/github/stars/Try2Take/CVE-2026-146825.svg) ![forks](https://img.shields.io/github/forks/Try2Take/CVE-2026-146825.svg)
 
@@ -39726,6 +39727,8 @@ Prisma Access, Cloud NGFW and Panorama appliances are not impacted by this vulne
 
 - [https://github.com/ashrafzaryouh/CVE-2026-0300](https://github.com/ashrafzaryouh/CVE-2026-0300) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-0300.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-0300.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-0300](https://github.com/achrafzaryouh/CVE-2026-0300) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-0300.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-0300.svg)
+
 ## CVE-2026-0277
  An improper certificate validation vulnerability in the Prisma® Access Agent for iOS enables an attacker to perform a man-in-the-middle (MitM) attack to intercept VPN traffic. 
 
@@ -39793,6 +39796,8 @@ Panorama and Cloud NGFW are not impacted by these issues.
 - [https://github.com/Ez4rd1x1/CVE-2026-0257](https://github.com/Ez4rd1x1/CVE-2026-0257) : ![starts](https://img.shields.io/github/stars/Ez4rd1x1/CVE-2026-0257.svg) ![forks](https://img.shields.io/github/forks/Ez4rd1x1/CVE-2026-0257.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-0257](https://github.com/ashrafzaryouh/CVE-2026-0257) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-0257.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-0257.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-0257](https://github.com/achrafzaryouh/CVE-2026-0257) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-0257.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-0257.svg)
 
 ## CVE-2026-0227
  A vulnerability in Palo Alto Networks PAN-OS software enables an unauthenticated attacker to cause a denial of service (DoS) to the firewall. Repeated attempts to trigger this issue results in the firewall entering into maintenance mode.

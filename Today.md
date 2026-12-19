@@ -52,6 +52,20 @@
 
 - [https://github.com/mrserializer/CVE-2025-47916](https://github.com/mrserializer/CVE-2025-47916) : ![starts](https://img.shields.io/github/stars/mrserializer/CVE-2025-47916.svg) ![forks](https://img.shields.io/github/forks/mrserializer/CVE-2025-47916.svg)
 
+## CVE-2026-0257
+> Authentication bypass vulnerabilities in the GlobalProtect portal and gateway of Palo Alto Networks PAN-OS® software allows the attacker to bypass security restrictions and establish an unauthorized VPN connection.
+
+Panorama and Cloud NGFW are not impacted by these issues.
+
+- [https://github.com/achrafzaryouh/CVE-2026-0257](https://github.com/achrafzaryouh/CVE-2026-0257) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-0257.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-0257.svg)
+
+## CVE-2026-0300
+> A buffer overflow vulnerability in the User-ID™ Authentication Portal (aka Captive Portal) service of Palo Alto Networks PAN-OS software allows an unauthenticated attacker to execute arbitrary code with root privileges on the PA-Series and VM-Series firewalls by sending specially crafted packets. 
+
+The risk of this issue is greatly reduced if you secure access to the User-ID™ Authentication Portal per the  best practice guidelines https://knowledgebase.paloaltonetworks.com/KCSArticleDetail  by r
+
+- [https://github.com/achrafzaryouh/CVE-2026-0300](https://github.com/achrafzaryouh/CVE-2026-0300) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-0300.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-0300.svg)
+
 ## CVE-2026-101767
 
 - [https://github.com/achrafzaryouh/CVE-2026-101767](https://github.com/achrafzaryouh/CVE-2026-101767) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-101767.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-101767.svg)
