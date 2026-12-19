@@ -44,6 +44,10 @@
 
 - [https://github.com/achrafzaryouh/CVE-2025-31161](https://github.com/achrafzaryouh/CVE-2025-31161) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2025-31161.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2025-31161.svg)
 
+## CVE-2026-101767
+
+- [https://github.com/achrafzaryouh/CVE-2026-101767](https://github.com/achrafzaryouh/CVE-2026-101767) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-101767.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-101767.svg)
+
 ## CVE-2026-105537
 
 - [https://github.com/adilalperenciftci/msfs-cve-2026-105537](https://github.com/adilalperenciftci/msfs-cve-2026-105537) : ![starts](https://img.shields.io/github/stars/adilalperenciftci/msfs-cve-2026-105537.svg) ![forks](https://img.shields.io/github/forks/adilalperenciftci/msfs-cve-2026-105537.svg)
@@ -120,6 +124,10 @@ let&#x27;s disallow
 ## CVE-2026-155919
 
 - [https://github.com/Teycir/lightpanda-cve](https://github.com/Teycir/lightpanda-cve) : ![starts](https://img.shields.io/github/stars/Teycir/lightpanda-cve.svg) ![forks](https://img.shields.io/github/forks/Teycir/lightpanda-cve.svg)
+
+## CVE-2026-20253
+
+- [https://github.com/achrafzaryouh/CVE-2026-20253](https://github.com/achrafzaryouh/CVE-2026-20253) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-20253.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-20253.svg)
 
 ## CVE-2026-22200
 > Enhancesoft osTicket versions 1.18.x prior to 1.18.3 and 1.17.x prior to 1.17.7 contain an arbitrary file read vulnerability in the ticket PDF export functionality. A remote attacker can submit a ticket containing crafted rich-text HTML that includes PHP filter expressions which are insufficiently sanitized before being processed by the mPDF PDF generator during export. When the attacker exports the ticket to PDF, the generated PDF can embed the contents of attacker-selected files from the serve
@@ -198,6 +206,24 @@ frag descriptors, but that helper only carries over gso_{size,segs,
 type} and never 
 
 - [https://github.com/nu11thing/px4tmproot](https://github.com/nu11thing/px4tmproot) : ![starts](https://img.shields.io/github/stars/nu11thing/px4tmproot.svg) ![forks](https://img.shields.io/github/forks/nu11thing/px4tmproot.svg)
+
+## CVE-2026-50751
+
+- [https://github.com/achrafzaryouh/CVE-2026-50751](https://github.com/achrafzaryouh/CVE-2026-50751) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-50751.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-50751.svg)
+
+## CVE-2026-53359
+> In the Linux kernel, the following vulnerability has been resolved:
+
+KVM: x86: Fix shadow paging use-after-free due to unexpected role
+
+Commit 0cb2af2ea66ad (&quot;KVM: x86: Fix shadow paging use-after-free due
+to unexpected GFN&quot;) fixed a shadow paging mismatch between stored and
+computed GFNs; the bug could be triggered by changing a PDE mapping from
+outside the guest, and then deleting a memslot.  The rmap_remove()
+call would miss entries created after the PDE change because the GFN
+of the leaf SPT
+
+- [https://github.com/achrafzaryouh/CVE-2026-53359](https://github.com/achrafzaryouh/CVE-2026-53359) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-53359.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-53359.svg)
 
 ## CVE-2026-60004
 

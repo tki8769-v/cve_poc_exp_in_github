@@ -3678,6 +3678,7 @@ In Apache Camel, the option values of a dynamically-computed endpoint URI - such
 - [https://github.com/abraxas/cve-2026-130007-k8smcp-sse-noauth](https://github.com/abraxas/cve-2026-130007-k8smcp-sse-noauth) : ![starts](https://img.shields.io/github/stars/abraxas/cve-2026-130007-k8smcp-sse-noauth.svg) ![forks](https://img.shields.io/github/forks/abraxas/cve-2026-130007-k8smcp-sse-noauth.svg)
 
 ## CVE-2026-130001
+> Mustache for Ruby is a logic-less template library for Ruby. Prior to 1.1.3, an attacker who controls a template string can chain built-in reflection and metaprogramming methods, including class, superclass and subclasses, to reach objects and functions not explicitly passed to the template. The advisory demonstrates arbitrary code execution in the Ruby application&#x27;s context on Ruby 3.3 and later without additional dependencies or configuration, as well as file access and resource exhaustion. Ad
 
 - [https://github.com/LLCForge/CVE-2026-130001](https://github.com/LLCForge/CVE-2026-130001) : ![starts](https://img.shields.io/github/stars/LLCForge/CVE-2026-130001.svg) ![forks](https://img.shields.io/github/forks/LLCForge/CVE-2026-130001.svg)
 
@@ -10612,6 +10613,7 @@ device operation and availability. No authentication, session e
 - [https://github.com/cveForge/CVE-2026-104099](https://github.com/cveForge/CVE-2026-104099) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-104099.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-104099.svg)
 
 ## CVE-2026-104088
+> OpenBao is an open source identity-based secrets management system. Prior to 2.6.2, non-HTTP requests created through inline authentication or workflows did not validate the operation type. Certain internal operations handled as login requests could issue tokens, and identity entity resolution could attach policies to those tokens. Community-maintained plugins did not resolve policies for internal operations, limiting token scope by default. This issue is fixed in version 2.6.2.
 
 - [https://github.com/googlesky/CVE-2026-104088](https://github.com/googlesky/CVE-2026-104088) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-104088.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-104088.svg)
 
@@ -11143,6 +11145,8 @@ This issue affects Junos OS on MX Series:
 - [https://github.com/aduli198/CVE-2026-101767](https://github.com/aduli198/CVE-2026-101767) : ![starts](https://img.shields.io/github/stars/aduli198/CVE-2026-101767.svg) ![forks](https://img.shields.io/github/forks/aduli198/CVE-2026-101767.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-101767](https://github.com/ashrafzaryouh/CVE-2026-101767) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-101767.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-101767.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-101767](https://github.com/achrafzaryouh/CVE-2026-101767) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-101767.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-101767.svg)
 
 ## CVE-2026-101678
 
@@ -14195,6 +14199,7 @@ Users are recommended to upgrade to version 11.0.26, 10.1.60 or 9.0.122, which f
 - [https://github.com/Jonathan1010/CVE-2026-86206](https://github.com/Jonathan1010/CVE-2026-86206) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-86206.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-86206.svg)
 
 ## CVE-2026-86086
+> The CONFIG_USERSPACE syscall verifier for getsockopt() in subsys/net/lib/sockets/sockets.c dereferenced the caller-supplied optlen pointer without validating it. z_vrfy_zsock_getsockopt() began with net_socklen_t kernel_optlen = (net_socklen_t )optlen;, reading four bytes through an unprivileged thread&#x27;s pointer while executing in supervisor mode, before any K_SYSCALL_MEMORY_READ or k_usermode_from_copy() check. Every sibling verifier in the same file — z_vrfy_zsock_accept(), z_vrfy_zsock_recvfr
 
 - [https://github.com/D7EAD/CVE-2026-86086](https://github.com/D7EAD/CVE-2026-86086) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-86086.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-86086.svg)
 
@@ -21211,6 +21216,8 @@ use-after-free.
 
 - [https://github.com/ashrafzaryouh/CVE-2026-53359](https://github.com/ashrafzaryouh/CVE-2026-53359) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-53359.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-53359.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-53359](https://github.com/achrafzaryouh/CVE-2026-53359) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-53359.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-53359.svg)
+
 ## CVE-2026-53266
  In the Linux kernel, the following vulnerability has been resolved:
 
@@ -21834,6 +21841,8 @@ Users are recommended to upgrade to version 1.12.0, which fixes the issue.
 - [https://github.com/ashrafzaryouh/CVE-2026-50751](https://github.com/ashrafzaryouh/CVE-2026-50751) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-50751.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-50751.svg)
 
 - [https://github.com/Jonathan1010/CVE-2026-50751](https://github.com/Jonathan1010/CVE-2026-50751) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-50751.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-50751.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-50751](https://github.com/achrafzaryouh/CVE-2026-50751) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-50751.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-50751.svg)
 
 ## CVE-2026-50746
  A malicious actor with access to the network could exploit an Improper Access Control vulnerability found in UniFi Connect Application to execute a Command Injection on the host device.
@@ -34238,6 +34247,8 @@ This vulnerability exists because the affected software does not properly valida
 - [https://github.com/NSK-394/owasp-nettacker-contribution](https://github.com/NSK-394/owasp-nettacker-contribution) : ![starts](https://img.shields.io/github/stars/NSK-394/owasp-nettacker-contribution.svg) ![forks](https://img.shields.io/github/forks/NSK-394/owasp-nettacker-contribution.svg)
 
 - [https://github.com/Jonathan1010/CVE-2026-20253](https://github.com/Jonathan1010/CVE-2026-20253) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-20253.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-20253.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-20253](https://github.com/achrafzaryouh/CVE-2026-20253) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-20253.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-20253.svg)
 
 ## CVE-2026-20251
  In Splunk Enterprise versions below 10.2.4, 10.0.7, 9.4.12, and 9.3.13, Splunk Cloud Platform versions below 10.3.2512.12, 10.2.2510.14, 10.1.2507.22, and 9.3.2411.132, and Splunk Secure Gateway versions below 3.10.6, 3.9.20, and 3.8.67, a low-privileged user that does not hold the 'admin' or 'power' Splunk roles could perform a Remote Code Execution (RCE) through the Splunk Secure Gateway app.brbrThe Remote Code Execution is possible because of unsafe deserialization of App Key Value Store (KV Store) data through the ‘jsonpickle’ Python library, which reconstructs arbitrary Python objects from specially crafted JavaScript Object Notation (JSON) without adequate validation.

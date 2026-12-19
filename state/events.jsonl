@@ -17835,3 +17835,17 @@
 {"cve_id": "CVE-2026-43499", "ts": "2026-12-19T15:10:44Z", "type": "new_poc", "url": "https://github.com/PRTS168/nubia-Z40Pro-temproot"}
 {"cve_id": "CVE-2020-19248", "ts": "2026-12-19T15:10:44Z", "type": "new_poc", "url": "https://github.com/six5coins/pbootcms-1x-ssti-research"}
 {"cve_id": "CVE-2026-40175", "ts": "2026-12-19T15:14:47Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-40175"}
+{"cve_id": "CVE-2026-129265", "ts": "2026-12-19T15:22:45Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135110", "ts": "2026-12-19T15:22:58Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135952", "ts": "2026-12-19T15:23:03Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146467", "ts": "2026-12-19T15:29:37Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146468", "ts": "2026-12-19T15:29:39Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146469", "ts": "2026-12-19T15:29:41Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146470", "ts": "2026-12-19T15:29:43Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146471", "ts": "2026-12-19T15:29:45Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146472", "ts": "2026-12-19T15:29:47Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-15934", "ts": "2026-12-19T15:30:38Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-50751", "ts": "2026-12-19T15:36:30Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-50751"}
+{"cve_id": "CVE-2026-53359", "ts": "2026-12-19T15:37:37Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-53359"}
+{"cve_id": "CVE-2026-20253", "ts": "2026-12-19T15:42:43Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-20253"}
+{"cve_id": "CVE-2026-101767", "ts": "2026-12-19T15:43:48Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-101767"}
