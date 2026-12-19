@@ -5214,6 +5214,8 @@ Please see the MSRC Blog Entry for important information about steps you can ta
 
 - [https://github.com/CrackerCat/CVE-2022-24112](https://github.com/CrackerCat/CVE-2022-24112) : ![starts](https://img.shields.io/github/stars/CrackerCat/CVE-2022-24112.svg) ![forks](https://img.shields.io/github/forks/CrackerCat/CVE-2022-24112.svg)
 
+- [https://github.com/tar1gan/exploit_CVE-2022-24112](https://github.com/tar1gan/exploit_CVE-2022-24112) : ![starts](https://img.shields.io/github/stars/tar1gan/exploit_CVE-2022-24112.svg) ![forks](https://img.shields.io/github/forks/tar1gan/exploit_CVE-2022-24112.svg)
+
 ## CVE-2022-24086
  Adobe Commerce versions 2.4.3-p1 (and earlier) and 2.3.7-p2 (and earlier) are affected by an improper input validation vulnerability during the checkout process. Exploitation of this issue does not require user interaction and could result in arbitrary code execution.
 

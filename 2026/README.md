@@ -18,6 +18,10 @@
 
 - [https://github.com/SangSenimanWartefak/CVE-2026-490949](https://github.com/SangSenimanWartefak/CVE-2026-490949) : ![starts](https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-490949.svg) ![forks](https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-490949.svg)
 
+## CVE-2026-155908
+
+- [https://github.com/googlesky/CVE-2026-155908](https://github.com/googlesky/CVE-2026-155908) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-155908.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-155908.svg)
+
 ## CVE-2026-155645
 
 - [https://github.com/googlesky/CVE-2026-155645](https://github.com/googlesky/CVE-2026-155645) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-155645.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-155645.svg)
@@ -526,6 +530,8 @@
 - [https://github.com/badrelhouari/cve-2026-143945](https://github.com/badrelhouari/cve-2026-143945) : ![starts](https://img.shields.io/github/stars/badrelhouari/cve-2026-143945.svg) ![forks](https://img.shields.io/github/forks/badrelhouari/cve-2026-143945.svg)
 
 - [https://github.com/scriptssniper/CVE-2026-143945](https://github.com/scriptssniper/CVE-2026-143945) : ![starts](https://img.shields.io/github/stars/scriptssniper/CVE-2026-143945.svg) ![forks](https://img.shields.io/github/forks/scriptssniper/CVE-2026-143945.svg)
+
+- [https://github.com/dringrayson/cve-2026-143945](https://github.com/dringrayson/cve-2026-143945) : ![starts](https://img.shields.io/github/stars/dringrayson/cve-2026-143945.svg) ![forks](https://img.shields.io/github/forks/dringrayson/cve-2026-143945.svg)
 
 ## CVE-2026-143532
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -1169,6 +1175,8 @@ For example, five AH tunnel st
 
 - [https://github.com/th3usz1/NemesIIS-Checker](https://github.com/th3usz1/NemesIIS-Checker) : ![starts](https://img.shields.io/github/stars/th3usz1/NemesIIS-Checker.svg) ![forks](https://img.shields.io/github/forks/th3usz1/NemesIIS-Checker.svg)
 
+- [https://github.com/JustDanz/CVE-2026-142748](https://github.com/JustDanz/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/JustDanz/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/JustDanz/CVE-2026-142748.svg)
+
 ## CVE-2026-142700
 
 - [https://github.com/vaibhav1466/CVE-2026-142700](https://github.com/vaibhav1466/CVE-2026-142700) : ![starts](https://img.shields.io/github/stars/vaibhav1466/CVE-2026-142700.svg) ![forks](https://img.shields.io/github/forks/vaibhav1466/CVE-2026-142700.svg)
@@ -1255,10 +1263,12 @@ For example, five AH tunnel st
 - [https://github.com/im0xfay/CVE-2026-142142](https://github.com/im0xfay/CVE-2026-142142) : ![starts](https://img.shields.io/github/stars/im0xfay/CVE-2026-142142.svg) ![forks](https://img.shields.io/github/forks/im0xfay/CVE-2026-142142.svg)
 
 ## CVE-2026-142119
+> ONLYOFFICE Workspace versions 12.8 and earlier running on Mono do not validate the integrity of ViewState data on the affected authentication page. An unauthenticated remote attacker can exploit this weakness to execute arbitrary commands with the privileges of the ONLYOFFICE service account.
 
 - [https://github.com/himfatihoner/CVE-2026-142119](https://github.com/himfatihoner/CVE-2026-142119) : ![starts](https://img.shields.io/github/stars/himfatihoner/CVE-2026-142119.svg) ![forks](https://img.shields.io/github/forks/himfatihoner/CVE-2026-142119.svg)
 
 ## CVE-2026-142118
+> ONLYOFFICE Workspace versions 12.8.0 and earlier use a shared default key to sign authentication tokens. An unauthenticated remote attacker who knows this key can forge authentication tokens and obtain administrator-level access to the Workspace portal.
 
 - [https://github.com/himfatihoner/CVE-2026-142118](https://github.com/himfatihoner/CVE-2026-142118) : ![starts](https://img.shields.io/github/stars/himfatihoner/CVE-2026-142118.svg) ![forks](https://img.shields.io/github/forks/himfatihoner/CVE-2026-142118.svg)
 
@@ -4686,6 +4696,12 @@ This issue affects N-central: before 26.4.1.
 - [https://github.com/ThomasAtlantis/CVE-2026-125742](https://github.com/ThomasAtlantis/CVE-2026-125742) : ![starts](https://img.shields.io/github/stars/ThomasAtlantis/CVE-2026-125742.svg) ![forks](https://img.shields.io/github/forks/ThomasAtlantis/CVE-2026-125742.svg)
 
 ## CVE-2026-125690
+> A chain of vulnerabilities in TeamViewer Remote,
+Tensor and ONE clients could allow an unauthenticated attacker to achieve
+remote code execution (RCE). Fixed versions are available for all affected
+products and platforms. Users are strongly advised to update immediately.
+Further technical details are withheld temporarily to reduce the risk of
+exploitation.
 
 - [https://github.com/CoreUpdate-com/CVE-2026-125690-selfassessment](https://github.com/CoreUpdate-com/CVE-2026-125690-selfassessment) : ![starts](https://img.shields.io/github/stars/CoreUpdate-com/CVE-2026-125690-selfassessment.svg) ![forks](https://img.shields.io/github/forks/CoreUpdate-com/CVE-2026-125690-selfassessment.svg)
 
@@ -25738,6 +25754,8 @@ This issue affects Apache HTTP Server: from 2.4.60 through 2.4.68.
 
 - [https://github.com/Jonathan1010/CVE-2026-42271](https://github.com/Jonathan1010/CVE-2026-42271) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-42271.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-42271.svg)
 
+- [https://github.com/araizcorp/CVE-2026-42271-MCPFORGE](https://github.com/araizcorp/CVE-2026-42271-MCPFORGE) : ![starts](https://img.shields.io/github/stars/araizcorp/CVE-2026-42271-MCPFORGE.svg) ![forks](https://img.shields.io/github/forks/araizcorp/CVE-2026-42271-MCPFORGE.svg)
+
 ## CVE-2026-42238
  Nginx UI is a web user interface for the Nginx web server. Prior to version 2.3.8, nginx-ui exposes a backup restore endpoint (POST /api/restore) that is completely unauthenticated during the first 10 minutes after process startup on any fresh installation. An unauthenticated remote attacker can upload a crafted backup archive that overwrites the application's configuration file (app.ini) and SQLite database. Because the attacker controls the restored app.ini, they can inject an arbitrary OS command into the TestConfigCmd setting. After the application automatically restarts to apply the restored config, a single follow-up request triggers that command as the user running nginx-ui — typically root in Docker deployments. This issue has been patched in version 2.3.8.
 
@@ -36450,6 +36468,8 @@ Successful exploitation may result in complete device compromise and impact the 
 - [https://github.com/Jonathan1010/CVE-2026-9198](https://github.com/Jonathan1010/CVE-2026-9198) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-9198.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-9198.svg)
 
 - [https://github.com/RiadhBenlamine/CVE-2026-9198-exploit](https://github.com/RiadhBenlamine/CVE-2026-9198-exploit) : ![starts](https://img.shields.io/github/stars/RiadhBenlamine/CVE-2026-9198-exploit.svg) ![forks](https://img.shields.io/github/forks/RiadhBenlamine/CVE-2026-9198-exploit.svg)
+
+- [https://github.com/araizcorp/CVE-2026-9198-FLOWWEAVER](https://github.com/araizcorp/CVE-2026-9198-FLOWWEAVER) : ![starts](https://img.shields.io/github/stars/araizcorp/CVE-2026-9198-FLOWWEAVER.svg) ![forks](https://img.shields.io/github/forks/araizcorp/CVE-2026-9198-FLOWWEAVER.svg)
 
 ## CVE-2026-9158
  In Eclipse 4diac FORTE versions 3.0.0 to 3.1.0, a specially crafted DELETE connection command to the management interface can lead to a dangling pointer. This allows subsequent commands to access freed memory (use-after-free).
