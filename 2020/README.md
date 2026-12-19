@@ -5868,6 +5868,8 @@ pThe security update addresses the vulnerability by resolving the conditions whe
 
 - [https://github.com/Almorabea/SMBGhost-WorkaroundApplier](https://github.com/Almorabea/SMBGhost-WorkaroundApplier) : ![starts](https://img.shields.io/github/stars/Almorabea/SMBGhost-WorkaroundApplier.svg) ![forks](https://img.shields.io/github/forks/Almorabea/SMBGhost-WorkaroundApplier.svg)
 
+- [https://github.com/BegdeBekir/SMBVulnCheck](https://github.com/BegdeBekir/SMBVulnCheck) : ![starts](https://img.shields.io/github/stars/BegdeBekir/SMBVulnCheck.svg) ![forks](https://img.shields.io/github/forks/BegdeBekir/SMBVulnCheck.svg)
+
 ## CVE-2020-0787
  An elevation of privilege vulnerability exists when the Windows Background Intelligent Transfer Service (BITS) improperly handles symbolic links, aka 'Windows Background Intelligent Transfer Service Elevation of Privilege Vulnerability'.
 

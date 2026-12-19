@@ -1,4 +1,9 @@
 # Update 2026-12-19
+## CVE-2020-0796
+> A remote code execution vulnerability exists in the way that the Microsoft Server Message Block 3.1.1 (SMBv3) protocol handles certain requests, aka &#x27;Windows SMBv3 Client/Server Remote Code Execution Vulnerability&#x27;.
+
+- [https://github.com/BegdeBekir/SMBVulnCheck](https://github.com/BegdeBekir/SMBVulnCheck) : ![starts](https://img.shields.io/github/stars/BegdeBekir/SMBVulnCheck.svg) ![forks](https://img.shields.io/github/forks/BegdeBekir/SMBVulnCheck.svg)
+
 ## CVE-2021-41773
 
 - [https://github.com/Th3D4rkst4r/CVE-2021-41773](https://github.com/Th3D4rkst4r/CVE-2021-41773) : ![starts](https://img.shields.io/github/stars/Th3D4rkst4r/CVE-2021-41773.svg) ![forks](https://img.shields.io/github/forks/Th3D4rkst4r/CVE-2021-41773.svg)
@@ -12,10 +17,35 @@
 
 - [https://github.com/Szymon120000/0x1Break](https://github.com/Szymon120000/0x1Break) : ![starts](https://img.shields.io/github/stars/Szymon120000/0x1Break.svg) ![forks](https://img.shields.io/github/forks/Szymon120000/0x1Break.svg)
 
+## CVE-2026-140097
+> Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external:&lt;suffix&gt; and __vite-optional-peer-dep:&lt;suffix&gt; virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to the server.fs module allow list and can
+
+- [https://github.com/Quaerendir/cve-2026-140097-vite-audit](https://github.com/Quaerendir/cve-2026-140097-vite-audit) : ![starts](https://img.shields.io/github/stars/Quaerendir/cve-2026-140097-vite-audit.svg) ![forks](https://img.shields.io/github/forks/Quaerendir/cve-2026-140097-vite-audit.svg)
+
 ## CVE-2026-142748
 
+- [https://github.com/10021725/CVE-2026-142748-Toolkit-v3.1](https://github.com/10021725/CVE-2026-142748-Toolkit-v3.1) : ![starts](https://img.shields.io/github/stars/10021725/CVE-2026-142748-Toolkit-v3.1.svg) ![forks](https://img.shields.io/github/forks/10021725/CVE-2026-142748-Toolkit-v3.1.svg)
 - [https://github.com/JustDanz/CVE-2026-142748](https://github.com/JustDanz/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/JustDanz/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/JustDanz/CVE-2026-142748.svg)
 - [https://github.com/gam4er/NemesIIS-CVE-2026-142748](https://github.com/gam4er/NemesIIS-CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/gam4er/NemesIIS-CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/gam4er/NemesIIS-CVE-2026-142748.svg)
+
+## CVE-2026-143204
+> In the Linux kernel, the following vulnerability has been resolved:
+
+tcp: Do not allow buggy transitions between ehash and lhash2.
+
+The following state transitions have long been a playground for
+syzbot, and recently AI joined in, reporting a lot more bugs.
+
+  * listen() + shutdown() + connect()
+  * connect() + connect(AF_UNSPEC) + listen()
+
+All the fix attempts would add more code to the fast path, which
+is not worth it.
+
+Instead of playing whack-a-mole with these edge-case bugs,
+let&#x27;s disallow
+
+- [https://github.com/evnrowa/vivo-x500-lpe](https://github.com/evnrowa/vivo-x500-lpe) : ![starts](https://img.shields.io/github/stars/evnrowa/vivo-x500-lpe.svg) ![forks](https://img.shields.io/github/forks/evnrowa/vivo-x500-lpe.svg)
 
 ## CVE-2026-143945
 
@@ -29,9 +59,43 @@
 
 - [https://github.com/Teycir/lightpanda-cve](https://github.com/Teycir/lightpanda-cve) : ![starts](https://img.shields.io/github/stars/Teycir/lightpanda-cve.svg) ![forks](https://img.shields.io/github/forks/Teycir/lightpanda-cve.svg)
 
+## CVE-2026-24061
+> telnetd in GNU Inetutils through 2.7 allows remote authentication bypass via a &quot;-f root&quot; value for the USER environment variable.
+
+- [https://github.com/achrafzaryouh/CVE-2026-24061](https://github.com/achrafzaryouh/CVE-2026-24061) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-24061.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-24061.svg)
+
+## CVE-2026-41940
+> cPanel and WHM versions after 11.40 contain an authentication bypass vulnerability in the login flow that allows unauthenticated remote attackers to gain unauthorized access to the control panel.
+
+- [https://github.com/achrafzaryouh/CVE-2026-41940](https://github.com/achrafzaryouh/CVE-2026-41940) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-41940.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-41940.svg)
+
 ## CVE-2026-42271
 
 - [https://github.com/araizcorp/CVE-2026-42271-MCPFORGE](https://github.com/araizcorp/CVE-2026-42271-MCPFORGE) : ![starts](https://img.shields.io/github/stars/araizcorp/CVE-2026-42271-MCPFORGE.svg) ![forks](https://img.shields.io/github/forks/araizcorp/CVE-2026-42271-MCPFORGE.svg)
+
+## CVE-2026-43499
+> In the Linux kernel, the following vulnerability has been resolved:
+
+rtmutex: Use waiter::task instead of current in remove_waiter()
+
+remove_waiter() is used by the slowlock paths, but it is also used for
+proxy-lock rollback in rt_mutex_start_proxy_lock() when invoked from
+futex_requeue().
+
+In the latter case waiter::task is not current, but remove_waiter()
+operates on current for the dequeue operation. That results in several
+problems:
+
+  1) the rbtree dequeue happens without waiter::task::pi_l
+
+- [https://github.com/kknong/KernelSU-WLZ-AN00](https://github.com/kknong/KernelSU-WLZ-AN00) : ![starts](https://img.shields.io/github/stars/kknong/KernelSU-WLZ-AN00.svg) ![forks](https://img.shields.io/github/forks/kknong/KernelSU-WLZ-AN00.svg)
+
+## CVE-2026-63292
+> Stack-based buffer overflow in mod_vhost_alias in Apache Software Foundation Apache HTTP Server through 2.4.68 on all platforms allows a remote client to cause a denial of service or potentially execute arbitrary code via an HTTP request with a Host header exceeding 8192 bytes when VirtualDocumentRoot uses a hostname format specifier and LimitRequestFieldSize is raised above the default.
+
+Users are recommended to upgrade to version 2.4.69, which fixes this issue.
+
+- [https://github.com/achrafzaryouh/CVE-2026-63292](https://github.com/achrafzaryouh/CVE-2026-63292) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-63292.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-63292.svg)
 
 ## CVE-2026-8461
 
@@ -40,3 +104,40 @@
 ## CVE-2026-9198
 
 - [https://github.com/araizcorp/CVE-2026-9198-FLOWWEAVER](https://github.com/araizcorp/CVE-2026-9198-FLOWWEAVER) : ![starts](https://img.shields.io/github/stars/araizcorp/CVE-2026-9198-FLOWWEAVER.svg) ![forks](https://img.shields.io/github/forks/araizcorp/CVE-2026-9198-FLOWWEAVER.svg)
+
+## CVE-2026-95855
+
+- [https://github.com/ManoelVictorD/mcp-sem-rebinding](https://github.com/ManoelVictorD/mcp-sem-rebinding) : ![starts](https://img.shields.io/github/stars/ManoelVictorD/mcp-sem-rebinding.svg) ![forks](https://img.shields.io/github/forks/ManoelVictorD/mcp-sem-rebinding.svg)
+
+## CVE-2026-99235
+> In the Linux kernel, the following vulnerability has been resolved:
+
+tracing: Save the event file instead of the compatible histogram
+
+create_field_var_hist() creates a histogram on the matched event to
+supply a field variable, and records it on the target so it can be torn
+down later:
+
+	hist_data = find_compatible_hist(target_hist_data, file);
+	...
+	/* Save the compatible histogram information */
+	var_hist-&gt;hist_data = hist_data;
+
+hist_data is not the histogram it creates. It is one that was al
+
+- [https://github.com/xiaohainb666/cve-2026-99235-vivo6.12](https://github.com/xiaohainb666/cve-2026-99235-vivo6.12) : ![starts](https://img.shields.io/github/stars/xiaohainb666/cve-2026-99235-vivo6.12.svg) ![forks](https://img.shields.io/github/forks/xiaohainb666/cve-2026-99235-vivo6.12.svg)
+
+## CVE-2026-99491
+> In the Linux kernel, the following vulnerability has been resolved:
+
+HID: wacom: Fix Use-After-Free in wacom_intuos_pad
+
+wacom_intuos_pad() accesses wacom-&gt;shared-&gt;touch_input locklessly
+inside the interrupt handler context.  If the Touch sibling device
+is disconnected, wacom_remove_shared_data() clears &#x27;touch_input&#x27;
+outside any lock, creating a Time-of-Check to Time-of-Use (TOCTOU)
+race condition where a preempted reader in interrupt context
+dereferences the freed pointer, leading to a Use-Afte
+
+- [https://github.com/cv-superding/stepx-neo-temp-root](https://github.com/cv-superding/stepx-neo-temp-root) : ![starts](https://img.shields.io/github/stars/cv-superding/stepx-neo-temp-root.svg) ![forks](https://img.shields.io/github/forks/cv-superding/stepx-neo-temp-root.svg)
+- [https://github.com/mense/S24U-99491-RootTimer](https://github.com/mense/S24U-99491-RootTimer) : ![starts](https://img.shields.io/github/stars/mense/S24U-99491-RootTimer.svg) ![forks](https://img.shields.io/github/forks/mense/S24U-99491-RootTimer.svg)

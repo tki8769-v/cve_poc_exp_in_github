@@ -17758,3 +17758,23 @@
 {"cve_id": "CVE-2026-15934", "ts": "2026-12-19T01:15:12Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-112705", "ts": "2026-12-19T01:17:17Z", "type": "new_poc", "url": "https://github.com/Szymon120000/0x1Break"}
 {"cve_id": "CVE-2021-41773", "ts": "2026-12-19T01:18:01Z", "type": "new_poc", "url": "https://github.com/Th3D4rkst4r/CVE-2021-41773"}
+{"cve_id": "CVE-2026-135110", "ts": "2026-12-19T06:11:05Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146467", "ts": "2026-12-19T06:15:38Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146468", "ts": "2026-12-19T06:15:40Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146469", "ts": "2026-12-19T06:15:42Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146470", "ts": "2026-12-19T06:15:43Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146471", "ts": "2026-12-19T06:15:45Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146472", "ts": "2026-12-19T06:15:47Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-15934", "ts": "2026-12-19T06:16:36Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-140097", "ts": "2026-12-19T06:19:38Z", "type": "new_poc", "url": "https://github.com/Quaerendir/cve-2026-140097-vite-audit"}
+{"cve_id": "CVE-2026-99235", "ts": "2026-12-19T06:19:38Z", "type": "new_poc", "url": "https://github.com/xiaohainb666/cve-2026-99235-vivo6.12"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-19T06:19:39Z", "type": "new_poc", "url": "https://github.com/10021725/CVE-2026-142748-Toolkit-v3.1"}
+{"cve_id": "CVE-2026-143204", "ts": "2026-12-19T06:19:39Z", "type": "new_poc", "url": "https://github.com/evnrowa/vivo-x500-lpe"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-19T06:19:40Z", "type": "new_poc", "url": "https://github.com/kknong/KernelSU-WLZ-AN00"}
+{"cve_id": "CVE-2026-99491", "ts": "2026-12-19T06:19:40Z", "type": "new_poc", "url": "https://github.com/mense/S24U-99491-RootTimer"}
+{"cve_id": "CVE-2026-99491", "ts": "2026-12-19T06:19:41Z", "type": "new_poc", "url": "https://github.com/cv-superding/stepx-neo-temp-root"}
+{"cve_id": "CVE-2026-95855", "ts": "2026-12-19T06:19:41Z", "type": "new_poc", "url": "https://github.com/ManoelVictorD/mcp-sem-rebinding"}
+{"cve_id": "CVE-2026-24061", "ts": "2026-12-19T06:21:12Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-24061"}
+{"cve_id": "CVE-2026-41940", "ts": "2026-12-19T06:24:21Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-41940"}
+{"cve_id": "CVE-2020-0796", "ts": "2026-12-19T06:27:19Z", "type": "new_poc", "url": "https://github.com/BegdeBekir/SMBVulnCheck"}
+{"cve_id": "CVE-2026-63292", "ts": "2026-12-19T06:30:19Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-63292"}
