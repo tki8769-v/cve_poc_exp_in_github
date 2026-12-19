@@ -6363,6 +6363,8 @@ Users of the artifact org.apache.commons:commons-beanutils2
 
 - [https://github.com/Web3-Serializer/CVE-2025-47916](https://github.com/Web3-Serializer/CVE-2025-47916) : ![starts](https://img.shields.io/github/stars/Web3-Serializer/CVE-2025-47916.svg) ![forks](https://img.shields.io/github/forks/Web3-Serializer/CVE-2025-47916.svg)
 
+- [https://github.com/mrserializer/CVE-2025-47916](https://github.com/mrserializer/CVE-2025-47916) : ![starts](https://img.shields.io/github/stars/mrserializer/CVE-2025-47916.svg) ![forks](https://img.shields.io/github/forks/mrserializer/CVE-2025-47916.svg)
+
 ## CVE-2025-47827
  In IGEL OS before 11, Secure Boot can be bypassed because the igel-flash-driver module improperly verifies a cryptographic signature. Ultimately, a crafted root filesystem can be mounted from an unverified SquashFS image.
 

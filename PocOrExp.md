@@ -9612,6 +9612,7 @@ When the Telegram bot token was configured on the camel-telegram component, the 
 - [https://github.com/DeeBumG/CVE-2026-108474-POC](https://github.com/DeeBumG/CVE-2026-108474-POC) : ![starts](https://img.shields.io/github/stars/DeeBumG/CVE-2026-108474-POC.svg) ![forks](https://img.shields.io/github/forks/DeeBumG/CVE-2026-108474-POC.svg)
 
 ## CVE-2026-108391
+> Mobile Next is an MCP server for mobile development and automation. Prior to 0.0.51, starting mobile-mcp in SSE mode using --port causes app.listen(port, callback) to bind to 0.0.0.0 without authentication or access controls while the log indicates localhost. An attacker on the same network can invoke the unauthenticated /mcp endpoints to access attached mobile devices, including capturing screenshots, installing apps, injecting keystrokes, and opening URLs. The default stdio transport is not af
 
 - [https://github.com/googlesky/CVE-2026-108391](https://github.com/googlesky/CVE-2026-108391) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-108391.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-108391.svg)
 
@@ -18004,10 +18005,12 @@ This issue affects all versions of WordPress. Version 7.0.4 has been released, c
 - [https://github.com/googlesky/CVE-2026-64855](https://github.com/googlesky/CVE-2026-64855) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-64855.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-64855.svg)
 
 ## CVE-2026-64854
+> Versity Gateway is an S3 object storage server for filesystems. Prior to 1.7.0, when LDAP IAM is configured through --iam-ldap-*, LdapIAMService.buildSearchFilter() in auth/iam_ldap.go interpolates an unescaped access-key ID into an LDAP filter before the request signature is verified. Presigned URL X-Amz-Credential and browser POST x-amz-credential values can inject filter syntax; the Authorization header path limits full sub-filter injection but permits wildcard enumeration. The different Inva
 
 - [https://github.com/googlesky/CVE-2026-64854](https://github.com/googlesky/CVE-2026-64854) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-64854.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-64854.svg)
 
 ## CVE-2026-64853
+> Versity Gateway is an S3 object storage server for filesystems. Prior to 1.7.0, the CopyObject and UploadPartCopy operations parse the X-Amz-Copy-Source header differently during validation and in the POSIX and ScoutFS backends. utils.ValidateCopySource decodes the header before splitting the ?versionId= suffix, while backend.ParseCopySource splits before decoding; an encoded separator can therefore make IsObjectNameValid validate a different key from the key used to construct the filesystem pat
 
 - [https://github.com/googlesky/CVE-2026-64853](https://github.com/googlesky/CVE-2026-64853) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-64853.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-64853.svg)
 
@@ -24148,6 +24151,8 @@ Users are recommended to upgrade to version 4.21.0, which fixes the issue. If us
 - [https://github.com/0xBlackash/CVE-2026-43786](https://github.com/0xBlackash/CVE-2026-43786) : ![starts](https://img.shields.io/github/stars/0xBlackash/CVE-2026-43786.svg) ![forks](https://img.shields.io/github/forks/0xBlackash/CVE-2026-43786.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-43786](https://github.com/ashrafzaryouh/CVE-2026-43786) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-43786.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-43786.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-43786](https://github.com/achrafzaryouh/CVE-2026-43786) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-43786.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-43786.svg)
 
 ## CVE-2026-43783
  A race condition was addressed with improved locking. This issue is fixed in macOS Tahoe 26.6. A malicious app may be able to gain root privileges.
@@ -46213,6 +46218,8 @@ Users of the artifact org.apache.commons:commons-beanutils2
  Invision Community 5.0.0 before 5.0.7 allows remote code execution via crafted template strings to themeeditor.php. The issue lies within the themeeditor controller (file: /applications/core/modules/front/system/themeeditor.php), where a protected method named customCss can be invoked by unauthenticated users. This method passes the value of the content parameter to the Theme::makeProcessFunction() method; hence it is evaluated by the template engine. Accordingly, this can be exploited by unauthenticated attackers to inject and execute arbitrary PHP code by providing crafted template strings.
 
 - [https://github.com/Web3-Serializer/CVE-2025-47916](https://github.com/Web3-Serializer/CVE-2025-47916) : ![starts](https://img.shields.io/github/stars/Web3-Serializer/CVE-2025-47916.svg) ![forks](https://img.shields.io/github/forks/Web3-Serializer/CVE-2025-47916.svg)
+
+- [https://github.com/mrserializer/CVE-2025-47916](https://github.com/mrserializer/CVE-2025-47916) : ![starts](https://img.shields.io/github/stars/mrserializer/CVE-2025-47916.svg) ![forks](https://img.shields.io/github/forks/mrserializer/CVE-2025-47916.svg)
 
 ## CVE-2025-47827
  In IGEL OS before 11, Secure Boot can be bypassed because the igel-flash-driver module improperly verifies a cryptographic signature. Ultimately, a crafted root filesystem can be mounted from an unverified SquashFS image.

@@ -44,6 +44,10 @@
 
 - [https://github.com/achrafzaryouh/CVE-2025-31161](https://github.com/achrafzaryouh/CVE-2025-31161) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2025-31161.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2025-31161.svg)
 
+## CVE-2025-47916
+
+- [https://github.com/mrserializer/CVE-2025-47916](https://github.com/mrserializer/CVE-2025-47916) : ![starts](https://img.shields.io/github/stars/mrserializer/CVE-2025-47916.svg) ![forks](https://img.shields.io/github/forks/mrserializer/CVE-2025-47916.svg)
+
 ## CVE-2026-101767
 
 - [https://github.com/achrafzaryouh/CVE-2026-101767](https://github.com/achrafzaryouh/CVE-2026-101767) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-101767.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-101767.svg)
@@ -206,6 +210,11 @@ frag descriptors, but that helper only carries over gso_{size,segs,
 type} and never 
 
 - [https://github.com/nu11thing/px4tmproot](https://github.com/nu11thing/px4tmproot) : ![starts](https://img.shields.io/github/stars/nu11thing/px4tmproot.svg) ![forks](https://img.shields.io/github/forks/nu11thing/px4tmproot.svg)
+
+## CVE-2026-43786
+> This issue was addressed with additional entitlement checks. This issue is fixed in macOS Golden Gate 27, macOS Sequoia 15.8, macOS Tahoe 26.7. An app may be able to gain root privileges.
+
+- [https://github.com/achrafzaryouh/CVE-2026-43786](https://github.com/achrafzaryouh/CVE-2026-43786) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-43786.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-43786.svg)
 
 ## CVE-2026-50751
 

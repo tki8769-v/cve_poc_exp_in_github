@@ -9611,6 +9611,7 @@ When the Telegram bot token was configured on the camel-telegram component, the 
 - [https://github.com/DeeBumG/CVE-2026-108474-POC](https://github.com/DeeBumG/CVE-2026-108474-POC) : ![starts](https://img.shields.io/github/stars/DeeBumG/CVE-2026-108474-POC.svg) ![forks](https://img.shields.io/github/forks/DeeBumG/CVE-2026-108474-POC.svg)
 
 ## CVE-2026-108391
+> Mobile Next is an MCP server for mobile development and automation. Prior to 0.0.51, starting mobile-mcp in SSE mode using --port causes app.listen(port, callback) to bind to 0.0.0.0 without authentication or access controls while the log indicates localhost. An attacker on the same network can invoke the unauthenticated /mcp endpoints to access attached mobile devices, including capturing screenshots, installing apps, injecting keystrokes, and opening URLs. The default stdio transport is not af
 
 - [https://github.com/googlesky/CVE-2026-108391](https://github.com/googlesky/CVE-2026-108391) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-108391.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-108391.svg)
 
@@ -18003,10 +18004,12 @@ This issue affects all versions of WordPress. Version 7.0.4 has been released, c
 - [https://github.com/googlesky/CVE-2026-64855](https://github.com/googlesky/CVE-2026-64855) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-64855.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-64855.svg)
 
 ## CVE-2026-64854
+> Versity Gateway is an S3 object storage server for filesystems. Prior to 1.7.0, when LDAP IAM is configured through --iam-ldap-*, LdapIAMService.buildSearchFilter() in auth/iam_ldap.go interpolates an unescaped access-key ID into an LDAP filter before the request signature is verified. Presigned URL X-Amz-Credential and browser POST x-amz-credential values can inject filter syntax; the Authorization header path limits full sub-filter injection but permits wildcard enumeration. The different Inva
 
 - [https://github.com/googlesky/CVE-2026-64854](https://github.com/googlesky/CVE-2026-64854) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-64854.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-64854.svg)
 
 ## CVE-2026-64853
+> Versity Gateway is an S3 object storage server for filesystems. Prior to 1.7.0, the CopyObject and UploadPartCopy operations parse the X-Amz-Copy-Source header differently during validation and in the POSIX and ScoutFS backends. utils.ValidateCopySource decodes the header before splitting the ?versionId= suffix, while backend.ParseCopySource splits before decoding; an encoded separator can therefore make IsObjectNameValid validate a different key from the key used to construct the filesystem pat
 
 - [https://github.com/googlesky/CVE-2026-64853](https://github.com/googlesky/CVE-2026-64853) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-64853.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-64853.svg)
 
@@ -24147,6 +24150,8 @@ Users are recommended to upgrade to version 4.21.0, which fixes the issue. If us
 - [https://github.com/0xBlackash/CVE-2026-43786](https://github.com/0xBlackash/CVE-2026-43786) : ![starts](https://img.shields.io/github/stars/0xBlackash/CVE-2026-43786.svg) ![forks](https://img.shields.io/github/forks/0xBlackash/CVE-2026-43786.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-43786](https://github.com/ashrafzaryouh/CVE-2026-43786) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-43786.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-43786.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-43786](https://github.com/achrafzaryouh/CVE-2026-43786) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-43786.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-43786.svg)
 
 ## CVE-2026-43783
  A race condition was addressed with improved locking. This issue is fixed in macOS Tahoe 26.6. A malicious app may be able to gain root privileges.
