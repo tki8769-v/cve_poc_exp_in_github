@@ -2,7 +2,7 @@
   "continuity_gap": true,
   "continuity_gap_below": "cve_2026-11-26_2200Z",
   "floor_tag": "cve_2026-09-24_0700Z",
-  "last_tag": "cve_2026-12-07_2300Z",
+  "last_tag": "cve_2026-12-07_at_end_of_day",
   "processed_assets": [
     582282986,
     582376385,
@@ -1768,6 +1768,7 @@
     847228197,
     847435785,
     847632677,
-    847838394
+    847838394,
+    848022688
   ]
 }

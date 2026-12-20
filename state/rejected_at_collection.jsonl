@@ -5488,3 +5488,11 @@
 {"cve_id": "CVE-2021-4090", "reason": "prefix_conflict_evidenced", "ts": "2026-12-19T21:03:22Z", "url": "https://github.com/vulnz/CVE-2021-40903", "url_ids": ["CVE-2021-40903"]}
 {"cve_id": "CVE-2020-1066", "reason": "prefix_conflict_evidenced", "ts": "2026-12-19T21:06:16Z", "url": "https://github.com/spaceraccoon/CVE-2020-10665", "url_ids": ["CVE-2020-10665"]}
 {"cve_id": "CVE-2019-1759", "reason": "prefix_conflict_evidenced", "ts": "2026-12-19T21:26:17Z", "url": "https://github.com/pquerna/poc-dsa-verify-CVE-2019-17596", "url_ids": ["CVE-2019-17596"]}
+{"cve_id": "CVE-2026-11854", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:11:10Z", "url": "https://github.com/googlesky/CVE-2026-118547", "url_ids": ["CVE-2026-118547"]}
+{"cve_id": "CVE-2026-1269", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:12:22Z", "url": "https://github.com/LLCForge/CVE-2026-126967", "url_ids": ["CVE-2026-126967"]}
+{"cve_id": "CVE-2026-1269", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:12:22Z", "url": "https://github.com/cveForge/CVE-2026-126967", "url_ids": ["CVE-2026-126967"]}
+{"cve_id": "CVE-2026-1269", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:12:22Z", "url": "https://github.com/LLCForge/CVE-2026-126978", "url_ids": ["CVE-2026-126978"]}
+{"cve_id": "CVE-2026-1269", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:12:22Z", "url": "https://github.com/cveForge/CVE-2026-126978", "url_ids": ["CVE-2026-126978"]}
+{"cve_id": "CVE-2026-1269", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:12:22Z", "url": "https://github.com/googlesky/CVE-2026-126937", "url_ids": ["CVE-2026-126937"]}
+{"cve_id": "CVE-2026-1269", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:12:22Z", "url": "https://github.com/abraxas/CVE-2026-126919-mimehandler-postmessage-uaf", "url_ids": ["CVE-2026-126919"]}
+{"cve_id": "CVE-2021-2173", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:13:24Z", "url": "https://github.com/minanagehsalalma/cve-2021-21735-zte-zxhn-h168n-admin-compromise", "url_ids": ["CVE-2021-21735"]}

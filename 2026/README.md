@@ -68,6 +68,10 @@
 
 - [https://github.com/googlesky/CVE-2026-152762](https://github.com/googlesky/CVE-2026-152762) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-152762.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-152762.svg)
 
+## CVE-2026-152654
+
+- [https://github.com/0x45dd/CVE-2026-152654](https://github.com/0x45dd/CVE-2026-152654) : ![starts](https://img.shields.io/github/stars/0x45dd/CVE-2026-152654.svg) ![forks](https://img.shields.io/github/forks/0x45dd/CVE-2026-152654.svg)
+
 ## CVE-2026-152634
 
 - [https://github.com/elmatador27/cve-2026-152634-orbit-mcp-check](https://github.com/elmatador27/cve-2026-152634-orbit-mcp-check) : ![starts](https://img.shields.io/github/stars/elmatador27/cve-2026-152634-orbit-mcp-check.svg) ![forks](https://img.shields.io/github/forks/elmatador27/cve-2026-152634-orbit-mcp-check.svg)
@@ -369,6 +373,8 @@
 
 - [https://github.com/gagaltotal/CVE-2026-145930-poc](https://github.com/gagaltotal/CVE-2026-145930-poc) : ![starts](https://img.shields.io/github/stars/gagaltotal/CVE-2026-145930-poc.svg) ![forks](https://img.shields.io/github/forks/gagaltotal/CVE-2026-145930-poc.svg)
 
+- [https://github.com/leon1006965/PuraRoot](https://github.com/leon1006965/PuraRoot) : ![starts](https://img.shields.io/github/stars/leon1006965/PuraRoot.svg) ![forks](https://img.shields.io/github/forks/leon1006965/PuraRoot.svg)
+
 ## CVE-2026-145824
 > Red Star OS 3.0 contains a privilege escalation vulnerability in securityd, which listens on a world-writable Unix socket without checking callers. Local users can send an ExecuteWithPrivileges message naming a controlled script that the daemon executes as root.
 
@@ -554,6 +560,8 @@
 - [https://github.com/scriptssniper/CVE-2026-143945](https://github.com/scriptssniper/CVE-2026-143945) : ![starts](https://img.shields.io/github/stars/scriptssniper/CVE-2026-143945.svg) ![forks](https://img.shields.io/github/forks/scriptssniper/CVE-2026-143945.svg)
 
 - [https://github.com/dringrayson/cve-2026-143945](https://github.com/dringrayson/cve-2026-143945) : ![starts](https://img.shields.io/github/stars/dringrayson/cve-2026-143945.svg) ![forks](https://img.shields.io/github/forks/dringrayson/cve-2026-143945.svg)
+
+- [https://github.com/olise-j/CVE-2026-143945-poc](https://github.com/olise-j/CVE-2026-143945-poc) : ![starts](https://img.shields.io/github/stars/olise-j/CVE-2026-143945-poc.svg) ![forks](https://img.shields.io/github/forks/olise-j/CVE-2026-143945-poc.svg)
 
 ## CVE-2026-143532
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -17714,6 +17722,8 @@ Users are recommended to upgrade to version 4.22.0, which fixes the issue. If us
 
 - [https://github.com/theopaid/CVE-2026-66748-Camaleon-CMS---Authenticated-RCE-via-select_eval-Custom-Field](https://github.com/theopaid/CVE-2026-66748-Camaleon-CMS---Authenticated-RCE-via-select_eval-Custom-Field) : ![starts](https://img.shields.io/github/stars/theopaid/CVE-2026-66748-Camaleon-CMS---Authenticated-RCE-via-select_eval-Custom-Field.svg) ![forks](https://img.shields.io/github/forks/theopaid/CVE-2026-66748-Camaleon-CMS---Authenticated-RCE-via-select_eval-Custom-Field.svg)
 
+- [https://github.com/arielmazor/CVE-2026-66748](https://github.com/arielmazor/CVE-2026-66748) : ![starts](https://img.shields.io/github/stars/arielmazor/CVE-2026-66748.svg) ![forks](https://img.shields.io/github/forks/arielmazor/CVE-2026-66748.svg)
+
 ## CVE-2026-66747
  Zbtlink router firmware ships an embedded remote-control implant, ENDLESSDOORS, present in every published build across the product line. It is the open-source ycsunjane/rctl tool built in as an OpenWrt package (librctl.so), started at boot and run as root under the process name kworker to blend in with the kernel's [kworker/*] threads. It opens no listening port; it phones home over cleartext TCP to a hardcoded command-and-control server (command channel 7000, interactive-shell callback 7001) with no authentication and no transport encryption, re-attempting contact roughly every 35 seconds. Its command handler passes any received string to popen() as uid=0, and a reserved rctlbash command returns an interactive root shell. Because the channel is unauthenticated and cleartext, control is not limited to whoever planted it: any party that answers at the C2 address, occupies the network path (DNS or route hijack), or acquires the hardcoded fallback domain obtains unauthenticated remote code execution as root.
 
@@ -28959,6 +28969,8 @@ This issue affects Elementor Pro: from n/a through 4.2.1.
 - [https://github.com/Jonathan1010/CVE-2026-32475](https://github.com/Jonathan1010/CVE-2026-32475) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-32475.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-32475.svg)
 
 - [https://github.com/iratusnet/rvg-poc](https://github.com/iratusnet/rvg-poc) : ![starts](https://img.shields.io/github/stars/iratusnet/rvg-poc.svg) ![forks](https://img.shields.io/github/forks/iratusnet/rvg-poc.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-32475](https://github.com/achrafzaryouh/CVE-2026-32475) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-32475.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-32475.svg)
 
 ## CVE-2026-32321
  ClipBucket v5 is an open source video sharing platform. An authenticated time-based blind SQL injection vulnerability exists in ClipBucket prior to 5.5.3 #80 within the `actions/ajax.php` endpoint. Due to insufficient input sanitization of the `userid` parameter, an authenticated attacker can execute arbitrary SQL queries, leading to full database disclosure and potential administrative account takeover. Version 5.5.3 #80 fixes the issue.
