@@ -471,6 +471,8 @@ Users are recommended to upgrade to versions Struts 2.5.33 or Struts 6.3.0.2 or 
 
 - [https://github.com/MKIRAHMET/CVE-2023-50164-HTB-strutted](https://github.com/MKIRAHMET/CVE-2023-50164-HTB-strutted) : ![starts](https://img.shields.io/github/stars/MKIRAHMET/CVE-2023-50164-HTB-strutted.svg) ![forks](https://img.shields.io/github/forks/MKIRAHMET/CVE-2023-50164-HTB-strutted.svg)
 
+- [https://github.com/Mturco3/struts-cve-2023-50164-analysis](https://github.com/Mturco3/struts-cve-2023-50164-analysis) : ![starts](https://img.shields.io/github/stars/Mturco3/struts-cve-2023-50164-analysis.svg) ![forks](https://img.shields.io/github/forks/Mturco3/struts-cve-2023-50164-analysis.svg)
+
 ## CVE-2023-50132
  ** RESERVED ** This candidate has been reserved by an organization or individual that will use it when announcing a new security problem. When the candidate has been publicized, the details for this candidate will be provided.
 
@@ -6048,6 +6050,8 @@ Upgrade deployments to release v2.43.0 or higher to receive a patch. This releas
 - [https://github.com/P4x1s/CVE-2023-29923-Scan](https://github.com/P4x1s/CVE-2023-29923-Scan) : ![starts](https://img.shields.io/github/stars/P4x1s/CVE-2023-29923-Scan.svg) ![forks](https://img.shields.io/github/forks/P4x1s/CVE-2023-29923-Scan.svg)
 
 - [https://github.com/Le1a/CVE-2023-29923](https://github.com/Le1a/CVE-2023-29923) : ![starts](https://img.shields.io/github/stars/Le1a/CVE-2023-29923.svg) ![forks](https://img.shields.io/github/forks/Le1a/CVE-2023-29923.svg)
+
+- [https://github.com/CKevens/CVE-2023-29923-Scan](https://github.com/CKevens/CVE-2023-29923-Scan) : ![starts](https://img.shields.io/github/stars/CKevens/CVE-2023-29923-Scan.svg) ![forks](https://img.shields.io/github/forks/CKevens/CVE-2023-29923-Scan.svg)
 
 ## CVE-2023-29922
  PowerJob V4.3.1 is vulnerable to Incorrect Access Control via the create user/save interface.

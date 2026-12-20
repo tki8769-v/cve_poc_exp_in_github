@@ -17981,3 +17981,9 @@
 {"cve_id": "CVE-2026-43284", "ts": "2026-12-20T15:55:05Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-43284"}
 {"cve_id": "CVE-2026-43284", "ts": "2026-12-20T15:55:05Z", "type": "new_poc", "url": "https://github.com/fthomys/samsung-firmware-analyzer"}
 {"cve_id": "CVE-2023-21768", "ts": "2026-12-20T15:57:00Z", "type": "new_poc", "url": "https://github.com/CKevens/CVE-2023-21768-POC"}
+{"cve_id": "CVE-2026-23744", "ts": "2026-12-20T16:18:02Z", "type": "new_poc", "url": "https://github.com/dua2z3rr/CVE-2026-23744-PoC"}
+{"cve_id": "CVE-2026-143147", "ts": "2026-12-20T16:18:03Z", "type": "new_poc", "url": "https://github.com/tsalulsatou/CVE-2026-143147-PoC-pagecache"}
+{"cve_id": "CVE-2026-143147", "ts": "2026-12-20T16:18:03Z", "type": "new_poc", "url": "https://github.com/tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-2"}
+{"cve_id": "CVE-2023-50164", "ts": "2026-12-20T16:19:00Z", "type": "new_poc", "url": "https://github.com/Mturco3/struts-cve-2023-50164-analysis"}
+{"cve_id": "CVE-2026-29114", "ts": "2026-12-20T16:21:08Z", "type": "new_poc", "url": "https://github.com/bigbodytonka22282/CVE-2026-29114"}
+{"cve_id": "CVE-2023-29923", "ts": "2026-12-20T16:23:15Z", "type": "new_poc", "url": "https://github.com/CKevens/CVE-2023-29923-Scan"}

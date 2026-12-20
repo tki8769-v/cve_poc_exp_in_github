@@ -45,10 +45,18 @@
 
 - [https://github.com/tar1gan/exploit_CVE-2023-27163](https://github.com/tar1gan/exploit_CVE-2023-27163) : ![starts](https://img.shields.io/github/stars/tar1gan/exploit_CVE-2023-27163.svg) ![forks](https://img.shields.io/github/forks/tar1gan/exploit_CVE-2023-27163.svg)
 
+## CVE-2023-29923
+
+- [https://github.com/CKevens/CVE-2023-29923-Scan](https://github.com/CKevens/CVE-2023-29923-Scan) : ![starts](https://img.shields.io/github/stars/CKevens/CVE-2023-29923-Scan.svg) ![forks](https://img.shields.io/github/forks/CKevens/CVE-2023-29923-Scan.svg)
+
 ## CVE-2023-44487
 > The HTTP/2 protocol allows a denial of service (server resource consumption) because request cancellation can reset many streams quickly, as exploited in the wild in August through October 2023.
 
 - [https://github.com/danieljohnmorris/rattle-h2](https://github.com/danieljohnmorris/rattle-h2) : ![starts](https://img.shields.io/github/stars/danieljohnmorris/rattle-h2.svg) ![forks](https://img.shields.io/github/forks/danieljohnmorris/rattle-h2.svg)
+
+## CVE-2023-50164
+
+- [https://github.com/Mturco3/struts-cve-2023-50164-analysis](https://github.com/Mturco3/struts-cve-2023-50164-analysis) : ![starts](https://img.shields.io/github/stars/Mturco3/struts-cve-2023-50164-analysis.svg) ![forks](https://img.shields.io/github/forks/Mturco3/struts-cve-2023-50164-analysis.svg)
 
 ## CVE-2024-21626
 
@@ -95,6 +103,22 @@
 - [https://github.com/Fiendglerejuvenate/sftynx](https://github.com/Fiendglerejuvenate/sftynx) : ![starts](https://img.shields.io/github/stars/Fiendglerejuvenate/sftynx.svg) ![forks](https://img.shields.io/github/forks/Fiendglerejuvenate/sftynx.svg)
 - [https://github.com/MrDreamReal/NemesIIS-Ultima](https://github.com/MrDreamReal/NemesIIS-Ultima) : ![starts](https://img.shields.io/github/stars/MrDreamReal/NemesIIS-Ultima.svg) ![forks](https://img.shields.io/github/forks/MrDreamReal/NemesIIS-Ultima.svg)
 - [https://github.com/a1ohadance/nemesiis-scanner](https://github.com/a1ohadance/nemesiis-scanner) : ![starts](https://img.shields.io/github/stars/a1ohadance/nemesiis-scanner.svg) ![forks](https://img.shields.io/github/forks/a1ohadance/nemesiis-scanner.svg)
+
+## CVE-2026-143147
+> In the Linux kernel, the following vulnerability has been resolved:
+
+ipv4: keep XFRM headers out of corked skb lengths
+
+__ip_append_data() allocates space for dst.header_len in the first skb,
+but includes that space in skb-&gt;len until __ip_make_skb() pulls it.
+Fragment accounting uses an MTU that already excludes the XFRM headers.
+As a result, the next skb can have a fraggap larger than its capped
+datalen, and skb_copy_and_csum_bits() can overwrite its shared info.
+
+For example, five AH tunnel st
+
+- [https://github.com/tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-2](https://github.com/tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-2) : ![starts](https://img.shields.io/github/stars/tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-2.svg) ![forks](https://img.shields.io/github/forks/tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-2.svg)
+- [https://github.com/tsalulsatou/CVE-2026-143147-PoC-pagecache](https://github.com/tsalulsatou/CVE-2026-143147-PoC-pagecache) : ![starts](https://img.shields.io/github/stars/tsalulsatou/CVE-2026-143147-PoC-pagecache.svg) ![forks](https://img.shields.io/github/forks/tsalulsatou/CVE-2026-143147-PoC-pagecache.svg)
 
 ## CVE-2026-143204
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -174,9 +198,17 @@ Also
 
 - [https://github.com/tyldx/shandong-school-deeplink-jsbridge](https://github.com/tyldx/shandong-school-deeplink-jsbridge) : ![starts](https://img.shields.io/github/stars/tyldx/shandong-school-deeplink-jsbridge.svg) ![forks](https://img.shields.io/github/forks/tyldx/shandong-school-deeplink-jsbridge.svg)
 
+## CVE-2026-23744
+
+- [https://github.com/dua2z3rr/CVE-2026-23744-PoC](https://github.com/dua2z3rr/CVE-2026-23744-PoC) : ![starts](https://img.shields.io/github/stars/dua2z3rr/CVE-2026-23744-PoC.svg) ![forks](https://img.shields.io/github/forks/dua2z3rr/CVE-2026-23744-PoC.svg)
+
 ## CVE-2026-25769
 
 - [https://github.com/achrafzaryouh/CVE-2026-25769](https://github.com/achrafzaryouh/CVE-2026-25769) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-25769.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-25769.svg)
+
+## CVE-2026-29114
+
+- [https://github.com/bigbodytonka22282/CVE-2026-29114](https://github.com/bigbodytonka22282/CVE-2026-29114) : ![starts](https://img.shields.io/github/stars/bigbodytonka22282/CVE-2026-29114.svg) ![forks](https://img.shields.io/github/forks/bigbodytonka22282/CVE-2026-29114.svg)
 
 ## CVE-2026-32475
 
