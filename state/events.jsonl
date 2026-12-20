@@ -17927,3 +17927,10 @@
 {"cve_id": "CVE-2026-143945", "ts": "2026-12-20T00:09:11Z", "type": "new_poc", "url": "https://github.com/olise-j/CVE-2026-143945-poc"}
 {"cve_id": "CVE-2026-145930", "ts": "2026-12-20T00:09:18Z", "type": "new_poc", "url": "https://github.com/leon1006965/PuraRoot"}
 {"cve_id": "CVE-2026-32475", "ts": "2026-12-20T00:17:22Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-32475"}
+{"cve_id": "CVE-2026-114461", "ts": "2026-12-20T00:27:05Z", "type": "new_poc", "url": "https://github.com/shinyColumn/CVE-2026-114461"}
+{"cve_id": "CVE-2026-143204", "ts": "2026-12-20T00:27:23Z", "type": "new_poc", "url": "https://github.com/caodaxian007/uar-419"}
+{"cve_id": "CVE-2026-155970", "ts": "2026-12-20T00:28:32Z", "type": "new_poc", "url": "https://github.com/miguelgonpam/CVE-2026-155970"}
+{"cve_id": "CVE-2026-86950", "ts": "2026-12-20T00:30:11Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-86950"}
+{"cve_id": "CVE-2026-39808", "ts": "2026-12-20T00:37:24Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-39808"}
+{"cve_id": "CVE-2026-142711", "ts": "2026-12-20T00:38:16Z", "type": "new_poc", "url": "https://github.com/Element2023H/USafe-CVE-2026-142711"}
+{"cve_id": "CVE-2026-133113", "ts": "2026-12-20T00:38:18Z", "type": "new_poc", "url": "https://github.com/z3r0s6/CVE-2026-133113"}

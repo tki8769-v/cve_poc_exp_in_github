@@ -5496,3 +5496,6 @@
 {"cve_id": "CVE-2026-1269", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:12:22Z", "url": "https://github.com/googlesky/CVE-2026-126937", "url_ids": ["CVE-2026-126937"]}
 {"cve_id": "CVE-2026-1269", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:12:22Z", "url": "https://github.com/abraxas/CVE-2026-126919-mimehandler-postmessage-uaf", "url_ids": ["CVE-2026-126919"]}
 {"cve_id": "CVE-2021-2173", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:13:24Z", "url": "https://github.com/minanagehsalalma/cve-2021-21735-zte-zxhn-h168n-admin-compromise", "url_ids": ["CVE-2021-21735"]}
+{"cve_id": "CVE-2021-3395", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:29:02Z", "url": "https://github.com/lixiang957/CVE-2021-33959", "url_ids": ["CVE-2021-33959"]}
+{"cve_id": "CVE-2022-2327", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:36:17Z", "url": "https://github.com/7BitsTeam/CVE-2022-23277", "url_ids": ["CVE-2022-23277"]}
+{"cve_id": "CVE-2022-2327", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:36:17Z", "url": "https://github.com/corelight/CVE-2022-23270-PPTP", "url_ids": ["CVE-2022-23270"]}

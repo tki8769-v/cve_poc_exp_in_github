@@ -1,4 +1,37 @@
 # Update 2026-12-20
+## CVE-2026-114461
+
+- [https://github.com/shinyColumn/CVE-2026-114461](https://github.com/shinyColumn/CVE-2026-114461) : ![starts](https://img.shields.io/github/stars/shinyColumn/CVE-2026-114461.svg) ![forks](https://img.shields.io/github/forks/shinyColumn/CVE-2026-114461.svg)
+
+## CVE-2026-133113
+> Gogs through 0.14.4 contains an authorization bypass vulnerability that allows collaborators with write access to push to protected branches by merging pull requests. Because MergePullRequest skips branch protection checks and PullRequest.Merge omits hook environment variables, attackers can merge commits into branches restricted to allowlisted users.
+
+- [https://github.com/z3r0s6/CVE-2026-133113](https://github.com/z3r0s6/CVE-2026-133113) : ![starts](https://img.shields.io/github/stars/z3r0s6/CVE-2026-133113.svg) ![forks](https://img.shields.io/github/forks/z3r0s6/CVE-2026-133113.svg)
+
+## CVE-2026-142711
+> A vulnerability was determined in YouPin898 UURent 3.2.39.232. This impacts an unknown function in the library usafe.sys of the component Minifilter Driver. This manipulation causes improper authentication. The attack is restricted to local execution. The exploit has been publicly disclosed and may be utilized.
+
+- [https://github.com/Element2023H/USafe-CVE-2026-142711](https://github.com/Element2023H/USafe-CVE-2026-142711) : ![starts](https://img.shields.io/github/stars/Element2023H/USafe-CVE-2026-142711.svg) ![forks](https://img.shields.io/github/forks/Element2023H/USafe-CVE-2026-142711.svg)
+
+## CVE-2026-143204
+> In the Linux kernel, the following vulnerability has been resolved:
+
+tcp: Do not allow buggy transitions between ehash and lhash2.
+
+The following state transitions have long been a playground for
+syzbot, and recently AI joined in, reporting a lot more bugs.
+
+  * listen() + shutdown() + connect()
+  * connect() + connect(AF_UNSPEC) + listen()
+
+All the fix attempts would add more code to the fast path, which
+is not worth it.
+
+Instead of playing whack-a-mole with these edge-case bugs,
+let&#x27;s disallow
+
+- [https://github.com/caodaxian007/uar-419](https://github.com/caodaxian007/uar-419) : ![starts](https://img.shields.io/github/stars/caodaxian007/uar-419.svg) ![forks](https://img.shields.io/github/forks/caodaxian007/uar-419.svg)
+
 ## CVE-2026-143945
 
 - [https://github.com/olise-j/CVE-2026-143945-poc](https://github.com/olise-j/CVE-2026-143945-poc) : ![starts](https://img.shields.io/github/stars/olise-j/CVE-2026-143945-poc.svg) ![forks](https://img.shields.io/github/forks/olise-j/CVE-2026-143945-poc.svg)
@@ -11,11 +44,24 @@
 
 - [https://github.com/0x45dd/CVE-2026-152654](https://github.com/0x45dd/CVE-2026-152654) : ![starts](https://img.shields.io/github/stars/0x45dd/CVE-2026-152654.svg) ![forks](https://img.shields.io/github/forks/0x45dd/CVE-2026-152654.svg)
 
+## CVE-2026-155970
+
+- [https://github.com/miguelgonpam/CVE-2026-155970](https://github.com/miguelgonpam/CVE-2026-155970) : ![starts](https://img.shields.io/github/stars/miguelgonpam/CVE-2026-155970.svg) ![forks](https://img.shields.io/github/forks/miguelgonpam/CVE-2026-155970.svg)
+
 ## CVE-2026-32475
 
 - [https://github.com/achrafzaryouh/CVE-2026-32475](https://github.com/achrafzaryouh/CVE-2026-32475) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-32475.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-32475.svg)
+
+## CVE-2026-39808
+
+- [https://github.com/achrafzaryouh/CVE-2026-39808](https://github.com/achrafzaryouh/CVE-2026-39808) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-39808.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-39808.svg)
 
 ## CVE-2026-66748
 > Camaleon CMS versions 2.1.1 through 2.9.1 contains an authenticated remote code execution vulnerability that allows users with custom_fields manage permission to execute arbitrary Ruby code by supplying a malicious expression through the select_eval custom field type. Attackers can store an attacker-controlled Ruby expression in the field options command parameter, which is evaluated via instance_eval within an ERB view whenever a post edit page is rendered, achieving server-side code execution 
 
 - [https://github.com/arielmazor/CVE-2026-66748](https://github.com/arielmazor/CVE-2026-66748) : ![starts](https://img.shields.io/github/stars/arielmazor/CVE-2026-66748.svg) ![forks](https://img.shields.io/github/forks/arielmazor/CVE-2026-66748.svg)
+
+## CVE-2026-86950
+> An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 18.7.11 and iPadOS 18.7.11, iOS 26.7.1 and iPadOS 26.7.1, macOS Sequoia 15.8.1, macOS Tahoe 26.7.1. Processing a maliciously crafted file may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.
+
+- [https://github.com/achrafzaryouh/CVE-2026-86950](https://github.com/achrafzaryouh/CVE-2026-86950) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-86950.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-86950.svg)
