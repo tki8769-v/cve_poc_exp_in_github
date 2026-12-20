@@ -172,6 +172,10 @@
 
 - [https://github.com/googlesky/CVE-2026-150239](https://github.com/googlesky/CVE-2026-150239) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-150239.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-150239.svg)
 
+## CVE-2026-150238
+
+- [https://github.com/ManoelVictorD/pasta-sem-fuga-mcp](https://github.com/ManoelVictorD/pasta-sem-fuga-mcp) : ![starts](https://img.shields.io/github/stars/ManoelVictorD/pasta-sem-fuga-mcp.svg) ![forks](https://img.shields.io/github/forks/ManoelVictorD/pasta-sem-fuga-mcp.svg)
+
 ## CVE-2026-150232
 
 - [https://github.com/elmatador27/cve-2026-150232-context-mode-check](https://github.com/elmatador27/cve-2026-150232-context-mode-check) : ![starts](https://img.shields.io/github/stars/elmatador27/cve-2026-150232-context-mode-check.svg) ![forks](https://img.shields.io/github/forks/elmatador27/cve-2026-150232-context-mode-check.svg)
@@ -309,6 +313,11 @@
 - [https://github.com/googlesky/CVE-2026-147453](https://github.com/googlesky/CVE-2026-147453) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-147453.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-147453.svg)
 
 ## CVE-2026-147017
+> MISP feed event fetching trusted the protection flag supplied by the incoming feed copy rather than the state of the locally stored event. When a feed delivered an event copy marked as unprotected, the signature check was skipped even if the corresponding local event was protected, allowing the local event to be rewritten and left unprotected without any cryptographic validation.
+
+Preconditions:
+- A feed is configured and fetches events that correspond to locally protected events
+- The feed sour
 
 - [https://github.com/mbanyamer/CVE-2026-147017-MISP-Protected-Event-Integrity-Bypass-via-Feed](https://github.com/mbanyamer/CVE-2026-147017-MISP-Protected-Event-Integrity-Bypass-via-Feed) : ![starts](https://img.shields.io/github/stars/mbanyamer/CVE-2026-147017-MISP-Protected-Event-Integrity-Bypass-via-Feed.svg) ![forks](https://img.shields.io/github/forks/mbanyamer/CVE-2026-147017-MISP-Protected-Event-Integrity-Bypass-via-Feed.svg)
 
@@ -378,6 +387,8 @@
 - [https://github.com/gagaltotal/CVE-2026-145930-poc](https://github.com/gagaltotal/CVE-2026-145930-poc) : ![starts](https://img.shields.io/github/stars/gagaltotal/CVE-2026-145930-poc.svg) ![forks](https://img.shields.io/github/forks/gagaltotal/CVE-2026-145930-poc.svg)
 
 - [https://github.com/leon1006965/PuraRoot](https://github.com/leon1006965/PuraRoot) : ![starts](https://img.shields.io/github/stars/leon1006965/PuraRoot.svg) ![forks](https://img.shields.io/github/forks/leon1006965/PuraRoot.svg)
+
+- [https://github.com/Cubiaa/CVE-2026-145930-go](https://github.com/Cubiaa/CVE-2026-145930-go) : ![starts](https://img.shields.io/github/stars/Cubiaa/CVE-2026-145930-go.svg) ![forks](https://img.shields.io/github/forks/Cubiaa/CVE-2026-145930-go.svg)
 
 ## CVE-2026-145824
 > Red Star OS 3.0 contains a privilege escalation vulnerability in securityd, which listens on a world-writable Unix socket without checking callers. Local users can send an ExecuteWithPrivileges message naming a controlled script that the daemon executes as root.
@@ -1228,6 +1239,10 @@ For example, five AH tunnel st
 - [https://github.com/rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH](https://github.com/rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH) : ![starts](https://img.shields.io/github/stars/rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH.svg) ![forks](https://img.shields.io/github/forks/rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH.svg)
 
 - [https://github.com/Thorarin/RotateMachineKeys](https://github.com/Thorarin/RotateMachineKeys) : ![starts](https://img.shields.io/github/stars/Thorarin/RotateMachineKeys.svg) ![forks](https://img.shields.io/github/forks/Thorarin/RotateMachineKeys.svg)
+
+- [https://github.com/Fiendglerejuvenate/sftynx](https://github.com/Fiendglerejuvenate/sftynx) : ![starts](https://img.shields.io/github/stars/Fiendglerejuvenate/sftynx.svg) ![forks](https://img.shields.io/github/forks/Fiendglerejuvenate/sftynx.svg)
+
+- [https://github.com/MrDreamReal/NemesIIS-Ultima](https://github.com/MrDreamReal/NemesIIS-Ultima) : ![starts](https://img.shields.io/github/stars/MrDreamReal/NemesIIS-Ultima.svg) ![forks](https://img.shields.io/github/forks/MrDreamReal/NemesIIS-Ultima.svg)
 
 ## CVE-2026-142711
 > A vulnerability was determined in YouPin898 UURent 3.2.39.232. This impacts an unknown function in the library usafe.sys of the component Minifilter Driver. This manipulation causes improper authentication. The attack is restricted to local execution. The exploit has been publicly disclosed and may be utilized.
@@ -3339,6 +3354,10 @@ To remediate this issue, users should upgrade to version 2.9.5 or later.
 
 - [https://github.com/cveForge/CVE-2026-133168](https://github.com/cveForge/CVE-2026-133168) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-133168.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-133168.svg)
 
+## CVE-2026-133146
+
+- [https://github.com/foxcornlab/pingam-scanner](https://github.com/foxcornlab/pingam-scanner) : ![starts](https://img.shields.io/github/stars/foxcornlab/pingam-scanner.svg) ![forks](https://img.shields.io/github/forks/foxcornlab/pingam-scanner.svg)
+
 ## CVE-2026-133117
 > WebToffee Product Feed before 2.4.4 for WordPress contains a use of hard-coded cryptographic key vulnerability that allows unauthenticated attackers to bypass the URL-cron signature check by computing a valid hash using the publicly known constant salt embedded in the plugin source. Attackers can send forged GET requests with attacker-controlled parameters to the unauthenticated init-hooked endpoint to repeatedly trigger product-feed generation, causing CPU/database resource exhaustion and overw
 
@@ -4308,6 +4327,8 @@ The HTTP and FTP stream wrappers recognise URL schemes case-insensitively, but e
 - [https://github.com/Dancan254/keycloak-cve-2026-127227](https://github.com/Dancan254/keycloak-cve-2026-127227) : ![starts](https://img.shields.io/github/stars/Dancan254/keycloak-cve-2026-127227.svg) ![forks](https://img.shields.io/github/forks/Dancan254/keycloak-cve-2026-127227.svg)
 
 - [https://github.com/techdevfun/brokerreach](https://github.com/techdevfun/brokerreach) : ![starts](https://img.shields.io/github/stars/techdevfun/brokerreach.svg) ![forks](https://img.shields.io/github/forks/techdevfun/brokerreach.svg)
+
+- [https://github.com/BlackHatExploitation/CVE-2026-127227](https://github.com/BlackHatExploitation/CVE-2026-127227) : ![starts](https://img.shields.io/github/stars/BlackHatExploitation/CVE-2026-127227.svg) ![forks](https://img.shields.io/github/forks/BlackHatExploitation/CVE-2026-127227.svg)
 
 ## CVE-2026-127224
 > GFI HelpDesk before 4.99.13 contains an SQL injection vulnerability in the archiver export feature that allows authenticated attackers with administrator privileges to execute arbitrary SQL queries by supplying crafted itemid[] array values to /admin/index.php?/archiver/Manager/ExportAll. The Controller_Manager.ExportAll() method joins the itemid values with implode() and GetWhere() concatenates them into an IN() clause without sanitization or parameterization, and DumpTables() executes the resu
@@ -11472,6 +11493,8 @@ dereferences the freed pointer, leading to a Use-Afte
 - [https://github.com/cv-superding/stepx-neo-temp-root](https://github.com/cv-superding/stepx-neo-temp-root) : ![starts](https://img.shields.io/github/stars/cv-superding/stepx-neo-temp-root.svg) ![forks](https://img.shields.io/github/forks/cv-superding/stepx-neo-temp-root.svg)
 
 - [https://github.com/mense/S24U-99491-RootTimer](https://github.com/mense/S24U-99491-RootTimer) : ![starts](https://img.shields.io/github/stars/mense/S24U-99491-RootTimer.svg) ![forks](https://img.shields.io/github/forks/mense/S24U-99491-RootTimer.svg)
+
+- [https://github.com/aeroheaven/cve-2026-99491-kernel-elevate](https://github.com/aeroheaven/cve-2026-99491-kernel-elevate) : ![starts](https://img.shields.io/github/stars/aeroheaven/cve-2026-99491-kernel-elevate.svg) ![forks](https://img.shields.io/github/forks/aeroheaven/cve-2026-99491-kernel-elevate.svg)
 
 ## CVE-2026-99490
 > In the Linux kernel, the following vulnerability has been resolved:

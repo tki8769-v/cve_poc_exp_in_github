@@ -1105,6 +1105,8 @@ We recommend upgrading past commit   https://www.google.com/url  https://github
 
 - [https://github.com/ArthurHendrich/CVE-2022-42475-POC](https://github.com/ArthurHendrich/CVE-2022-42475-POC) : ![starts](https://img.shields.io/github/stars/ArthurHendrich/CVE-2022-42475-POC.svg) ![forks](https://img.shields.io/github/forks/ArthurHendrich/CVE-2022-42475-POC.svg)
 
+- [https://github.com/CKevens/CVE-2022-42475-RCE-POC](https://github.com/CKevens/CVE-2022-42475-RCE-POC) : ![starts](https://img.shields.io/github/stars/CKevens/CVE-2022-42475-RCE-POC.svg) ![forks](https://img.shields.io/github/forks/CKevens/CVE-2022-42475-RCE-POC.svg)
+
 ## CVE-2022-42248
  QlikView 12.60.2 was discovered to contain a stored cross-site scripting (XSS) vulnerability in the QvsViewClient functionality.
 

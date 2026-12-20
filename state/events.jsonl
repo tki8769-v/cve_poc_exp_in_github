@@ -17936,3 +17936,12 @@
 {"cve_id": "CVE-2026-133113", "ts": "2026-12-20T00:38:18Z", "type": "new_poc", "url": "https://github.com/z3r0s6/CVE-2026-133113"}
 {"cve_id": "CVE-2026-25769", "ts": "2026-12-20T00:48:45Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-25769"}
 {"cve_id": "CVE-2024-21626", "ts": "2026-12-20T00:53:43Z", "type": "new_poc", "url": "https://github.com/nbasara003/leakyvessels_reproduction_mitigation"}
+{"cve_id": "CVE-2026-127227", "ts": "2026-12-20T06:23:37Z", "type": "new_poc", "url": "https://github.com/BlackHatExploitation/CVE-2026-127227"}
+{"cve_id": "CVE-2026-145930", "ts": "2026-12-20T06:23:38Z", "type": "new_poc", "url": "https://github.com/Cubiaa/CVE-2026-145930-go"}
+{"cve_id": "CVE-2026-99491", "ts": "2026-12-20T06:23:38Z", "type": "new_poc", "url": "https://github.com/aeroheaven/cve-2026-99491-kernel-elevate"}
+{"cve_id": "CVE-2025-55182", "ts": "2026-12-20T06:23:38Z", "type": "new_poc", "url": "https://github.com/mhdnihan/THM-REACT2SHELL-CVE-2025-55182"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-20T06:23:38Z", "type": "new_poc", "url": "https://github.com/MrDreamReal/NemesIIS-Ultima"}
+{"cve_id": "CVE-2026-150238", "ts": "2026-12-20T06:23:39Z", "type": "new_poc", "url": "https://github.com/ManoelVictorD/pasta-sem-fuga-mcp"}
+{"cve_id": "CVE-2026-133146", "ts": "2026-12-20T06:23:39Z", "type": "new_poc", "url": "https://github.com/foxcornlab/pingam-scanner"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-20T06:23:40Z", "type": "new_poc", "url": "https://github.com/Fiendglerejuvenate/sftynx"}
+{"cve_id": "CVE-2022-42475", "ts": "2026-12-20T06:27:41Z", "type": "new_poc", "url": "https://github.com/CKevens/CVE-2022-42475-RCE-POC"}

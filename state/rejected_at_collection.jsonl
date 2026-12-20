@@ -5510,3 +5510,5 @@
 {"cve_id": "CVE-2026-6307", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:47:30Z", "url": "https://github.com/basesixtythree/B63-POC-CVE-2026-63077", "url_ids": ["CVE-2026-63077"]}
 {"cve_id": "CVE-2026-1277", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:52:48Z", "url": "https://github.com/protonnegativo/CVE-2026-127750", "url_ids": ["CVE-2026-127750"]}
 {"cve_id": "CVE-2026-1296", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:53:36Z", "url": "https://github.com/l0lsec/CVE-2026-12960", "url_ids": ["CVE-2026-12960"]}
+{"cve_id": "CVE-2025-2620", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T06:28:54Z", "url": "https://github.com/A17-ba/CVE-2025-26202-Details", "url_ids": ["CVE-2025-26202"]}
+{"cve_id": "CVE-2025-5182", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T06:30:56Z", "url": "https://github.com/shk-mubashshir/CVE-2025-51820", "url_ids": ["CVE-2025-51820"]}
