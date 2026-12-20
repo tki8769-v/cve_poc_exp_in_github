@@ -1810,6 +1810,11 @@ use after free.
 
 - [https://github.com/Security-AVS/CVE-2019-13633](https://github.com/Security-AVS/CVE-2019-13633) : ![starts](https://img.shields.io/github/stars/Security-AVS/CVE-2019-13633.svg) ![forks](https://img.shields.io/github/forks/Security-AVS/CVE-2019-13633.svg)
 
+## CVE-2019-13627
+> It was discovered that there was a ECDSA timing attack in the libgcrypt20 cryptographic library. Version affected: 1.8.4-5, 1.7.6-2+deb9u3, and 1.6.3-2+deb8u4. Versions fixed: 1.8.5-2 and 1.6.3-2+deb8u7.
+
+- [https://github.com/adilalperenciftci/libgcrypt-minerva-p256](https://github.com/adilalperenciftci/libgcrypt-minerva-p256) : ![starts](https://img.shields.io/github/stars/adilalperenciftci/libgcrypt-minerva-p256.svg) ![forks](https://img.shields.io/github/forks/adilalperenciftci/libgcrypt-minerva-p256.svg)
+
 ## CVE-2019-13574
  In lib/mini_magick/image.rb in MiniMagick before 4.9.4, a fetched remote image filename could cause remote command execution because Image.open input is directly passed to Kernel#open, which accepts a '|' character followed by a command.
 

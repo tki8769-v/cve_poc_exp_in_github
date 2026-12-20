@@ -3263,6 +3263,8 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 
 - [https://github.com/corelight/CVE-2022-30216](https://github.com/corelight/CVE-2022-30216) : ![starts](https://img.shields.io/github/stars/corelight/CVE-2022-30216.svg) ![forks](https://img.shields.io/github/forks/corelight/CVE-2022-30216.svg)
 
+- [https://github.com/y637F9QQ2x/rpc-opnum-range-gap](https://github.com/y637F9QQ2x/rpc-opnum-range-gap) : ![starts](https://img.shields.io/github/stars/y637F9QQ2x/rpc-opnum-range-gap.svg) ![forks](https://img.shields.io/github/forks/y637F9QQ2x/rpc-opnum-range-gap.svg)
+
 ## CVE-2022-30206
  Windows Print Spooler Elevation of Privilege Vulnerability
 

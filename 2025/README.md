@@ -3508,6 +3508,12 @@ Users are recommended to upgrade to version 11.0.11 or later, 10.1.45 or later o
 
 - [https://github.com/r4bbit-r4/directus-preso](https://github.com/r4bbit-r4/directus-preso) : ![starts](https://img.shields.io/github/stars/r4bbit-r4/directus-preso.svg) ![forks](https://img.shields.io/github/forks/r4bbit-r4/directus-preso.svg)
 
+## CVE-2025-55680
+
+- [https://github.com/y637F9QQ2x/double-fetch-userbuffer](https://github.com/y637F9QQ2x/double-fetch-userbuffer) : ![starts](https://img.shields.io/github/stars/y637F9QQ2x/double-fetch-userbuffer.svg) ![forks](https://img.shields.io/github/forks/y637F9QQ2x/double-fetch-userbuffer.svg)
+
+- [https://github.com/y637F9QQ2x/ioctl-amm-pairing](https://github.com/y637F9QQ2x/ioctl-amm-pairing) : ![starts](https://img.shields.io/github/stars/y637F9QQ2x/ioctl-amm-pairing.svg) ![forks](https://img.shields.io/github/forks/y637F9QQ2x/ioctl-amm-pairing.svg)
+
 ## CVE-2025-55668
  Session Fixation vulnerability in Apache Tomcat via rewrite valve.
 
@@ -8436,6 +8442,8 @@ This issue affects Command Center Innovation Release: 11.38.0 to 11.38.20. The v
 - [https://github.com/chenceyang/cve-2025-32463-presentation](https://github.com/chenceyang/cve-2025-32463-presentation) : ![starts](https://img.shields.io/github/stars/chenceyang/cve-2025-32463-presentation.svg) ![forks](https://img.shields.io/github/forks/chenceyang/cve-2025-32463-presentation.svg)
 
 - [https://github.com/2gu2gu/CVE-2025-32463-Chwoot](https://github.com/2gu2gu/CVE-2025-32463-Chwoot) : ![starts](https://img.shields.io/github/stars/2gu2gu/CVE-2025-32463-Chwoot.svg) ![forks](https://img.shields.io/github/forks/2gu2gu/CVE-2025-32463-Chwoot.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2025-32463](https://github.com/achrafzaryouh/CVE-2025-32463) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2025-32463.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2025-32463.svg)
 
 ## CVE-2025-32462
  Sudo before 1.9.17p1, when used with a sudoers file that specifies a host that is neither the current host nor ALL, allows listed users to execute commands on unintended machines.

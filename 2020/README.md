@@ -1542,6 +1542,8 @@
 
 - [https://github.com/xyddnljydd/CVE-2020-17136](https://github.com/xyddnljydd/CVE-2020-17136) : ![starts](https://img.shields.io/github/stars/xyddnljydd/CVE-2020-17136.svg) ![forks](https://img.shields.io/github/forks/xyddnljydd/CVE-2020-17136.svg)
 
+- [https://github.com/y637F9QQ2x/minifilter-forced-access](https://github.com/y637F9QQ2x/minifilter-forced-access) : ![starts](https://img.shields.io/github/stars/y637F9QQ2x/minifilter-forced-access.svg) ![forks](https://img.shields.io/github/forks/y637F9QQ2x/minifilter-forced-access.svg)
+
 ## CVE-2020-17103
  Windows Cloud Files Mini Filter Driver Elevation of Privilege Vulnerability
 

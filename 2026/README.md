@@ -38,6 +38,10 @@
 
 - [https://github.com/googlesky/CVE-2026-155645](https://github.com/googlesky/CVE-2026-155645) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-155645.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-155645.svg)
 
+## CVE-2026-155121
+
+- [https://github.com/dinosn/CVE-2026-155121](https://github.com/dinosn/CVE-2026-155121) : ![starts](https://img.shields.io/github/stars/dinosn/CVE-2026-155121.svg) ![forks](https://img.shields.io/github/forks/dinosn/CVE-2026-155121.svg)
+
 ## CVE-2026-154878
 
 - [https://github.com/fuckth3w0r1d/utfp-poc](https://github.com/fuckth3w0r1d/utfp-poc) : ![starts](https://img.shields.io/github/stars/fuckth3w0r1d/utfp-poc.svg) ![forks](https://img.shields.io/github/forks/fuckth3w0r1d/utfp-poc.svg)
@@ -109,6 +113,8 @@
 - [https://github.com/TheGoauld/php-errdoc-check](https://github.com/TheGoauld/php-errdoc-check) : ![starts](https://img.shields.io/github/stars/TheGoauld/php-errdoc-check.svg) ![forks](https://img.shields.io/github/forks/TheGoauld/php-errdoc-check.svg)
 
 - [https://github.com/CyberTuz/CVE-2026-151113](https://github.com/CyberTuz/CVE-2026-151113) : ![starts](https://img.shields.io/github/stars/CyberTuz/CVE-2026-151113.svg) ![forks](https://img.shields.io/github/forks/CyberTuz/CVE-2026-151113.svg)
+
+- [https://github.com/everythingBlackkk/CVE-2026-151113-POC](https://github.com/everythingBlackkk/CVE-2026-151113-POC) : ![starts](https://img.shields.io/github/stars/everythingBlackkk/CVE-2026-151113-POC.svg) ![forks](https://img.shields.io/github/forks/everythingBlackkk/CVE-2026-151113-POC.svg)
 
 ## CVE-2026-151070
 
@@ -324,6 +330,10 @@ Preconditions:
 - The feed sour
 
 - [https://github.com/mbanyamer/CVE-2026-147017-MISP-Protected-Event-Integrity-Bypass-via-Feed](https://github.com/mbanyamer/CVE-2026-147017-MISP-Protected-Event-Integrity-Bypass-via-Feed) : ![starts](https://img.shields.io/github/stars/mbanyamer/CVE-2026-147017-MISP-Protected-Event-Integrity-Bypass-via-Feed.svg) ![forks](https://img.shields.io/github/forks/mbanyamer/CVE-2026-147017-MISP-Protected-Event-Integrity-Bypass-via-Feed.svg)
+
+## CVE-2026-146888
+
+- [https://github.com/dinosn/CVE-2026-146888](https://github.com/dinosn/CVE-2026-146888) : ![starts](https://img.shields.io/github/stars/dinosn/CVE-2026-146888.svg) ![forks](https://img.shields.io/github/forks/dinosn/CVE-2026-146888.svg)
 
 ## CVE-2026-146825
 > GNU libcdio 0.93 through 2.4.0 contains a NULL pointer dereference vulnerability in udf_ff_traverse() that allows attackers to crash applications via malformed UDF filenames. Attackers can induce users to open a crafted UDF image with an invalid UCS-2BE File Identifier Descriptor filename, causing strcmp() on a NULL psz_name and denial of service.
@@ -628,6 +638,8 @@ Also
 
 - [https://github.com/FuckYourAndroid/UAR-Android-CVE-2026-143466](https://github.com/FuckYourAndroid/UAR-Android-CVE-2026-143466) : ![starts](https://img.shields.io/github/stars/FuckYourAndroid/UAR-Android-CVE-2026-143466.svg) ![forks](https://img.shields.io/github/forks/FuckYourAndroid/UAR-Android-CVE-2026-143466.svg)
 
+- [https://github.com/FuckYourAndroid/CVE-2026-143466](https://github.com/FuckYourAndroid/CVE-2026-143466) : ![starts](https://img.shields.io/github/stars/FuckYourAndroid/CVE-2026-143466.svg) ![forks](https://img.shields.io/github/forks/FuckYourAndroid/CVE-2026-143466.svg)
+
 ## CVE-2026-143382
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -686,6 +698,10 @@ let&#x27;s disallow
 - [https://github.com/Ki123e/143204](https://github.com/Ki123e/143204) : ![starts](https://img.shields.io/github/stars/Ki123e/143204.svg) ![forks](https://img.shields.io/github/forks/Ki123e/143204.svg)
 
 - [https://github.com/caodaxian007/uar-419](https://github.com/caodaxian007/uar-419) : ![starts](https://img.shields.io/github/stars/caodaxian007/uar-419.svg) ![forks](https://img.shields.io/github/forks/caodaxian007/uar-419.svg)
+
+- [https://github.com/AwesomeHyper/CVE-2026-143204](https://github.com/AwesomeHyper/CVE-2026-143204) : ![starts](https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-143204.svg) ![forks](https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-143204.svg)
+
+- [https://github.com/FuckYourAndroid/CVE-2026-143204](https://github.com/FuckYourAndroid/CVE-2026-143204) : ![starts](https://img.shields.io/github/stars/FuckYourAndroid/CVE-2026-143204.svg) ![forks](https://img.shields.io/github/forks/FuckYourAndroid/CVE-2026-143204.svg)
 
 ## CVE-2026-143152
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -1250,6 +1266,8 @@ For example, five AH tunnel st
 - [https://github.com/Fiendglerejuvenate/sftynx](https://github.com/Fiendglerejuvenate/sftynx) : ![starts](https://img.shields.io/github/stars/Fiendglerejuvenate/sftynx.svg) ![forks](https://img.shields.io/github/forks/Fiendglerejuvenate/sftynx.svg)
 
 - [https://github.com/MrDreamReal/NemesIIS-Ultima](https://github.com/MrDreamReal/NemesIIS-Ultima) : ![starts](https://img.shields.io/github/stars/MrDreamReal/NemesIIS-Ultima.svg) ![forks](https://img.shields.io/github/forks/MrDreamReal/NemesIIS-Ultima.svg)
+
+- [https://github.com/a1ohadance/nemesiis-scanner](https://github.com/a1ohadance/nemesiis-scanner) : ![starts](https://img.shields.io/github/stars/a1ohadance/nemesiis-scanner.svg) ![forks](https://img.shields.io/github/forks/a1ohadance/nemesiis-scanner.svg)
 
 ## CVE-2026-142711
 > A vulnerability was determined in YouPin898 UURent 3.2.39.232. This impacts an unknown function in the library usafe.sys of the component Minifilter Driver. This manipulation causes improper authentication. The attack is restricted to local execution. The exploit has been publicly disclosed and may be utilized.
@@ -15453,6 +15471,10 @@ The Camel remote-file consumers poll a directory on a remote server and build th
 
 - [https://github.com/abraxas/CVE-2026-79752](https://github.com/abraxas/CVE-2026-79752) : ![starts](https://img.shields.io/github/stars/abraxas/CVE-2026-79752.svg) ![forks](https://img.shields.io/github/forks/abraxas/CVE-2026-79752.svg)
 
+## CVE-2026-79724
+
+- [https://github.com/zenniskayy2k4/CVE-2026-79724](https://github.com/zenniskayy2k4/CVE-2026-79724) : ![starts](https://img.shields.io/github/stars/zenniskayy2k4/CVE-2026-79724.svg) ![forks](https://img.shields.io/github/forks/zenniskayy2k4/CVE-2026-79724.svg)
+
 ## CVE-2026-79707
 
 - [https://github.com/xqi1337/CVE-2026-79707-Exploitation](https://github.com/xqi1337/CVE-2026-79707-Exploitation) : ![starts](https://img.shields.io/github/stars/xqi1337/CVE-2026-79707-Exploitation.svg) ![forks](https://img.shields.io/github/forks/xqi1337/CVE-2026-79707-Exploitation.svg)
@@ -16319,6 +16341,10 @@ Successful exploitation may allow arbitrary command execution with elevated priv
 > Langchain-Chatchat through 0.3.1.3 exposes a POST /tools/call API endpoint that invokes any registered tool by name without authentication, leaving the always-registered shell tool callable. Remote attackers can send a single request naming the shell tool to execute arbitrary OS commands as the server user (root in the shipped Docker image).
 
 - [https://github.com/Jonathan1010/CVE-2026-75128](https://github.com/Jonathan1010/CVE-2026-75128) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-75128.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-75128.svg)
+
+## CVE-2026-75127
+
+- [https://github.com/IlhomjonR/CVE-2026-75127](https://github.com/IlhomjonR/CVE-2026-75127) : ![starts](https://img.shields.io/github/stars/IlhomjonR/CVE-2026-75127.svg) ![forks](https://img.shields.io/github/forks/IlhomjonR/CVE-2026-75127.svg)
 
 ## CVE-2026-75045
 
@@ -17526,6 +17552,10 @@ removed.
  phpIPAM before 1.8.2 contains an authentication bypass vulnerability in the REST API that allows unauthenticated attackers to gain full API access by exploiting an insecure object cache keying mechanism. The cache is keyed by lookup value alone without including the searched column, enabling an entry written during an app_id lookup to satisfy a subsequent app_code lookup, allowing attackers to use the numeric database row identifier as an API token to read, write, and delete all IP address management records.
 
 - [https://github.com/Hunt-Benito/the-token-was-a-row-number-cve-2026-67602-phpipam-rest-api-authentication-bypass](https://github.com/Hunt-Benito/the-token-was-a-row-number-cve-2026-67602-phpipam-rest-api-authentication-bypass) : ![starts](https://img.shields.io/github/stars/Hunt-Benito/the-token-was-a-row-number-cve-2026-67602-phpipam-rest-api-authentication-bypass.svg) ![forks](https://img.shields.io/github/forks/Hunt-Benito/the-token-was-a-row-number-cve-2026-67602-phpipam-rest-api-authentication-bypass.svg)
+
+## CVE-2026-67601
+
+- [https://github.com/IlhomjonR/CVE-2026-67601](https://github.com/IlhomjonR/CVE-2026-67601) : ![starts](https://img.shields.io/github/stars/IlhomjonR/CVE-2026-67601.svg) ![forks](https://img.shields.io/github/forks/IlhomjonR/CVE-2026-67601.svg)
 
 ## CVE-2026-67599
  ClearOS 7.9 contains an OS command injection vulnerability in the Log Viewer component that allows authenticated attackers to execute arbitrary commands by submitting unsanitized input through the filter parameter, which is interpolated directly into a shell command in File.php. Attackers can inject command substitution payloads into the filter parameter to execute arbitrary commands as the webconfig user, and due to extensive NOPASSWD sudo privileges granted to that user by default, immediately escalate to root.
@@ -19639,6 +19669,10 @@ Users are recommended to upgrade to version 4.22.0, which fixes the issue. If us
 
 - [https://github.com/xiaoqiMikko/jackson-check](https://github.com/xiaoqiMikko/jackson-check) : ![starts](https://img.shields.io/github/stars/xiaoqiMikko/jackson-check.svg) ![forks](https://img.shields.io/github/forks/xiaoqiMikko/jackson-check.svg)
 
+## CVE-2026-59872
+
+- [https://github.com/pr0metheusunbound/basercms-conditions-probe](https://github.com/pr0metheusunbound/basercms-conditions-probe) : ![starts](https://img.shields.io/github/stars/pr0metheusunbound/basercms-conditions-probe.svg) ![forks](https://img.shields.io/github/forks/pr0metheusunbound/basercms-conditions-probe.svg)
+
 ## CVE-2026-59831
 
 - [https://github.com/googlesky/CVE-2026-59831](https://github.com/googlesky/CVE-2026-59831) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-59831.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-59831.svg)
@@ -20902,6 +20936,10 @@ Users are recommended to upgrade to version 11.0.23, 10.1.56 or 9.0.119 which fi
 
 - [https://github.com/araizcorp/MORRIGAN-ADCS](https://github.com/araizcorp/MORRIGAN-ADCS) : ![starts](https://img.shields.io/github/stars/araizcorp/MORRIGAN-ADCS.svg) ![forks](https://img.shields.io/github/forks/araizcorp/MORRIGAN-ADCS.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-54121](https://github.com/achrafzaryouh/CVE-2026-54121) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-54121.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-54121.svg)
+
+- [https://github.com/araizcorp/CVE-2026-54121-MORRIGAN-ADCS](https://github.com/araizcorp/CVE-2026-54121-MORRIGAN-ADCS) : ![starts](https://img.shields.io/github/stars/araizcorp/CVE-2026-54121-MORRIGAN-ADCS.svg) ![forks](https://img.shields.io/github/forks/araizcorp/CVE-2026-54121-MORRIGAN-ADCS.svg)
+
 ## CVE-2026-54107
  Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Win32K allows an authorized attacker to elevate privileges locally.
 
@@ -22013,6 +22051,8 @@ Users are recommended to upgrade to version 1.12.0, which fixes the issue.
 - [https://github.com/eh-amish/Windows-Defender-Security-Auditor-CVE-2026-50656-](https://github.com/eh-amish/Windows-Defender-Security-Auditor-CVE-2026-50656-) : ![starts](https://img.shields.io/github/stars/eh-amish/Windows-Defender-Security-Auditor-CVE-2026-50656-.svg) ![forks](https://img.shields.io/github/forks/eh-amish/Windows-Defender-Security-Auditor-CVE-2026-50656-.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-50656](https://github.com/ashrafzaryouh/CVE-2026-50656) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-50656.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-50656.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-50656](https://github.com/achrafzaryouh/CVE-2026-50656) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-50656.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-50656.svg)
 
 ## CVE-2026-50522
  Deserialization of untrusted data in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network.
@@ -25193,6 +25233,8 @@ remove_waiter() to cure those problems.
 - [https://github.com/heyang1743/JAD-AL80-CVE-2026-43499](https://github.com/heyang1743/JAD-AL80-CVE-2026-43499) : ![starts](https://img.shields.io/github/stars/heyang1743/JAD-AL80-CVE-2026-43499.svg) ![forks](https://img.shields.io/github/forks/heyang1743/JAD-AL80-CVE-2026-43499.svg)
 
 - [https://github.com/molakesizhanfangguangmang/sharp-803sh-temp-root](https://github.com/molakesizhanfangguangmang/sharp-803sh-temp-root) : ![starts](https://img.shields.io/github/stars/molakesizhanfangguangmang/sharp-803sh-temp-root.svg) ![forks](https://img.shields.io/github/forks/molakesizhanfangguangmang/sharp-803sh-temp-root.svg)
+
+- [https://github.com/FatBrother1/k40-kernelsu-repo](https://github.com/FatBrother1/k40-kernelsu-repo) : ![starts](https://img.shields.io/github/stars/FatBrother1/k40-kernelsu-repo.svg) ![forks](https://img.shields.io/github/forks/FatBrother1/k40-kernelsu-repo.svg)
 
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:
@@ -37249,6 +37291,8 @@ This issue impacts MongoDB Server v5.0 versions prior to 5.0.33, v6.0 versions p
 - [https://github.com/0xBlackash/CVE-2026-7574](https://github.com/0xBlackash/CVE-2026-7574) : ![starts](https://img.shields.io/github/stars/0xBlackash/CVE-2026-7574.svg) ![forks](https://img.shields.io/github/forks/0xBlackash/CVE-2026-7574.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-7574](https://github.com/ashrafzaryouh/CVE-2026-7574) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-7574.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-7574.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-7574](https://github.com/achrafzaryouh/CVE-2026-7574) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-7574.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-7574.svg)
 
 ## CVE-2026-7567
  The Temporary Login plugin for WordPress is vulnerable to Authentication Bypass in versions up to and including 1.0.0. This is due to improper input validation in the maybe_login_temporary_user() function, which fails to verify that the 'temp-login-token' GET parameter is a scalar string before processing it. When the parameter is supplied as an array, PHP's empty() check is bypassed and sanitize_key() returns an empty string, which is then passed as the meta_value to get_users(). WordPress ignores an empty meta_value and returns all users matching the meta_key '_temporary_login_token', allowing authentication without a valid token. This makes it possible for unauthenticated attackers to authenticate as any active temporary login user by sending a single crafted GET request.

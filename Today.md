@@ -2,23 +2,67 @@
 ## CVE-2018-1002200
 
 - [https://github.com/johnyProDev/CVE-2018-1002200-Analysis-Detection-Modelling](https://github.com/johnyProDev/CVE-2018-1002200-Analysis-Detection-Modelling) : ![starts](https://img.shields.io/github/stars/johnyProDev/CVE-2018-1002200-Analysis-Detection-Modelling.svg) ![forks](https://img.shields.io/github/forks/johnyProDev/CVE-2018-1002200-Analysis-Detection-Modelling.svg)
+- [https://github.com/johnyProDev/CVE-2018-1002200-Essay](https://github.com/johnyProDev/CVE-2018-1002200-Essay) : ![starts](https://img.shields.io/github/stars/johnyProDev/CVE-2018-1002200-Essay.svg) ![forks](https://img.shields.io/github/forks/johnyProDev/CVE-2018-1002200-Essay.svg)
+
+## CVE-2019-13627
+> It was discovered that there was a ECDSA timing attack in the libgcrypt20 cryptographic library. Version affected: 1.8.4-5, 1.7.6-2+deb9u3, and 1.6.3-2+deb8u4. Versions fixed: 1.8.5-2 and 1.6.3-2+deb8u7.
+
+- [https://github.com/adilalperenciftci/libgcrypt-minerva-p256](https://github.com/adilalperenciftci/libgcrypt-minerva-p256) : ![starts](https://img.shields.io/github/stars/adilalperenciftci/libgcrypt-minerva-p256.svg) ![forks](https://img.shields.io/github/forks/adilalperenciftci/libgcrypt-minerva-p256.svg)
+
+## CVE-2020-17136
+
+- [https://github.com/y637F9QQ2x/minifilter-forced-access](https://github.com/y637F9QQ2x/minifilter-forced-access) : ![starts](https://img.shields.io/github/stars/y637F9QQ2x/minifilter-forced-access.svg) ![forks](https://img.shields.io/github/forks/y637F9QQ2x/minifilter-forced-access.svg)
+
+## CVE-2021-1905
+
+- [https://github.com/kaislate/lg-g7-thinq-root](https://github.com/kaislate/lg-g7-thinq-root) : ![starts](https://img.shields.io/github/stars/kaislate/lg-g7-thinq-root.svg) ![forks](https://img.shields.io/github/forks/kaislate/lg-g7-thinq-root.svg)
+
+## CVE-2021-42278
+
+- [https://github.com/araizcorp/CVE-2021-42278-CVE-2021-42287-FROSTPAC](https://github.com/araizcorp/CVE-2021-42278-CVE-2021-42287-FROSTPAC) : ![starts](https://img.shields.io/github/stars/araizcorp/CVE-2021-42278-CVE-2021-42287-FROSTPAC.svg) ![forks](https://img.shields.io/github/forks/araizcorp/CVE-2021-42278-CVE-2021-42287-FROSTPAC.svg)
+
+## CVE-2021-42287
+
+- [https://github.com/araizcorp/CVE-2021-42278-CVE-2021-42287-FROSTPAC](https://github.com/araizcorp/CVE-2021-42278-CVE-2021-42287-FROSTPAC) : ![starts](https://img.shields.io/github/stars/araizcorp/CVE-2021-42278-CVE-2021-42287-FROSTPAC.svg) ![forks](https://img.shields.io/github/forks/araizcorp/CVE-2021-42278-CVE-2021-42287-FROSTPAC.svg)
 
 ## CVE-2021-42574
 
 - [https://github.com/Kishan-shah12/Personal-Data-Leak-Detector](https://github.com/Kishan-shah12/Personal-Data-Leak-Detector) : ![starts](https://img.shields.io/github/stars/Kishan-shah12/Personal-Data-Leak-Detector.svg) ![forks](https://img.shields.io/github/forks/Kishan-shah12/Personal-Data-Leak-Detector.svg)
 
+## CVE-2022-30216
+
+- [https://github.com/y637F9QQ2x/rpc-opnum-range-gap](https://github.com/y637F9QQ2x/rpc-opnum-range-gap) : ![starts](https://img.shields.io/github/stars/y637F9QQ2x/rpc-opnum-range-gap.svg) ![forks](https://img.shields.io/github/forks/y637F9QQ2x/rpc-opnum-range-gap.svg)
+
 ## CVE-2022-42475
 
 - [https://github.com/CKevens/CVE-2022-42475-RCE-POC](https://github.com/CKevens/CVE-2022-42475-RCE-POC) : ![starts](https://img.shields.io/github/stars/CKevens/CVE-2022-42475-RCE-POC.svg) ![forks](https://img.shields.io/github/forks/CKevens/CVE-2022-42475-RCE-POC.svg)
+
+## CVE-2023-27163
+
+- [https://github.com/tar1gan/exploit_CVE-2023-27163](https://github.com/tar1gan/exploit_CVE-2023-27163) : ![starts](https://img.shields.io/github/stars/tar1gan/exploit_CVE-2023-27163.svg) ![forks](https://img.shields.io/github/forks/tar1gan/exploit_CVE-2023-27163.svg)
+
+## CVE-2023-44487
+> The HTTP/2 protocol allows a denial of service (server resource consumption) because request cancellation can reset many streams quickly, as exploited in the wild in August through October 2023.
+
+- [https://github.com/danieljohnmorris/rattle-h2](https://github.com/danieljohnmorris/rattle-h2) : ![starts](https://img.shields.io/github/stars/danieljohnmorris/rattle-h2.svg) ![forks](https://img.shields.io/github/forks/danieljohnmorris/rattle-h2.svg)
 
 ## CVE-2024-21626
 
 - [https://github.com/nbasara003/leakyvessels_reproduction_mitigation](https://github.com/nbasara003/leakyvessels_reproduction_mitigation) : ![starts](https://img.shields.io/github/stars/nbasara003/leakyvessels_reproduction_mitigation.svg) ![forks](https://img.shields.io/github/forks/nbasara003/leakyvessels_reproduction_mitigation.svg)
 
+## CVE-2025-32463
+
+- [https://github.com/achrafzaryouh/CVE-2025-32463](https://github.com/achrafzaryouh/CVE-2025-32463) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2025-32463.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2025-32463.svg)
+
 ## CVE-2025-55182
 > A pre-authentication remote code execution vulnerability exists in React Server Components versions 19.0.0, 19.1.0, 19.1.1, and 19.2.0 including the following packages: react-server-dom-parcel, react-server-dom-turbopack, and react-server-dom-webpack. The vulnerable code unsafely deserializes payloads from HTTP requests to Server Function endpoints.
 
 - [https://github.com/mhdnihan/THM-REACT2SHELL-CVE-2025-55182](https://github.com/mhdnihan/THM-REACT2SHELL-CVE-2025-55182) : ![starts](https://img.shields.io/github/stars/mhdnihan/THM-REACT2SHELL-CVE-2025-55182.svg) ![forks](https://img.shields.io/github/forks/mhdnihan/THM-REACT2SHELL-CVE-2025-55182.svg)
+
+## CVE-2025-55680
+
+- [https://github.com/y637F9QQ2x/double-fetch-userbuffer](https://github.com/y637F9QQ2x/double-fetch-userbuffer) : ![starts](https://img.shields.io/github/stars/y637F9QQ2x/double-fetch-userbuffer.svg) ![forks](https://img.shields.io/github/forks/y637F9QQ2x/double-fetch-userbuffer.svg)
+- [https://github.com/y637F9QQ2x/ioctl-amm-pairing](https://github.com/y637F9QQ2x/ioctl-amm-pairing) : ![starts](https://img.shields.io/github/stars/y637F9QQ2x/ioctl-amm-pairing.svg) ![forks](https://img.shields.io/github/forks/y637F9QQ2x/ioctl-amm-pairing.svg)
 
 ## CVE-2026-114461
 
@@ -46,6 +90,7 @@
 
 - [https://github.com/Fiendglerejuvenate/sftynx](https://github.com/Fiendglerejuvenate/sftynx) : ![starts](https://img.shields.io/github/stars/Fiendglerejuvenate/sftynx.svg) ![forks](https://img.shields.io/github/forks/Fiendglerejuvenate/sftynx.svg)
 - [https://github.com/MrDreamReal/NemesIIS-Ultima](https://github.com/MrDreamReal/NemesIIS-Ultima) : ![starts](https://img.shields.io/github/stars/MrDreamReal/NemesIIS-Ultima.svg) ![forks](https://img.shields.io/github/forks/MrDreamReal/NemesIIS-Ultima.svg)
+- [https://github.com/a1ohadance/nemesiis-scanner](https://github.com/a1ohadance/nemesiis-scanner) : ![starts](https://img.shields.io/github/stars/a1ohadance/nemesiis-scanner.svg) ![forks](https://img.shields.io/github/forks/a1ohadance/nemesiis-scanner.svg)
 
 ## CVE-2026-143204
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -64,6 +109,8 @@ is not worth it.
 Instead of playing whack-a-mole with these edge-case bugs,
 let&#x27;s disallow
 
+- [https://github.com/AwesomeHyper/CVE-2026-143204](https://github.com/AwesomeHyper/CVE-2026-143204) : ![starts](https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-143204.svg) ![forks](https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-143204.svg)
+- [https://github.com/FuckYourAndroid/CVE-2026-143204](https://github.com/FuckYourAndroid/CVE-2026-143204) : ![starts](https://img.shields.io/github/stars/FuckYourAndroid/CVE-2026-143204.svg) ![forks](https://img.shields.io/github/forks/FuckYourAndroid/CVE-2026-143204.svg)
 - [https://github.com/caodaxian007/uar-419](https://github.com/caodaxian007/uar-419) : ![starts](https://img.shields.io/github/stars/caodaxian007/uar-419.svg) ![forks](https://img.shields.io/github/forks/caodaxian007/uar-419.svg)
 
 ## CVE-2026-143466
@@ -83,6 +130,7 @@ notably, systemd&#x27;s socket activation does not use IPV6_ADDRFORM.
 
 Also
 
+- [https://github.com/FuckYourAndroid/CVE-2026-143466](https://github.com/FuckYourAndroid/CVE-2026-143466) : ![starts](https://img.shields.io/github/stars/FuckYourAndroid/CVE-2026-143466.svg) ![forks](https://img.shields.io/github/forks/FuckYourAndroid/CVE-2026-143466.svg)
 - [https://github.com/FuckYourAndroid/UAR-Android-CVE-2026-143466](https://github.com/FuckYourAndroid/UAR-Android-CVE-2026-143466) : ![starts](https://img.shields.io/github/stars/FuckYourAndroid/UAR-Android-CVE-2026-143466.svg) ![forks](https://img.shields.io/github/forks/FuckYourAndroid/UAR-Android-CVE-2026-143466.svg)
 
 ## CVE-2026-143945
@@ -94,13 +142,25 @@ Also
 - [https://github.com/Cubiaa/CVE-2026-145930-go](https://github.com/Cubiaa/CVE-2026-145930-go) : ![starts](https://img.shields.io/github/stars/Cubiaa/CVE-2026-145930-go.svg) ![forks](https://img.shields.io/github/forks/Cubiaa/CVE-2026-145930-go.svg)
 - [https://github.com/leon1006965/PuraRoot](https://github.com/leon1006965/PuraRoot) : ![starts](https://img.shields.io/github/stars/leon1006965/PuraRoot.svg) ![forks](https://img.shields.io/github/forks/leon1006965/PuraRoot.svg)
 
+## CVE-2026-146888
+
+- [https://github.com/dinosn/CVE-2026-146888](https://github.com/dinosn/CVE-2026-146888) : ![starts](https://img.shields.io/github/stars/dinosn/CVE-2026-146888.svg) ![forks](https://img.shields.io/github/forks/dinosn/CVE-2026-146888.svg)
+
 ## CVE-2026-150238
 
 - [https://github.com/ManoelVictorD/pasta-sem-fuga-mcp](https://github.com/ManoelVictorD/pasta-sem-fuga-mcp) : ![starts](https://img.shields.io/github/stars/ManoelVictorD/pasta-sem-fuga-mcp.svg) ![forks](https://img.shields.io/github/forks/ManoelVictorD/pasta-sem-fuga-mcp.svg)
 
+## CVE-2026-151113
+
+- [https://github.com/everythingBlackkk/CVE-2026-151113-POC](https://github.com/everythingBlackkk/CVE-2026-151113-POC) : ![starts](https://img.shields.io/github/stars/everythingBlackkk/CVE-2026-151113-POC.svg) ![forks](https://img.shields.io/github/forks/everythingBlackkk/CVE-2026-151113-POC.svg)
+
 ## CVE-2026-152654
 
 - [https://github.com/0x45dd/CVE-2026-152654](https://github.com/0x45dd/CVE-2026-152654) : ![starts](https://img.shields.io/github/stars/0x45dd/CVE-2026-152654.svg) ![forks](https://img.shields.io/github/forks/0x45dd/CVE-2026-152654.svg)
+
+## CVE-2026-155121
+
+- [https://github.com/dinosn/CVE-2026-155121](https://github.com/dinosn/CVE-2026-155121) : ![starts](https://img.shields.io/github/stars/dinosn/CVE-2026-155121.svg) ![forks](https://img.shields.io/github/forks/dinosn/CVE-2026-155121.svg)
 
 ## CVE-2026-155970
 
@@ -137,12 +197,42 @@ problems:
 
   1) the rbtree dequeue happens without waiter::task::pi_l
 
+- [https://github.com/FatBrother1/k40-kernelsu-repo](https://github.com/FatBrother1/k40-kernelsu-repo) : ![starts](https://img.shields.io/github/stars/FatBrother1/k40-kernelsu-repo.svg) ![forks](https://img.shields.io/github/forks/FatBrother1/k40-kernelsu-repo.svg)
 - [https://github.com/molakesizhanfangguangmang/sharp-803sh-temp-root](https://github.com/molakesizhanfangguangmang/sharp-803sh-temp-root) : ![starts](https://img.shields.io/github/stars/molakesizhanfangguangmang/sharp-803sh-temp-root.svg) ![forks](https://img.shields.io/github/forks/molakesizhanfangguangmang/sharp-803sh-temp-root.svg)
+
+## CVE-2026-50656
+
+- [https://github.com/achrafzaryouh/CVE-2026-50656](https://github.com/achrafzaryouh/CVE-2026-50656) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-50656.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-50656.svg)
+
+## CVE-2026-54121
+
+- [https://github.com/achrafzaryouh/CVE-2026-54121](https://github.com/achrafzaryouh/CVE-2026-54121) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-54121.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-54121.svg)
+- [https://github.com/araizcorp/CVE-2026-54121-MORRIGAN-ADCS](https://github.com/araizcorp/CVE-2026-54121-MORRIGAN-ADCS) : ![starts](https://img.shields.io/github/stars/araizcorp/CVE-2026-54121-MORRIGAN-ADCS.svg) ![forks](https://img.shields.io/github/forks/araizcorp/CVE-2026-54121-MORRIGAN-ADCS.svg)
+
+## CVE-2026-59872
+
+- [https://github.com/pr0metheusunbound/basercms-conditions-probe](https://github.com/pr0metheusunbound/basercms-conditions-probe) : ![starts](https://img.shields.io/github/stars/pr0metheusunbound/basercms-conditions-probe.svg) ![forks](https://img.shields.io/github/forks/pr0metheusunbound/basercms-conditions-probe.svg)
 
 ## CVE-2026-66748
 > Camaleon CMS versions 2.1.1 through 2.9.1 contains an authenticated remote code execution vulnerability that allows users with custom_fields manage permission to execute arbitrary Ruby code by supplying a malicious expression through the select_eval custom field type. Attackers can store an attacker-controlled Ruby expression in the field options command parameter, which is evaluated via instance_eval within an ERB view whenever a post edit page is rendered, achieving server-side code execution 
 
 - [https://github.com/arielmazor/CVE-2026-66748](https://github.com/arielmazor/CVE-2026-66748) : ![starts](https://img.shields.io/github/stars/arielmazor/CVE-2026-66748.svg) ![forks](https://img.shields.io/github/forks/arielmazor/CVE-2026-66748.svg)
+
+## CVE-2026-67601
+
+- [https://github.com/IlhomjonR/CVE-2026-67601](https://github.com/IlhomjonR/CVE-2026-67601) : ![starts](https://img.shields.io/github/stars/IlhomjonR/CVE-2026-67601.svg) ![forks](https://img.shields.io/github/forks/IlhomjonR/CVE-2026-67601.svg)
+
+## CVE-2026-75127
+
+- [https://github.com/IlhomjonR/CVE-2026-75127](https://github.com/IlhomjonR/CVE-2026-75127) : ![starts](https://img.shields.io/github/stars/IlhomjonR/CVE-2026-75127.svg) ![forks](https://img.shields.io/github/forks/IlhomjonR/CVE-2026-75127.svg)
+
+## CVE-2026-7574
+
+- [https://github.com/achrafzaryouh/CVE-2026-7574](https://github.com/achrafzaryouh/CVE-2026-7574) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-7574.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-7574.svg)
+
+## CVE-2026-79724
+
+- [https://github.com/zenniskayy2k4/CVE-2026-79724](https://github.com/zenniskayy2k4/CVE-2026-79724) : ![starts](https://img.shields.io/github/stars/zenniskayy2k4/CVE-2026-79724.svg) ![forks](https://img.shields.io/github/forks/zenniskayy2k4/CVE-2026-79724.svg)
 
 ## CVE-2026-86950
 > An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 18.7.11 and iPadOS 18.7.11, iOS 26.7.1 and iPadOS 26.7.1, macOS Sequoia 15.8.1, macOS Tahoe 26.7.1. Processing a maliciously crafted file may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.
