@@ -17987,3 +17987,5 @@
 {"cve_id": "CVE-2023-50164", "ts": "2026-12-20T16:19:00Z", "type": "new_poc", "url": "https://github.com/Mturco3/struts-cve-2023-50164-analysis"}
 {"cve_id": "CVE-2026-29114", "ts": "2026-12-20T16:21:08Z", "type": "new_poc", "url": "https://github.com/bigbodytonka22282/CVE-2026-29114"}
 {"cve_id": "CVE-2023-29923", "ts": "2026-12-20T16:23:15Z", "type": "new_poc", "url": "https://github.com/CKevens/CVE-2023-29923-Scan"}
+{"cve_id": "CVE-2026-126326", "ts": "2026-12-20T20:43:32Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-56906", "ts": "2026-12-20T21:01:33Z", "type": "cve_rejected"}

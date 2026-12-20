@@ -298,6 +298,7 @@
 - [https://github.com/YongSheng109/CVE-2026-147791](https://github.com/YongSheng109/CVE-2026-147791) : ![starts](https://img.shields.io/github/stars/YongSheng109/CVE-2026-147791.svg) ![forks](https://img.shields.io/github/forks/YongSheng109/CVE-2026-147791.svg)
 
 ## CVE-2026-147579
+> AIO Sandbox through 1.11.0 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to skip API-key checks because the nginx static-file exemption regex matches $request_uri including the query string. Attackers can append ?x=.json to protected GET endpoints like /v1/file/download and /v1/shell/ws to read arbitrary files and obtain a gem user shell with passwordless sudo to root.
 
 - [https://github.com/numoru-ia/aio-sandbox-gateway-check](https://github.com/numoru-ia/aio-sandbox-gateway-check) : ![starts](https://img.shields.io/github/stars/numoru-ia/aio-sandbox-gateway-check.svg) ![forks](https://img.shields.io/github/forks/numoru-ia/aio-sandbox-gateway-check.svg)
 
@@ -545,6 +546,7 @@ Preconditions:
 - [https://github.com/pjdelgadov/CVE-2026-144503-Jirafeau](https://github.com/pjdelgadov/CVE-2026-144503-Jirafeau) : ![starts](https://img.shields.io/github/stars/pjdelgadov/CVE-2026-144503-Jirafeau.svg) ![forks](https://img.shields.io/github/forks/pjdelgadov/CVE-2026-144503-Jirafeau.svg)
 
 ## CVE-2026-144438
+> PAPPL 1.2.0 through 1.4.13 contains an integer overflow vulnerability in papplJobFilterImage() in pappl/job-filter.c when computing source rows for fill-scaled images. Unauthenticated remote attackers can submit an IPP Print-Job with a crafted tall, narrow PNG or JPEG and print-scaling=fill to trigger an out-of-bounds heap read that crashes the printer application.
 
 - [https://github.com/D7EAD/CVE-2026-144438](https://github.com/D7EAD/CVE-2026-144438) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-144438.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-144438.svg)
 
@@ -563,6 +565,7 @@ Preconditions:
 - [https://github.com/googlesky/CVE-2026-144409](https://github.com/googlesky/CVE-2026-144409) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-144409.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-144409.svg)
 
 ## CVE-2026-144408
+> Vue I18n is the internationalization plugin for Vue.js. In versions 9.14.5 and 10.0.8, and from 11.1.10 until 11.4.19 and 12.0.0-alpha.4 until 12.0.0-alpha.10, sanitizeTranslatedHtml() in packages/shared/src/sanitize.ts fails to inspect a javascript: URL when escapeParameter is enabled and an attacker-controlled translation ends with an unterminated href or src attribute value. When that translation is rendered as HTML during SSR, the browser continues tokenizing the value into later page markup
 
 - [https://github.com/googlesky/CVE-2026-144408](https://github.com/googlesky/CVE-2026-144408) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-144408.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-144408.svg)
 
@@ -1892,6 +1895,9 @@ Header field.
 - [https://github.com/rxsklife/CVE-2026-136351](https://github.com/rxsklife/CVE-2026-136351) : ![starts](https://img.shields.io/github/stars/rxsklife/CVE-2026-136351.svg) ![forks](https://img.shields.io/github/forks/rxsklife/CVE-2026-136351.svg)
 
 ## CVE-2026-136270
+> The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation.
+
+The attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.
 
 - [https://github.com/Ssss4562/cve-2026-136270-poc](https://github.com/Ssss4562/cve-2026-136270-poc) : ![starts](https://img.shields.io/github/stars/Ssss4562/cve-2026-136270-poc.svg) ![forks](https://img.shields.io/github/forks/Ssss4562/cve-2026-136270-poc.svg)
 
@@ -3719,6 +3725,7 @@ In Apache Camel, the option values of a dynamically-computed endpoint URI - such
 - [https://github.com/googlesky/CVE-2026-130587](https://github.com/googlesky/CVE-2026-130587) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-130587.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-130587.svg)
 
 ## CVE-2026-130526
+> ColdFusion is affected by an Improper Restriction of XML External Entity Reference (&#x27;XXE&#x27;) vulnerability that could result in arbitrary code execution in the context of the current user. An attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.
 
 - [https://github.com/Fland0ru/CVE-2026-130526-Exploit](https://github.com/Fland0ru/CVE-2026-130526-Exploit) : ![starts](https://img.shields.io/github/stars/Fland0ru/CVE-2026-130526-Exploit.svg) ![forks](https://img.shields.io/github/forks/Fland0ru/CVE-2026-130526-Exploit.svg)
 
@@ -8312,10 +8319,12 @@ The specific flaw exists within the processing of RTP payload elements. The issu
 - [https://github.com/azqzazq1/CVE-2026-110896](https://github.com/azqzazq1/CVE-2026-110896) : ![starts](https://img.shields.io/github/stars/azqzazq1/CVE-2026-110896.svg) ![forks](https://img.shields.io/github/forks/azqzazq1/CVE-2026-110896.svg)
 
 ## CVE-2026-110801
+> ZITADEL is an open source identity management platform. From 3.0.0 until 3.4.14 and 4.16.2, ZITADEL Login V1 accepts forged external identity data through the external account not found registration flow without a completed IdP authentication callback. When manual account creation is enabled for an external IdP, the flow trusts attacker-supplied IDPConfigID, ExternalUserID, and verification flags, allowing an unauthenticated attacker to bind a new account to a known or guessable victim external 
 
 - [https://github.com/googlesky/CVE-2026-110801](https://github.com/googlesky/CVE-2026-110801) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-110801.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-110801.svg)
 
 ## CVE-2026-110796
+> ZITADEL is an open source identity management platform. From 3.0.0 until 3.4.14 and 4.16.2, ZITADEL Login V1 and Login V2 accept authenticator enrollment on an identify-only session after a login name is submitted but before a password or other primary factor is verified. The affected passkey and other authenticator enrollment paths, including legacy Login V1 passwordless setup, can attach an attacker-controlled authenticator to a victim account, allowing an unauthenticated attacker who knows th
 
 - [https://github.com/googlesky/CVE-2026-110796](https://github.com/googlesky/CVE-2026-110796) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-110796.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-110796.svg)
 
@@ -10758,6 +10767,7 @@ To remediate this issue, users should upgrade to version 1.6.1 o
 - [https://github.com/Jonathan1010/CVE-2026-103956](https://github.com/Jonathan1010/CVE-2026-103956) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-103956.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-103956.svg)
 
 ## CVE-2026-103934
+> Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.15.1, two weaknesses in the sandbox could be combined to escape it. Property names computed at runtime, such as a constructor string built with String.fromCharCode, were not checked by the static property access rules, and the secure proxy that wraps host values returned the raw underlying object once its recursion depth exceeded 10. Starting from the then property of the promise returned by callTool, a 
 
 - [https://github.com/xuange-hu/protoworm](https://github.com/xuange-hu/protoworm) : ![starts](https://img.shields.io/github/stars/xuange-hu/protoworm.svg) ![forks](https://img.shields.io/github/forks/xuange-hu/protoworm.svg)
 
