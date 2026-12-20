@@ -18,6 +18,10 @@
 
 - [https://github.com/SangSenimanWartefak/CVE-2026-490949](https://github.com/SangSenimanWartefak/CVE-2026-490949) : ![starts](https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-490949.svg) ![forks](https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-490949.svg)
 
+## CVE-2026-156237
+
+- [https://github.com/tyldx/shandong-school-deeplink-jsbridge](https://github.com/tyldx/shandong-school-deeplink-jsbridge) : ![starts](https://img.shields.io/github/stars/tyldx/shandong-school-deeplink-jsbridge.svg) ![forks](https://img.shields.io/github/forks/tyldx/shandong-school-deeplink-jsbridge.svg)
+
 ## CVE-2026-155970
 
 - [https://github.com/miguelgonpam/CVE-2026-155970](https://github.com/miguelgonpam/CVE-2026-155970) : ![starts](https://img.shields.io/github/stars/miguelgonpam/CVE-2026-155970.svg) ![forks](https://img.shields.io/github/forks/miguelgonpam/CVE-2026-155970.svg)

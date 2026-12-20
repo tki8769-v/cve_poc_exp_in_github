@@ -5517,3 +5517,5 @@
 {"cve_id": "CVE-2022-3169", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T06:53:05Z", "url": "https://github.com/blipzip/CVE-2022-31691", "url_ids": ["CVE-2022-31691"]}
 {"cve_id": "CVE-2022-3169", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T06:53:05Z", "url": "https://github.com/hotblac/cve-2022-31692", "url_ids": ["CVE-2022-31692"]}
 {"cve_id": "CVE-2025-6668", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T06:53:06Z", "url": "https://github.com/cwjchoi01/CVE-2025-66680", "url_ids": ["CVE-2025-66680"]}
+{"cve_id": "CVE-2022-3565", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T07:15:35Z", "url": "https://github.com/Gr4y-r0se/CVE-2022-35650", "url_ids": ["CVE-2022-35650"]}
+{"cve_id": "CVE-2022-3606", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T07:15:49Z", "url": "https://github.com/prathamhasnotchanged/Exploit-For-CVE-2022-36067", "url_ids": ["CVE-2022-36067"]}

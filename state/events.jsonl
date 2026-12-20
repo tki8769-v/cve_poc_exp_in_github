@@ -17948,3 +17948,5 @@
 {"cve_id": "CVE-2026-143466", "ts": "2026-12-20T06:44:46Z", "type": "new_poc", "url": "https://github.com/FuckYourAndroid/UAR-Android-CVE-2026-143466"}
 {"cve_id": "CVE-2018-1002200", "ts": "2026-12-20T06:44:47Z", "type": "new_poc", "url": "https://github.com/johnyProDev/CVE-2018-1002200-Analysis-Detection-Modelling"}
 {"cve_id": "CVE-2026-43499", "ts": "2026-12-20T06:44:48Z", "type": "new_poc", "url": "https://github.com/molakesizhanfangguangmang/sharp-803sh-temp-root"}
+{"cve_id": "CVE-2026-156237", "ts": "2026-12-20T07:11:44Z", "type": "new_poc", "url": "https://github.com/tyldx/shandong-school-deeplink-jsbridge"}
+{"cve_id": "CVE-2021-42574", "ts": "2026-12-20T07:14:41Z", "type": "new_poc", "url": "https://github.com/Kishan-shah12/Personal-Data-Leak-Detector"}
