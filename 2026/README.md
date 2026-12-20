@@ -1396,6 +1396,7 @@ For example, five AH tunnel st
 - [https://github.com/L3V3C0/Scan_CVE-2026-141380](https://github.com/L3V3C0/Scan_CVE-2026-141380) : ![starts](https://img.shields.io/github/stars/L3V3C0/Scan_CVE-2026-141380.svg) ![forks](https://img.shields.io/github/forks/L3V3C0/Scan_CVE-2026-141380.svg)
 
 ## CVE-2026-141275
+> Missing authentication in Ivanti Virtual Traffic Manager before version 22.9R7 allows a remote unauthenticated attacker to bypass administrator authentication, resulting in full administrative access to the application.
 
 - [https://github.com/ex-cal1bur/CVE-2026-141275](https://github.com/ex-cal1bur/CVE-2026-141275) : ![starts](https://img.shields.io/github/stars/ex-cal1bur/CVE-2026-141275.svg) ![forks](https://img.shields.io/github/forks/ex-cal1bur/CVE-2026-141275.svg)
 
@@ -25542,6 +25543,10 @@ destination-frag path or fall back to skb_cow_data().
 - [https://github.com/lyu323/v2301a-one-tap-root](https://github.com/lyu323/v2301a-one-tap-root) : ![starts](https://img.shields.io/github/stars/lyu323/v2301a-one-tap-root.svg) ![forks](https://img.shields.io/github/forks/lyu323/v2301a-one-tap-root.svg)
 
 - [https://github.com/BluefishAIroot/BluefishLep](https://github.com/BluefishAIroot/BluefishLep) : ![starts](https://img.shields.io/github/stars/BluefishAIroot/BluefishLep.svg) ![forks](https://img.shields.io/github/forks/BluefishAIroot/BluefishLep.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-43284](https://github.com/achrafzaryouh/CVE-2026-43284) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-43284.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-43284.svg)
+
+- [https://github.com/fthomys/samsung-firmware-analyzer](https://github.com/fthomys/samsung-firmware-analyzer) : ![starts](https://img.shields.io/github/stars/fthomys/samsung-firmware-analyzer.svg) ![forks](https://img.shields.io/github/forks/fthomys/samsung-firmware-analyzer.svg)
 
 ## CVE-2026-43074
  In the Linux kernel, the following vulnerability has been resolved:

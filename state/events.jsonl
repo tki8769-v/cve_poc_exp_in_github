@@ -17978,3 +17978,6 @@
 {"cve_id": "CVE-2025-32463", "ts": "2026-12-20T15:36:05Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2025-32463"}
 {"cve_id": "CVE-2026-54121", "ts": "2026-12-20T15:38:00Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-54121"}
 {"cve_id": "CVE-2026-54121", "ts": "2026-12-20T15:38:00Z", "type": "new_poc", "url": "https://github.com/araizcorp/CVE-2026-54121-MORRIGAN-ADCS"}
+{"cve_id": "CVE-2026-43284", "ts": "2026-12-20T15:55:05Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-43284"}
+{"cve_id": "CVE-2026-43284", "ts": "2026-12-20T15:55:05Z", "type": "new_poc", "url": "https://github.com/fthomys/samsung-firmware-analyzer"}
+{"cve_id": "CVE-2023-21768", "ts": "2026-12-20T15:57:00Z", "type": "new_poc", "url": "https://github.com/CKevens/CVE-2023-21768-POC"}

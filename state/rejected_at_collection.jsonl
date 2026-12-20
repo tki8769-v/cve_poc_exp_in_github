@@ -5520,3 +5520,5 @@
 {"cve_id": "CVE-2022-3565", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T07:15:35Z", "url": "https://github.com/Gr4y-r0se/CVE-2022-35650", "url_ids": ["CVE-2022-35650"]}
 {"cve_id": "CVE-2022-3606", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T07:15:49Z", "url": "https://github.com/prathamhasnotchanged/Exploit-For-CVE-2022-36067", "url_ids": ["CVE-2022-36067"]}
 {"cve_id": "CVE-2026-4861", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T15:32:54Z", "url": "https://github.com/Ethicalgrey/phpBB-CVE-2026-48611", "url_ids": ["CVE-2026-48611"]}
+{"cve_id": "CVE-2026-5562", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T15:58:55Z", "url": "https://github.com/googlesky/CVE-2026-55621", "url_ids": ["CVE-2026-55621"]}
+{"cve_id": "CVE-2026-11387", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T16:02:04Z", "url": "https://github.com/santihabib/multer-CVE-2026-113872", "url_ids": ["CVE-2026-113872"]}
