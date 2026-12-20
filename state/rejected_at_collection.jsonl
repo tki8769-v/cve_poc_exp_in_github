@@ -5499,3 +5499,14 @@
 {"cve_id": "CVE-2021-3395", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:29:02Z", "url": "https://github.com/lixiang957/CVE-2021-33959", "url_ids": ["CVE-2021-33959"]}
 {"cve_id": "CVE-2022-2327", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:36:17Z", "url": "https://github.com/7BitsTeam/CVE-2022-23277", "url_ids": ["CVE-2022-23277"]}
 {"cve_id": "CVE-2022-2327", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:36:17Z", "url": "https://github.com/corelight/CVE-2022-23270-PPTP", "url_ids": ["CVE-2022-23270"]}
+{"cve_id": "CVE-2026-6307", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:47:30Z", "url": "https://github.com/sfewer-r7/CVE-2026-63077", "url_ids": ["CVE-2026-63077"]}
+{"cve_id": "CVE-2026-6307", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:47:30Z", "url": "https://github.com/AnggaTechI/CVE-2026-63077", "url_ids": ["CVE-2026-63077"]}
+{"cve_id": "CVE-2026-6307", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:47:30Z", "url": "https://github.com/achrafzaryouh/CVE-2026-63072", "url_ids": ["CVE-2026-63072"]}
+{"cve_id": "CVE-2026-6307", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:47:30Z", "url": "https://github.com/Zwique/CVE-2026-63077", "url_ids": ["CVE-2026-63077"]}
+{"cve_id": "CVE-2026-6307", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:47:30Z", "url": "https://github.com/bakos-sandor-nx/teamcity-cve-2026-63077-remediation", "url_ids": ["CVE-2026-63077"]}
+{"cve_id": "CVE-2026-6307", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:47:30Z", "url": "https://github.com/unveiledhistory49/teamcity-cve-2026-63077-remediation", "url_ids": ["CVE-2026-63077"]}
+{"cve_id": "CVE-2026-6307", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:47:30Z", "url": "https://github.com/araizcorp/CVE-2026-63077-HADES-TC", "url_ids": ["CVE-2026-63077"]}
+{"cve_id": "CVE-2026-6307", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:47:30Z", "url": "https://github.com/BoredHackerBlog/teamcity-CVE-2026-63077-pcap", "url_ids": ["CVE-2026-63077"]}
+{"cve_id": "CVE-2026-6307", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:47:30Z", "url": "https://github.com/basesixtythree/B63-POC-CVE-2026-63077", "url_ids": ["CVE-2026-63077"]}
+{"cve_id": "CVE-2026-1277", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:52:48Z", "url": "https://github.com/protonnegativo/CVE-2026-127750", "url_ids": ["CVE-2026-127750"]}
+{"cve_id": "CVE-2026-1296", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:53:36Z", "url": "https://github.com/l0lsec/CVE-2026-12960", "url_ids": ["CVE-2026-12960"]}

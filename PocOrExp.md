@@ -31495,6 +31495,8 @@ Users are recommended to upgrade to version 11.0.20, 10.1.53 or 9.0.116, which f
 
 - [https://github.com/ashrafzaryouh/CVE-2026-25769](https://github.com/ashrafzaryouh/CVE-2026-25769) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-25769.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-25769.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-25769](https://github.com/achrafzaryouh/CVE-2026-25769) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-25769.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-25769.svg)
+
 ## CVE-2026-25755
  jsPDF is a library to generate PDFs in JavaScript. Prior to 4.2.0, user control of the argument of the `addJS` method allows an attacker to inject arbitrary PDF objects into the generated document. By crafting a payload that escapes the JavaScript string delimiter, an attacker can execute malicious actions or alter the document structure, impacting any user who opens the generated PDF. The vulnerability has been fixed in jspdf@4.2.0. As a workaround, escape parentheses in user-provided JavaScript code before passing them to the `addJS` method.
 
@@ -64452,6 +64454,8 @@ This vulnerability was found internally.
 - [https://github.com/n3d-d3v/Multi-Tenant-FaaS-Security-Lab-CVE-2024-21626](https://github.com/n3d-d3v/Multi-Tenant-FaaS-Security-Lab-CVE-2024-21626) : ![starts](https://img.shields.io/github/stars/n3d-d3v/Multi-Tenant-FaaS-Security-Lab-CVE-2024-21626.svg) ![forks](https://img.shields.io/github/forks/n3d-d3v/Multi-Tenant-FaaS-Security-Lab-CVE-2024-21626.svg)
 
 - [https://github.com/prasanna3072/cve-2024-21626-project](https://github.com/prasanna3072/cve-2024-21626-project) : ![starts](https://img.shields.io/github/stars/prasanna3072/cve-2024-21626-project.svg) ![forks](https://img.shields.io/github/forks/prasanna3072/cve-2024-21626-project.svg)
+
+- [https://github.com/nbasara003/leakyvessels_reproduction_mitigation](https://github.com/nbasara003/leakyvessels_reproduction_mitigation) : ![starts](https://img.shields.io/github/stars/nbasara003/leakyvessels_reproduction_mitigation.svg) ![forks](https://img.shields.io/github/forks/nbasara003/leakyvessels_reproduction_mitigation.svg)
 
 ## CVE-2024-21546
  Versions of the package unisharp/laravel-filemanager before 2.9.1 are vulnerable to Remote Code Execution (RCE) through using a valid mimetype and inserting the . character after the php file extension. This allows the attacker to execute malicious code.

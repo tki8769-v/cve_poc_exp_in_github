@@ -1,4 +1,8 @@
 # Update 2026-12-20
+## CVE-2024-21626
+
+- [https://github.com/nbasara003/leakyvessels_reproduction_mitigation](https://github.com/nbasara003/leakyvessels_reproduction_mitigation) : ![starts](https://img.shields.io/github/stars/nbasara003/leakyvessels_reproduction_mitigation.svg) ![forks](https://img.shields.io/github/forks/nbasara003/leakyvessels_reproduction_mitigation.svg)
+
 ## CVE-2026-114461
 
 - [https://github.com/shinyColumn/CVE-2026-114461](https://github.com/shinyColumn/CVE-2026-114461) : ![starts](https://img.shields.io/github/stars/shinyColumn/CVE-2026-114461.svg) ![forks](https://img.shields.io/github/forks/shinyColumn/CVE-2026-114461.svg)
@@ -47,6 +51,10 @@ let&#x27;s disallow
 ## CVE-2026-155970
 
 - [https://github.com/miguelgonpam/CVE-2026-155970](https://github.com/miguelgonpam/CVE-2026-155970) : ![starts](https://img.shields.io/github/stars/miguelgonpam/CVE-2026-155970.svg) ![forks](https://img.shields.io/github/forks/miguelgonpam/CVE-2026-155970.svg)
+
+## CVE-2026-25769
+
+- [https://github.com/achrafzaryouh/CVE-2026-25769](https://github.com/achrafzaryouh/CVE-2026-25769) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-25769.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-25769.svg)
 
 ## CVE-2026-32475
 

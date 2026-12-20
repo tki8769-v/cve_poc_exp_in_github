@@ -31494,6 +31494,8 @@ Users are recommended to upgrade to version 11.0.20, 10.1.53 or 9.0.116, which f
 
 - [https://github.com/ashrafzaryouh/CVE-2026-25769](https://github.com/ashrafzaryouh/CVE-2026-25769) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-25769.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-25769.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-25769](https://github.com/achrafzaryouh/CVE-2026-25769) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-25769.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-25769.svg)
+
 ## CVE-2026-25755
  jsPDF is a library to generate PDFs in JavaScript. Prior to 4.2.0, user control of the argument of the `addJS` method allows an attacker to inject arbitrary PDF objects into the generated document. By crafting a payload that escapes the JavaScript string delimiter, an attacker can execute malicious actions or alter the document structure, impacting any user who opens the generated PDF. The vulnerability has been fixed in jspdf@4.2.0. As a workaround, escape parentheses in user-provided JavaScript code before passing them to the `addJS` method.
 

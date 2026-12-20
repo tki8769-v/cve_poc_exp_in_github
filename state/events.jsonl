@@ -17934,3 +17934,5 @@
 {"cve_id": "CVE-2026-39808", "ts": "2026-12-20T00:37:24Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-39808"}
 {"cve_id": "CVE-2026-142711", "ts": "2026-12-20T00:38:16Z", "type": "new_poc", "url": "https://github.com/Element2023H/USafe-CVE-2026-142711"}
 {"cve_id": "CVE-2026-133113", "ts": "2026-12-20T00:38:18Z", "type": "new_poc", "url": "https://github.com/z3r0s6/CVE-2026-133113"}
+{"cve_id": "CVE-2026-25769", "ts": "2026-12-20T00:48:45Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-25769"}
+{"cve_id": "CVE-2024-21626", "ts": "2026-12-20T00:53:43Z", "type": "new_poc", "url": "https://github.com/nbasara003/leakyvessels_reproduction_mitigation"}
