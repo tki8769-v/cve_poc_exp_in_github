@@ -17945,3 +17945,6 @@
 {"cve_id": "CVE-2026-133146", "ts": "2026-12-20T06:23:39Z", "type": "new_poc", "url": "https://github.com/foxcornlab/pingam-scanner"}
 {"cve_id": "CVE-2026-142748", "ts": "2026-12-20T06:23:40Z", "type": "new_poc", "url": "https://github.com/Fiendglerejuvenate/sftynx"}
 {"cve_id": "CVE-2022-42475", "ts": "2026-12-20T06:27:41Z", "type": "new_poc", "url": "https://github.com/CKevens/CVE-2022-42475-RCE-POC"}
+{"cve_id": "CVE-2026-143466", "ts": "2026-12-20T06:44:46Z", "type": "new_poc", "url": "https://github.com/FuckYourAndroid/UAR-Android-CVE-2026-143466"}
+{"cve_id": "CVE-2018-1002200", "ts": "2026-12-20T06:44:47Z", "type": "new_poc", "url": "https://github.com/johnyProDev/CVE-2018-1002200-Analysis-Detection-Modelling"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-20T06:44:48Z", "type": "new_poc", "url": "https://github.com/molakesizhanfangguangmang/sharp-803sh-temp-root"}

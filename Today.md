@@ -1,4 +1,8 @@
 # Update 2026-12-20
+## CVE-2018-1002200
+
+- [https://github.com/johnyProDev/CVE-2018-1002200-Analysis-Detection-Modelling](https://github.com/johnyProDev/CVE-2018-1002200-Analysis-Detection-Modelling) : ![starts](https://img.shields.io/github/stars/johnyProDev/CVE-2018-1002200-Analysis-Detection-Modelling.svg) ![forks](https://img.shields.io/github/forks/johnyProDev/CVE-2018-1002200-Analysis-Detection-Modelling.svg)
+
 ## CVE-2022-42475
 
 - [https://github.com/CKevens/CVE-2022-42475-RCE-POC](https://github.com/CKevens/CVE-2022-42475-RCE-POC) : ![starts](https://img.shields.io/github/stars/CKevens/CVE-2022-42475-RCE-POC.svg) ![forks](https://img.shields.io/github/forks/CKevens/CVE-2022-42475-RCE-POC.svg)
@@ -58,6 +62,25 @@ let&#x27;s disallow
 
 - [https://github.com/caodaxian007/uar-419](https://github.com/caodaxian007/uar-419) : ![starts](https://img.shields.io/github/stars/caodaxian007/uar-419.svg) ![forks](https://img.shields.io/github/forks/caodaxian007/uar-419.svg)
 
+## CVE-2026-143466
+> In the Linux kernel, the following vulnerability has been resolved:
+
+ipv6: Remove IPV6_ADDRFORM.
+
+Recently, IPV6_ADDRFORM has received many AI-driven bug reports.
+Fixing them properly would needlessly churn the fast paths in TCP
+and UDP.
+
+IPV6_ADDRFORM was initially introduced in RFC 2133 in 1997,
+but only two years later, it was removed from RFC 2553 in 1999.
+
+In 2026, modern applications natively support dual-stack sockets;
+notably, systemd&#x27;s socket activation does not use IPV6_ADDRFORM.
+
+Also
+
+- [https://github.com/FuckYourAndroid/UAR-Android-CVE-2026-143466](https://github.com/FuckYourAndroid/UAR-Android-CVE-2026-143466) : ![starts](https://img.shields.io/github/stars/FuckYourAndroid/UAR-Android-CVE-2026-143466.svg) ![forks](https://img.shields.io/github/forks/FuckYourAndroid/UAR-Android-CVE-2026-143466.svg)
+
 ## CVE-2026-143945
 
 - [https://github.com/olise-j/CVE-2026-143945-poc](https://github.com/olise-j/CVE-2026-143945-poc) : ![starts](https://img.shields.io/github/stars/olise-j/CVE-2026-143945-poc.svg) ![forks](https://img.shields.io/github/forks/olise-j/CVE-2026-143945-poc.svg)
@@ -90,6 +113,23 @@ let&#x27;s disallow
 ## CVE-2026-39808
 
 - [https://github.com/achrafzaryouh/CVE-2026-39808](https://github.com/achrafzaryouh/CVE-2026-39808) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-39808.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-39808.svg)
+
+## CVE-2026-43499
+> In the Linux kernel, the following vulnerability has been resolved:
+
+rtmutex: Use waiter::task instead of current in remove_waiter()
+
+remove_waiter() is used by the slowlock paths, but it is also used for
+proxy-lock rollback in rt_mutex_start_proxy_lock() when invoked from
+futex_requeue().
+
+In the latter case waiter::task is not current, but remove_waiter()
+operates on current for the dequeue operation. That results in several
+problems:
+
+  1) the rbtree dequeue happens without waiter::task::pi_l
+
+- [https://github.com/molakesizhanfangguangmang/sharp-803sh-temp-root](https://github.com/molakesizhanfangguangmang/sharp-803sh-temp-root) : ![starts](https://img.shields.io/github/stars/molakesizhanfangguangmang/sharp-803sh-temp-root.svg) ![forks](https://img.shields.io/github/forks/molakesizhanfangguangmang/sharp-803sh-temp-root.svg)
 
 ## CVE-2026-66748
 > Camaleon CMS versions 2.1.1 through 2.9.1 contains an authenticated remote code execution vulnerability that allows users with custom_fields manage permission to execute arbitrary Ruby code by supplying a malicious expression through the select_eval custom field type. Attackers can store an attacker-controlled Ruby expression in the field options command parameter, which is evaluated via instance_eval within an ERB view whenever a post edit page is rendered, achieving server-side code execution 

@@ -489,6 +489,7 @@ Preconditions:
 - [https://github.com/markmini1234/CVE-2026-145650-poc](https://github.com/markmini1234/CVE-2026-145650-poc) : ![starts](https://img.shields.io/github/stars/markmini1234/CVE-2026-145650-poc.svg) ![forks](https://img.shields.io/github/forks/markmini1234/CVE-2026-145650-poc.svg)
 
 ## CVE-2026-145535
+> A heap-based buffer overflow exists in the ElGamal encryption of RNP when it is built with the OpenSSL backend. The function that builds the PKCS#1 v1.5 padding in `src/lib/crypto/elgamal_ossl.cpp` writes the key material into a buffer sized from the prime of the recipient key, without checking that the prime is long enough to hold the material and the padding overhead of at least 11 bytes. Encrypting to a recipient key whose prime is shorter therefore writes past the end of the buffer. With Ope
 
 - [https://github.com/D7EAD/CVE-2026-145535](https://github.com/D7EAD/CVE-2026-145535) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-145535.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-145535.svg)
 
@@ -620,6 +621,8 @@ Also
 - [https://github.com/ylh440104/UAR-Android-CVE-2026-143466](https://github.com/ylh440104/UAR-Android-CVE-2026-143466) : ![starts](https://img.shields.io/github/stars/ylh440104/UAR-Android-CVE-2026-143466.svg) ![forks](https://img.shields.io/github/forks/ylh440104/UAR-Android-CVE-2026-143466.svg)
 
 - [https://github.com/mc493/linux-kernel-zero-day-mitigation-zero-downtime-kernel-defense-](https://github.com/mc493/linux-kernel-zero-day-mitigation-zero-downtime-kernel-defense-) : ![starts](https://img.shields.io/github/stars/mc493/linux-kernel-zero-day-mitigation-zero-downtime-kernel-defense-.svg) ![forks](https://img.shields.io/github/forks/mc493/linux-kernel-zero-day-mitigation-zero-downtime-kernel-defense-.svg)
+
+- [https://github.com/FuckYourAndroid/UAR-Android-CVE-2026-143466](https://github.com/FuckYourAndroid/UAR-Android-CVE-2026-143466) : ![starts](https://img.shields.io/github/stars/FuckYourAndroid/UAR-Android-CVE-2026-143466.svg) ![forks](https://img.shields.io/github/forks/FuckYourAndroid/UAR-Android-CVE-2026-143466.svg)
 
 ## CVE-2026-143382
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -25184,6 +25187,8 @@ remove_waiter() to cure those problems.
 - [https://github.com/PRTS168/nubia-Z40Pro-temproot](https://github.com/PRTS168/nubia-Z40Pro-temproot) : ![starts](https://img.shields.io/github/stars/PRTS168/nubia-Z40Pro-temproot.svg) ![forks](https://img.shields.io/github/forks/PRTS168/nubia-Z40Pro-temproot.svg)
 
 - [https://github.com/heyang1743/JAD-AL80-CVE-2026-43499](https://github.com/heyang1743/JAD-AL80-CVE-2026-43499) : ![starts](https://img.shields.io/github/stars/heyang1743/JAD-AL80-CVE-2026-43499.svg) ![forks](https://img.shields.io/github/forks/heyang1743/JAD-AL80-CVE-2026-43499.svg)
+
+- [https://github.com/molakesizhanfangguangmang/sharp-803sh-temp-root](https://github.com/molakesizhanfangguangmang/sharp-803sh-temp-root) : ![starts](https://img.shields.io/github/stars/molakesizhanfangguangmang/sharp-803sh-temp-root.svg) ![forks](https://img.shields.io/github/forks/molakesizhanfangguangmang/sharp-803sh-temp-root.svg)
 
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:

@@ -5512,3 +5512,8 @@
 {"cve_id": "CVE-2026-1296", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T00:53:36Z", "url": "https://github.com/l0lsec/CVE-2026-12960", "url_ids": ["CVE-2026-12960"]}
 {"cve_id": "CVE-2025-2620", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T06:28:54Z", "url": "https://github.com/A17-ba/CVE-2025-26202-Details", "url_ids": ["CVE-2025-26202"]}
 {"cve_id": "CVE-2025-5182", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T06:30:56Z", "url": "https://github.com/shk-mubashshir/CVE-2025-51820", "url_ids": ["CVE-2025-51820"]}
+{"cve_id": "CVE-2026-1928", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T06:48:00Z", "url": "https://github.com/rmhowe425/POC-CVE-2026-19286", "url_ids": ["CVE-2026-19286"]}
+{"cve_id": "CVE-2022-3169", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T06:53:05Z", "url": "https://github.com/blipzip/cve-2022-31692", "url_ids": ["CVE-2022-31692"]}
+{"cve_id": "CVE-2022-3169", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T06:53:05Z", "url": "https://github.com/blipzip/CVE-2022-31691", "url_ids": ["CVE-2022-31691"]}
+{"cve_id": "CVE-2022-3169", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T06:53:05Z", "url": "https://github.com/hotblac/cve-2022-31692", "url_ids": ["CVE-2022-31692"]}
+{"cve_id": "CVE-2025-6668", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T06:53:06Z", "url": "https://github.com/cwjchoi01/CVE-2025-66680", "url_ids": ["CVE-2025-66680"]}
