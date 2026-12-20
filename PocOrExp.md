@@ -542,6 +542,7 @@ Preconditions:
 - [https://github.com/QiLiLab/wpdm-premium-packages-unauthenticated-subscription-activation](https://github.com/QiLiLab/wpdm-premium-packages-unauthenticated-subscription-activation) : ![starts](https://img.shields.io/github/stars/QiLiLab/wpdm-premium-packages-unauthenticated-subscription-activation.svg) ![forks](https://img.shields.io/github/forks/QiLiLab/wpdm-premium-packages-unauthenticated-subscription-activation.svg)
 
 ## CVE-2026-144503
+> Jirafeau 4.7.1 allows an unauthenticated attacker to abuse the asynchronous upload workflow to write attacker-controlled data outside the intended VAR_ASYNC directory and finalize it as a real Jirafeau file/link object. The resulting public link is immediately considered expired because of degraded metadata. The administrative cleanup skips it because the link has an empty time value. To fix this, Jirafeau now validates upload references and the corresponding files before opening. Jirafeau now a
 
 - [https://github.com/pjdelgadov/CVE-2026-144503-Jirafeau](https://github.com/pjdelgadov/CVE-2026-144503-Jirafeau) : ![starts](https://img.shields.io/github/stars/pjdelgadov/CVE-2026-144503-Jirafeau.svg) ![forks](https://img.shields.io/github/forks/pjdelgadov/CVE-2026-144503-Jirafeau.svg)
 

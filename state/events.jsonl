@@ -17989,3 +17989,5 @@
 {"cve_id": "CVE-2023-29923", "ts": "2026-12-20T16:23:15Z", "type": "new_poc", "url": "https://github.com/CKevens/CVE-2023-29923-Scan"}
 {"cve_id": "CVE-2026-126326", "ts": "2026-12-20T20:43:32Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-56906", "ts": "2026-12-20T21:01:33Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-126326", "ts": "2026-12-20T21:26:46Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-56906", "ts": "2026-12-20T21:46:51Z", "type": "cve_rejected"}
