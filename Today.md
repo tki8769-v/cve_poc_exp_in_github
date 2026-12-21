@@ -49,6 +49,11 @@
 
 - [https://github.com/pr0metheusunbound/teamcity-agent-check](https://github.com/pr0metheusunbound/teamcity-agent-check) : ![starts](https://img.shields.io/github/stars/pr0metheusunbound/teamcity-agent-check.svg) ![forks](https://img.shields.io/github/forks/pr0metheusunbound/teamcity-agent-check.svg)
 
+## CVE-2026-137307
+> wpa_supplicant 2.7 through 2.12 with the wolfSSL backend contains an EAP-FAST server authentication bypass in tls_sess_sec_cb() that skips master secret derivation for oversized PAC-Opaque tickets. Adjacent attackers running a rogue authenticator can complete the handshake with an all-zero master secret to capture MS-CHAPv2 responses for offline cracking and replace the stored PAC.
+
+- [https://github.com/yuwkaaa/CVE-2026-137307](https://github.com/yuwkaaa/CVE-2026-137307) : ![starts](https://img.shields.io/github/stars/yuwkaaa/CVE-2026-137307.svg) ![forks](https://img.shields.io/github/forks/yuwkaaa/CVE-2026-137307.svg)
+
 ## CVE-2026-142748
 
 - [https://github.com/ClaudeStabile/nemesiis_ip](https://github.com/ClaudeStabile/nemesiis_ip) : ![starts](https://img.shields.io/github/stars/ClaudeStabile/nemesiis_ip.svg) ![forks](https://img.shields.io/github/forks/ClaudeStabile/nemesiis_ip.svg)
@@ -105,6 +110,10 @@ Also
 ## CVE-2026-146868
 
 - [https://github.com/foxcornlab/mitel-micollab-scanner](https://github.com/foxcornlab/mitel-micollab-scanner) : ![starts](https://img.shields.io/github/stars/foxcornlab/mitel-micollab-scanner.svg) ![forks](https://img.shields.io/github/forks/foxcornlab/mitel-micollab-scanner.svg)
+
+## CVE-2026-149801
+
+- [https://github.com/yuwkaaa/CVE-2026-149801](https://github.com/yuwkaaa/CVE-2026-149801) : ![starts](https://img.shields.io/github/stars/yuwkaaa/CVE-2026-149801.svg) ![forks](https://img.shields.io/github/forks/yuwkaaa/CVE-2026-149801.svg)
 
 ## CVE-2026-152070
 
@@ -170,6 +179,10 @@ problems:
 ## CVE-2026-49049
 
 - [https://github.com/moritakaaz/CVE-2026-49049](https://github.com/moritakaaz/CVE-2026-49049) : ![starts](https://img.shields.io/github/stars/moritakaaz/CVE-2026-49049.svg) ![forks](https://img.shields.io/github/forks/moritakaaz/CVE-2026-49049.svg)
+
+## CVE-2026-73570
+
+- [https://github.com/achrafzaryouh/CVE-2026-73570](https://github.com/achrafzaryouh/CVE-2026-73570) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-73570.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-73570.svg)
 
 ## CVE-2026-80775
 > In the Linux kernel, the following vulnerability has been resolved:

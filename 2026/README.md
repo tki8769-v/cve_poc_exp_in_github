@@ -230,6 +230,10 @@
 
 - [https://github.com/jeanmmiguel/CVE-2026-149818-POC](https://github.com/jeanmmiguel/CVE-2026-149818-POC) : ![starts](https://img.shields.io/github/stars/jeanmmiguel/CVE-2026-149818-POC.svg) ![forks](https://img.shields.io/github/forks/jeanmmiguel/CVE-2026-149818-POC.svg)
 
+## CVE-2026-149801
+
+- [https://github.com/yuwkaaa/CVE-2026-149801](https://github.com/yuwkaaa/CVE-2026-149801) : ![starts](https://img.shields.io/github/stars/yuwkaaa/CVE-2026-149801.svg) ![forks](https://img.shields.io/github/forks/yuwkaaa/CVE-2026-149801.svg)
+
 ## CVE-2026-149781
 
 - [https://github.com/xuange-hu/typesmuggle](https://github.com/xuange-hu/typesmuggle) : ![starts](https://img.shields.io/github/stars/xuange-hu/typesmuggle.svg) ![forks](https://img.shields.io/github/forks/xuange-hu/typesmuggle.svg)
@@ -1776,6 +1780,8 @@ Header field.
 > wpa_supplicant 2.7 through 2.12 with the wolfSSL backend contains an EAP-FAST server authentication bypass in tls_sess_sec_cb() that skips master secret derivation for oversized PAC-Opaque tickets. Adjacent attackers running a rogue authenticator can complete the handshake with an all-zero master secret to capture MS-CHAPv2 responses for offline cracking and replace the stored PAC.
 
 - [https://github.com/googlesky/CVE-2026-137307](https://github.com/googlesky/CVE-2026-137307) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-137307.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-137307.svg)
+
+- [https://github.com/yuwkaaa/CVE-2026-137307](https://github.com/yuwkaaa/CVE-2026-137307) : ![starts](https://img.shields.io/github/stars/yuwkaaa/CVE-2026-137307.svg) ![forks](https://img.shields.io/github/forks/yuwkaaa/CVE-2026-137307.svg)
 
 ## CVE-2026-137306
 > Grav Admin plugin before 1.10.65 contains a password reset poisoning vulnerability in LoginController::taskForgot() that ignores the Require Trusted Host setting when building reset links. Unauthenticated attackers who know an administrator&#x27;s username can submit the forgot-password form with a forged Host header, capturing the reset token when clicked to take over accounts.
@@ -16696,6 +16702,8 @@ Users are recommended to upgrade to version 6.11.0 or 7.3.0, which fixes the iss
 - [https://github.com/ashrafzaryouh/CVE-2026-73570](https://github.com/ashrafzaryouh/CVE-2026-73570) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-73570.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-73570.svg)
 
 - [https://github.com/Vidmah/Unauthenticated-OS-command-injection-in-Zimbra-Collaboration-Suite](https://github.com/Vidmah/Unauthenticated-OS-command-injection-in-Zimbra-Collaboration-Suite) : ![starts](https://img.shields.io/github/stars/Vidmah/Unauthenticated-OS-command-injection-in-Zimbra-Collaboration-Suite.svg) ![forks](https://img.shields.io/github/forks/Vidmah/Unauthenticated-OS-command-injection-in-Zimbra-Collaboration-Suite.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-73570](https://github.com/achrafzaryouh/CVE-2026-73570) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-73570.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-73570.svg)
 
 ## CVE-2026-73519
  WolfStack before 25.9.2 contains a hard-coded cluster-authentication secret compiled into every build and published as a constant in src/auth/mod.rs, allowing remote unauthenticated attackers to bypass authentication by supplying this value in the X-WolfStack-Secret header to the require_auth() gate without any session, API key, or user account. Attackers can reach an affected node's management port to enumerate all Docker and LXC containers on the host and execute arbitrary commands as root inside any container via the POST /api/containers/{runtime}/{id}/exec endpoint.

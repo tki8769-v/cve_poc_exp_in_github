@@ -5568,3 +5568,8 @@
 {"cve_id": "CVE-2026-2406", "reason": "prefix_conflict_evidenced", "ts": "2026-12-21T07:27:25Z", "url": "https://github.com/Ish3ng0m4/CVE-2026-24061-Telnetd", "url_ids": ["CVE-2026-24061"]}
 {"cve_id": "CVE-2026-2406", "reason": "prefix_conflict_evidenced", "ts": "2026-12-21T07:27:25Z", "url": "https://github.com/anxs3c/CVE-2026-24061-GNU-InetUtils-telnetd", "url_ids": ["CVE-2026-24061"]}
 {"cve_id": "CVE-2026-2406", "reason": "prefix_conflict_evidenced", "ts": "2026-12-21T07:27:25Z", "url": "https://github.com/nrnw/CVE-2026-24061-GNU-inetutils-Telnet-Detector", "url_ids": ["CVE-2026-24061"]}
+{"cve_id": "CVE-2026-3333", "reason": "prefix_conflict_evidenced", "ts": "2026-12-21T08:05:58Z", "url": "https://github.com/abhayclasher/CVE-2026-33331", "url_ids": ["CVE-2026-33331"]}
+{"cve_id": "CVE-2026-12569", "reason": "prefix_conflict_evidenced", "ts": "2026-12-21T08:08:01Z", "url": "https://github.com/CoreUpdate-com/CVE-2026-125690-selfassessment", "url_ids": ["CVE-2026-125690"]}
+{"cve_id": "CVE-2026-12569", "reason": "prefix_conflict_evidenced", "ts": "2026-12-21T08:08:01Z", "url": "https://github.com/Quaerendir/cve-2026-125690-teamviewer-audit", "url_ids": ["CVE-2026-125690"]}
+{"cve_id": "CVE-2026-12569", "reason": "prefix_conflict_evidenced", "ts": "2026-12-21T08:08:01Z", "url": "https://github.com/hashgraph-online/cve-2026-125690-teamviewer-rce", "url_ids": ["CVE-2026-125690"]}
+{"cve_id": "CVE-2026-12569", "reason": "prefix_conflict_evidenced", "ts": "2026-12-21T08:08:01Z", "url": "https://github.com/SirajKoka/TeamViewer-CVE-2026-125690", "url_ids": ["CVE-2026-125690"]}
