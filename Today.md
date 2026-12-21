@@ -7,6 +7,7 @@
 > A use-after-free in binder.c allows an elevation of privilege from an application to the Linux Kernel. No user interaction is required to exploit this vulnerability, however exploitation does require either the installation of a malicious local application or a separate vulnerability in a network facing application.Product: AndroidAndroid ID: A-141720095
 
 - [https://github.com/cnwc/lg-g6-h870s-temp-root](https://github.com/cnwc/lg-g6-h870s-temp-root) : ![starts](https://img.shields.io/github/stars/cnwc/lg-g6-h870s-temp-root.svg) ![forks](https://img.shields.io/github/forks/cnwc/lg-g6-h870s-temp-root.svg)
+- [https://github.com/lyzyyds66/mi-max2-cve-2019-2215](https://github.com/lyzyyds66/mi-max2-cve-2019-2215) : ![starts](https://img.shields.io/github/stars/lyzyyds66/mi-max2-cve-2019-2215.svg) ![forks](https://img.shields.io/github/forks/lyzyyds66/mi-max2-cve-2019-2215.svg)
 
 ## CVE-2023-33107
 
@@ -20,9 +21,18 @@
 
 - [https://github.com/achrafzaryouh/CVE-2025-13315](https://github.com/achrafzaryouh/CVE-2025-13315) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2025-13315.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2025-13315.svg)
 
+## CVE-2025-32432
+
+- [https://github.com/batj44/CVE-2025-32432-CraftCMS-5.6.16](https://github.com/batj44/CVE-2025-32432-CraftCMS-5.6.16) : ![starts](https://img.shields.io/github/stars/batj44/CVE-2025-32432-CraftCMS-5.6.16.svg) ![forks](https://img.shields.io/github/forks/batj44/CVE-2025-32432-CraftCMS-5.6.16.svg)
+
 ## CVE-2025-44228
 
 - [https://github.com/Katirinata/CMD-Exploit-CVE-2024-RCE-AboRady-FUD-25765-Injection](https://github.com/Katirinata/CMD-Exploit-CVE-2024-RCE-AboRady-FUD-25765-Injection) : ![starts](https://img.shields.io/github/stars/Katirinata/CMD-Exploit-CVE-2024-RCE-AboRady-FUD-25765-Injection.svg) ![forks](https://img.shields.io/github/forks/Katirinata/CMD-Exploit-CVE-2024-RCE-AboRady-FUD-25765-Injection.svg)
+
+## CVE-2026-109619
+> PHP has various global state that temporarily points into request memory. In some scenarios, global state may not be correctly reset, or may be repopulated after being reset. The global state may then refer to request memory even after it has been freed. Subsequent requests may read or branch on this stale state before it is fully initialized. Multiple strategies can trigger this condition and produce remote code execution (RCE).
+
+- [https://github.com/yakeworld/php2shell](https://github.com/yakeworld/php2shell) : ![starts](https://img.shields.io/github/stars/yakeworld/php2shell.svg) ![forks](https://img.shields.io/github/forks/yakeworld/php2shell.svg)
 
 ## CVE-2026-120017
 > SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system. This results in a high impact on c
@@ -88,9 +98,21 @@ Also
 - [https://github.com/liamg/traitor](https://github.com/liamg/traitor) : ![starts](https://img.shields.io/github/stars/liamg/traitor.svg) ![forks](https://img.shields.io/github/forks/liamg/traitor.svg)
 - [https://github.com/xiaoyi954/aln80-timerroot-bakasu](https://github.com/xiaoyi954/aln80-timerroot-bakasu) : ![starts](https://img.shields.io/github/stars/xiaoyi954/aln80-timerroot-bakasu.svg) ![forks](https://img.shields.io/github/forks/xiaoyi954/aln80-timerroot-bakasu.svg)
 
+## CVE-2026-146477
+
+- [https://github.com/sadshade/CheckPoint-Unauthenticated-Certificate-Issuance-CVE-2026-146477](https://github.com/sadshade/CheckPoint-Unauthenticated-Certificate-Issuance-CVE-2026-146477) : ![starts](https://img.shields.io/github/stars/sadshade/CheckPoint-Unauthenticated-Certificate-Issuance-CVE-2026-146477.svg) ![forks](https://img.shields.io/github/forks/sadshade/CheckPoint-Unauthenticated-Certificate-Issuance-CVE-2026-146477.svg)
+
+## CVE-2026-146868
+
+- [https://github.com/foxcornlab/mitel-micollab-scanner](https://github.com/foxcornlab/mitel-micollab-scanner) : ![starts](https://img.shields.io/github/stars/foxcornlab/mitel-micollab-scanner.svg) ![forks](https://img.shields.io/github/forks/foxcornlab/mitel-micollab-scanner.svg)
+
 ## CVE-2026-152070
 
 - [https://github.com/Christbowel/CVE-2026-152070-152079-POC](https://github.com/Christbowel/CVE-2026-152070-152079-POC) : ![starts](https://img.shields.io/github/stars/Christbowel/CVE-2026-152070-152079-POC.svg) ![forks](https://img.shields.io/github/forks/Christbowel/CVE-2026-152070-152079-POC.svg)
+
+## CVE-2026-154815
+
+- [https://github.com/ManoelVictorD/somente-leitura-mcp](https://github.com/ManoelVictorD/somente-leitura-mcp) : ![starts](https://img.shields.io/github/stars/ManoelVictorD/somente-leitura-mcp.svg) ![forks](https://img.shields.io/github/forks/ManoelVictorD/somente-leitura-mcp.svg)
 
 ## CVE-2026-155441
 
@@ -125,19 +147,79 @@ problems:
 
   1) the rbtree dequeue happens without waiter::task::pi_l
 
+- [https://github.com/ngiokweng/Root_shiba-BP4A.260105.004.E1](https://github.com/ngiokweng/Root_shiba-BP4A.260105.004.E1) : ![starts](https://img.shields.io/github/stars/ngiokweng/Root_shiba-BP4A.260105.004.E1.svg) ![forks](https://img.shields.io/github/forks/ngiokweng/Root_shiba-BP4A.260105.004.E1.svg)
 - [https://github.com/starman2k01/echo-show-15-ghostlock](https://github.com/starman2k01/echo-show-15-ghostlock) : ![starts](https://img.shields.io/github/stars/starman2k01/echo-show-15-ghostlock.svg) ![forks](https://img.shields.io/github/forks/starman2k01/echo-show-15-ghostlock.svg)
+
+## CVE-2026-44277
+> A improper access control vulnerability in Fortinet FortiAuthenticator 8.0.2, FortiAuthenticator 8.0.0, FortiAuthenticator 6.6.0 through 6.6.8, FortiAuthenticator 6.5.0 through 6.5.6, FortiAuthenticator 6.4.0 through 6.4.10 may allow attacker to execute unauthorized code or commands via crafted requests.
+
+- [https://github.com/achrafzaryouh/CVE-2026-44277](https://github.com/achrafzaryouh/CVE-2026-44277) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-44277.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-44277.svg)
+
+## CVE-2026-44578
+
+- [https://github.com/silver-zzZ/EchoLab](https://github.com/silver-zzZ/EchoLab) : ![starts](https://img.shields.io/github/stars/silver-zzZ/EchoLab.svg) ![forks](https://img.shields.io/github/forks/silver-zzZ/EchoLab.svg)
 
 ## CVE-2026-45033
 
 - [https://github.com/toshicloud/safe-git](https://github.com/toshicloud/safe-git) : ![starts](https://img.shields.io/github/stars/toshicloud/safe-git.svg) ![forks](https://img.shields.io/github/forks/toshicloud/safe-git.svg)
 
+## CVE-2026-46817
+
+- [https://github.com/achrafzaryouh/CVE-2026-46817](https://github.com/achrafzaryouh/CVE-2026-46817) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-46817.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-46817.svg)
+
 ## CVE-2026-49049
 
 - [https://github.com/moritakaaz/CVE-2026-49049](https://github.com/moritakaaz/CVE-2026-49049) : ![starts](https://img.shields.io/github/stars/moritakaaz/CVE-2026-49049.svg) ![forks](https://img.shields.io/github/forks/moritakaaz/CVE-2026-49049.svg)
 
+## CVE-2026-80775
+> In the Linux kernel, the following vulnerability has been resolved:
+
+futex: Fix race on the initial mm-&gt;futex.phash.ref allocation
+
+futex_hash_allocate() allocates mm-&gt;futex.phash.ref without any locking.
+Commit d9b05321e21e (&quot;futex: Move futex_hash_free() back to __mmput()&quot;)
+moved the allocation here and assumed that the process has just a single
+thread at this point.
+
+Commit ee9dce44362b (&quot;futex: Drop CLONE_THREAD requirement for private
+default hash alloc&quot;) widened need_futex_hash_allocate_de
+
+- [https://github.com/AwesomeHyper/CVE-2026-80775](https://github.com/AwesomeHyper/CVE-2026-80775) : ![starts](https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-80775.svg) ![forks](https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-80775.svg)
+
 ## CVE-2026-84645
 
 - [https://github.com/qwsddsxcf/Jenkinscve](https://github.com/qwsddsxcf/Jenkinscve) : ![starts](https://img.shields.io/github/stars/qwsddsxcf/Jenkinscve.svg) ![forks](https://img.shields.io/github/forks/qwsddsxcf/Jenkinscve.svg)
+
+## CVE-2026-98232
+> In the Linux kernel, the following vulnerability has been resolved:
+
+scsi: core: Validate MODE SENSE lengths in scsi_cdl_enable()
+
+scsi_cdl_enable() uses length fields returned by MODE SENSE to locate
+the ATA feature mode page in a 64-byte stack buffer. A target can report
+a total length shorter than its mode header and block descriptors. The
+unsigned subtraction used for the MODE SELECT length can wrap, and the
+separately computed buf_data can point beyond buf.
+
+During automatic scan, enable is
+
+- [https://github.com/donxud/USB2Shell-CVE-2026-98232-Defensive-Playbook](https://github.com/donxud/USB2Shell-CVE-2026-98232-Defensive-Playbook) : ![starts](https://img.shields.io/github/stars/donxud/USB2Shell-CVE-2026-98232-Defensive-Playbook.svg) ![forks](https://img.shields.io/github/forks/donxud/USB2Shell-CVE-2026-98232-Defensive-Playbook.svg)
+
+## CVE-2026-98260
+> In the Linux kernel, the following vulnerability has been resolved:
+
+exec: Cleanup POSIX timers right after de_thread()
+
+A per-thread CPU timer holds a reference to the PID of the thread it is
+attached to and, while it is armed, its node is queued in that thread&#x27;s
+posix_cputimers. The task is looked up by that PID.
+
+When a non-leader thread exec()s, de_thread() changes which task owns
+that PID. pid_task(timer-&gt;it.cpu.pid, PIDTYPE_PID) then returns NULL,
+but the node is still queued on tsk, which
+
+- [https://github.com/murordev/MuraByte-pixel](https://github.com/murordev/MuraByte-pixel) : ![starts](https://img.shields.io/github/stars/murordev/MuraByte-pixel.svg) ![forks](https://img.shields.io/github/forks/murordev/MuraByte-pixel.svg)
+- [https://github.com/ohitsahmad/dzl1-gate-checker](https://github.com/ohitsahmad/dzl1-gate-checker) : ![starts](https://img.shields.io/github/stars/ohitsahmad/dzl1-gate-checker.svg) ![forks](https://img.shields.io/github/forks/ohitsahmad/dzl1-gate-checker.svg)
 
 ## CVE-2026-98432
 > In the Linux kernel, the following vulnerability has been resolved:

@@ -54,6 +54,10 @@
 
 - [https://github.com/fuckth3w0r1d/utfp-poc](https://github.com/fuckth3w0r1d/utfp-poc) : ![starts](https://img.shields.io/github/stars/fuckth3w0r1d/utfp-poc.svg) ![forks](https://img.shields.io/github/forks/fuckth3w0r1d/utfp-poc.svg)
 
+## CVE-2026-154815
+
+- [https://github.com/ManoelVictorD/somente-leitura-mcp](https://github.com/ManoelVictorD/somente-leitura-mcp) : ![starts](https://img.shields.io/github/stars/ManoelVictorD/somente-leitura-mcp.svg) ![forks](https://img.shields.io/github/forks/ManoelVictorD/somente-leitura-mcp.svg)
+
 ## CVE-2026-154719
 
 - [https://github.com/googlesky/CVE-2026-154719](https://github.com/googlesky/CVE-2026-154719) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-154719.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-154719.svg)
@@ -348,6 +352,10 @@ Preconditions:
 
 - [https://github.com/dinosn/CVE-2026-146888](https://github.com/dinosn/CVE-2026-146888) : ![starts](https://img.shields.io/github/stars/dinosn/CVE-2026-146888.svg) ![forks](https://img.shields.io/github/forks/dinosn/CVE-2026-146888.svg)
 
+## CVE-2026-146868
+
+- [https://github.com/foxcornlab/mitel-micollab-scanner](https://github.com/foxcornlab/mitel-micollab-scanner) : ![starts](https://img.shields.io/github/stars/foxcornlab/mitel-micollab-scanner.svg) ![forks](https://img.shields.io/github/forks/foxcornlab/mitel-micollab-scanner.svg)
+
 ## CVE-2026-146825
 > GNU libcdio 0.93 through 2.4.0 contains a NULL pointer dereference vulnerability in udf_ff_traverse() that allows attackers to crash applications via malformed UDF filenames. Attackers can induce users to open a crafted UDF image with an invalid UCS-2BE File Identifier Descriptor filename, causing strcmp() on a NULL psz_name and denial of service.
 
@@ -362,6 +370,10 @@ Preconditions:
 > FreeRDP before 3.34.0 contains a heap out-of-bounds read vulnerability in smartcard_Transmit_Call that allows malicious RDP servers to read client heap memory when smartcard redirection is enabled. Attackers can send ESTABLISHCONTEXT, CONNECT and a TRANSMIT with a small cbRecvLength, causing the unchecked full answer length to serialize heap bytes back to the server.
 
 - [https://github.com/D7EAD/CVE-2026-146593](https://github.com/D7EAD/CVE-2026-146593) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-146593.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-146593.svg)
+
+## CVE-2026-146477
+
+- [https://github.com/sadshade/CheckPoint-Unauthenticated-Certificate-Issuance-CVE-2026-146477](https://github.com/sadshade/CheckPoint-Unauthenticated-Certificate-Issuance-CVE-2026-146477) : ![starts](https://img.shields.io/github/stars/sadshade/CheckPoint-Unauthenticated-Certificate-Issuance-CVE-2026-146477.svg) ![forks](https://img.shields.io/github/forks/sadshade/CheckPoint-Unauthenticated-Certificate-Issuance-CVE-2026-146477.svg)
 
 ## CVE-2026-146431
 
@@ -8775,6 +8787,8 @@ This issue has been fixed in version 2.5.
 
 - [https://github.com/sweetpotatohack/CVE-2026-109619](https://github.com/sweetpotatohack/CVE-2026-109619) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-109619.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-109619.svg)
 
+- [https://github.com/yakeworld/php2shell](https://github.com/yakeworld/php2shell) : ![starts](https://img.shields.io/github/stars/yakeworld/php2shell.svg) ![forks](https://img.shields.io/github/forks/yakeworld/php2shell.svg)
+
 ## CVE-2026-109618
 > PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling of the request. Some contexts may not properly account for this scenario and leave request memory in an uninitialized state before performing an allocation. The subsequent request cleanup procedure may read or branch on this memory. Multiple OOM strategies can consistently trigger this condition and lead to remote code execution (RCE).
 
@@ -10845,6 +10859,7 @@ In camel-spring-ws, the configured HeaderFilterStrategy was not applied to outbo
 - [https://github.com/anoxhunterdump-ctrl/CVE-2026-103752-Authorizer-Privilege-Escalation](https://github.com/anoxhunterdump-ctrl/CVE-2026-103752-Authorizer-Privilege-Escalation) : ![starts](https://img.shields.io/github/stars/anoxhunterdump-ctrl/CVE-2026-103752-Authorizer-Privilege-Escalation.svg) ![forks](https://img.shields.io/github/forks/anoxhunterdump-ctrl/CVE-2026-103752-Authorizer-Privilege-Escalation.svg)
 
 ## CVE-2026-103698
+> The Anti-Malware Security and Brute-Force Firewall WordPress plugin before 4.23.91 does not require authentication on its quarantine-restore functionality and can be made to disclose an administrator&#x27;s internal access token to unauthenticated users, allowing an unauthenticated attacker to restore previously-quarantined malicious code to an executable location on the server, leading to remote code execution.
 
 - [https://github.com/Rayaauy/CVE-2026-103698](https://github.com/Rayaauy/CVE-2026-103698) : ![starts](https://img.shields.io/github/stars/Rayaauy/CVE-2026-103698.svg) ![forks](https://img.shields.io/github/forks/Rayaauy/CVE-2026-103698.svg)
 
@@ -12384,6 +12399,10 @@ but the node is still queued on tsk, which
 
 - [https://github.com/malachinum/SamTimerPrime](https://github.com/malachinum/SamTimerPrime) : ![starts](https://img.shields.io/github/stars/malachinum/SamTimerPrime.svg) ![forks](https://img.shields.io/github/forks/malachinum/SamTimerPrime.svg)
 
+- [https://github.com/murordev/MuraByte-pixel](https://github.com/murordev/MuraByte-pixel) : ![starts](https://img.shields.io/github/stars/murordev/MuraByte-pixel.svg) ![forks](https://img.shields.io/github/forks/murordev/MuraByte-pixel.svg)
+
+- [https://github.com/ohitsahmad/dzl1-gate-checker](https://github.com/ohitsahmad/dzl1-gate-checker) : ![starts](https://img.shields.io/github/stars/ohitsahmad/dzl1-gate-checker.svg) ![forks](https://img.shields.io/github/forks/ohitsahmad/dzl1-gate-checker.svg)
+
 ## CVE-2026-98258
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -12456,6 +12475,8 @@ During automatic scan, enable is
 - [https://github.com/Quaerendir/cve-2026-98232-usb2shell-audit](https://github.com/Quaerendir/cve-2026-98232-usb2shell-audit) : ![starts](https://img.shields.io/github/stars/Quaerendir/cve-2026-98232-usb2shell-audit.svg) ![forks](https://img.shields.io/github/forks/Quaerendir/cve-2026-98232-usb2shell-audit.svg)
 
 - [https://github.com/sweetpotatohack/CVE-2026-98232](https://github.com/sweetpotatohack/CVE-2026-98232) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-98232.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-98232.svg)
+
+- [https://github.com/donxud/USB2Shell-CVE-2026-98232-Defensive-Playbook](https://github.com/donxud/USB2Shell-CVE-2026-98232-Defensive-Playbook) : ![starts](https://img.shields.io/github/stars/donxud/USB2Shell-CVE-2026-98232-Defensive-Playbook.svg) ![forks](https://img.shields.io/github/forks/donxud/USB2Shell-CVE-2026-98232-Defensive-Playbook.svg)
 
 ## CVE-2026-98180
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -15302,6 +15323,8 @@ Commit ee9dce44362b (&quot;futex: Drop CLONE_THREAD requirement for private
 default hash alloc&quot;) widened need_futex_hash_allocate_de
 
 - [https://github.com/ylh440104/InfinityCore-Android-CVE-2026-80775](https://github.com/ylh440104/InfinityCore-Android-CVE-2026-80775) : ![starts](https://img.shields.io/github/stars/ylh440104/InfinityCore-Android-CVE-2026-80775.svg) ![forks](https://img.shields.io/github/forks/ylh440104/InfinityCore-Android-CVE-2026-80775.svg)
+
+- [https://github.com/AwesomeHyper/CVE-2026-80775](https://github.com/AwesomeHyper/CVE-2026-80775) : ![starts](https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-80775.svg) ![forks](https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-80775.svg)
 
 ## CVE-2026-80724
  In the Linux kernel, the following vulnerability has been resolved:
@@ -23095,6 +23118,8 @@ Users are recommended to upgrade to version 4.19.0, which fixes the issue. If us
 
 - [https://github.com/ashrafzaryouh/CVE-2026-46817](https://github.com/ashrafzaryouh/CVE-2026-46817) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-46817.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-46817.svg)
 
+- [https://github.com/achrafzaryouh/CVE-2026-46817](https://github.com/achrafzaryouh/CVE-2026-46817) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-46817.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-46817.svg)
+
 ## CVE-2026-46728
 
 - [https://github.com/ZarQ00/echo-dot-4-brownie](https://github.com/ZarQ00/echo-dot-4-brownie) : ![starts](https://img.shields.io/github/stars/ZarQ00/echo-dot-4-brownie.svg) ![forks](https://img.shields.io/github/forks/ZarQ00/echo-dot-4-brownie.svg)
@@ -24166,6 +24191,8 @@ Not affected:
 
 - [https://github.com/achrafzaryouh/CVE-2026-44578](https://github.com/achrafzaryouh/CVE-2026-44578) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-44578.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-44578.svg)
 
+- [https://github.com/silver-zzZ/EchoLab](https://github.com/silver-zzZ/EchoLab) : ![starts](https://img.shields.io/github/stars/silver-zzZ/EchoLab.svg) ![forks](https://img.shields.io/github/forks/silver-zzZ/EchoLab.svg)
+
 ## CVE-2026-44577
  Next.js is a React framework for building full-stack web applications. From 10.0.0 to before 15.5.16 and 16.2.5, when self-hosting Next.js with the default image loader, the Image Optimization API fetches local images entirely into memory without enforcing a maximum size limit. An attacker could cause out-of-memory conditions by requesting large local assets from the /_next/image endpoint that match the images.localPatterns configuration (by default, all patterns are allowed). This vulnerability is fixed in 15.5.16 and 16.2.5.
 
@@ -24267,6 +24294,8 @@ Not affected:
 - [https://github.com/0xBlackash/CVE-2026-44277](https://github.com/0xBlackash/CVE-2026-44277) : ![starts](https://img.shields.io/github/stars/0xBlackash/CVE-2026-44277.svg) ![forks](https://img.shields.io/github/forks/0xBlackash/CVE-2026-44277.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-44277](https://github.com/ashrafzaryouh/CVE-2026-44277) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-44277.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-44277.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-44277](https://github.com/achrafzaryouh/CVE-2026-44277) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-44277.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-44277.svg)
 
 ## CVE-2026-44267
 > Elo is a purely functional expression language for no-code tools. Prior to 1.0.1, plain Elo strings supplied to defaultFormats.elo.parse(), bin/elo, or elo-lang.org/try can use .constructor.constructor to reach JavaScript Function because the member_access handler in src/transform.ts does not reject meta-properties, src/compilers/javascript.ts emits the surviving property directly, and src/parser.ts accepts constructor as an ordinary identifier. The resulting generated JavaScript executes attack
@@ -25296,6 +25325,8 @@ remove_waiter() to cure those problems.
 - [https://github.com/FatBrother1/k40-kernelsu-repo](https://github.com/FatBrother1/k40-kernelsu-repo) : ![starts](https://img.shields.io/github/stars/FatBrother1/k40-kernelsu-repo.svg) ![forks](https://img.shields.io/github/forks/FatBrother1/k40-kernelsu-repo.svg)
 
 - [https://github.com/starman2k01/echo-show-15-ghostlock](https://github.com/starman2k01/echo-show-15-ghostlock) : ![starts](https://img.shields.io/github/stars/starman2k01/echo-show-15-ghostlock.svg) ![forks](https://img.shields.io/github/forks/starman2k01/echo-show-15-ghostlock.svg)
+
+- [https://github.com/ngiokweng/Root_shiba-BP4A.260105.004.E1](https://github.com/ngiokweng/Root_shiba-BP4A.260105.004.E1) : ![starts](https://img.shields.io/github/stars/ngiokweng/Root_shiba-BP4A.260105.004.E1.svg) ![forks](https://img.shields.io/github/forks/ngiokweng/Root_shiba-BP4A.260105.004.E1.svg)
 
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:

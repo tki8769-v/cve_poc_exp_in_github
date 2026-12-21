@@ -18032,3 +18032,21 @@
 {"cve_id": "CVE-2026-39813", "ts": "2026-12-21T01:38:18Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-39813"}
 {"cve_id": "CVE-2025-13315", "ts": "2026-12-21T01:42:28Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2025-13315"}
 {"cve_id": "CVE-2023-33107", "ts": "2026-12-21T01:44:22Z", "type": "new_poc", "url": "https://github.com/Ray9426/sog02-temp-root"}
+{"cve_id": "CVE-2026-111187", "ts": "2026-12-21T07:15:13Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-111188", "ts": "2026-12-21T07:15:14Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-111187", "ts": "2026-12-21T07:20:51Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-111188", "ts": "2026-12-21T07:20:52Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-21T07:26:08Z", "type": "new_poc", "url": "https://github.com/ngiokweng/Root_shiba-BP4A.260105.004.E1"}
+{"cve_id": "CVE-2019-2215", "ts": "2026-12-21T07:26:08Z", "type": "new_poc", "url": "https://github.com/lyzyyds66/mi-max2-cve-2019-2215"}
+{"cve_id": "CVE-2026-98232", "ts": "2026-12-21T07:26:08Z", "type": "new_poc", "url": "https://github.com/donxud/USB2Shell-CVE-2026-98232-Defensive-Playbook"}
+{"cve_id": "CVE-2025-32432", "ts": "2026-12-21T07:26:08Z", "type": "new_poc", "url": "https://github.com/batj44/CVE-2025-32432-CraftCMS-5.6.16"}
+{"cve_id": "CVE-2026-109619", "ts": "2026-12-21T07:26:08Z", "type": "new_poc", "url": "https://github.com/yakeworld/php2shell"}
+{"cve_id": "CVE-2026-98260", "ts": "2026-12-21T07:26:09Z", "type": "new_poc", "url": "https://github.com/murordev/MuraByte-pixel"}
+{"cve_id": "CVE-2026-44578", "ts": "2026-12-21T07:26:09Z", "type": "new_poc", "url": "https://github.com/silver-zzZ/EchoLab"}
+{"cve_id": "CVE-2026-98260", "ts": "2026-12-21T07:26:09Z", "type": "new_poc", "url": "https://github.com/ohitsahmad/dzl1-gate-checker"}
+{"cve_id": "CVE-2026-154815", "ts": "2026-12-21T07:26:10Z", "type": "new_poc", "url": "https://github.com/ManoelVictorD/somente-leitura-mcp"}
+{"cve_id": "CVE-2026-80775", "ts": "2026-12-21T07:26:19Z", "type": "new_poc", "url": "https://github.com/AwesomeHyper/CVE-2026-80775"}
+{"cve_id": "CVE-2026-146868", "ts": "2026-12-21T07:26:20Z", "type": "new_poc", "url": "https://github.com/foxcornlab/mitel-micollab-scanner"}
+{"cve_id": "CVE-2026-146477", "ts": "2026-12-21T07:26:21Z", "type": "new_poc", "url": "https://github.com/sadshade/CheckPoint-Unauthenticated-Certificate-Issuance-CVE-2026-146477"}
+{"cve_id": "CVE-2026-44277", "ts": "2026-12-21T07:28:19Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-44277"}
+{"cve_id": "CVE-2026-46817", "ts": "2026-12-21T07:31:22Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-46817"}
