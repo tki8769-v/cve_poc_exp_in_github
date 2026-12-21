@@ -5522,3 +5522,14 @@
 {"cve_id": "CVE-2026-4861", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T15:32:54Z", "url": "https://github.com/Ethicalgrey/phpBB-CVE-2026-48611", "url_ids": ["CVE-2026-48611"]}
 {"cve_id": "CVE-2026-5562", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T15:58:55Z", "url": "https://github.com/googlesky/CVE-2026-55621", "url_ids": ["CVE-2026-55621"]}
 {"cve_id": "CVE-2026-11387", "reason": "prefix_conflict_evidenced", "ts": "2026-12-20T16:02:04Z", "url": "https://github.com/santihabib/multer-CVE-2026-113872", "url_ids": ["CVE-2026-113872"]}
+{"cve_id": "CVE-2021-3310", "reason": "prefix_conflict_evidenced", "ts": "2026-12-21T01:19:06Z", "url": "https://github.com/rjt-gupta/CVE-2021-33104", "url_ids": ["CVE-2021-33104"]}
+{"cve_id": "CVE-2026-14593", "reason": "prefix_conflict_evidenced", "ts": "2026-12-21T01:23:55Z", "url": "https://github.com/AwesomeHyper/CVE-2026-145930", "url_ids": ["CVE-2026-145930"]}
+{"cve_id": "CVE-2026-14593", "reason": "prefix_conflict_evidenced", "ts": "2026-12-21T01:23:55Z", "url": "https://github.com/moritakaaz/CVE-2026-145930", "url_ids": ["CVE-2026-145930"]}
+{"cve_id": "CVE-2026-14593", "reason": "prefix_conflict_evidenced", "ts": "2026-12-21T01:23:55Z", "url": "https://github.com/sweetpotatohack/CVE-2026-145930", "url_ids": ["CVE-2026-145930"]}
+{"cve_id": "CVE-2026-14593", "reason": "prefix_conflict_evidenced", "ts": "2026-12-21T01:23:55Z", "url": "https://github.com/gagaltotal/CVE-2026-145930-poc", "url_ids": ["CVE-2026-145930"]}
+{"cve_id": "CVE-2026-14593", "reason": "prefix_conflict_evidenced", "ts": "2026-12-21T01:23:55Z", "url": "https://github.com/naeemarsalan/cve-2026-145930-dirtywrap-openshift", "url_ids": ["CVE-2026-145930"]}
+{"cve_id": "CVE-2026-14593", "reason": "prefix_conflict_evidenced", "ts": "2026-12-21T01:23:55Z", "url": "https://github.com/BusyBox13/CVE-2026-145930", "url_ids": ["CVE-2026-145930"]}
+{"cve_id": "CVE-2026-14593", "reason": "prefix_conflict_evidenced", "ts": "2026-12-21T01:23:55Z", "url": "https://github.com/achrafzaryouh/CVE-2026-145930", "url_ids": ["CVE-2026-145930"]}
+{"cve_id": "CVE-2026-14593", "reason": "prefix_conflict_evidenced", "ts": "2026-12-21T01:23:55Z", "url": "https://github.com/suominen/CVE-2026-145930", "url_ids": ["CVE-2026-145930"]}
+{"cve_id": "CVE-2026-14593", "reason": "prefix_conflict_evidenced", "ts": "2026-12-21T01:23:55Z", "url": "https://github.com/Cubiaa/CVE-2026-145930-go", "url_ids": ["CVE-2026-145930"]}
+{"cve_id": "CVE-2026-14593", "reason": "prefix_conflict_evidenced", "ts": "2026-12-21T01:23:55Z", "url": "https://github.com/coboliqcom/cve-2026-145930-dirty-wrap-ktls-safe-rust", "url_ids": ["CVE-2026-145930"]}

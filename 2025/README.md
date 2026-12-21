@@ -1,4 +1,5 @@
 ## CVE-2025-71481
+> Shinobi before commit faf94ed6 contains an authentication bypass vulnerability in s.superAuth and superUserAuth that accepts the stored superuser password hash from super.json as a valid password. Attackers who obtain the hash, such as by reading super.json through a file disclosure flaw, can log in as superuser and control all accounts and system settings.
 
 - [https://github.com/googlesky/CVE-2025-71481](https://github.com/googlesky/CVE-2025-71481) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2025-71481.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2025-71481.svg)
 
@@ -6776,6 +6777,10 @@ allow an unauthenticated attacker to read or manipulate device data.
  CloudClassroom-PHP Project v1.0 was discovered to contain a SQL injection vulnerability via the viewid parameter.
 
 - [https://github.com/mr-xmen786/CVE-2025-44608](https://github.com/mr-xmen786/CVE-2025-44608) : ![starts](https://img.shields.io/github/stars/mr-xmen786/CVE-2025-44608.svg) ![forks](https://img.shields.io/github/forks/mr-xmen786/CVE-2025-44608.svg)
+
+## CVE-2025-44228
+
+- [https://github.com/Katirinata/CMD-Exploit-CVE-2024-RCE-AboRady-FUD-25765-Injection](https://github.com/Katirinata/CMD-Exploit-CVE-2024-RCE-AboRady-FUD-25765-Injection) : ![starts](https://img.shields.io/github/stars/Katirinata/CMD-Exploit-CVE-2024-RCE-AboRady-FUD-25765-Injection.svg) ![forks](https://img.shields.io/github/forks/Katirinata/CMD-Exploit-CVE-2024-RCE-AboRady-FUD-25765-Injection.svg)
 
 ## CVE-2025-44203
  In HotelDruid 3.0.0 and 3.0.7, the unauthenticated database-setup endpoint creadb.php can be reached before setup is completed and performs database creation without locking. By sending many concurrent requests, an attacker can trigger a race condition during which verbose SQL error messages disclose the administrator username, password hash, and salt. The same race leaves the setup partially initialized, so the administrator can no longer log in with the credentials set during installation, resulting in a denial of service that requires reinstallation to recover. Remote exploitation additionally requires the installation to allow non-localhost access. The vulnerability was fixed in version 3.0.8.

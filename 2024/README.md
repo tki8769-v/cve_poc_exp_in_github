@@ -2897,6 +2897,10 @@ We recommend users to upgrade Apache DolphinScheduler to version 3.2.2, which fi
 
 - [https://github.com/KTN1990/CVE-2024-42640](https://github.com/KTN1990/CVE-2024-42640) : ![starts](https://img.shields.io/github/stars/KTN1990/CVE-2024-42640.svg) ![forks](https://img.shields.io/github/forks/KTN1990/CVE-2024-42640.svg)
 
+## CVE-2024-42483
+
+- [https://github.com/KLOIDx0/ESP-NOW-Cache-Flood-Attack-and-Defense-](https://github.com/KLOIDx0/ESP-NOW-Cache-Flood-Attack-and-Defense-) : ![starts](https://img.shields.io/github/stars/KLOIDx0/ESP-NOW-Cache-Flood-Attack-and-Defense-.svg) ![forks](https://img.shields.io/github/forks/KLOIDx0/ESP-NOW-Cache-Flood-Attack-and-Defense-.svg)
+
 ## CVE-2024-42471
  actions/artifact is the GitHub ToolKit for developing GitHub Actions.  Versions of `actions/artifact` on the 2.x branch before 2.1.2 are vulnerable to arbitrary file write when using `downloadArtifactInternal`, `downloadArtifactPublic`, or `streamExtractExternal` for extracting a specifically crafted artifact that contains path traversal filenames. Users are advised to upgrade to version 2.1.2 or higher. There are no known workarounds for this issue.
 

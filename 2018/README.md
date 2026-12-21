@@ -2432,6 +2432,8 @@
 
 - [https://github.com/ahm3dgg/cve-2018-8611](https://github.com/ahm3dgg/cve-2018-8611) : ![starts](https://img.shields.io/github/stars/ahm3dgg/cve-2018-8611.svg) ![forks](https://img.shields.io/github/forks/ahm3dgg/cve-2018-8611.svg)
 
+- [https://github.com/0xNullShadow/CVE-2018-8611-PoC](https://github.com/0xNullShadow/CVE-2018-8611-PoC) : ![starts](https://img.shields.io/github/stars/0xNullShadow/CVE-2018-8611-PoC.svg) ![forks](https://img.shields.io/github/forks/0xNullShadow/CVE-2018-8611-PoC.svg)
+
 ## CVE-2018-8587
  A remote code execution vulnerability exists in Microsoft Outlook software when it fails to properly handle objects in memory, aka "Microsoft Outlook Remote Code Execution Vulnerability." This affects Office 365 ProPlus, Microsoft Office, Microsoft Outlook.
 

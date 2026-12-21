@@ -1,2 +1,138 @@
 # Update 2026-12-21
-No Update Today!
+## CVE-2018-8611
+
+- [https://github.com/0xNullShadow/CVE-2018-8611-PoC](https://github.com/0xNullShadow/CVE-2018-8611-PoC) : ![starts](https://img.shields.io/github/stars/0xNullShadow/CVE-2018-8611-PoC.svg) ![forks](https://img.shields.io/github/forks/0xNullShadow/CVE-2018-8611-PoC.svg)
+
+## CVE-2019-2215
+> A use-after-free in binder.c allows an elevation of privilege from an application to the Linux Kernel. No user interaction is required to exploit this vulnerability, however exploitation does require either the installation of a malicious local application or a separate vulnerability in a network facing application.Product: AndroidAndroid ID: A-141720095
+
+- [https://github.com/cnwc/lg-g6-h870s-temp-root](https://github.com/cnwc/lg-g6-h870s-temp-root) : ![starts](https://img.shields.io/github/stars/cnwc/lg-g6-h870s-temp-root.svg) ![forks](https://img.shields.io/github/forks/cnwc/lg-g6-h870s-temp-root.svg)
+
+## CVE-2024-42483
+
+- [https://github.com/KLOIDx0/ESP-NOW-Cache-Flood-Attack-and-Defense-](https://github.com/KLOIDx0/ESP-NOW-Cache-Flood-Attack-and-Defense-) : ![starts](https://img.shields.io/github/stars/KLOIDx0/ESP-NOW-Cache-Flood-Attack-and-Defense-.svg) ![forks](https://img.shields.io/github/forks/KLOIDx0/ESP-NOW-Cache-Flood-Attack-and-Defense-.svg)
+
+## CVE-2025-44228
+
+- [https://github.com/Katirinata/CMD-Exploit-CVE-2024-RCE-AboRady-FUD-25765-Injection](https://github.com/Katirinata/CMD-Exploit-CVE-2024-RCE-AboRady-FUD-25765-Injection) : ![starts](https://img.shields.io/github/stars/Katirinata/CMD-Exploit-CVE-2024-RCE-AboRady-FUD-25765-Injection.svg) ![forks](https://img.shields.io/github/forks/Katirinata/CMD-Exploit-CVE-2024-RCE-AboRady-FUD-25765-Injection.svg)
+
+## CVE-2026-120017
+> SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system. This results in a high impact on c
+
+- [https://github.com/helixml/sap-saml-ebpf-shield](https://github.com/helixml/sap-saml-ebpf-shield) : ![starts](https://img.shields.io/github/stars/helixml/sap-saml-ebpf-shield.svg) ![forks](https://img.shields.io/github/forks/helixml/sap-saml-ebpf-shield.svg)
+
+## CVE-2026-125812
+> Improper Limitation of a Pathname to a Restricted Directory (&#x27;Path Traversal&#x27;) vulnerability in WP Media WP Rocket wp-rocket allows Path Traversal.This issue affects WP Rocket: from n/a before 3.24.2.
+
+- [https://github.com/alsoftspoken/CVE-2026-125812](https://github.com/alsoftspoken/CVE-2026-125812) : ![starts](https://img.shields.io/github/stars/alsoftspoken/CVE-2026-125812.svg) ![forks](https://img.shields.io/github/forks/alsoftspoken/CVE-2026-125812.svg)
+
+## CVE-2026-136858
+> In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents
+
+- [https://github.com/pr0metheusunbound/teamcity-agent-check](https://github.com/pr0metheusunbound/teamcity-agent-check) : ![starts](https://img.shields.io/github/stars/pr0metheusunbound/teamcity-agent-check.svg) ![forks](https://img.shields.io/github/forks/pr0metheusunbound/teamcity-agent-check.svg)
+
+## CVE-2026-142748
+
+- [https://github.com/ClaudeStabile/nemesiis_ip](https://github.com/ClaudeStabile/nemesiis_ip) : ![starts](https://img.shields.io/github/stars/ClaudeStabile/nemesiis_ip.svg) ![forks](https://img.shields.io/github/forks/ClaudeStabile/nemesiis_ip.svg)
+- [https://github.com/K3ysTr0K3R/NemesIIS-Scanner](https://github.com/K3ysTr0K3R/NemesIIS-Scanner) : ![starts](https://img.shields.io/github/stars/K3ysTr0K3R/NemesIIS-Scanner.svg) ![forks](https://img.shields.io/github/forks/K3ysTr0K3R/NemesIIS-Scanner.svg)
+
+## CVE-2026-143204
+> In the Linux kernel, the following vulnerability has been resolved:
+
+tcp: Do not allow buggy transitions between ehash and lhash2.
+
+The following state transitions have long been a playground for
+syzbot, and recently AI joined in, reporting a lot more bugs.
+
+  * listen() + shutdown() + connect()
+  * connect() + connect(AF_UNSPEC) + listen()
+
+All the fix attempts would add more code to the fast path, which
+is not worth it.
+
+Instead of playing whack-a-mole with these edge-case bugs,
+let&#x27;s disallow
+
+- [https://github.com/mingyu0401/CVE-2026-143204-WinPad](https://github.com/mingyu0401/CVE-2026-143204-WinPad) : ![starts](https://img.shields.io/github/stars/mingyu0401/CVE-2026-143204-WinPad.svg) ![forks](https://img.shields.io/github/forks/mingyu0401/CVE-2026-143204-WinPad.svg)
+
+## CVE-2026-143466
+> In the Linux kernel, the following vulnerability has been resolved:
+
+ipv6: Remove IPV6_ADDRFORM.
+
+Recently, IPV6_ADDRFORM has received many AI-driven bug reports.
+Fixing them properly would needlessly churn the fast paths in TCP
+and UDP.
+
+IPV6_ADDRFORM was initially introduced in RFC 2133 in 1997,
+but only two years later, it was removed from RFC 2553 in 1999.
+
+In 2026, modern applications natively support dual-stack sockets;
+notably, systemd&#x27;s socket activation does not use IPV6_ADDRFORM.
+
+Also
+
+- [https://github.com/mingyu0401/CVE-2026-143466-6.12.81](https://github.com/mingyu0401/CVE-2026-143466-6.12.81) : ![starts](https://img.shields.io/github/stars/mingyu0401/CVE-2026-143466-6.12.81.svg) ![forks](https://img.shields.io/github/forks/mingyu0401/CVE-2026-143466-6.12.81.svg)
+
+## CVE-2026-145930
+
+- [https://github.com/Caterpie771881/DirtyWrap.c](https://github.com/Caterpie771881/DirtyWrap.c) : ![starts](https://img.shields.io/github/stars/Caterpie771881/DirtyWrap.c.svg) ![forks](https://img.shields.io/github/forks/Caterpie771881/DirtyWrap.c.svg)
+- [https://github.com/liamg/traitor](https://github.com/liamg/traitor) : ![starts](https://img.shields.io/github/stars/liamg/traitor.svg) ![forks](https://img.shields.io/github/forks/liamg/traitor.svg)
+- [https://github.com/xiaoyi954/aln80-timerroot-bakasu](https://github.com/xiaoyi954/aln80-timerroot-bakasu) : ![starts](https://img.shields.io/github/stars/xiaoyi954/aln80-timerroot-bakasu.svg) ![forks](https://img.shields.io/github/forks/xiaoyi954/aln80-timerroot-bakasu.svg)
+
+## CVE-2026-152070
+
+- [https://github.com/Christbowel/CVE-2026-152070-152079-POC](https://github.com/Christbowel/CVE-2026-152070-152079-POC) : ![starts](https://img.shields.io/github/stars/Christbowel/CVE-2026-152070-152079-POC.svg) ![forks](https://img.shields.io/github/forks/Christbowel/CVE-2026-152070-152079-POC.svg)
+
+## CVE-2026-155441
+
+- [https://github.com/gh5sty/CVE-2026-155441-](https://github.com/gh5sty/CVE-2026-155441-) : ![starts](https://img.shields.io/github/stars/gh5sty/CVE-2026-155441-.svg) ![forks](https://img.shields.io/github/forks/gh5sty/CVE-2026-155441-.svg)
+
+## CVE-2026-156125
+
+- [https://github.com/googlesky/CVE-2026-156125](https://github.com/googlesky/CVE-2026-156125) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-156125.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-156125.svg)
+
+## CVE-2026-21643
+> An improper neutralization of special elements used in an sql command (&#x27;sql injection&#x27;) vulnerability in Fortinet FortiClientEMS 7.4.4 may allow an unauthenticated attacker to execute unauthorized code or commands via specifically crafted HTTP requests.
+
+- [https://github.com/achrafzaryouh/CVE-2026-21643](https://github.com/achrafzaryouh/CVE-2026-21643) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-21643.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-21643.svg)
+
+## CVE-2026-43499
+> In the Linux kernel, the following vulnerability has been resolved:
+
+rtmutex: Use waiter::task instead of current in remove_waiter()
+
+remove_waiter() is used by the slowlock paths, but it is also used for
+proxy-lock rollback in rt_mutex_start_proxy_lock() when invoked from
+futex_requeue().
+
+In the latter case waiter::task is not current, but remove_waiter()
+operates on current for the dequeue operation. That results in several
+problems:
+
+  1) the rbtree dequeue happens without waiter::task::pi_l
+
+- [https://github.com/starman2k01/echo-show-15-ghostlock](https://github.com/starman2k01/echo-show-15-ghostlock) : ![starts](https://img.shields.io/github/stars/starman2k01/echo-show-15-ghostlock.svg) ![forks](https://img.shields.io/github/forks/starman2k01/echo-show-15-ghostlock.svg)
+
+## CVE-2026-45033
+
+- [https://github.com/toshicloud/safe-git](https://github.com/toshicloud/safe-git) : ![starts](https://img.shields.io/github/stars/toshicloud/safe-git.svg) ![forks](https://img.shields.io/github/forks/toshicloud/safe-git.svg)
+
+## CVE-2026-49049
+
+- [https://github.com/moritakaaz/CVE-2026-49049](https://github.com/moritakaaz/CVE-2026-49049) : ![starts](https://img.shields.io/github/stars/moritakaaz/CVE-2026-49049.svg) ![forks](https://img.shields.io/github/forks/moritakaaz/CVE-2026-49049.svg)
+
+## CVE-2026-98432
+> In the Linux kernel, the following vulnerability has been resolved:
+
+ipv4: free inet_opt and ireq_opt after an RCU grace period
+
+tcp_v4_syn_recv_sock() transfers ownership of ireq-&gt;ireq_opt to the
+child socket (newinet-&gt;inet_opt) without copying it.
+
+Another cpu can concurrently process a retransmitted SYN for the same
+request socket, and send a SYNACK from tcp_check_req().
+tcp_v4_send_synack() and inet_csk_route_req() read ireq-&gt;ireq_opt
+under rcu_read_lock() only, and ip_build_and_send_pkt() a
+
+- [https://github.com/cyberpanda/CVE-2026-98432-checker](https://github.com/cyberpanda/CVE-2026-98432-checker) : ![starts](https://img.shields.io/github/stars/cyberpanda/CVE-2026-98432-checker.svg) ![forks](https://img.shields.io/github/forks/cyberpanda/CVE-2026-98432-checker.svg)

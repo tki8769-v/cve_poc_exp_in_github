@@ -17998,3 +17998,29 @@
 {"cve_id": "CVE-2026-126326", "ts": "2026-12-21T00:31:35Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-56906", "ts": "2026-12-21T00:51:29Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2027-1066", "ts": "2026-12-21T00:54:36Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-111187", "ts": "2026-12-21T01:06:00Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-111188", "ts": "2026-12-21T01:06:02Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-111187", "ts": "2026-12-21T01:09:24Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-111188", "ts": "2026-12-21T01:09:25Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143204", "ts": "2026-12-21T01:14:03Z", "type": "new_poc", "url": "https://github.com/mingyu0401/CVE-2026-143204-WinPad"}
+{"cve_id": "CVE-2026-155441", "ts": "2026-12-21T01:14:04Z", "type": "new_poc", "url": "https://github.com/gh5sty/CVE-2026-155441-"}
+{"cve_id": "CVE-2026-125812", "ts": "2026-12-21T01:14:05Z", "type": "new_poc", "url": "https://github.com/alsoftspoken/CVE-2026-125812"}
+{"cve_id": "CVE-2026-136858", "ts": "2026-12-21T01:14:05Z", "type": "new_poc", "url": "https://github.com/pr0metheusunbound/teamcity-agent-check"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-21T01:14:06Z", "type": "new_poc", "url": "https://github.com/ClaudeStabile/nemesiis_ip"}
+{"cve_id": "CVE-2026-156125", "ts": "2026-12-21T01:14:07Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-156125"}
+{"cve_id": "CVE-2026-98432", "ts": "2026-12-21T01:14:08Z", "type": "new_poc", "url": "https://github.com/cyberpanda/CVE-2026-98432-checker"}
+{"cve_id": "CVE-2018-8611", "ts": "2026-12-21T01:14:08Z", "type": "new_poc", "url": "https://github.com/0xNullShadow/CVE-2018-8611-PoC"}
+{"cve_id": "CVE-2026-152070", "ts": "2026-12-21T01:14:09Z", "type": "new_poc", "url": "https://github.com/Christbowel/CVE-2026-152070-152079-POC"}
+{"cve_id": "CVE-2026-143466", "ts": "2026-12-21T01:14:10Z", "type": "new_poc", "url": "https://github.com/mingyu0401/CVE-2026-143466-6.12.81"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-21T01:14:11Z", "type": "new_poc", "url": "https://github.com/K3ysTr0K3R/NemesIIS-Scanner"}
+{"cve_id": "CVE-2026-45033", "ts": "2026-12-21T01:14:11Z", "type": "new_poc", "url": "https://github.com/toshicloud/safe-git"}
+{"cve_id": "CVE-2019-2215", "ts": "2026-12-21T01:14:11Z", "type": "new_poc", "url": "https://github.com/cnwc/lg-g6-h870s-temp-root"}
+{"cve_id": "CVE-2026-120017", "ts": "2026-12-21T01:14:12Z", "type": "new_poc", "url": "https://github.com/helixml/sap-saml-ebpf-shield"}
+{"cve_id": "CVE-2024-42483", "ts": "2026-12-21T01:14:13Z", "type": "new_poc", "url": "https://github.com/KLOIDx0/ESP-NOW-Cache-Flood-Attack-and-Defense-"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-21T01:14:14Z", "type": "new_poc", "url": "https://github.com/starman2k01/echo-show-15-ghostlock"}
+{"cve_id": "CVE-2025-44228", "ts": "2026-12-21T01:14:37Z", "type": "new_poc", "url": "https://github.com/Katirinata/CMD-Exploit-CVE-2024-RCE-AboRady-FUD-25765-Injection"}
+{"cve_id": "CVE-2026-21643", "ts": "2026-12-21T01:18:52Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-21643"}
+{"cve_id": "CVE-2026-49049", "ts": "2026-12-21T01:21:56Z", "type": "new_poc", "url": "https://github.com/moritakaaz/CVE-2026-49049"}
+{"cve_id": "CVE-2026-145930", "ts": "2026-12-21T01:23:10Z", "type": "new_poc", "url": "https://github.com/liamg/traitor"}
+{"cve_id": "CVE-2026-145930", "ts": "2026-12-21T01:23:10Z", "type": "new_poc", "url": "https://github.com/Caterpie771881/DirtyWrap.c"}
+{"cve_id": "CVE-2026-145930", "ts": "2026-12-21T01:23:11Z", "type": "new_poc", "url": "https://github.com/xiaoyi954/aln80-timerroot-bakasu"}
