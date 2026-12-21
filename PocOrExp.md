@@ -290,14 +290,17 @@
 - [https://github.com/wawdaneshankar/CVE-2026-148969](https://github.com/wawdaneshankar/CVE-2026-148969) : ![starts](https://img.shields.io/github/stars/wawdaneshankar/CVE-2026-148969.svg) ![forks](https://img.shields.io/github/forks/wawdaneshankar/CVE-2026-148969.svg)
 
 ## CVE-2026-148857
+> OpenEMR before 8.6.0 contains a missing authorization vulnerability in multi_patients_finder_ajax.php and multi_patients_finder.php that lets authenticated low-privilege users access patient data. Attackers lacking the patients/demo ACL can enumerate the full roster via by-name or by-id searches, then retrieve each patient&#x27;s SSN, DOB, and phone via patient-by-id.
 
 - [https://github.com/N3o-Qwerty/CVE-2026-148857](https://github.com/N3o-Qwerty/CVE-2026-148857) : ![starts](https://img.shields.io/github/stars/N3o-Qwerty/CVE-2026-148857.svg) ![forks](https://img.shields.io/github/forks/N3o-Qwerty/CVE-2026-148857.svg)
 
 ## CVE-2026-148833
+> Many Notes before 0.19.0 contains an improper authorization vulnerability in the vault rename functionality that allows an accepted collaborator to rename a shared vault to match the name of a victim&#x27;s private vault due to a uniqueness check validated against the requester&#x27;s vaults instead of the vault owner&#x27;s vaults. Attackers can exploit the resulting database and filesystem desynchronization caused by a swallowed file move error to read the private vault&#x27;s attachments, and subsequent deletion
 
 - [https://github.com/mansurmavlankulov/CVE-2026-148833](https://github.com/mansurmavlankulov/CVE-2026-148833) : ![starts](https://img.shields.io/github/stars/mansurmavlankulov/CVE-2026-148833.svg) ![forks](https://img.shields.io/github/forks/mansurmavlankulov/CVE-2026-148833.svg)
 
 ## CVE-2026-148830
+> many-notes before 0.19.0 contains an incomplete fix for a prior path traversal vulnerability, allowing authenticated attackers to escape the vault boundary by uploading a ZIP archive whose filename (e.g. &#x27;...zip&#x27;) is used unvalidated as the vault name, since the VaultNodeName validation rule is never applied to the import path. Attackers can exploit this to read and overwrite other users&#x27; attachments or delete every user&#x27;s vault files on the instance via a single DELETE /vaults/{id} request, wit
 
 - [https://github.com/mansurmavlankulov/CVE-2026-148830](https://github.com/mansurmavlankulov/CVE-2026-148830) : ![starts](https://img.shields.io/github/stars/mansurmavlankulov/CVE-2026-148830.svg) ![forks](https://img.shields.io/github/forks/mansurmavlankulov/CVE-2026-148830.svg)
 
@@ -306,6 +309,8 @@
 - [https://github.com/hossamradwaneg87-max/cve-2026-148826](https://github.com/hossamradwaneg87-max/cve-2026-148826) : ![starts](https://img.shields.io/github/stars/hossamradwaneg87-max/cve-2026-148826.svg) ![forks](https://img.shields.io/github/forks/hossamradwaneg87-max/cve-2026-148826.svg)
 
 ## CVE-2026-148141
+> Pydantic AI Harness&#x27;s PlaywrightBrowser and CDPBrowser apply an egress policy whose private-address block refuses requests to loopback, private-network and link-local addresses by default. Several kinds of request skip the policy. A page the agent opens can use them to make the browser send requests to those addresses, and in most cases to read the responses, which can then reach the model.
+This affects applications that use PlaywrightBrowser (from pydantic-ai-harness 0.24.0) or CDPBrowser (from
 
 - [https://github.com/hashgraph-online/cve-2026-148141-pydantic-ai-harness-browser-ssrf](https://github.com/hashgraph-online/cve-2026-148141-pydantic-ai-harness-browser-ssrf) : ![starts](https://img.shields.io/github/stars/hashgraph-online/cve-2026-148141-pydantic-ai-harness-browser-ssrf.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/cve-2026-148141-pydantic-ai-harness-browser-ssrf.svg)
 
@@ -314,6 +319,7 @@
 - [https://github.com/VulnSVNC/CVE-2026-147818](https://github.com/VulnSVNC/CVE-2026-147818) : ![starts](https://img.shields.io/github/stars/VulnSVNC/CVE-2026-147818.svg) ![forks](https://img.shields.io/github/forks/VulnSVNC/CVE-2026-147818.svg)
 
 ## CVE-2026-147791
+> OpenL Studio before 7.0.0 contains an expression language injection vulnerability in TableEditorDispatcher that allows unauthenticated remote attackers to execute arbitrary code by sending a request to a path containing /tableEditor/ under /faces/pages/public/. The dispatcher matches any request URI containing /tableEditor/, concatenates the remaining path into a Jakarta EL method expression and evaluates it, and /faces/pages/public/** is served with authentication disabled, so attackers can inv
 
 - [https://github.com/YongSheng109/CVE-2026-147791](https://github.com/YongSheng109/CVE-2026-147791) : ![starts](https://img.shields.io/github/stars/YongSheng109/CVE-2026-147791.svg) ![forks](https://img.shields.io/github/forks/YongSheng109/CVE-2026-147791.svg)
 
@@ -381,6 +387,7 @@ Preconditions:
 - [https://github.com/sadshade/CheckPoint-Unauthenticated-Certificate-Issuance-CVE-2026-146477](https://github.com/sadshade/CheckPoint-Unauthenticated-Certificate-Issuance-CVE-2026-146477) : ![starts](https://img.shields.io/github/stars/sadshade/CheckPoint-Unauthenticated-Certificate-Issuance-CVE-2026-146477.svg) ![forks](https://img.shields.io/github/forks/sadshade/CheckPoint-Unauthenticated-Certificate-Issuance-CVE-2026-146477.svg)
 
 ## CVE-2026-146431
+> Dropbear SSH before 2026.95 allows rapid extraction of private keys over a network, in part because ECDSA signing in libtomcrypt leaks information through timing. This can allow extracting host private keys or user authentication keys, by making a number of connections and observing timing differences. On 32-bit systems about 1500 connections are required, and on 64-bit systems about 1.5 million, for nistp256. The timing difference is feasible to observe over a network. (If Dropbear SSH is linke
 
 - [https://github.com/pppkz/cve-2026-146431-dropbear](https://github.com/pppkz/cve-2026-146431-dropbear) : ![starts](https://img.shields.io/github/stars/pppkz/cve-2026-146431-dropbear.svg) ![forks](https://img.shields.io/github/forks/pppkz/cve-2026-146431-dropbear.svg)
 
@@ -474,6 +481,15 @@ Preconditions:
 - [https://github.com/googlesky/CVE-2026-145783](https://github.com/googlesky/CVE-2026-145783) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-145783.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-145783.svg)
 
 ## CVE-2026-145717
+> When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). 
+
+Impact:
+An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only.
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.
 
 - [https://github.com/Sable-Research/CVE-2026-145717](https://github.com/Sable-Research/CVE-2026-145717) : ![starts](https://img.shields.io/github/stars/Sable-Research/CVE-2026-145717.svg) ![forks](https://img.shields.io/github/forks/Sable-Research/CVE-2026-145717.svg)
 
@@ -619,6 +635,7 @@ Preconditions:
 - [https://github.com/rxsklife/CVE-2026-143961](https://github.com/rxsklife/CVE-2026-143961) : ![starts](https://img.shields.io/github/stars/rxsklife/CVE-2026-143961.svg) ![forks](https://img.shields.io/github/forks/rxsklife/CVE-2026-143961.svg)
 
 ## CVE-2026-143951
+> A flaw was found in libdbus. When a system service uses libdbus as its D-Bus client library and makes a method call, a local attacker can predict the serial number of that call and send a forged reply as a unicast signal message with a REPLY_SERIAL header. libdbus may treat that forged message as a legitimate reply. Depending on the service, this can allow bypass of authorization checks such as polkit and lead to privilege escalation or loss of confidentiality and integrity.
 
 - [https://github.com/suominen/CVE-2026-143951](https://github.com/suominen/CVE-2026-143951) : ![starts](https://img.shields.io/github/stars/suominen/CVE-2026-143951.svg) ![forks](https://img.shields.io/github/forks/suominen/CVE-2026-143951.svg)
 
@@ -1452,6 +1469,10 @@ For example, five AH tunnel st
 - [https://github.com/ex-cal1bur/CVE-2026-141275](https://github.com/ex-cal1bur/CVE-2026-141275) : ![starts](https://img.shields.io/github/stars/ex-cal1bur/CVE-2026-141275.svg) ![forks](https://img.shields.io/github/forks/ex-cal1bur/CVE-2026-141275.svg)
 
 ## CVE-2026-141128
+> Description
+
+
+NGINX Plus and NGINX Open Source have a vulnerability when configured with Transport Layer Security (TLS). During a TLS session, SSL_read() may need to write data, notably when processing TLS 1.3 post-handshake messages such as a client-initiated KeyUpdate that requires a server response. If the socket send buffer is full, SSL_read() returns SSL_ERROR_WANT_WRITE. NGINX then saves and substitutes the connection write handler. If the deferred write remains pending while the request f
 
 - [https://github.com/suominen/CVE-2026-141128](https://github.com/suominen/CVE-2026-141128) : ![starts](https://img.shields.io/github/stars/suominen/CVE-2026-141128.svg) ![forks](https://img.shields.io/github/forks/suominen/CVE-2026-141128.svg)
 
@@ -3708,6 +3729,9 @@ The specific flaw exists within the main IPC endpoint exposed by the RustDesk se
 - [https://github.com/googlesky/CVE-2026-131827](https://github.com/googlesky/CVE-2026-131827) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-131827.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-131827.svg)
 
 ## CVE-2026-131530
+> A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system.
+
+This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through a
 
 - [https://github.com/slabbdev/cisco-esa-cve-2026-131530](https://github.com/slabbdev/cisco-esa-cve-2026-131530) : ![starts](https://img.shields.io/github/stars/slabbdev/cisco-esa-cve-2026-131530.svg) ![forks](https://img.shields.io/github/forks/slabbdev/cisco-esa-cve-2026-131530.svg)
 
@@ -3901,6 +3925,7 @@ This can be mitigated by following the documented requirements for PROXY listene
 - [https://github.com/cveForge/CVE-2026-129705](https://github.com/cveForge/CVE-2026-129705) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-129705.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-129705.svg)
 
 ## CVE-2026-129515
+> In NLnet Labs Unbound, up to and including version 1.26.2, a malicious actor who controls an authoritative server for a delegated zone can crash the resolver with one crafted response to an ANY or RRSIG query. The response places an RRSIG covering CNAME before a CNAME whose RDATA is byte-identical. Unbound&#x27;s parser leaves a CNAME RRset with no data records, and the response scrubber dereferences its null first-record pointer.
 
 - [https://github.com/suominen/CVE-2026-129515](https://github.com/suominen/CVE-2026-129515) : ![starts](https://img.shields.io/github/stars/suominen/CVE-2026-129515.svg) ![forks](https://img.shields.io/github/forks/suominen/CVE-2026-129515.svg)
 
@@ -13883,6 +13908,7 @@ Successful exploitation may allow unauthorized disclosure of sensitive informati
 - [https://github.com/dorkerdevil/wpforms-xss-fix-bypass](https://github.com/dorkerdevil/wpforms-xss-fix-bypass) : ![starts](https://img.shields.io/github/stars/dorkerdevil/wpforms-xss-fix-bypass.svg) ![forks](https://img.shields.io/github/forks/dorkerdevil/wpforms-xss-fix-bypass.svg)
 
 ## CVE-2026-88965
+> Grafana&#x27;s signup completion endpoint did not verify that the caller controlled the email address supplied in the request. On an instance where user signup is enabled, an unauthenticated attacker could complete signup for an address they did not control: no verification code was required unless email verification was enabled, and when it was, a code previously issued for that address was accepted even if it had already been used or revoked. Where a pending organization invitation existed for that
 
 - [https://github.com/ex-cal1bur/CVE-2026-88965](https://github.com/ex-cal1bur/CVE-2026-88965) : ![starts](https://img.shields.io/github/stars/ex-cal1bur/CVE-2026-88965.svg) ![forks](https://img.shields.io/github/forks/ex-cal1bur/CVE-2026-88965.svg)
 
@@ -16428,6 +16454,7 @@ Successful exploitation may allow arbitrary command execution with elevated priv
 - [https://github.com/Jonathan1010/CVE-2026-75128](https://github.com/Jonathan1010/CVE-2026-75128) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-75128.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-75128.svg)
 
 ## CVE-2026-75127
+> mx-space mx-core before 15.2.0 contains a server-side request forgery vulnerability in the isPrivateIpv6() check of the shared outbound URL guard in apps/core/src/processors/agent-browser/url-guard.ts that allows unauthenticated attackers to reach loopback, private network, and cloud metadata services. The check only recognizes IPv4-mapped IPv6 addresses in dotted-decimal form, so a URL whose host is a hex-compressed IPv4-mapped IPv6 literal such as [::ffff:7f00:1] passes validation. Attackers c
 
 - [https://github.com/IlhomjonR/CVE-2026-75127](https://github.com/IlhomjonR/CVE-2026-75127) : ![starts](https://img.shields.io/github/stars/IlhomjonR/CVE-2026-75127.svg) ![forks](https://img.shields.io/github/forks/IlhomjonR/CVE-2026-75127.svg)
 
@@ -17641,6 +17668,7 @@ removed.
 - [https://github.com/Hunt-Benito/the-token-was-a-row-number-cve-2026-67602-phpipam-rest-api-authentication-bypass](https://github.com/Hunt-Benito/the-token-was-a-row-number-cve-2026-67602-phpipam-rest-api-authentication-bypass) : ![starts](https://img.shields.io/github/stars/Hunt-Benito/the-token-was-a-row-number-cve-2026-67602-phpipam-rest-api-authentication-bypass.svg) ![forks](https://img.shields.io/github/forks/Hunt-Benito/the-token-was-a-row-number-cve-2026-67602-phpipam-rest-api-authentication-bypass.svg)
 
 ## CVE-2026-67601
+> Rotor CMS before 14.9.0 contains a server-side request forgery vulnerability in the resolveImage method of AjaxController that allows authenticated users with the lowest user role to make the server issue arbitrary outbound requests by supplying a crafted url parameter to the /ajax/resolve-image endpoint. Attackers can target loopback, private network, or cloud metadata addresses, since the url is validated only syntactically and redirects are followed without re-validation, and read the og:imag
 
 - [https://github.com/IlhomjonR/CVE-2026-67601](https://github.com/IlhomjonR/CVE-2026-67601) : ![starts](https://img.shields.io/github/stars/IlhomjonR/CVE-2026-67601.svg) ![forks](https://img.shields.io/github/forks/IlhomjonR/CVE-2026-67601.svg)
 
