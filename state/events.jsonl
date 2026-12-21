@@ -18024,3 +18024,11 @@
 {"cve_id": "CVE-2026-145930", "ts": "2026-12-21T01:23:10Z", "type": "new_poc", "url": "https://github.com/liamg/traitor"}
 {"cve_id": "CVE-2026-145930", "ts": "2026-12-21T01:23:10Z", "type": "new_poc", "url": "https://github.com/Caterpie771881/DirtyWrap.c"}
 {"cve_id": "CVE-2026-145930", "ts": "2026-12-21T01:23:11Z", "type": "new_poc", "url": "https://github.com/xiaoyi954/aln80-timerroot-bakasu"}
+{"cve_id": "CVE-2026-111187", "ts": "2026-12-21T01:26:03Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-111188", "ts": "2026-12-21T01:26:05Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-111187", "ts": "2026-12-21T01:30:49Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-111188", "ts": "2026-12-21T01:30:51Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-84645", "ts": "2026-12-21T01:35:51Z", "type": "new_poc", "url": "https://github.com/qwsddsxcf/Jenkinscve"}
+{"cve_id": "CVE-2026-39813", "ts": "2026-12-21T01:38:18Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2026-39813"}
+{"cve_id": "CVE-2025-13315", "ts": "2026-12-21T01:42:28Z", "type": "new_poc", "url": "https://github.com/achrafzaryouh/CVE-2025-13315"}
+{"cve_id": "CVE-2023-33107", "ts": "2026-12-21T01:44:22Z", "type": "new_poc", "url": "https://github.com/Ray9426/sog02-temp-root"}

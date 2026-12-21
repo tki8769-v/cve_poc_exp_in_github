@@ -14739,6 +14739,8 @@ unmarshal() verified the modification detection code only when the message was a
 
 - [https://github.com/mhtsec/CVE-2026-84645](https://github.com/mhtsec/CVE-2026-84645) : ![starts](https://img.shields.io/github/stars/mhtsec/CVE-2026-84645.svg) ![forks](https://img.shields.io/github/forks/mhtsec/CVE-2026-84645.svg)
 
+- [https://github.com/qwsddsxcf/Jenkinscve](https://github.com/qwsddsxcf/Jenkinscve) : ![starts](https://img.shields.io/github/stars/qwsddsxcf/Jenkinscve.svg) ![forks](https://img.shields.io/github/forks/qwsddsxcf/Jenkinscve.svg)
+
 ## CVE-2026-84636
 > An authorization issue was addressed with improved state management. This issue is fixed in iOS 27 and iPadOS 27, tvOS 27, visionOS 27, watchOS 27. An app may be able to access sensitive user data.
 
@@ -27245,6 +27247,8 @@ Users are recommended to upgrade to version 4.20.0, which fixes the issue. If us
 - [https://github.com/HORKimhab/CVE-2026-39813](https://github.com/HORKimhab/CVE-2026-39813) : ![starts](https://img.shields.io/github/stars/HORKimhab/CVE-2026-39813.svg) ![forks](https://img.shields.io/github/forks/HORKimhab/CVE-2026-39813.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-39813](https://github.com/ashrafzaryouh/CVE-2026-39813) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-39813.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-39813.svg)
+
+- [https://github.com/achrafzaryouh/CVE-2026-39813](https://github.com/achrafzaryouh/CVE-2026-39813) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-39813.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-39813.svg)
 
 ## CVE-2026-39808
  A improper neutralization of special elements used in an os command ('os command injection') vulnerability in Fortinet FortiSandbox 4.4.0 through 4.4.8 may allow attacker to execute unauthorized code or commands via insert attack vector here

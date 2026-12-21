@@ -8,9 +8,17 @@
 
 - [https://github.com/cnwc/lg-g6-h870s-temp-root](https://github.com/cnwc/lg-g6-h870s-temp-root) : ![starts](https://img.shields.io/github/stars/cnwc/lg-g6-h870s-temp-root.svg) ![forks](https://img.shields.io/github/forks/cnwc/lg-g6-h870s-temp-root.svg)
 
+## CVE-2023-33107
+
+- [https://github.com/Ray9426/sog02-temp-root](https://github.com/Ray9426/sog02-temp-root) : ![starts](https://img.shields.io/github/stars/Ray9426/sog02-temp-root.svg) ![forks](https://img.shields.io/github/forks/Ray9426/sog02-temp-root.svg)
+
 ## CVE-2024-42483
 
 - [https://github.com/KLOIDx0/ESP-NOW-Cache-Flood-Attack-and-Defense-](https://github.com/KLOIDx0/ESP-NOW-Cache-Flood-Attack-and-Defense-) : ![starts](https://img.shields.io/github/stars/KLOIDx0/ESP-NOW-Cache-Flood-Attack-and-Defense-.svg) ![forks](https://img.shields.io/github/forks/KLOIDx0/ESP-NOW-Cache-Flood-Attack-and-Defense-.svg)
+
+## CVE-2025-13315
+
+- [https://github.com/achrafzaryouh/CVE-2025-13315](https://github.com/achrafzaryouh/CVE-2025-13315) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2025-13315.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2025-13315.svg)
 
 ## CVE-2025-44228
 
@@ -97,6 +105,11 @@ Also
 
 - [https://github.com/achrafzaryouh/CVE-2026-21643](https://github.com/achrafzaryouh/CVE-2026-21643) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-21643.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-21643.svg)
 
+## CVE-2026-39813
+> A path traversal: &#x27;../filedir&#x27; vulnerability in Fortinet FortiSandbox 5.0.0 through 5.0.5, FortiSandbox 4.4.0 through 4.4.8 may allow attacker to escalation of privilege via specially crafted HTTP requests.
+
+- [https://github.com/achrafzaryouh/CVE-2026-39813](https://github.com/achrafzaryouh/CVE-2026-39813) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-39813.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-39813.svg)
+
 ## CVE-2026-43499
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -121,6 +134,10 @@ problems:
 ## CVE-2026-49049
 
 - [https://github.com/moritakaaz/CVE-2026-49049](https://github.com/moritakaaz/CVE-2026-49049) : ![starts](https://img.shields.io/github/stars/moritakaaz/CVE-2026-49049.svg) ![forks](https://img.shields.io/github/forks/moritakaaz/CVE-2026-49049.svg)
+
+## CVE-2026-84645
+
+- [https://github.com/qwsddsxcf/Jenkinscve](https://github.com/qwsddsxcf/Jenkinscve) : ![starts](https://img.shields.io/github/stars/qwsddsxcf/Jenkinscve.svg) ![forks](https://img.shields.io/github/forks/qwsddsxcf/Jenkinscve.svg)
 
 ## CVE-2026-98432
 > In the Linux kernel, the following vulnerability has been resolved:
