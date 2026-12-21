@@ -1,9 +1,11 @@
 {
-  "changed": [],
+  "changed": [
+    "/home/runner/work/cve_poc_exp_in_github/cve_poc_exp_in_github/Today.md"
+  ],
   "relations": 36320,
   "rule_version": "2",
   "sections": 14602,
   "today_owned": true,
-  "ts": "2026-12-20T22:49:59Z",
+  "ts": "2026-12-21T01:05:37Z",
   "years": 28
 }
