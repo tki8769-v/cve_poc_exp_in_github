@@ -699,6 +699,26 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 
 - [https://github.com/googlesky/CVE-2026-145364](https://github.com/googlesky/CVE-2026-145364) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-145364.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-145364.svg)
 
+## CVE-2026-145360
+> bb-browser 0.12.0 through 0.14.2 contains a missing authentication vulnerability that allows remote attackers to invoke browser commands by reaching the Pinix hub when Hub mode registers the &#x27;browser&#x27; clip with tokenProtected false. Attackers can invoke eval, cookies, stream.start, or open with file:// URLs to run JavaScript in logged-in tabs, steal HttpOnly session cookies, and read local files such as SSH keys.
+
+- [https://github.com/Teycir/bb-browser-hub-rce-cve-ready](https://github.com/Teycir/bb-browser-hub-rce-cve-ready) : ![starts](https://img.shields.io/github/stars/Teycir/bb-browser-hub-rce-cve-ready.svg) ![forks](https://img.shields.io/github/forks/Teycir/bb-browser-hub-rce-cve-ready.svg)
+
+## CVE-2026-145359
+> MCPJungle 0.1.11 through 0.4.7 contains a missing authentication vulnerability in the POST /init endpoint that allows unauthenticated attackers to initialize uninitialized enterprise-mode servers. Attackers can obtain the admin access token or switch to development mode to disable authentication, then register STDIO MCP servers for remote code execution.
+
+- [https://github.com/Teycir/mcpjungle-init-rce](https://github.com/Teycir/mcpjungle-init-rce) : ![starts](https://img.shields.io/github/stars/Teycir/mcpjungle-init-rce.svg) ![forks](https://img.shields.io/github/forks/Teycir/mcpjungle-init-rce.svg)
+
+## CVE-2026-145357
+> Metorial Platform from commit 7d5d360 before 8cfba7b contains an egress policy bypass vulnerability that allows authenticated tenant users to send OAuth secrets to blocked hosts by abusing the direct-egress OAuth token handling in oauthUtils.ts. Attackers can create a remote OAuth connection whose refreshAccessToken calls skip assertUrlAllowedByEgressPolicy, or redirect exchangeCodeForTokens via cross-host 307/308 responses, exfiltrating client secrets, refresh tokens, and authorization codes.
+
+- [https://github.com/Teycir/memorial-cve](https://github.com/Teycir/memorial-cve) : ![starts](https://img.shields.io/github/stars/Teycir/memorial-cve.svg) ![forks](https://img.shields.io/github/forks/Teycir/memorial-cve.svg)
+
+## CVE-2026-145355
+> Turso AgentFS 0.4.0 through 0.6.4 contains a path traversal vulnerability that allows NFS clients to escape the overlay base directory by supplying absolute or &#x27;../&#x27; filenames in LOOKUP requests. Attackers reaching the unauthenticated NFS listener can read and enumerate host files, including the AgentFS SQLite database, or exhaust memory and disk via large file copies.
+
+- [https://github.com/Teycir/agentfs-cve](https://github.com/Teycir/agentfs-cve) : ![starts](https://img.shields.io/github/stars/Teycir/agentfs-cve.svg) ![forks](https://img.shields.io/github/forks/Teycir/agentfs-cve.svg)
+
 ## CVE-2026-145240
 > Istio is an open platform to connect, manage, and secure microservices. From 1.30.0 until 1.30.8 and 1.31.4, sidecar TPROXY mode placed the RELATED,ESTABLISHED conntrack fast path in ISTIO_INBOUND before redirection to Envoy port 15006. Reusing the same source IP and port for a new connection to the same destination, and therefore the same full 4-tuple, while a closed connection remains under nf_conntrack_tcp_timeout_close makes the new SYN match the stale entry and jump to ISTIO_DIVERT, deliver
 
@@ -13139,6 +13159,7 @@ root privileges resulting in complete compromise o
 - [https://github.com/kagancapar/CVE-2026-96054](https://github.com/kagancapar/CVE-2026-96054) : ![starts](https://img.shields.io/github/stars/kagancapar/CVE-2026-96054.svg) ![forks](https://img.shields.io/github/forks/kagancapar/CVE-2026-96054.svg)
 
 ## CVE-2026-95858
+> CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. From 0.16.1 until 0.19.2, the remote transport can run with REQUIRE_REQUEST_TOKEN=false while MCP_BIND_HOST selects a non-loopback interface, and its Host and Origin checks do not authenticate non-browser clients because those clients control the headers. A network-adjacent unauthenticated caller can invoke the /mcp tools with the server-held organization Personal API Token, including submitting arbitrary pipeline conf
 
 - [https://github.com/googlesky/CVE-2026-95858](https://github.com/googlesky/CVE-2026-95858) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-95858.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-95858.svg)
 

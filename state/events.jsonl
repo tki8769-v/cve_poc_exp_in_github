@@ -18232,3 +18232,14 @@
 {"cve_id": "CVE-2026-145930", "ts": "2026-12-22T20:10:49Z", "type": "new_poc", "url": "https://github.com/ChrishSec/DirtyWrap"}
 {"cve_id": "CVE-2026-156671", "ts": "2026-12-22T20:10:50Z", "type": "new_poc", "url": "https://github.com/trinathone/hovercheck"}
 {"cve_id": "CVE-2026-125632", "ts": "2026-12-22T20:10:51Z", "type": "new_poc", "url": "https://github.com/Ishanoshada/Sambav"}
+{"cve_id": "CVE-2026-136713", "ts": "2026-12-22T20:32:04Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136714", "ts": "2026-12-22T20:32:06Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-149321", "ts": "2026-12-22T20:39:39Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-149322", "ts": "2026-12-22T20:39:41Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-149323", "ts": "2026-12-22T20:39:43Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-71995", "ts": "2026-12-22T20:42:44Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-71996", "ts": "2026-12-22T20:42:46Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-145355", "ts": "2026-12-22T20:55:12Z", "type": "new_poc", "url": "https://github.com/Teycir/agentfs-cve"}
+{"cve_id": "CVE-2026-145357", "ts": "2026-12-22T20:55:13Z", "type": "new_poc", "url": "https://github.com/Teycir/memorial-cve"}
+{"cve_id": "CVE-2026-145359", "ts": "2026-12-22T20:55:14Z", "type": "new_poc", "url": "https://github.com/Teycir/mcpjungle-init-rce"}
+{"cve_id": "CVE-2026-145360", "ts": "2026-12-22T20:55:14Z", "type": "new_poc", "url": "https://github.com/Teycir/bb-browser-hub-rce-cve-ready"}

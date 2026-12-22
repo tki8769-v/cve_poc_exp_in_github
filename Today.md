@@ -231,6 +231,26 @@ Also
 - [https://github.com/BeiChouA/UAR-Android-CVE-2026-143466](https://github.com/BeiChouA/UAR-Android-CVE-2026-143466) : ![starts](https://img.shields.io/github/stars/BeiChouA/UAR-Android-CVE-2026-143466.svg) ![forks](https://img.shields.io/github/forks/BeiChouA/UAR-Android-CVE-2026-143466.svg)
 - [https://github.com/xplicit-dev/CVE-2026-143466-UAR-Android](https://github.com/xplicit-dev/CVE-2026-143466-UAR-Android) : ![starts](https://img.shields.io/github/stars/xplicit-dev/CVE-2026-143466-UAR-Android.svg) ![forks](https://img.shields.io/github/forks/xplicit-dev/CVE-2026-143466-UAR-Android.svg)
 
+## CVE-2026-145355
+> Turso AgentFS 0.4.0 through 0.6.4 contains a path traversal vulnerability that allows NFS clients to escape the overlay base directory by supplying absolute or &#x27;../&#x27; filenames in LOOKUP requests. Attackers reaching the unauthenticated NFS listener can read and enumerate host files, including the AgentFS SQLite database, or exhaust memory and disk via large file copies.
+
+- [https://github.com/Teycir/agentfs-cve](https://github.com/Teycir/agentfs-cve) : ![starts](https://img.shields.io/github/stars/Teycir/agentfs-cve.svg) ![forks](https://img.shields.io/github/forks/Teycir/agentfs-cve.svg)
+
+## CVE-2026-145357
+> Metorial Platform from commit 7d5d360 before 8cfba7b contains an egress policy bypass vulnerability that allows authenticated tenant users to send OAuth secrets to blocked hosts by abusing the direct-egress OAuth token handling in oauthUtils.ts. Attackers can create a remote OAuth connection whose refreshAccessToken calls skip assertUrlAllowedByEgressPolicy, or redirect exchangeCodeForTokens via cross-host 307/308 responses, exfiltrating client secrets, refresh tokens, and authorization codes.
+
+- [https://github.com/Teycir/memorial-cve](https://github.com/Teycir/memorial-cve) : ![starts](https://img.shields.io/github/stars/Teycir/memorial-cve.svg) ![forks](https://img.shields.io/github/forks/Teycir/memorial-cve.svg)
+
+## CVE-2026-145359
+> MCPJungle 0.1.11 through 0.4.7 contains a missing authentication vulnerability in the POST /init endpoint that allows unauthenticated attackers to initialize uninitialized enterprise-mode servers. Attackers can obtain the admin access token or switch to development mode to disable authentication, then register STDIO MCP servers for remote code execution.
+
+- [https://github.com/Teycir/mcpjungle-init-rce](https://github.com/Teycir/mcpjungle-init-rce) : ![starts](https://img.shields.io/github/stars/Teycir/mcpjungle-init-rce.svg) ![forks](https://img.shields.io/github/forks/Teycir/mcpjungle-init-rce.svg)
+
+## CVE-2026-145360
+> bb-browser 0.12.0 through 0.14.2 contains a missing authentication vulnerability that allows remote attackers to invoke browser commands by reaching the Pinix hub when Hub mode registers the &#x27;browser&#x27; clip with tokenProtected false. Attackers can invoke eval, cookies, stream.start, or open with file:// URLs to run JavaScript in logged-in tabs, steal HttpOnly session cookies, and read local files such as SSH keys.
+
+- [https://github.com/Teycir/bb-browser-hub-rce-cve-ready](https://github.com/Teycir/bb-browser-hub-rce-cve-ready) : ![starts](https://img.shields.io/github/stars/Teycir/bb-browser-hub-rce-cve-ready.svg) ![forks](https://img.shields.io/github/forks/Teycir/bb-browser-hub-rce-cve-ready.svg)
+
 ## CVE-2026-145404
 
 - [https://github.com/speedyfriend433/CVE-2026-145404-PoC](https://github.com/speedyfriend433/CVE-2026-145404-PoC) : ![starts](https://img.shields.io/github/stars/speedyfriend433/CVE-2026-145404-PoC.svg) ![forks](https://img.shields.io/github/forks/speedyfriend433/CVE-2026-145404-PoC.svg)
