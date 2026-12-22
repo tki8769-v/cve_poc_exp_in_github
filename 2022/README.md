@@ -2737,6 +2737,10 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 
 - [https://github.com/AkbarTrilaksana/CVE-2022-32832](https://github.com/AkbarTrilaksana/CVE-2022-32832) : ![starts](https://img.shields.io/github/stars/AkbarTrilaksana/CVE-2022-32832.svg) ![forks](https://img.shields.io/github/forks/AkbarTrilaksana/CVE-2022-32832.svg)
 
+## CVE-2022-32793
+
+- [https://github.com/0x45dd/CVE-2022-32793](https://github.com/0x45dd/CVE-2022-32793) : ![starts](https://img.shields.io/github/stars/0x45dd/CVE-2022-32793.svg) ![forks](https://img.shields.io/github/forks/0x45dd/CVE-2022-32793.svg)
+
 ## CVE-2022-32548
  An issue was discovered on certain DrayTek Vigor routers before July 2022 such as the Vigor3910 before 4.3.1.1. /cgi-bin/wlogin.cgi has a buffer overflow via the username or password to the aa or ab field.
 

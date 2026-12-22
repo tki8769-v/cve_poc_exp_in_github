@@ -1868,6 +1868,8 @@
 
 - [https://github.com/oldboysonnt/dp](https://github.com/oldboysonnt/dp) : ![starts](https://img.shields.io/github/stars/oldboysonnt/dp.svg) ![forks](https://img.shields.io/github/forks/oldboysonnt/dp.svg)
 
+- [https://github.com/flagsheikhemporium/mharcf](https://github.com/flagsheikhemporium/mharcf) : ![starts](https://img.shields.io/github/stars/flagsheikhemporium/mharcf.svg) ![forks](https://img.shields.io/github/forks/flagsheikhemporium/mharcf.svg)
+
 ## CVE-2017-9101
  import.php (aka the Phonebook import feature) in PlaySMS 1.4 allows remote code execution via vectors involving the User-Agent HTTP header and PHP code in the name of a file.
 

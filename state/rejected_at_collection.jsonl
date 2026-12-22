@@ -5573,3 +5573,14 @@
 {"cve_id": "CVE-2026-12569", "reason": "prefix_conflict_evidenced", "ts": "2026-12-21T08:08:01Z", "url": "https://github.com/Quaerendir/cve-2026-125690-teamviewer-audit", "url_ids": ["CVE-2026-125690"]}
 {"cve_id": "CVE-2026-12569", "reason": "prefix_conflict_evidenced", "ts": "2026-12-21T08:08:01Z", "url": "https://github.com/hashgraph-online/cve-2026-125690-teamviewer-rce", "url_ids": ["CVE-2026-125690"]}
 {"cve_id": "CVE-2026-12569", "reason": "prefix_conflict_evidenced", "ts": "2026-12-21T08:08:01Z", "url": "https://github.com/SirajKoka/TeamViewer-CVE-2026-125690", "url_ids": ["CVE-2026-125690"]}
+{"cve_id": "CVE-2025-2748", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T02:53:05Z", "url": "https://github.com/mrk336/CVE-2025-27480", "url_ids": ["CVE-2025-27480"]}
+{"cve_id": "CVE-2025-2748", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T02:53:05Z", "url": "https://github.com/mrk336/CVE-2025-27480-The-Silent-Gateway-Risk", "url_ids": ["CVE-2025-27480"]}
+{"cve_id": "CVE-2023-3141", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T02:55:09Z", "url": "https://github.com/u238/Elasticsearch-CVE-2023-31419", "url_ids": ["CVE-2023-31419"]}
+{"cve_id": "CVE-2026-12485", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T02:57:17Z", "url": "https://github.com/suominen/CVE-2026-124851", "url_ids": ["CVE-2026-124851"]}
+{"cve_id": "CVE-2023-3268", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T02:57:25Z", "url": "https://github.com/hardikmodha/POC-CVE-2023-32681", "url_ids": ["CVE-2023-32681"]}
+{"cve_id": "CVE-2023-3446", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T02:58:13Z", "url": "https://github.com/mbadanoiu/CVE-2023-34468", "url_ids": ["CVE-2023-34468"]}
+{"cve_id": "CVE-2023-3446", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T02:58:13Z", "url": "https://github.com/sbouabid-sec/CVE-2023-34468-POC", "url_ids": ["CVE-2023-34468"]}
+{"cve_id": "CVE-2023-3446", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T02:58:13Z", "url": "https://github.com/Jeanpt/CVE-2023-34468", "url_ids": ["CVE-2023-34468"]}
+{"cve_id": "CVE-2023-3446", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T02:58:13Z", "url": "https://github.com/ozcanpng/CVE-2023-34468", "url_ids": ["CVE-2023-34468"]}
+{"cve_id": "CVE-2023-3446", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T02:58:13Z", "url": "https://github.com/spikeyjr/CVE-2023-34468-PoC", "url_ids": ["CVE-2023-34468"]}
+{"cve_id": "CVE-2023-3446", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T02:58:13Z", "url": "https://github.com/mohammed-moshii/CVE-2023-34468-Apache-NiFi-RCE", "url_ids": ["CVE-2023-34468"]}

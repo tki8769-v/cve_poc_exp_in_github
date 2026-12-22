@@ -751,6 +751,8 @@ We recommend users to upgrade Apache DolphinScheduler to version 3.2.1, which fi
 
 - [https://github.com/d0rb/CVE-2023-49103](https://github.com/d0rb/CVE-2023-49103) : ![starts](https://img.shields.io/github/stars/d0rb/CVE-2023-49103.svg) ![forks](https://img.shields.io/github/forks/d0rb/CVE-2023-49103.svg)
 
+- [https://github.com/Sead-code/cloudy-owncloud-cve-2023-49103](https://github.com/Sead-code/cloudy-owncloud-cve-2023-49103) : ![starts](https://img.shields.io/github/stars/Sead-code/cloudy-owncloud-cve-2023-49103.svg) ![forks](https://img.shields.io/github/forks/Sead-code/cloudy-owncloud-cve-2023-49103.svg)
+
 ## CVE-2023-49070
  Pre-auth RCE in Apache Ofbiz 18.12.09.
 
@@ -1350,6 +1352,8 @@ which fixes this issue.
 - [https://github.com/Bhavya2-4/Detection-rules-SOC](https://github.com/Bhavya2-4/Detection-rules-SOC) : ![starts](https://img.shields.io/github/stars/Bhavya2-4/Detection-rules-SOC.svg) ![forks](https://img.shields.io/github/forks/Bhavya2-4/Detection-rules-SOC.svg)
 
 - [https://github.com/Robzoly/alcad-activemq-cve-2023-46604-rce](https://github.com/Robzoly/alcad-activemq-cve-2023-46604-rce) : ![starts](https://img.shields.io/github/stars/Robzoly/alcad-activemq-cve-2023-46604-rce.svg) ![forks](https://img.shields.io/github/forks/Robzoly/alcad-activemq-cve-2023-46604-rce.svg)
+
+- [https://github.com/Muhkhoirisma/openwire-writeup](https://github.com/Muhkhoirisma/openwire-writeup) : ![starts](https://img.shields.io/github/stars/Muhkhoirisma/openwire-writeup.svg) ![forks](https://img.shields.io/github/forks/Muhkhoirisma/openwire-writeup.svg)
 
 ## CVE-2023-46527
  TP-LINK TL-WR886N V7.0_3.0.14_Build_221115_Rel.56908n.bin and TL-WDR7660 2.0.30 was discovered to contain a stack overflow via the function bindRequestHandle.

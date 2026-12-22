@@ -5475,6 +5475,8 @@ When the second phase of Windows updates become available in Q1 2021, customers 
 
 - [https://github.com/F1cus2/-11.-Python-10-Fakhretdinov-D-HW10](https://github.com/F1cus2/-11.-Python-10-Fakhretdinov-D-HW10) : ![starts](https://img.shields.io/github/stars/F1cus2/-11.-Python-10-Fakhretdinov-D-HW10.svg) ![forks](https://img.shields.io/github/forks/F1cus2/-11.-Python-10-Fakhretdinov-D-HW10.svg)
 
+- [https://github.com/Extenedi/ZeroLogon-PoC-DC-Pwn](https://github.com/Extenedi/ZeroLogon-PoC-DC-Pwn) : ![starts](https://img.shields.io/github/stars/Extenedi/ZeroLogon-PoC-DC-Pwn.svg) ![forks](https://img.shields.io/github/forks/Extenedi/ZeroLogon-PoC-DC-Pwn.svg)
+
 ## CVE-2020-1362
  An elevation of privilege vulnerability exists in the way that the Windows WalletService handles objects in memory, aka 'Windows WalletService Elevation of Privilege Vulnerability'. This CVE ID is unique from CVE-2020-1344, CVE-2020-1369.
 

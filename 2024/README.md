@@ -2411,6 +2411,8 @@ Users are recommended to upgrade to version 18.12.16, which fixes the issue.
 
 - [https://github.com/wyyazjjl/CVE-2024-45195](https://github.com/wyyazjjl/CVE-2024-45195) : ![starts](https://img.shields.io/github/stars/wyyazjjl/CVE-2024-45195.svg) ![forks](https://img.shields.io/github/forks/wyyazjjl/CVE-2024-45195.svg)
 
+- [https://github.com/rogant7991/CVE-2024-45195](https://github.com/rogant7991/CVE-2024-45195) : ![starts](https://img.shields.io/github/stars/rogant7991/CVE-2024-45195.svg) ![forks](https://img.shields.io/github/forks/rogant7991/CVE-2024-45195.svg)
+
 ## CVE-2024-45058
  i-Educar is free, fully online school management software that can be used by school secretaries, teachers, coordinators, and area managers. Prior to the 2.9 branch, an attacker with only minimal viewing privileges in the settings section is able to change their user type to Administrator (or another type with super-permissions) through a specifically crafted POST request to `/intranet/educar_usuario_cad.php`, modifying the `nivel_usuario_` parameter. The vulnerability occurs in the file located at `ieducar/intranet/educar_usuario_cad.php`, which does not check the user's current permission level before allowing changes. Commit c25910cdf11ab50e50162a49dd44bef544422b6e contains a patch for the issue.
 
@@ -3500,6 +3502,8 @@ Users are recommended to upgrade to version 2.4.60, which fixes this issue.
 
 - [https://github.com/btar1gan/exploit_CVE-2024-39205](https://github.com/btar1gan/exploit_CVE-2024-39205) : ![starts](https://img.shields.io/github/stars/btar1gan/exploit_CVE-2024-39205.svg) ![forks](https://img.shields.io/github/forks/btar1gan/exploit_CVE-2024-39205.svg)
 
+- [https://github.com/tar1gan/exploit_CVE-2024-39205](https://github.com/tar1gan/exploit_CVE-2024-39205) : ![starts](https://img.shields.io/github/stars/tar1gan/exploit_CVE-2024-39205.svg) ![forks](https://img.shields.io/github/forks/tar1gan/exploit_CVE-2024-39205.svg)
+
 ## CVE-2024-39203
  A cross-site scripting (XSS) vulnerability in the Backend Theme Management module of Z-BlogPHP v1.7.3 allows attackers to execute arbitrary web scripts or HTML via a crafted payload.
 
@@ -3714,6 +3718,8 @@ Some RewriteRules that capture and substitute unsafely will now fail unless rewr
 - [https://github.com/mrmtwoj/apache-vulnerability-testing](https://github.com/mrmtwoj/apache-vulnerability-testing) : ![starts](https://img.shields.io/github/stars/mrmtwoj/apache-vulnerability-testing.svg) ![forks](https://img.shields.io/github/forks/mrmtwoj/apache-vulnerability-testing.svg)
 
 - [https://github.com/d13-l1t3/cve-2024-38474](https://github.com/d13-l1t3/cve-2024-38474) : ![starts](https://img.shields.io/github/stars/d13-l1t3/cve-2024-38474.svg) ![forks](https://img.shields.io/github/forks/d13-l1t3/cve-2024-38474.svg)
+
+- [https://github.com/0x45dd/CVE-2024-38474](https://github.com/0x45dd/CVE-2024-38474) : ![starts](https://img.shields.io/github/stars/0x45dd/CVE-2024-38474.svg) ![forks](https://img.shields.io/github/forks/0x45dd/CVE-2024-38474.svg)
 
 ## CVE-2024-38473
  Encoding problem in mod_proxy in Apache HTTP Server 2.4.59 and earlier allows request URLs with incorrect encoding to be sent to backend services, potentially bypassing authentication via crafted requests.
@@ -5413,6 +5419,8 @@ Users are recommended to upgrade to version 18.12.13, which fixes the issue.
 - [https://github.com/nianfan555/PoC-Deployer-System](https://github.com/nianfan555/PoC-Deployer-System) : ![starts](https://img.shields.io/github/stars/nianfan555/PoC-Deployer-System.svg) ![forks](https://img.shields.io/github/forks/nianfan555/PoC-Deployer-System.svg)
 
 - [https://github.com/ddtftx1/xiaodu-qinghe-v20-security-audit](https://github.com/ddtftx1/xiaodu-qinghe-v20-security-audit) : ![starts](https://img.shields.io/github/stars/ddtftx1/xiaodu-qinghe-v20-security-audit.svg) ![forks](https://img.shields.io/github/forks/ddtftx1/xiaodu-qinghe-v20-security-audit.svg)
+
+- [https://github.com/MrFruitDude/portal-wireless-adb](https://github.com/MrFruitDude/portal-wireless-adb) : ![starts](https://img.shields.io/github/stars/MrFruitDude/portal-wireless-adb.svg) ![forks](https://img.shields.io/github/forks/MrFruitDude/portal-wireless-adb.svg)
 
 ## CVE-2024-31309
  HTTP/2 CONTINUATION DoS attack can cause Apache Traffic Server to consume more resources on the server.  Version from 8.0.0 through 8.1.9, from 9.0.0 through 9.2.3 are affected.
@@ -11357,6 +11365,8 @@ The specific flaw exists within the integral-dialog-page.html file. When parsing
 
 - [https://github.com/h0nayuzu/pdfjs-cve-2024-4367-poc](https://github.com/h0nayuzu/pdfjs-cve-2024-4367-poc) : ![starts](https://img.shields.io/github/stars/h0nayuzu/pdfjs-cve-2024-4367-poc.svg) ![forks](https://img.shields.io/github/forks/h0nayuzu/pdfjs-cve-2024-4367-poc.svg)
 
+- [https://github.com/testalways/CVE-2024-4367-POC](https://github.com/testalways/CVE-2024-4367-POC) : ![starts](https://img.shields.io/github/stars/testalways/CVE-2024-4367-POC.svg) ![forks](https://img.shields.io/github/forks/testalways/CVE-2024-4367-POC.svg)
+
 ## CVE-2024-4358
  In Progress Telerik Report Server, version 2024 Q1 (10.0.24.305) or earlier, on IIS, an unauthenticated attacker can gain access to Telerik Report Server restricted functionality via an authentication bypass vulnerability.
 
@@ -12425,6 +12435,8 @@ the ability to execute remote code or directly impact confidential data or criti
 - [https://github.com/cjybao/CVE-2024-1709-and-CVE-2024-1708](https://github.com/cjybao/CVE-2024-1709-and-CVE-2024-1708) : ![starts](https://img.shields.io/github/stars/cjybao/CVE-2024-1709-and-CVE-2024-1708.svg) ![forks](https://img.shields.io/github/forks/cjybao/CVE-2024-1709-and-CVE-2024-1708.svg)
 
 - [https://github.com/razureink/cve-2024-1708-connectwise_rce_reproduction](https://github.com/razureink/cve-2024-1708-connectwise_rce_reproduction) : ![starts](https://img.shields.io/github/stars/razureink/cve-2024-1708-connectwise_rce_reproduction.svg) ![forks](https://img.shields.io/github/forks/razureink/cve-2024-1708-connectwise_rce_reproduction.svg)
+
+- [https://github.com/pandeyhamza07/posit-connect-2024](https://github.com/pandeyhamza07/posit-connect-2024) : ![starts](https://img.shields.io/github/stars/pandeyhamza07/posit-connect-2024.svg) ![forks](https://img.shields.io/github/forks/pandeyhamza07/posit-connect-2024.svg)
 
 ## CVE-2024-1698
  The NotificationX – Best FOMO, Social Proof, WooCommerce Sales Popup & Notification Bar Plugin With Elementor plugin for WordPress is vulnerable to SQL Injection via the 'type' parameter in all versions up to, and including, 2.8.2 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query.  This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database.
