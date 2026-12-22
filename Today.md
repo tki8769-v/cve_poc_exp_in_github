@@ -67,6 +67,10 @@
 
 - [https://github.com/rogant7991/CVE-2024-45195](https://github.com/rogant7991/CVE-2024-45195) : ![starts](https://img.shields.io/github/stars/rogant7991/CVE-2024-45195.svg) ![forks](https://img.shields.io/github/forks/rogant7991/CVE-2024-45195.svg)
 
+## CVE-2025-24054
+
+- [https://github.com/ravensec-co-uk/CVE-2025-24054_PoC](https://github.com/ravensec-co-uk/CVE-2025-24054_PoC) : ![starts](https://img.shields.io/github/stars/ravensec-co-uk/CVE-2025-24054_PoC.svg) ![forks](https://img.shields.io/github/forks/ravensec-co-uk/CVE-2025-24054_PoC.svg)
+
 ## CVE-2025-29927
 
 - [https://github.com/0x45dd/CVE-2025-29927](https://github.com/0x45dd/CVE-2025-29927) : ![starts](https://img.shields.io/github/stars/0x45dd/CVE-2025-29927.svg) ![forks](https://img.shields.io/github/forks/0x45dd/CVE-2025-29927.svg)
@@ -117,6 +121,11 @@
 
 - [https://github.com/adeljimign-star/poc-btcpay](https://github.com/adeljimign-star/poc-btcpay) : ![starts](https://img.shields.io/github/stars/adeljimign-star/poc-btcpay.svg) ![forks](https://img.shields.io/github/forks/adeljimign-star/poc-btcpay.svg)
 
+## CVE-2026-123158
+> sshd in OpenSSH before 10.6p2 on Linux, when musl libc is used without PAM, lacks a workaround for a password authentication bypass (related to misinterpretation of whether a string is intended to be a password hash). For some configurations of accounts, any password between 256 and 1024 characters succeeds. An example of a platform using musl libc without PAM is Alpine Linux.
+
+- [https://github.com/Nexalyx/CVE-2026-123158_SSHole_PoC](https://github.com/Nexalyx/CVE-2026-123158_SSHole_PoC) : ![starts](https://img.shields.io/github/stars/Nexalyx/CVE-2026-123158_SSHole_PoC.svg) ![forks](https://img.shields.io/github/forks/Nexalyx/CVE-2026-123158_SSHole_PoC.svg)
+
 ## CVE-2026-124096
 
 - [https://github.com/raikoit/CVE-2026-124096-sharepoint-check](https://github.com/raikoit/CVE-2026-124096-sharepoint-check) : ![starts](https://img.shields.io/github/stars/raikoit/CVE-2026-124096-sharepoint-check.svg) ![forks](https://img.shields.io/github/forks/raikoit/CVE-2026-124096-sharepoint-check.svg)
@@ -149,6 +158,7 @@
 - [https://github.com/pr0metheusunbound/url-allowlist-check](https://github.com/pr0metheusunbound/url-allowlist-check) : ![starts](https://img.shields.io/github/stars/pr0metheusunbound/url-allowlist-check.svg) ![forks](https://img.shields.io/github/forks/pr0metheusunbound/url-allowlist-check.svg)
 
 ## CVE-2026-137827
+> Missing synchronization in mod_http2 in Apache HTTP Server 2.4.17 through 2.4.71 allows a remote attacker to corrupt heap memory and crash a child process, possibly leading to remote code execution, via concurrent HTTP/2 requests to a resource that requires a reverse DNS lookup of the client address. Only servers with HTTP/2 enabled in a configuration which performs reverse DNS lookups of the client address (such as &quot;Require host&quot; or &quot;HostnameLookups On&quot;) are affected. All releases of mod_http2 
 
 - [https://github.com/ashrafzaryouh/CVE-2026-137827](https://github.com/ashrafzaryouh/CVE-2026-137827) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-137827.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-137827.svg)
 
@@ -198,6 +208,7 @@ notably, systemd&#x27;s socket activation does not use IPV6_ADDRFORM.
 Also
 
 - [https://github.com/AwesomeHyper/CVE-2026-143466](https://github.com/AwesomeHyper/CVE-2026-143466) : ![starts](https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-143466.svg) ![forks](https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-143466.svg)
+- [https://github.com/BeiChouA/UAR-Android-CVE-2026-143466](https://github.com/BeiChouA/UAR-Android-CVE-2026-143466) : ![starts](https://img.shields.io/github/stars/BeiChouA/UAR-Android-CVE-2026-143466.svg) ![forks](https://img.shields.io/github/forks/BeiChouA/UAR-Android-CVE-2026-143466.svg)
 - [https://github.com/xplicit-dev/CVE-2026-143466-UAR-Android](https://github.com/xplicit-dev/CVE-2026-143466-UAR-Android) : ![starts](https://img.shields.io/github/stars/xplicit-dev/CVE-2026-143466-UAR-Android.svg) ![forks](https://img.shields.io/github/forks/xplicit-dev/CVE-2026-143466-UAR-Android.svg)
 
 ## CVE-2026-145404
@@ -350,6 +361,10 @@ type} and never
 ## CVE-2026-68820
 
 - [https://github.com/maxprog-svg/CVE-2026-68820](https://github.com/maxprog-svg/CVE-2026-68820) : ![starts](https://img.shields.io/github/stars/maxprog-svg/CVE-2026-68820.svg) ![forks](https://img.shields.io/github/forks/maxprog-svg/CVE-2026-68820.svg)
+
+## CVE-2026-71205
+
+- [https://github.com/cipheryx/CVE-2026-71205-PoC](https://github.com/cipheryx/CVE-2026-71205-PoC) : ![starts](https://img.shields.io/github/stars/cipheryx/CVE-2026-71205-PoC.svg) ![forks](https://img.shields.io/github/forks/cipheryx/CVE-2026-71205-PoC.svg)
 
 ## CVE-2026-98260
 > In the Linux kernel, the following vulnerability has been resolved:

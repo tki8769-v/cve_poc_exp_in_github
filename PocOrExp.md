@@ -788,6 +788,8 @@ Also
 
 - [https://github.com/xplicit-dev/CVE-2026-143466-UAR-Android](https://github.com/xplicit-dev/CVE-2026-143466-UAR-Android) : ![starts](https://img.shields.io/github/stars/xplicit-dev/CVE-2026-143466-UAR-Android.svg) ![forks](https://img.shields.io/github/forks/xplicit-dev/CVE-2026-143466-UAR-Android.svg)
 
+- [https://github.com/BeiChouA/UAR-Android-CVE-2026-143466](https://github.com/BeiChouA/UAR-Android-CVE-2026-143466) : ![starts](https://img.shields.io/github/stars/BeiChouA/UAR-Android-CVE-2026-143466.svg) ![forks](https://img.shields.io/github/forks/BeiChouA/UAR-Android-CVE-2026-143466.svg)
+
 ## CVE-2026-143382
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -1829,6 +1831,7 @@ Header field.
 - [https://github.com/googlesky/CVE-2026-137907](https://github.com/googlesky/CVE-2026-137907) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-137907.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-137907.svg)
 
 ## CVE-2026-137827
+> Missing synchronization in mod_http2 in Apache HTTP Server 2.4.17 through 2.4.71 allows a remote attacker to corrupt heap memory and crash a child process, possibly leading to remote code execution, via concurrent HTTP/2 requests to a resource that requires a reverse DNS lookup of the client address. Only servers with HTTP/2 enabled in a configuration which performs reverse DNS lookups of the client address (such as &quot;Require host&quot; or &quot;HostnameLookups On&quot;) are affected. All releases of mod_http2 
 
 - [https://github.com/striga-ai/CVE-2026-137827](https://github.com/striga-ai/CVE-2026-137827) : ![starts](https://img.shields.io/github/stars/striga-ai/CVE-2026-137827.svg) ![forks](https://img.shields.io/github/forks/striga-ai/CVE-2026-137827.svg)
 
@@ -5621,6 +5624,8 @@ This vulnerability may allow remote attackers to cause a denial-of-service (D
 
 - [https://github.com/Fland0ru/CVE-2026-123158-Exploit](https://github.com/Fland0ru/CVE-2026-123158-Exploit) : ![starts](https://img.shields.io/github/stars/Fland0ru/CVE-2026-123158-Exploit.svg) ![forks](https://img.shields.io/github/forks/Fland0ru/CVE-2026-123158-Exploit.svg)
 
+- [https://github.com/Nexalyx/CVE-2026-123158_SSHole_PoC](https://github.com/Nexalyx/CVE-2026-123158_SSHole_PoC) : ![starts](https://img.shields.io/github/stars/Nexalyx/CVE-2026-123158_SSHole_PoC.svg) ![forks](https://img.shields.io/github/forks/Nexalyx/CVE-2026-123158_SSHole_PoC.svg)
+
 ## CVE-2026-123039
 > The Gaia OS DynamicCLI daemon runs as root and listens on a world-writable local socket (/tmp/dynamic_socket) without authenticating connecting processes. An authenticated local user can send a command to the socket and have it executed as root.
 
@@ -8468,6 +8473,7 @@ The specific flaw exists within the processing of RTP payload elements. The issu
 - [https://github.com/googlesky/CVE-2026-111183](https://github.com/googlesky/CVE-2026-111183) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-111183.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-111183.svg)
 
 ## CVE-2026-111182
+> Affects orjson 2.0.10 through 3.13.0. orjson.loads() caches JSON object keys by their 64-bit hashes. Releases beginning with 3.10.6 use XXH3, while earlier releases use WyHash or AHash; none of these hash functions are cryptographically secure. In all affected versions, the decoder reuses a cached key on a hash match without comparing the key strings. An attacker can supply a colliding key and thus poison the cache, causing the decoder to assign a value to the wrong field within the same documen
 
 - [https://github.com/coboliqcom/cve-2026-111182-orjson-safe-rust](https://github.com/coboliqcom/cve-2026-111182-orjson-safe-rust) : ![starts](https://img.shields.io/github/stars/coboliqcom/cve-2026-111182-orjson-safe-rust.svg) ![forks](https://img.shields.io/github/forks/coboliqcom/cve-2026-111182-orjson-safe-rust.svg)
 
@@ -15599,6 +15605,9 @@ Let's unlink scc_entry before freeing the vertex in unix_del_edge().
 - [https://github.com/rifkyards/Container_escape-CVE-2026-80521-CVE-2026-52910](https://github.com/rifkyards/Container_escape-CVE-2026-80521-CVE-2026-52910) : ![starts](https://img.shields.io/github/stars/rifkyards/Container_escape-CVE-2026-80521-CVE-2026-52910.svg) ![forks](https://img.shields.io/github/forks/rifkyards/Container_escape-CVE-2026-80521-CVE-2026-52910.svg)
 
 ## CVE-2026-80468
+> Improper neutralization of special elements used in an SQL command (&#x27;SQL injection&#x27;) vulnerability in Talentsoft Yazılım e-BAP allows SQL Injection.
+
+This issue affects e-BAP: before 49555.
 
 - [https://github.com/Hasanuyarrr/CVE-2026-80468-BAP-Bilimsel-Arastirma-Projeleri-SQL-Enjeksiyonu-Zafiyeti](https://github.com/Hasanuyarrr/CVE-2026-80468-BAP-Bilimsel-Arastirma-Projeleri-SQL-Enjeksiyonu-Zafiyeti) : ![starts](https://img.shields.io/github/stars/Hasanuyarrr/CVE-2026-80468-BAP-Bilimsel-Arastirma-Projeleri-SQL-Enjeksiyonu-Zafiyeti.svg) ![forks](https://img.shields.io/github/forks/Hasanuyarrr/CVE-2026-80468-BAP-Bilimsel-Arastirma-Projeleri-SQL-Enjeksiyonu-Zafiyeti.svg)
 
@@ -17311,6 +17320,8 @@ Users are recommended to upgrade to version 4.22.0, which fixes the issue. If us
  changedetection.io's /login route checks the submitted password against a single PBKDF2-HMAC-SHA256 hash with no per-IP or per-session rate limiting, failed-attempt counter, or lockout (no rate-limiting library is present in requirements.txt).
 
 - [https://github.com/Nel-droid/CVE-2026-71205-PoC](https://github.com/Nel-droid/CVE-2026-71205-PoC) : ![starts](https://img.shields.io/github/stars/Nel-droid/CVE-2026-71205-PoC.svg) ![forks](https://img.shields.io/github/forks/Nel-droid/CVE-2026-71205-PoC.svg)
+
+- [https://github.com/cipheryx/CVE-2026-71205-PoC](https://github.com/cipheryx/CVE-2026-71205-PoC) : ![starts](https://img.shields.io/github/stars/cipheryx/CVE-2026-71205-PoC.svg) ![forks](https://img.shields.io/github/forks/cipheryx/CVE-2026-71205-PoC.svg)
 
 ## CVE-2026-71204
  changedetection.io's /settings save handler builds an update dict from form.data['application'] and blind-merges it into the stored application settings via .update.
@@ -51437,6 +51448,8 @@ Thank you [lio346](https://hackerone.com/lio346) for reporting this!
 - [https://github.com/SecurityLayer404/CVE-2025-24054-24071---Metasploit-Module](https://github.com/SecurityLayer404/CVE-2025-24054-24071---Metasploit-Module) : ![starts](https://img.shields.io/github/stars/SecurityLayer404/CVE-2025-24054-24071---Metasploit-Module.svg) ![forks](https://img.shields.io/github/forks/SecurityLayer404/CVE-2025-24054-24071---Metasploit-Module.svg)
 
 - [https://github.com/nexus956/CVE-2025-24054-PoC](https://github.com/nexus956/CVE-2025-24054-PoC) : ![starts](https://img.shields.io/github/stars/nexus956/CVE-2025-24054-PoC.svg) ![forks](https://img.shields.io/github/forks/nexus956/CVE-2025-24054-PoC.svg)
+
+- [https://github.com/ravensec-co-uk/CVE-2025-24054_PoC](https://github.com/ravensec-co-uk/CVE-2025-24054_PoC) : ![starts](https://img.shields.io/github/stars/ravensec-co-uk/CVE-2025-24054_PoC.svg) ![forks](https://img.shields.io/github/forks/ravensec-co-uk/CVE-2025-24054_PoC.svg)
 
 ## CVE-2025-24035
  Sensitive data storage in improperly locked memory in Windows Remote Desktop Services allows an unauthorized attacker to execute code over a network.

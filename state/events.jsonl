@@ -18191,3 +18191,12 @@
 {"cve_id": "CVE-2026-59309", "ts": "2026-12-22T12:47:59Z", "type": "new_poc", "url": "https://github.com/nullbyter19/vcenter-vmdir-srp-bypass"}
 {"cve_id": "CVE-2026-68820", "ts": "2026-12-22T12:47:59Z", "type": "new_poc", "url": "https://github.com/maxprog-svg/CVE-2026-68820"}
 {"cve_id": "CVE-2023-36845", "ts": "2026-12-22T12:53:09Z", "type": "new_poc", "url": "https://github.com/CKevens/ansible-cve-2023-36845"}
+{"cve_id": "CVE-2026-136713", "ts": "2026-12-22T13:00:59Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136714", "ts": "2026-12-22T13:01:01Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-149321", "ts": "2026-12-22T13:04:21Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-149322", "ts": "2026-12-22T13:04:23Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-149323", "ts": "2026-12-22T13:04:25Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-123158", "ts": "2026-12-22T13:07:24Z", "type": "new_poc", "url": "https://github.com/Nexalyx/CVE-2026-123158_SSHole_PoC"}
+{"cve_id": "CVE-2026-71205", "ts": "2026-12-22T13:13:11Z", "type": "new_poc", "url": "https://github.com/cipheryx/CVE-2026-71205-PoC"}
+{"cve_id": "CVE-2026-143466", "ts": "2026-12-22T13:13:16Z", "type": "new_poc", "url": "https://github.com/BeiChouA/UAR-Android-CVE-2026-143466"}
+{"cve_id": "CVE-2025-24054", "ts": "2026-12-22T13:17:29Z", "type": "new_poc", "url": "https://github.com/ravensec-co-uk/CVE-2025-24054_PoC"}
