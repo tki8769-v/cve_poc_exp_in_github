@@ -18160,3 +18160,34 @@
 {"cve_id": "CVE-2026-143147", "ts": "2026-12-22T02:56:07Z", "type": "new_poc", "url": "https://github.com/tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-1"}
 {"cve_id": "CVE-2024-23897", "ts": "2026-12-22T03:14:39Z", "type": "new_poc", "url": "https://github.com/CKevens/CVE-2024-23897"}
 {"cve_id": "CVE-2025-43529", "ts": "2026-12-22T03:36:02Z", "type": "new_poc", "url": "https://github.com/peekair/CTT-Apple-Silicon-Refraction"}
+{"cve_id": "CVE-2026-136713", "ts": "2026-12-22T12:41:25Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136714", "ts": "2026-12-22T12:41:28Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-149321", "ts": "2026-12-22T12:44:35Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-149322", "ts": "2026-12-22T12:44:37Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-149323", "ts": "2026-12-22T12:44:39Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-114015", "ts": "2026-12-22T12:47:20Z", "type": "new_poc", "url": "https://github.com/acheong08/CVE-2026-114015"}
+{"cve_id": "CVE-2026-117601", "ts": "2026-12-22T12:47:20Z", "type": "new_poc", "url": "https://github.com/adeljimign-star/poc-electrum"}
+{"cve_id": "CVE-2026-119757", "ts": "2026-12-22T12:47:20Z", "type": "new_poc", "url": "https://github.com/adeljimign-star/poc-btcpay"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-22T12:47:21Z", "type": "new_poc", "url": "https://github.com/nemesiis-cve/nemesiis-cve-2026-142748-Patch"}
+{"cve_id": "CVE-2026-143466", "ts": "2026-12-22T12:47:21Z", "type": "new_poc", "url": "https://github.com/xplicit-dev/CVE-2026-143466-UAR-Android"}
+{"cve_id": "CVE-2026-138046", "ts": "2026-12-22T12:47:21Z", "type": "new_poc", "url": "https://github.com/Xeyalm/CVE-2026-138046"}
+{"cve_id": "CVE-2026-41940", "ts": "2026-12-22T12:47:22Z", "type": "new_poc", "url": "https://github.com/Keller-EC/CVE-2026-41940"}
+{"cve_id": "CVE-2026-152556", "ts": "2026-12-22T12:47:23Z", "type": "new_poc", "url": "https://github.com/0xZep0/CVE-2026-152556"}
+{"cve_id": "CVE-2025-32463", "ts": "2026-12-22T12:47:23Z", "type": "new_poc", "url": "https://github.com/jonathan-k05/CVE-2025-32463"}
+{"cve_id": "CVE-2022-22965", "ts": "2026-12-22T12:47:23Z", "type": "new_poc", "url": "https://github.com/jonathan-k05/CVE-2022-22965"}
+{"cve_id": "CVE-2026-157031", "ts": "2026-12-22T12:47:24Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-157031"}
+{"cve_id": "CVE-2026-157032", "ts": "2026-12-22T12:47:24Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-157032"}
+{"cve_id": "CVE-2025-65015", "ts": "2026-12-22T12:47:25Z", "type": "new_poc", "url": "https://github.com/mahdirakizadeh/CVE-2025-65015"}
+{"cve_id": "CVE-2026-157075", "ts": "2026-12-22T12:47:25Z", "type": "new_poc", "url": "https://github.com/xiaobai718-ab/CVE-2026-157075"}
+{"cve_id": "CVE-2025-46337", "ts": "2026-12-22T12:47:26Z", "type": "new_poc", "url": "https://github.com/mahdirakizadeh/CVE-2025-46337"}
+{"cve_id": "CVE-2026-131524", "ts": "2026-12-22T12:47:28Z", "type": "new_poc", "url": "https://github.com/donxud/Cisco-ASA-FTD-CVE-2026-131524-Defensive-Playbook"}
+{"cve_id": "CVE-2026-136453", "ts": "2026-12-22T12:47:28Z", "type": "new_poc", "url": "https://github.com/pr0metheusunbound/url-allowlist-check"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-22T12:47:28Z", "type": "new_poc", "url": "https://github.com/prada101010/ghostlock-k419-adapter"}
+{"cve_id": "CVE-2026-133410", "ts": "2026-12-22T12:47:29Z", "type": "new_poc", "url": "https://github.com/hjkim-secutest/majestic-support-venobox-xss-poc"}
+{"cve_id": "CVE-2022-0847", "ts": "2026-12-22T12:47:29Z", "type": "new_poc", "url": "https://github.com/unisocsu/deeppipe"}
+{"cve_id": "CVE-2026-99491", "ts": "2026-12-22T12:47:29Z", "type": "new_poc", "url": "https://github.com/lyu323/x100spro-pd2324j-one-tap-root"}
+{"cve_id": "CVE-2026-59490", "ts": "2026-12-22T12:47:30Z", "type": "new_poc", "url": "https://github.com/ManoelVictorD/sessao-com-prazo-mcp"}
+{"cve_id": "CVE-2026-55040", "ts": "2026-12-22T12:47:57Z", "type": "new_poc", "url": "https://github.com/maxprog-svg/CVE-2026-55040"}
+{"cve_id": "CVE-2026-59309", "ts": "2026-12-22T12:47:59Z", "type": "new_poc", "url": "https://github.com/nullbyter19/vcenter-vmdir-srp-bypass"}
+{"cve_id": "CVE-2026-68820", "ts": "2026-12-22T12:47:59Z", "type": "new_poc", "url": "https://github.com/maxprog-svg/CVE-2026-68820"}
+{"cve_id": "CVE-2023-36845", "ts": "2026-12-22T12:53:09Z", "type": "new_poc", "url": "https://github.com/CKevens/ansible-cve-2023-36845"}

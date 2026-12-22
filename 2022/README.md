@@ -5872,6 +5872,8 @@ The ping process runs in a capability mode sandbox on all affected versions of 
 
 - [https://github.com/achrafzaryouh/CVE-2022-22965](https://github.com/achrafzaryouh/CVE-2022-22965) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2022-22965.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2022-22965.svg)
 
+- [https://github.com/jonathan-k05/CVE-2022-22965](https://github.com/jonathan-k05/CVE-2022-22965) : ![starts](https://img.shields.io/github/stars/jonathan-k05/CVE-2022-22965.svg) ![forks](https://img.shields.io/github/forks/jonathan-k05/CVE-2022-22965.svg)
+
 ## CVE-2022-22963
  In Spring Cloud Function versions 3.1.6, 3.2.2 and older unsupported versions, when using routing functionality it is possible for a user to provide a specially crafted SpEL as a routing-expression that may result in remote code execution and access to local resources.
 
@@ -8189,6 +8191,8 @@ the client's API server credentials to third parties.
 - [https://github.com/mlucianoeze/linux-backport-CVE-2022-0847](https://github.com/mlucianoeze/linux-backport-CVE-2022-0847) : ![starts](https://img.shields.io/github/stars/mlucianoeze/linux-backport-CVE-2022-0847.svg) ![forks](https://img.shields.io/github/forks/mlucianoeze/linux-backport-CVE-2022-0847.svg)
 
 - [https://github.com/googlesky/CVE-2022-0847](https://github.com/googlesky/CVE-2022-0847) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2022-0847.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2022-0847.svg)
+
+- [https://github.com/unisocsu/deeppipe](https://github.com/unisocsu/deeppipe) : ![starts](https://img.shields.io/github/stars/unisocsu/deeppipe.svg) ![forks](https://img.shields.io/github/forks/unisocsu/deeppipe.svg)
 
 ## CVE-2022-0829
  Improper Authorization in GitHub repository webmin/webmin prior to 1.990.

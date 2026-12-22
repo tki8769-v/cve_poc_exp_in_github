@@ -1626,6 +1626,10 @@ Users are recommended to upgrade to version 0.9.0, which fixes the issue.
 
 - [https://github.com/bohemian-miser/CVE-2025-65018_Exploit_Challenge](https://github.com/bohemian-miser/CVE-2025-65018_Exploit_Challenge) : ![starts](https://img.shields.io/github/stars/bohemian-miser/CVE-2025-65018_Exploit_Challenge.svg) ![forks](https://img.shields.io/github/forks/bohemian-miser/CVE-2025-65018_Exploit_Challenge.svg)
 
+## CVE-2025-65015
+
+- [https://github.com/mahdirakizadeh/CVE-2025-65015](https://github.com/mahdirakizadeh/CVE-2025-65015) : ![starts](https://img.shields.io/github/stars/mahdirakizadeh/CVE-2025-65015.svg) ![forks](https://img.shields.io/github/forks/mahdirakizadeh/CVE-2025-65015.svg)
+
 ## CVE-2025-64720
  LIBPNG is a reference library for use in applications that read, create, and manipulate PNG (Portable Network Graphics) raster image files. From version 1.6.0 to before 1.6.51, an out-of-bounds read vulnerability exists in png_image_read_composite when processing palette images with PNG_FLAG_OPTIMIZE_ALPHA enabled. The palette compositing code in png_init_read_transformations incorrectly applies background compositing during premultiplication, violating the invariant component ≤ alpha × 257 required by the simplified PNG API. This issue has been patched in version 1.6.51.
 
@@ -6605,6 +6609,10 @@ Users are recommended to upgrade to version 11.0.7, 10.1.41 or 9.0.105, which fi
 
 - [https://github.com/samarthop2011/PoC-for-CVE-2025-46359](https://github.com/samarthop2011/PoC-for-CVE-2025-46359) : ![starts](https://img.shields.io/github/stars/samarthop2011/PoC-for-CVE-2025-46359.svg) ![forks](https://img.shields.io/github/forks/samarthop2011/PoC-for-CVE-2025-46359.svg)
 
+## CVE-2025-46337
+
+- [https://github.com/mahdirakizadeh/CVE-2025-46337](https://github.com/mahdirakizadeh/CVE-2025-46337) : ![starts](https://img.shields.io/github/stars/mahdirakizadeh/CVE-2025-46337.svg) ![forks](https://img.shields.io/github/forks/mahdirakizadeh/CVE-2025-46337.svg)
+
 ## CVE-2025-46295
  Apache Commons Text versions prior to 1.10.0 included interpolation features that could be abused when applications passed untrusted input into the text-substitution API. Because some interpolators could trigger actions like executing commands or accessing external resources, an attacker could potentially achieve remote code execution. This vulnerability has been fully addressed in FileMaker Server 22.0.4.
 
@@ -8451,6 +8459,8 @@ This issue affects Command Center Innovation Release: 11.38.0 to 11.38.20. The v
 - [https://github.com/2gu2gu/CVE-2025-32463-Chwoot](https://github.com/2gu2gu/CVE-2025-32463-Chwoot) : ![starts](https://img.shields.io/github/stars/2gu2gu/CVE-2025-32463-Chwoot.svg) ![forks](https://img.shields.io/github/forks/2gu2gu/CVE-2025-32463-Chwoot.svg)
 
 - [https://github.com/achrafzaryouh/CVE-2025-32463](https://github.com/achrafzaryouh/CVE-2025-32463) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2025-32463.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2025-32463.svg)
+
+- [https://github.com/jonathan-k05/CVE-2025-32463](https://github.com/jonathan-k05/CVE-2025-32463) : ![starts](https://img.shields.io/github/stars/jonathan-k05/CVE-2025-32463.svg) ![forks](https://img.shields.io/github/forks/jonathan-k05/CVE-2025-32463.svg)
 
 ## CVE-2025-32462
  Sudo before 1.9.17p1, when used with a sudoers file that specifies a host that is neither the current host nor ALL, allows listed users to execute commands on unintended machines.
