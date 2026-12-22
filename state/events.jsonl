@@ -18243,3 +18243,14 @@
 {"cve_id": "CVE-2026-145357", "ts": "2026-12-22T20:55:13Z", "type": "new_poc", "url": "https://github.com/Teycir/memorial-cve"}
 {"cve_id": "CVE-2026-145359", "ts": "2026-12-22T20:55:14Z", "type": "new_poc", "url": "https://github.com/Teycir/mcpjungle-init-rce"}
 {"cve_id": "CVE-2026-145360", "ts": "2026-12-22T20:55:14Z", "type": "new_poc", "url": "https://github.com/Teycir/bb-browser-hub-rce-cve-ready"}
+{"cve_id": "CVE-2026-136713", "ts": "2026-12-22T21:12:30Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136714", "ts": "2026-12-22T21:12:32Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-149321", "ts": "2026-12-22T21:20:19Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-149322", "ts": "2026-12-22T21:20:21Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-149323", "ts": "2026-12-22T21:20:23Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-71995", "ts": "2026-12-22T21:23:28Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-71996", "ts": "2026-12-22T21:23:30Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-125632", "ts": "2026-12-22T21:32:21Z", "type": "new_poc", "url": "https://github.com/its-mr-monday/cve-2026-125632"}
+{"cve_id": "CVE-2026-114015", "ts": "2026-12-22T21:32:27Z", "type": "new_poc", "url": "https://github.com/Reukix/Reloc2"}
+{"cve_id": "CVE-2025-3248", "ts": "2026-12-22T21:38:06Z", "type": "new_poc", "url": "https://github.com/LoesssLR/FP_CVE-2025-3248"}
+{"cve_id": "CVE-2023-20938", "ts": "2026-12-22T21:40:08Z", "type": "new_poc", "url": "https://github.com/Cyb3rCr0wCC/cve-2023-20938"}

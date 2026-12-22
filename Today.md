@@ -31,6 +31,10 @@
 
 - [https://github.com/0x45dd/CVE-2022-32793](https://github.com/0x45dd/CVE-2022-32793) : ![starts](https://img.shields.io/github/stars/0x45dd/CVE-2022-32793.svg) ![forks](https://img.shields.io/github/forks/0x45dd/CVE-2022-32793.svg)
 
+## CVE-2023-20938
+
+- [https://github.com/Cyb3rCr0wCC/cve-2023-20938](https://github.com/Cyb3rCr0wCC/cve-2023-20938) : ![starts](https://img.shields.io/github/stars/Cyb3rCr0wCC/cve-2023-20938.svg) ![forks](https://img.shields.io/github/forks/Cyb3rCr0wCC/cve-2023-20938.svg)
+
 ## CVE-2023-36845
 
 - [https://github.com/CKevens/ansible-cve-2023-36845](https://github.com/CKevens/ansible-cve-2023-36845) : ![starts](https://img.shields.io/github/stars/CKevens/ansible-cve-2023-36845.svg) ![forks](https://img.shields.io/github/forks/CKevens/ansible-cve-2023-36845.svg)
@@ -91,6 +95,13 @@
 
 - [https://github.com/jonathan-k05/CVE-2025-32463](https://github.com/jonathan-k05/CVE-2025-32463) : ![starts](https://img.shields.io/github/stars/jonathan-k05/CVE-2025-32463.svg) ![forks](https://img.shields.io/github/forks/jonathan-k05/CVE-2025-32463.svg)
 
+## CVE-2025-3248
+> Langflow versions prior to 1.3.0 are susceptible to code injection in 
+the /api/v1/validate/code endpoint. A remote and unauthenticated attacker can send crafted HTTP requests to execute arbitrary
+code.
+
+- [https://github.com/LoesssLR/FP_CVE-2025-3248](https://github.com/LoesssLR/FP_CVE-2025-3248) : ![starts](https://img.shields.io/github/stars/LoesssLR/FP_CVE-2025-3248.svg) ![forks](https://img.shields.io/github/forks/LoesssLR/FP_CVE-2025-3248.svg)
+
 ## CVE-2025-43529
 
 - [https://github.com/peekair/CTT-Apple-Silicon-Refraction](https://github.com/peekair/CTT-Apple-Silicon-Refraction) : ![starts](https://img.shields.io/github/stars/peekair/CTT-Apple-Silicon-Refraction.svg) ![forks](https://img.shields.io/github/forks/peekair/CTT-Apple-Silicon-Refraction.svg)
@@ -125,6 +136,7 @@
 
 ## CVE-2026-114015
 
+- [https://github.com/Reukix/Reloc2](https://github.com/Reukix/Reloc2) : ![starts](https://img.shields.io/github/stars/Reukix/Reloc2.svg) ![forks](https://img.shields.io/github/forks/Reukix/Reloc2.svg)
 - [https://github.com/acheong08/CVE-2026-114015](https://github.com/acheong08/CVE-2026-114015) : ![starts](https://img.shields.io/github/stars/acheong08/CVE-2026-114015.svg) ![forks](https://img.shields.io/github/forks/acheong08/CVE-2026-114015.svg)
 - [https://github.com/iCrazeiOS/BoringSSLCertFix](https://github.com/iCrazeiOS/BoringSSLCertFix) : ![starts](https://img.shields.io/github/stars/iCrazeiOS/BoringSSLCertFix.svg) ![forks](https://img.shields.io/github/forks/iCrazeiOS/BoringSSLCertFix.svg)
 - [https://github.com/jaikishantulswani/CVE-2026-114015-Burp-Bridge](https://github.com/jaikishantulswani/CVE-2026-114015-Burp-Bridge) : ![starts](https://img.shields.io/github/stars/jaikishantulswani/CVE-2026-114015-Burp-Bridge.svg) ![forks](https://img.shields.io/github/forks/jaikishantulswani/CVE-2026-114015-Burp-Bridge.svg)
@@ -152,6 +164,7 @@
 
 - [https://github.com/Dannners/CVE-2026-125632_POC](https://github.com/Dannners/CVE-2026-125632_POC) : ![starts](https://img.shields.io/github/stars/Dannners/CVE-2026-125632_POC.svg) ![forks](https://img.shields.io/github/forks/Dannners/CVE-2026-125632_POC.svg)
 - [https://github.com/Ishanoshada/Sambav](https://github.com/Ishanoshada/Sambav) : ![starts](https://img.shields.io/github/stars/Ishanoshada/Sambav.svg) ![forks](https://img.shields.io/github/forks/Ishanoshada/Sambav.svg)
+- [https://github.com/its-mr-monday/cve-2026-125632](https://github.com/its-mr-monday/cve-2026-125632) : ![starts](https://img.shields.io/github/stars/its-mr-monday/cve-2026-125632.svg) ![forks](https://img.shields.io/github/forks/its-mr-monday/cve-2026-125632.svg)
 
 ## CVE-2026-131524
 

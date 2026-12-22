@@ -8568,6 +8568,8 @@ A fix has been prepared and will appear in v2.39.2 v2.38.4 v2.37.6 v2.36.5 v2.35
 
 - [https://github.com/Cyb3rCr0wCC/cve-2023-20938-cleaner](https://github.com/Cyb3rCr0wCC/cve-2023-20938-cleaner) : ![starts](https://img.shields.io/github/stars/Cyb3rCr0wCC/cve-2023-20938-cleaner.svg) ![forks](https://img.shields.io/github/forks/Cyb3rCr0wCC/cve-2023-20938-cleaner.svg)
 
+- [https://github.com/Cyb3rCr0wCC/cve-2023-20938](https://github.com/Cyb3rCr0wCC/cve-2023-20938) : ![starts](https://img.shields.io/github/stars/Cyb3rCr0wCC/cve-2023-20938.svg) ![forks](https://img.shields.io/github/forks/Cyb3rCr0wCC/cve-2023-20938.svg)
+
 ## CVE-2023-20933
  In several functions of MediaCodec.cpp, there is a possible way to corrupt memory due to a use after free. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.Product: AndroidVersions: Android-10 Android-11 Android-12 Android-12L Android-13Android ID: A-245860753
 

@@ -5623,3 +5623,14 @@
 {"cve_id": "CVE-2020-1020", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T20:21:51Z", "url": "https://github.com/zhzyker/CVE-2020-10204", "url_ids": ["CVE-2020-10204"]}
 {"cve_id": "CVE-2026-5005", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T20:53:30Z", "url": "https://github.com/HORKimhab/CVE-2026-50055", "url_ids": ["CVE-2026-50055"]}
 {"cve_id": "CVE-2024-4358", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T20:55:16Z", "url": "https://github.com/Kvngtheta/CVE-2024-43583-PoC", "url_ids": ["CVE-2024-43583"]}
+{"cve_id": "CVE-2026-1210", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T21:33:47Z", "url": "https://github.com/cveForge/CVE-2026-121016", "url_ids": ["CVE-2026-121016"]}
+{"cve_id": "CVE-2026-1210", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T21:33:47Z", "url": "https://github.com/sweetpotatohack/CVE-2026-121019", "url_ids": ["CVE-2026-121019"]}
+{"cve_id": "CVE-2026-1210", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T21:33:47Z", "url": "https://github.com/sweetpotatohack/CVE-2026-121017", "url_ids": ["CVE-2026-121017"]}
+{"cve_id": "CVE-2026-1210", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T21:33:47Z", "url": "https://github.com/sweetpotatohack/CVE-2026-121018", "url_ids": ["CVE-2026-121018"]}
+{"cve_id": "CVE-2026-1210", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T21:33:47Z", "url": "https://github.com/sweetpotatohack/CVE-2026-121016", "url_ids": ["CVE-2026-121016"]}
+{"cve_id": "CVE-2026-1210", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T21:33:47Z", "url": "https://github.com/cveForge/CVE-2026-121018", "url_ids": ["CVE-2026-121018"]}
+{"cve_id": "CVE-2024-2997", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T21:35:03Z", "url": "https://github.com/bigb0x/CVE-2024-29973", "url_ids": ["CVE-2024-29973"]}
+{"cve_id": "CVE-2024-2997", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T21:35:03Z", "url": "https://github.com/RevoltSecurities/CVE-2024-29973", "url_ids": ["CVE-2024-29973"]}
+{"cve_id": "CVE-2024-2997", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T21:35:03Z", "url": "https://github.com/p0et08/CVE-2024-29973", "url_ids": ["CVE-2024-29973"]}
+{"cve_id": "CVE-2026-1306", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T21:40:00Z", "url": "https://github.com/oscerd/CVE-2026-130612", "url_ids": ["CVE-2026-130612"]}
+{"cve_id": "CVE-2022-2022", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T21:40:09Z", "url": "https://github.com/dsp-security-workflows/cve-2022-20223", "url_ids": ["CVE-2022-20223"]}

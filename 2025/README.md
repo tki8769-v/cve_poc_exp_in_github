@@ -15235,6 +15235,8 @@ code.
 
 - [https://github.com/A5omics/exposecheck](https://github.com/A5omics/exposecheck) : ![starts](https://img.shields.io/github/stars/A5omics/exposecheck.svg) ![forks](https://img.shields.io/github/forks/A5omics/exposecheck.svg)
 
+- [https://github.com/LoesssLR/FP_CVE-2025-3248](https://github.com/LoesssLR/FP_CVE-2025-3248) : ![starts](https://img.shields.io/github/stars/LoesssLR/FP_CVE-2025-3248.svg) ![forks](https://img.shields.io/github/forks/LoesssLR/FP_CVE-2025-3248.svg)
+
 ## CVE-2025-3194
  Versions of the package bigint-buffer from 0.0.0 are vulnerable to Buffer Overflow in the toBigIntLE() function. Attackers can exploit this to crash the application.
 
