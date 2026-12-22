@@ -5603,3 +5603,16 @@
 {"cve_id": "CVE-2026-9999", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T12:51:21Z", "url": "https://github.com/zakinko/kpatch-alma-cve-2026-99999", "url_ids": ["CVE-2026-99999"]}
 {"cve_id": "CVE-2023-3610", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T13:14:13Z", "url": "https://github.com/Limesss/CVE-2023-36109", "url_ids": ["CVE-2023-36109"]}
 {"cve_id": "CVE-2023-2732", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T13:17:14Z", "url": "https://github.com/Malwareman007/CVE-2023-27326", "url_ids": ["CVE-2023-27326"]}
+{"cve_id": "CVE-2021-4044", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T13:37:33Z", "url": "https://github.com/lockedbyte/CVE-2021-40444", "url_ids": ["CVE-2021-40444"]}
+{"cve_id": "CVE-2021-4044", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T13:37:33Z", "url": "https://github.com/klezVirus/CVE-2021-40444", "url_ids": ["CVE-2021-40444"]}
+{"cve_id": "CVE-2021-4044", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T13:37:33Z", "url": "https://github.com/aslitsecurity/CVE-2021-40444_builders", "url_ids": ["CVE-2021-40444"]}
+{"cve_id": "CVE-2021-4044", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T13:37:33Z", "url": "https://github.com/Kristal-g/CVE-2021-40449_poc", "url_ids": ["CVE-2021-40449"]}
+{"cve_id": "CVE-2021-4044", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T13:37:33Z", "url": "https://github.com/hakivvi/CVE-2021-40449", "url_ids": ["CVE-2021-40449"]}
+{"cve_id": "CVE-2021-4044", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T13:37:33Z", "url": "https://github.com/ozergoker/CVE-2021-40444", "url_ids": ["CVE-2021-40444"]}
+{"cve_id": "CVE-2021-4044", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T13:37:33Z", "url": "https://github.com/DarkSprings/CVE-2021-40444", "url_ids": ["CVE-2021-40444"]}
+{"cve_id": "CVE-2021-4044", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T13:37:33Z", "url": "https://github.com/k4k4/CVE-2021-40444-Sample", "url_ids": ["CVE-2021-40444"]}
+{"cve_id": "CVE-2021-4044", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T13:37:33Z", "url": "https://github.com/khoaduynu/CVE-2021-40444", "url_ids": ["CVE-2021-40444"]}
+{"cve_id": "CVE-2021-4044", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T13:37:33Z", "url": "https://github.com/skitkat/CVE-2021-40444-POC", "url_ids": ["CVE-2021-40444"]}
+{"cve_id": "CVE-2021-4044", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T13:37:33Z", "url": "https://github.com/jamesrep/cve-2021-40444", "url_ids": ["CVE-2021-40444"]}
+{"cve_id": "CVE-2021-4044", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T13:37:33Z", "url": "https://github.com/MohamedAboHelal/CVE-2021-40444", "url_ids": ["CVE-2021-40444"]}
+{"cve_id": "CVE-2021-4044", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T13:37:33Z", "url": "https://github.com/basim-ahmad/Follina-CVE-and-CVE-2021-40444", "url_ids": ["CVE-2021-40444"]}

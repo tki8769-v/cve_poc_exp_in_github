@@ -233,6 +233,11 @@ Also
 
 - [https://github.com/drbloop2000/Goat-Simulator-RCE](https://github.com/drbloop2000/Goat-Simulator-RCE) : ![starts](https://img.shields.io/github/stars/drbloop2000/Goat-Simulator-RCE.svg) ![forks](https://img.shields.io/github/forks/drbloop2000/Goat-Simulator-RCE.svg)
 
+## CVE-2026-149213
+> Webmin before 2.680 and Usermin before 2.580 contain a CRLF injection vulnerability in validate_external_user in miniserv-lib.pl that allows unauthenticated remote attackers to log in as other users. Attackers can send HTTP Basic passwords containing newlines to desynchronize the shared extauth helper socket, then claim a queued OK reply as root to execute commands.
+
+- [https://github.com/Hybirdss/webmin-miniserv-extauth](https://github.com/Hybirdss/webmin-miniserv-extauth) : ![starts](https://img.shields.io/github/stars/Hybirdss/webmin-miniserv-extauth.svg) ![forks](https://img.shields.io/github/forks/Hybirdss/webmin-miniserv-extauth.svg)
+
 ## CVE-2026-150222
 
 - [https://github.com/begzaad/CVE-2026-150222-poc](https://github.com/begzaad/CVE-2026-150222-poc) : ![starts](https://img.shields.io/github/stars/begzaad/CVE-2026-150222-poc.svg) ![forks](https://img.shields.io/github/forks/begzaad/CVE-2026-150222-poc.svg)

@@ -18200,3 +18200,8 @@
 {"cve_id": "CVE-2026-71205", "ts": "2026-12-22T13:13:11Z", "type": "new_poc", "url": "https://github.com/cipheryx/CVE-2026-71205-PoC"}
 {"cve_id": "CVE-2026-143466", "ts": "2026-12-22T13:13:16Z", "type": "new_poc", "url": "https://github.com/BeiChouA/UAR-Android-CVE-2026-143466"}
 {"cve_id": "CVE-2025-24054", "ts": "2026-12-22T13:17:29Z", "type": "new_poc", "url": "https://github.com/ravensec-co-uk/CVE-2025-24054_PoC"}
+{"cve_id": "CVE-2026-136713", "ts": "2026-12-22T13:21:00Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136714", "ts": "2026-12-22T13:21:02Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-149321", "ts": "2026-12-22T13:24:38Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-149322", "ts": "2026-12-22T13:24:40Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-149323", "ts": "2026-12-22T13:24:41Z", "type": "cve_rejected"}

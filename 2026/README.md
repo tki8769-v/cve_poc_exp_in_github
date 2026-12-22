@@ -336,6 +336,8 @@
 
 - [https://github.com/hashgraph-online/cve-2026-149213-webmin-extauth-bypass](https://github.com/hashgraph-online/cve-2026-149213-webmin-extauth-bypass) : ![starts](https://img.shields.io/github/stars/hashgraph-online/cve-2026-149213-webmin-extauth-bypass.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/cve-2026-149213-webmin-extauth-bypass.svg)
 
+- [https://github.com/Hybirdss/webmin-miniserv-extauth](https://github.com/Hybirdss/webmin-miniserv-extauth) : ![starts](https://img.shields.io/github/stars/Hybirdss/webmin-miniserv-extauth.svg) ![forks](https://img.shields.io/github/forks/Hybirdss/webmin-miniserv-extauth.svg)
+
 ## CVE-2026-149136
 
 - [https://github.com/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-149136-ste](https://github.com/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-149136-ste) : ![starts](https://img.shields.io/github/stars/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-149136-ste.svg) ![forks](https://img.shields.io/github/forks/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-149136-ste.svg)
