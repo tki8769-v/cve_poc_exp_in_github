@@ -3,6 +3,10 @@
 
 - [https://github.com/BrunoCoelho-dev/lab-samba-metasploitable2](https://github.com/BrunoCoelho-dev/lab-samba-metasploitable2) : ![starts](https://img.shields.io/github/stars/BrunoCoelho-dev/lab-samba-metasploitable2.svg) ![forks](https://img.shields.io/github/forks/BrunoCoelho-dev/lab-samba-metasploitable2.svg)
 
+## CVE-2011-2523
+
+- [https://github.com/Riden-alta/vsftpd-cve-2011-2523-pentest](https://github.com/Riden-alta/vsftpd-cve-2011-2523-pentest) : ![starts](https://img.shields.io/github/stars/Riden-alta/vsftpd-cve-2011-2523-pentest.svg) ![forks](https://img.shields.io/github/forks/Riden-alta/vsftpd-cve-2011-2523-pentest.svg)
+
 ## CVE-2017-9248
 
 - [https://github.com/flagsheikhemporium/mharcf](https://github.com/flagsheikhemporium/mharcf) : ![starts](https://img.shields.io/github/stars/flagsheikhemporium/mharcf.svg) ![forks](https://img.shields.io/github/forks/flagsheikhemporium/mharcf.svg)
@@ -59,6 +63,10 @@
 
 - [https://github.com/tar1gan/exploit_CVE-2024-39205](https://github.com/tar1gan/exploit_CVE-2024-39205) : ![starts](https://img.shields.io/github/stars/tar1gan/exploit_CVE-2024-39205.svg) ![forks](https://img.shields.io/github/forks/tar1gan/exploit_CVE-2024-39205.svg)
 
+## CVE-2024-41488
+
+- [https://github.com/kele2016/CVE-2024-41488](https://github.com/kele2016/CVE-2024-41488) : ![starts](https://img.shields.io/github/stars/kele2016/CVE-2024-41488.svg) ![forks](https://img.shields.io/github/forks/kele2016/CVE-2024-41488.svg)
+
 ## CVE-2024-4367
 
 - [https://github.com/testalways/CVE-2024-4367-POC](https://github.com/testalways/CVE-2024-4367-POC) : ![starts](https://img.shields.io/github/stars/testalways/CVE-2024-4367-POC.svg) ![forks](https://img.shields.io/github/forks/testalways/CVE-2024-4367-POC.svg)
@@ -66,6 +74,10 @@
 ## CVE-2024-45195
 
 - [https://github.com/rogant7991/CVE-2024-45195](https://github.com/rogant7991/CVE-2024-45195) : ![starts](https://img.shields.io/github/stars/rogant7991/CVE-2024-45195.svg) ![forks](https://img.shields.io/github/forks/rogant7991/CVE-2024-45195.svg)
+
+## CVE-2024-49133
+
+- [https://github.com/overgrowncarrot1/CVE-2024-49133_RoundCube_ReverseShell](https://github.com/overgrowncarrot1/CVE-2024-49133_RoundCube_ReverseShell) : ![starts](https://img.shields.io/github/stars/overgrowncarrot1/CVE-2024-49133_RoundCube_ReverseShell.svg) ![forks](https://img.shields.io/github/forks/overgrowncarrot1/CVE-2024-49133_RoundCube_ReverseShell.svg)
 
 ## CVE-2025-24054
 
@@ -106,10 +118,16 @@
 - [https://github.com/kayabaguette/cve-2026-105519](https://github.com/kayabaguette/cve-2026-105519) : ![starts](https://img.shields.io/github/stars/kayabaguette/cve-2026-105519.svg) ![forks](https://img.shields.io/github/forks/kayabaguette/cve-2026-105519.svg)
 - [https://github.com/thiagosmith/CVE-2026-105519](https://github.com/thiagosmith/CVE-2026-105519) : ![starts](https://img.shields.io/github/stars/thiagosmith/CVE-2026-105519.svg) ![forks](https://img.shields.io/github/forks/thiagosmith/CVE-2026-105519.svg)
 
+## CVE-2026-112554
+> An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, macOS Sequoia 15.8.2, macOS Tahoe 26.7.2. An app may be able to cause unexpected system termination or read kernel memory.
+
+- [https://github.com/furkuki-dev/cve-2026-112554](https://github.com/furkuki-dev/cve-2026-112554) : ![starts](https://img.shields.io/github/stars/furkuki-dev/cve-2026-112554.svg) ![forks](https://img.shields.io/github/forks/furkuki-dev/cve-2026-112554.svg)
+
 ## CVE-2026-114015
 
 - [https://github.com/acheong08/CVE-2026-114015](https://github.com/acheong08/CVE-2026-114015) : ![starts](https://img.shields.io/github/stars/acheong08/CVE-2026-114015.svg) ![forks](https://img.shields.io/github/forks/acheong08/CVE-2026-114015.svg)
 - [https://github.com/iCrazeiOS/BoringSSLCertFix](https://github.com/iCrazeiOS/BoringSSLCertFix) : ![starts](https://img.shields.io/github/stars/iCrazeiOS/BoringSSLCertFix.svg) ![forks](https://img.shields.io/github/forks/iCrazeiOS/BoringSSLCertFix.svg)
+- [https://github.com/jaikishantulswani/CVE-2026-114015-Burp-Bridge](https://github.com/jaikishantulswani/CVE-2026-114015-Burp-Bridge) : ![starts](https://img.shields.io/github/stars/jaikishantulswani/CVE-2026-114015-Burp-Bridge.svg) ![forks](https://img.shields.io/github/forks/jaikishantulswani/CVE-2026-114015-Burp-Bridge.svg)
 
 ## CVE-2026-117601
 > Electrum before 4.8.3 fails to verify signatures of wallet-owned inputs in unconfirmed mempool transactions, allowing malicious servers to replace a just-broadcast transaction with a conflicting one. Attackers can swallow the user&#x27;s transaction and display an invalid zero-fee copy paying an attacker address, tricking users into RBF fee-bumping and signing it.
@@ -133,6 +151,7 @@
 ## CVE-2026-125632
 
 - [https://github.com/Dannners/CVE-2026-125632_POC](https://github.com/Dannners/CVE-2026-125632_POC) : ![starts](https://img.shields.io/github/stars/Dannners/CVE-2026-125632_POC.svg) ![forks](https://img.shields.io/github/forks/Dannners/CVE-2026-125632_POC.svg)
+- [https://github.com/Ishanoshada/Sambav](https://github.com/Ishanoshada/Sambav) : ![starts](https://img.shields.io/github/stars/Ishanoshada/Sambav.svg) ![forks](https://img.shields.io/github/forks/Ishanoshada/Sambav.svg)
 
 ## CVE-2026-131524
 
@@ -167,6 +186,7 @@
 - [https://github.com/Xeyalm/CVE-2026-138046](https://github.com/Xeyalm/CVE-2026-138046) : ![starts](https://img.shields.io/github/stars/Xeyalm/CVE-2026-138046.svg) ![forks](https://img.shields.io/github/forks/Xeyalm/CVE-2026-138046.svg)
 
 ## CVE-2026-142383
+> An improper limitation of a pathname to a restricted directory (&#x27;path traversal&#x27;) vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.12, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.
 
 - [https://github.com/0x45dd/CVE-2026-142383](https://github.com/0x45dd/CVE-2026-142383) : ![starts](https://img.shields.io/github/stars/0x45dd/CVE-2026-142383.svg) ![forks](https://img.shields.io/github/forks/0x45dd/CVE-2026-142383.svg)
 
@@ -217,7 +237,12 @@ Also
 
 ## CVE-2026-145705
 
+- [https://github.com/godylockz/CVE-2026-145705](https://github.com/godylockz/CVE-2026-145705) : ![starts](https://img.shields.io/github/stars/godylockz/CVE-2026-145705.svg) ![forks](https://img.shields.io/github/forks/godylockz/CVE-2026-145705.svg)
 - [https://github.com/thiagosmith/CVE-2026-145705](https://github.com/thiagosmith/CVE-2026-145705) : ![starts](https://img.shields.io/github/stars/thiagosmith/CVE-2026-145705.svg) ![forks](https://img.shields.io/github/forks/thiagosmith/CVE-2026-145705.svg)
+
+## CVE-2026-145930
+
+- [https://github.com/ChrishSec/DirtyWrap](https://github.com/ChrishSec/DirtyWrap) : ![starts](https://img.shields.io/github/stars/ChrishSec/DirtyWrap.svg) ![forks](https://img.shields.io/github/forks/ChrishSec/DirtyWrap.svg)
 
 ## CVE-2026-146654
 > DataHub from 0.8.34.2 before 1.9.0.3 contains a path traversal vulnerability in the Kafka source&#x27;s PROTOBUF schema handling that allows schema registrants to write files outside the temporary directory. Attackers can register schema references with absolute paths or &#x27;../&#x27; names in the Schema Registry to create or overwrite files writable by the ingestion process.
@@ -232,6 +257,10 @@ Also
 > Goat Simulator through build 1629888 on Windows contains an exposed dangerous method vulnerability that allows Steam Workshop mods to escape the UnrealScript sandbox. Attackers can publish a malicious mod that passes a file URL for a bundled batch file to Engine.LaunchURL(), executing code with the player&#x27;s privileges.
 
 - [https://github.com/drbloop2000/Goat-Simulator-RCE](https://github.com/drbloop2000/Goat-Simulator-RCE) : ![starts](https://img.shields.io/github/stars/drbloop2000/Goat-Simulator-RCE.svg) ![forks](https://img.shields.io/github/forks/drbloop2000/Goat-Simulator-RCE.svg)
+
+## CVE-2026-149109
+
+- [https://github.com/googlesky/CVE-2026-149109](https://github.com/googlesky/CVE-2026-149109) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-149109.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-149109.svg)
 
 ## CVE-2026-149213
 > Webmin before 2.680 and Usermin before 2.580 contain a CRLF injection vulnerability in validate_external_user in miniserv-lib.pl that allows unauthenticated remote attackers to log in as other users. Attackers can send HTTP Basic passwords containing newlines to desynchronize the shared extauth helper socket, then claim a queued OK reply as root to execute commands.
@@ -277,6 +306,11 @@ Also
 ## CVE-2026-156569
 
 - [https://github.com/0x45dd/CVE-2026-156569](https://github.com/0x45dd/CVE-2026-156569) : ![starts](https://img.shields.io/github/stars/0x45dd/CVE-2026-156569.svg) ![forks](https://img.shields.io/github/forks/0x45dd/CVE-2026-156569.svg)
+- [https://github.com/thehackerwire/CVE-2026-156569](https://github.com/thehackerwire/CVE-2026-156569) : ![starts](https://img.shields.io/github/stars/thehackerwire/CVE-2026-156569.svg) ![forks](https://img.shields.io/github/forks/thehackerwire/CVE-2026-156569.svg)
+
+## CVE-2026-156671
+
+- [https://github.com/trinathone/hovercheck](https://github.com/trinathone/hovercheck) : ![starts](https://img.shields.io/github/stars/trinathone/hovercheck.svg) ![forks](https://img.shields.io/github/forks/trinathone/hovercheck.svg)
 
 ## CVE-2026-156781
 
@@ -302,9 +336,23 @@ Also
 
 - [https://github.com/xiaobai718-ab/CVE-2026-157075](https://github.com/xiaobai718-ab/CVE-2026-157075) : ![starts](https://img.shields.io/github/stars/xiaobai718-ab/CVE-2026-157075.svg) ![forks](https://img.shields.io/github/forks/xiaobai718-ab/CVE-2026-157075.svg)
 
+## CVE-2026-157272
+
+- [https://github.com/YonLiud/CVE-2026-157272](https://github.com/YonLiud/CVE-2026-157272) : ![starts](https://img.shields.io/github/stars/YonLiud/CVE-2026-157272.svg) ![forks](https://img.shields.io/github/forks/YonLiud/CVE-2026-157272.svg)
+
+## CVE-2026-157312
+
+- [https://github.com/googlesky/CVE-2026-157312](https://github.com/googlesky/CVE-2026-157312) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-157312.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-157312.svg)
+- [https://github.com/raikoit/proxmox-console-cve-2026-157312-check](https://github.com/raikoit/proxmox-console-cve-2026-157312-check) : ![starts](https://img.shields.io/github/stars/raikoit/proxmox-console-cve-2026-157312-check.svg) ![forks](https://img.shields.io/github/forks/raikoit/proxmox-console-cve-2026-157312-check.svg)
+
 ## CVE-2026-33186
 
 - [https://github.com/LanYangYangCN/grpcproof](https://github.com/LanYangYangCN/grpcproof) : ![starts](https://img.shields.io/github/stars/LanYangYangCN/grpcproof.svg) ![forks](https://img.shields.io/github/forks/LanYangYangCN/grpcproof.svg)
+
+## CVE-2026-40217
+> LiteLLM through 2026-04-08 allows remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI.
+
+- [https://github.com/hikmat-m/CVE-2026-40217-litellm-guardrail-sandbox-escape](https://github.com/hikmat-m/CVE-2026-40217-litellm-guardrail-sandbox-escape) : ![starts](https://img.shields.io/github/stars/hikmat-m/CVE-2026-40217-litellm-guardrail-sandbox-escape.svg) ![forks](https://img.shields.io/github/forks/hikmat-m/CVE-2026-40217-litellm-guardrail-sandbox-escape.svg)
 
 ## CVE-2026-41940
 > cPanel and WHM versions after 11.40 contain an authentication bypass vulnerability in the login flow that allows unauthenticated remote attackers to gain unauthorized access to the control panel.
@@ -326,7 +374,10 @@ problems:
 
   1) the rbtree dequeue happens without waiter::task::pi_l
 
+- [https://github.com/OpenZybTeam/T20Pro-v4.3.0-GhostLock](https://github.com/OpenZybTeam/T20Pro-v4.3.0-GhostLock) : ![starts](https://img.shields.io/github/stars/OpenZybTeam/T20Pro-v4.3.0-GhostLock.svg) ![forks](https://img.shields.io/github/forks/OpenZybTeam/T20Pro-v4.3.0-GhostLock.svg)
+- [https://github.com/TheSayOL/GhostRoot](https://github.com/TheSayOL/GhostRoot) : ![starts](https://img.shields.io/github/stars/TheSayOL/GhostRoot.svg) ![forks](https://img.shields.io/github/forks/TheSayOL/GhostRoot.svg)
 - [https://github.com/prada101010/ghostlock-k419-adapter](https://github.com/prada101010/ghostlock-k419-adapter) : ![starts](https://img.shields.io/github/stars/prada101010/ghostlock-k419-adapter.svg) ![forks](https://img.shields.io/github/forks/prada101010/ghostlock-k419-adapter.svg)
+- [https://github.com/wudi-try/rne-al00-ghostlock-root](https://github.com/wudi-try/rne-al00-ghostlock-root) : ![starts](https://img.shields.io/github/stars/wudi-try/rne-al00-ghostlock-root.svg) ![forks](https://img.shields.io/github/forks/wudi-try/rne-al00-ghostlock-root.svg)
 
 ## CVE-2026-43503
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -370,6 +421,15 @@ type} and never
 ## CVE-2026-71205
 
 - [https://github.com/cipheryx/CVE-2026-71205-PoC](https://github.com/cipheryx/CVE-2026-71205-PoC) : ![starts](https://img.shields.io/github/stars/cipheryx/CVE-2026-71205-PoC.svg) ![forks](https://img.shields.io/github/forks/cipheryx/CVE-2026-71205-PoC.svg)
+
+## CVE-2026-88235
+
+- [https://github.com/godylockz/CVE-2026-88235](https://github.com/godylockz/CVE-2026-88235) : ![starts](https://img.shields.io/github/stars/godylockz/CVE-2026-88235.svg) ![forks](https://img.shields.io/github/forks/godylockz/CVE-2026-88235.svg)
+
+## CVE-2026-93603
+> vm2 through 3.12.0 (fixed in 3.12.1) does not correctly handle a nullish `this` receiver in the apply trap of its bridge (lib/bridge.js): when sandboxed code calls a host-provided non-strict (sloppy-mode) function without a receiver — e.g. `fn()`, a detached method, `fn.call()`, `fn.apply(undefined)`, `Reflect.apply(fn, undefined, [])`, or `fn.bind()()` — the undefined receiver is passed straight through to the host call, and V8 substitutes the host realm&#x27;s global object for `this`. vm2 then wra
+
+- [https://github.com/googlesky/CVE-2026-93603](https://github.com/googlesky/CVE-2026-93603) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-93603.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-93603.svg)
 
 ## CVE-2026-98260
 > In the Linux kernel, the following vulnerability has been resolved:

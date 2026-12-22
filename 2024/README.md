@@ -1664,6 +1664,10 @@ Call Trace:
 
 - [https://github.com/Dudasantluiz/Triagem-de-Explora-o-CVE-2024-49138-detectada](https://github.com/Dudasantluiz/Triagem-de-Explora-o-CVE-2024-49138-detectada) : ![starts](https://img.shields.io/github/stars/Dudasantluiz/Triagem-de-Explora-o-CVE-2024-49138-detectada.svg) ![forks](https://img.shields.io/github/forks/Dudasantluiz/Triagem-de-Explora-o-CVE-2024-49138-detectada.svg)
 
+## CVE-2024-49133
+
+- [https://github.com/overgrowncarrot1/CVE-2024-49133_RoundCube_ReverseShell](https://github.com/overgrowncarrot1/CVE-2024-49133_RoundCube_ReverseShell) : ![starts](https://img.shields.io/github/stars/overgrowncarrot1/CVE-2024-49133_RoundCube_ReverseShell.svg) ![forks](https://img.shields.io/github/forks/overgrowncarrot1/CVE-2024-49133_RoundCube_ReverseShell.svg)
+
 ## CVE-2024-49124
  Lightweight Directory Access Protocol (LDAP) Client Remote Code Execution Vulnerability
 
@@ -3106,6 +3110,10 @@ Users are recommended to upgrade to version 1.6.0, which fixes the issue.
  Jetimob Plataforma Imobiliaria 20240627-0 is vulnerable to Cross Site Scripting (XSS) via the form field "Observaces" (observances) in the "Pessoas" (persons) section when creating or editing either a legal or a natural person.
 
 - [https://github.com/rafaelbaldasso/CVE-2024-41502](https://github.com/rafaelbaldasso/CVE-2024-41502) : ![starts](https://img.shields.io/github/stars/rafaelbaldasso/CVE-2024-41502.svg) ![forks](https://img.shields.io/github/forks/rafaelbaldasso/CVE-2024-41502.svg)
+
+## CVE-2024-41488
+
+- [https://github.com/kele2016/CVE-2024-41488](https://github.com/kele2016/CVE-2024-41488) : ![starts](https://img.shields.io/github/stars/kele2016/CVE-2024-41488.svg) ![forks](https://img.shields.io/github/forks/kele2016/CVE-2024-41488.svg)
 
 ## CVE-2024-41454
  An arbitrary file upload vulnerability in the UI login page logo upload function of Process Maker pm4core-docker 4.1.21-RC7 allows attackers to execute arbitrary code via uploading a crafted PHP or HTML file.

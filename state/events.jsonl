@@ -18205,3 +18205,30 @@
 {"cve_id": "CVE-2026-149321", "ts": "2026-12-22T13:24:38Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-149322", "ts": "2026-12-22T13:24:40Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-149323", "ts": "2026-12-22T13:24:41Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136713", "ts": "2026-12-22T19:57:01Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136714", "ts": "2026-12-22T19:57:03Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-149321", "ts": "2026-12-22T20:02:36Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-149322", "ts": "2026-12-22T20:02:38Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-149323", "ts": "2026-12-22T20:02:40Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-71995", "ts": "2026-12-22T20:05:56Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-71996", "ts": "2026-12-22T20:05:58Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-149109", "ts": "2026-12-22T20:10:38Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-149109"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-22T20:10:39Z", "type": "new_poc", "url": "https://github.com/OpenZybTeam/T20Pro-v4.3.0-GhostLock"}
+{"cve_id": "CVE-2026-145705", "ts": "2026-12-22T20:10:40Z", "type": "new_poc", "url": "https://github.com/godylockz/CVE-2026-145705"}
+{"cve_id": "CVE-2026-157272", "ts": "2026-12-22T20:10:40Z", "type": "new_poc", "url": "https://github.com/YonLiud/CVE-2026-157272"}
+{"cve_id": "CVE-2026-112554", "ts": "2026-12-22T20:10:42Z", "type": "new_poc", "url": "https://github.com/furkuki-dev/cve-2026-112554"}
+{"cve_id": "CVE-2024-41488", "ts": "2026-12-22T20:10:42Z", "type": "new_poc", "url": "https://github.com/kele2016/CVE-2024-41488"}
+{"cve_id": "CVE-2026-156569", "ts": "2026-12-22T20:10:43Z", "type": "new_poc", "url": "https://github.com/thehackerwire/CVE-2026-156569"}
+{"cve_id": "CVE-2026-88235", "ts": "2026-12-22T20:10:44Z", "type": "new_poc", "url": "https://github.com/godylockz/CVE-2026-88235"}
+{"cve_id": "CVE-2026-93603", "ts": "2026-12-22T20:10:44Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-93603"}
+{"cve_id": "CVE-2026-157312", "ts": "2026-12-22T20:10:45Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-157312"}
+{"cve_id": "CVE-2026-114015", "ts": "2026-12-22T20:10:46Z", "type": "new_poc", "url": "https://github.com/jaikishantulswani/CVE-2026-114015-Burp-Bridge"}
+{"cve_id": "CVE-2011-2523", "ts": "2026-12-22T20:10:47Z", "type": "new_poc", "url": "https://github.com/Riden-alta/vsftpd-cve-2011-2523-pentest"}
+{"cve_id": "CVE-2026-157312", "ts": "2026-12-22T20:10:47Z", "type": "new_poc", "url": "https://github.com/raikoit/proxmox-console-cve-2026-157312-check"}
+{"cve_id": "CVE-2026-40217", "ts": "2026-12-22T20:10:47Z", "type": "new_poc", "url": "https://github.com/hikmat-m/CVE-2026-40217-litellm-guardrail-sandbox-escape"}
+{"cve_id": "CVE-2024-49133", "ts": "2026-12-22T20:10:48Z", "type": "new_poc", "url": "https://github.com/overgrowncarrot1/CVE-2024-49133_RoundCube_ReverseShell"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-22T20:10:49Z", "type": "new_poc", "url": "https://github.com/TheSayOL/GhostRoot"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-22T20:10:49Z", "type": "new_poc", "url": "https://github.com/wudi-try/rne-al00-ghostlock-root"}
+{"cve_id": "CVE-2026-145930", "ts": "2026-12-22T20:10:49Z", "type": "new_poc", "url": "https://github.com/ChrishSec/DirtyWrap"}
+{"cve_id": "CVE-2026-156671", "ts": "2026-12-22T20:10:50Z", "type": "new_poc", "url": "https://github.com/trinathone/hovercheck"}
+{"cve_id": "CVE-2026-125632", "ts": "2026-12-22T20:10:51Z", "type": "new_poc", "url": "https://github.com/Ishanoshada/Sambav"}
