@@ -47211,6 +47211,8 @@ allow an unauthenticated attacker to read or manipulate device data.
 
 - [https://github.com/SimoesCTT/CTT-Apple-Silicon-Refraction](https://github.com/SimoesCTT/CTT-Apple-Silicon-Refraction) : ![starts](https://img.shields.io/github/stars/SimoesCTT/CTT-Apple-Silicon-Refraction.svg) ![forks](https://img.shields.io/github/forks/SimoesCTT/CTT-Apple-Silicon-Refraction.svg)
 
+- [https://github.com/peekair/CTT-Apple-Silicon-Refraction](https://github.com/peekair/CTT-Apple-Silicon-Refraction) : ![starts](https://img.shields.io/github/stars/peekair/CTT-Apple-Silicon-Refraction.svg) ![forks](https://img.shields.io/github/forks/peekair/CTT-Apple-Silicon-Refraction.svg)
+
 ## CVE-2025-43520
 
 - [https://github.com/df2029/cs-build](https://github.com/df2029/cs-build) : ![starts](https://img.shields.io/github/stars/df2029/cs-build.svg) ![forks](https://img.shields.io/github/forks/df2029/cs-build.svg)

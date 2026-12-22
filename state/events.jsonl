@@ -18159,3 +18159,4 @@
 {"cve_id": "CVE-2024-1708", "ts": "2026-12-22T02:52:19Z", "type": "new_poc", "url": "https://github.com/pandeyhamza07/posit-connect-2024"}
 {"cve_id": "CVE-2026-143147", "ts": "2026-12-22T02:56:07Z", "type": "new_poc", "url": "https://github.com/tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-1"}
 {"cve_id": "CVE-2024-23897", "ts": "2026-12-22T03:14:39Z", "type": "new_poc", "url": "https://github.com/CKevens/CVE-2024-23897"}
+{"cve_id": "CVE-2025-43529", "ts": "2026-12-22T03:36:02Z", "type": "new_poc", "url": "https://github.com/peekair/CTT-Apple-Silicon-Refraction"}

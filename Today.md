@@ -59,6 +59,10 @@
 
 - [https://github.com/0x45dd/CVE-2025-29927](https://github.com/0x45dd/CVE-2025-29927) : ![starts](https://img.shields.io/github/stars/0x45dd/CVE-2025-29927.svg) ![forks](https://img.shields.io/github/forks/0x45dd/CVE-2025-29927.svg)
 
+## CVE-2025-43529
+
+- [https://github.com/peekair/CTT-Apple-Silicon-Refraction](https://github.com/peekair/CTT-Apple-Silicon-Refraction) : ![starts](https://img.shields.io/github/stars/peekair/CTT-Apple-Silicon-Refraction.svg) ![forks](https://img.shields.io/github/forks/peekair/CTT-Apple-Silicon-Refraction.svg)
+
 ## CVE-2026-102895
 > GPUStack is an open-source GPU cluster manager for AI model serving and GPU instance provisioning. Prior to 2.2.0, get_current_user in gpustack/api/auth.py treated a loopback request source as the built-in administrator when force_auth_localhost was false, which was the default. A remote request could appear to originate from 127.0.0.1 because client_ip_getter accepted a same-host reverse proxy peer or a client-supplied X-GPUStack-Real-IP loopback value. The bypass allowed unauthenticated admini
 

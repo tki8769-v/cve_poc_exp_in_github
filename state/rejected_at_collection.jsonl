@@ -5587,3 +5587,7 @@
 {"cve_id": "CVE-2024-2319", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T03:12:36Z", "url": "https://github.com/l00neyhacker/CVE-2024-23199", "url_ids": ["CVE-2024-23199"]}
 {"cve_id": "CVE-2024-5737", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T03:14:22Z", "url": "https://github.com/DelspoN/CVE-2024-57376", "url_ids": ["CVE-2024-57376"]}
 {"cve_id": "CVE-2024-5737", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T03:14:22Z", "url": "https://github.com/rxerium/CVE-2024-57378", "url_ids": ["CVE-2024-57378"]}
+{"cve_id": "CVE-2026-8196", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T03:33:06Z", "url": "https://github.com/BarwSirati/CVE-2026-81963-TrustedDpx", "url_ids": ["CVE-2026-81963"]}
+{"cve_id": "CVE-2026-8196", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T03:33:06Z", "url": "https://github.com/cveForge/CVE-2026-81962", "url_ids": ["CVE-2026-81962"]}
+{"cve_id": "CVE-2026-3326", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T03:38:03Z", "url": "https://github.com/Boreas37/CVE-2026-33267-PoC", "url_ids": ["CVE-2026-33267"]}
+{"cve_id": "CVE-2023-3076", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T03:38:03Z", "url": "https://github.com/0xfml/CVE-2023-30765", "url_ids": ["CVE-2023-30765"]}
