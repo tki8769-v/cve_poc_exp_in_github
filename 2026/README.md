@@ -307,6 +307,7 @@
 - [https://github.com/Fland0ru/CVE-2026-149431-Exploit](https://github.com/Fland0ru/CVE-2026-149431-Exploit) : ![starts](https://img.shields.io/github/stars/Fland0ru/CVE-2026-149431-Exploit.svg) ![forks](https://img.shields.io/github/forks/Fland0ru/CVE-2026-149431-Exploit.svg)
 
 ## CVE-2026-149254
+> DSpace before 8.5, 9.4, and 10.1 allows a submitter to trigger directory traversal (for write operations) via traversal sequences in a bitstream name.
 
 - [https://github.com/dark-argus/CVE-2026-149254](https://github.com/dark-argus/CVE-2026-149254) : ![starts](https://img.shields.io/github/stars/dark-argus/CVE-2026-149254.svg) ![forks](https://img.shields.io/github/forks/dark-argus/CVE-2026-149254.svg)
 
@@ -6772,6 +6773,7 @@ In Apache Camel camel-minio component (all versions before 4.18.6, from 4.19.0 b
 - [https://github.com/oscerd/CVE-2026-116628](https://github.com/oscerd/CVE-2026-116628) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-116628.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-116628.svg)
 
 ## CVE-2026-116625
+> The LocateAndFilter plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.7.1 via the &#x27;locate-anything-marker-symbol&#x27; parameter. This is due to missing authentication and nonce validation on both the directly accessible preview partial and the nopriv getMarkers AJAX handler, combined with unsanitized marker input written to a cache file that is subsequently executed via include. This makes it possible for unauthenticated attackers to execute code on 
 
 - [https://github.com/YongSheng109/CVE-2026-116625](https://github.com/YongSheng109/CVE-2026-116625) : ![starts](https://img.shields.io/github/stars/YongSheng109/CVE-2026-116625.svg) ![forks](https://img.shields.io/github/forks/YongSheng109/CVE-2026-116625.svg)
 
@@ -13283,6 +13285,7 @@ the URL provided to libcurl nor the redirected URL did.
 - [https://github.com/payloads-cc/CVE-2026-94266](https://github.com/payloads-cc/CVE-2026-94266) : ![starts](https://img.shields.io/github/stars/payloads-cc/CVE-2026-94266.svg) ![forks](https://img.shields.io/github/forks/payloads-cc/CVE-2026-94266.svg)
 
 ## CVE-2026-94182
+> A weak authentication vulnerability exists in PaperCut NG/MF’s XML-RPC system. Under some circumstances an attacker can obtain a valid token which may then be used to abuse restricted functionality.
 
 - [https://github.com/hashgraph-online/cve-2026-94182-papercut-release-station-token](https://github.com/hashgraph-online/cve-2026-94182-papercut-release-station-token) : ![starts](https://img.shields.io/github/stars/hashgraph-online/cve-2026-94182-papercut-release-station-token.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/cve-2026-94182-papercut-release-station-token.svg)
 

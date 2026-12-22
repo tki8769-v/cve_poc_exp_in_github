@@ -18158,3 +18158,4 @@
 {"cve_id": "CVE-2024-39205", "ts": "2026-12-22T02:50:10Z", "type": "new_poc", "url": "https://github.com/tar1gan/exploit_CVE-2024-39205"}
 {"cve_id": "CVE-2024-1708", "ts": "2026-12-22T02:52:19Z", "type": "new_poc", "url": "https://github.com/pandeyhamza07/posit-connect-2024"}
 {"cve_id": "CVE-2026-143147", "ts": "2026-12-22T02:56:07Z", "type": "new_poc", "url": "https://github.com/tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-1"}
+{"cve_id": "CVE-2024-23897", "ts": "2026-12-22T03:14:39Z", "type": "new_poc", "url": "https://github.com/CKevens/CVE-2024-23897"}

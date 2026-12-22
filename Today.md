@@ -31,6 +31,10 @@
 
 - [https://github.com/pandeyhamza07/posit-connect-2024](https://github.com/pandeyhamza07/posit-connect-2024) : ![starts](https://img.shields.io/github/stars/pandeyhamza07/posit-connect-2024.svg) ![forks](https://img.shields.io/github/forks/pandeyhamza07/posit-connect-2024.svg)
 
+## CVE-2024-23897
+
+- [https://github.com/CKevens/CVE-2024-23897](https://github.com/CKevens/CVE-2024-23897) : ![starts](https://img.shields.io/github/stars/CKevens/CVE-2024-23897.svg) ![forks](https://img.shields.io/github/forks/CKevens/CVE-2024-23897.svg)
+
 ## CVE-2024-31317
 
 - [https://github.com/MrFruitDude/portal-wireless-adb](https://github.com/MrFruitDude/portal-wireless-adb) : ![starts](https://img.shields.io/github/stars/MrFruitDude/portal-wireless-adb.svg) ![forks](https://img.shields.io/github/forks/MrFruitDude/portal-wireless-adb.svg)
