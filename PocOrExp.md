@@ -732,6 +732,8 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 
 - [https://github.com/acheong08/CVE-2026-145459](https://github.com/acheong08/CVE-2026-145459) : ![starts](https://img.shields.io/github/stars/acheong08/CVE-2026-145459.svg) ![forks](https://img.shields.io/github/forks/acheong08/CVE-2026-145459.svg)
 
+- [https://github.com/tc4dy/CVE-2026-145459-MobileBackup-Toolkit](https://github.com/tc4dy/CVE-2026-145459-MobileBackup-Toolkit) : ![starts](https://img.shields.io/github/stars/tc4dy/CVE-2026-145459-MobileBackup-Toolkit.svg) ![forks](https://img.shields.io/github/forks/tc4dy/CVE-2026-145459-MobileBackup-Toolkit.svg)
+
 ## CVE-2026-145441
 
 - [https://github.com/spencerzach70-sketch/cve-2026-145441-appleavd](https://github.com/spencerzach70-sketch/cve-2026-145441-appleavd) : ![starts](https://img.shields.io/github/stars/spencerzach70-sketch/cve-2026-145441-appleavd.svg) ![forks](https://img.shields.io/github/forks/spencerzach70-sketch/cve-2026-145441-appleavd.svg)
@@ -97909,6 +97911,8 @@ UPDATE August 10, 2021: Microsoft has completed the investigation and has releas
 - [https://github.com/googlesky/CVE-2021-4034](https://github.com/googlesky/CVE-2021-4034) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2021-4034.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2021-4034.svg)
 
 - [https://github.com/MarcelloMorettoni/CVE-2021-4034](https://github.com/MarcelloMorettoni/CVE-2021-4034) : ![starts](https://img.shields.io/github/stars/MarcelloMorettoni/CVE-2021-4034.svg) ![forks](https://img.shields.io/github/forks/MarcelloMorettoni/CVE-2021-4034.svg)
+
+- [https://github.com/Pinkish-Warrior/pwnkit-privesc-writeup](https://github.com/Pinkish-Warrior/pwnkit-privesc-writeup) : ![starts](https://img.shields.io/github/stars/Pinkish-Warrior/pwnkit-privesc-writeup.svg) ![forks](https://img.shields.io/github/forks/Pinkish-Warrior/pwnkit-privesc-writeup.svg)
 
 ## CVE-2021-3975
  A use-after-free flaw was found in libvirt. The qemuMonitorUnregister() function in qemuProcessHandleMonitorEOF is called using multiple threads without being adequately protected by a monitor lock. This flaw could be triggered by the virConnectGetAllDomainStats API when the guest is shutting down. An unprivileged client with a read-only connection could use this flaw to perform a denial of service attack by causing the libvirt daemon to crash.

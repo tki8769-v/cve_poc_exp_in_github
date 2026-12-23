@@ -47719,3 +47719,15 @@
 {"error": "gone", "fetched_at": "2026-12-23T13:34:53Z", "owner": "pyyyc", "repo": "honor-6.12.38-43499-research"}
 {"error": "gone", "fetched_at": "2026-12-23T13:34:54Z", "owner": "hitechcloud-vietnam", "repo": "Zapscape"}
 {"error": "gone", "fetched_at": "2026-12-23T13:34:54Z", "owner": "tmvictorpeters", "repo": "jbo4rgl"}
+{"error": "gone", "fetched_at": "2026-12-23T20:55:10Z", "owner": "phusion", "repo": "rails-cve-2012-5664-test"}
+{"error": "gone", "fetched_at": "2026-12-23T20:55:10Z", "owner": "hamzamalik3461", "repo": "CVE-2026-20841"}
+{"error": "gone", "fetched_at": "2026-12-23T20:55:11Z", "owner": "TheCyberGeek", "repo": "CVE-2019-19268"}
+{"error": "gone", "fetched_at": "2026-12-23T20:55:11Z", "owner": "TheCyberGeek", "repo": "CVE-2019-19369"}
+{"error": "gone", "fetched_at": "2026-12-23T20:55:12Z", "owner": "faizdotid", "repo": "CVE-2021-41773"}
+{"error": "gone", "fetched_at": "2026-12-23T20:55:12Z", "owner": "nitipoom-jar", "repo": "CVE-2024-40500"}
+{"error": "gone", "fetched_at": "2026-12-23T20:55:12Z", "owner": "Azvanzed", "repo": "CVE-2024-44083"}
+{"error": "gone", "fetched_at": "2026-12-23T20:55:13Z", "owner": "X-Projetion", "repo": "CVE-2023-4596-OpenSSH-Multi-Checker"}
+{"error": "gone", "fetched_at": "2026-12-23T20:55:13Z", "owner": "logesh-GIT001", "repo": "CVE-2025-55182"}
+{"error": "gone", "fetched_at": "2026-12-23T20:55:13Z", "owner": "lucyz1125", "repo": "CVE-2025-55182-Next.js-RCE"}
+{"error": "gone", "fetched_at": "2026-12-23T20:55:14Z", "owner": "Dong-hui-li", "repo": "CVE-2025-56521andCVE-2025-56522"}
+{"error": "gone", "fetched_at": "2026-12-23T20:55:14Z", "owner": "Mustafa1p", "repo": "Next.js-RCE-Scanner---CVE-2025-55182-CVE-2025-66478"}

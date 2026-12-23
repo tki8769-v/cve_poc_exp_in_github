@@ -27,6 +27,10 @@
 
 - [https://github.com/hvmin1/CVE-2021-29447-lab](https://github.com/hvmin1/CVE-2021-29447-lab) : ![starts](https://img.shields.io/github/stars/hvmin1/CVE-2021-29447-lab.svg) ![forks](https://img.shields.io/github/forks/hvmin1/CVE-2021-29447-lab.svg)
 
+## CVE-2021-4034
+
+- [https://github.com/Pinkish-Warrior/pwnkit-privesc-writeup](https://github.com/Pinkish-Warrior/pwnkit-privesc-writeup) : ![starts](https://img.shields.io/github/stars/Pinkish-Warrior/pwnkit-privesc-writeup.svg) ![forks](https://img.shields.io/github/forks/Pinkish-Warrior/pwnkit-privesc-writeup.svg)
+
 ## CVE-2021-41773
 
 - [https://github.com/Sadia-tahir2309/nuclei-cve-2021-41773](https://github.com/Sadia-tahir2309/nuclei-cve-2021-41773) : ![starts](https://img.shields.io/github/stars/Sadia-tahir2309/nuclei-cve-2021-41773.svg) ![forks](https://img.shields.io/github/forks/Sadia-tahir2309/nuclei-cve-2021-41773.svg)
@@ -157,6 +161,7 @@ lend=UINT64_MAX, whitch is the &quot;truncate to the end of fil
 
 - [https://github.com/acheong08/CVE-2026-145459](https://github.com/acheong08/CVE-2026-145459) : ![starts](https://img.shields.io/github/stars/acheong08/CVE-2026-145459.svg) ![forks](https://img.shields.io/github/forks/acheong08/CVE-2026-145459.svg)
 - [https://github.com/iCrazeiOS/MobileBackupFix](https://github.com/iCrazeiOS/MobileBackupFix) : ![starts](https://img.shields.io/github/stars/iCrazeiOS/MobileBackupFix.svg) ![forks](https://img.shields.io/github/forks/iCrazeiOS/MobileBackupFix.svg)
+- [https://github.com/tc4dy/CVE-2026-145459-MobileBackup-Toolkit](https://github.com/tc4dy/CVE-2026-145459-MobileBackup-Toolkit) : ![starts](https://img.shields.io/github/stars/tc4dy/CVE-2026-145459-MobileBackup-Toolkit.svg) ![forks](https://img.shields.io/github/forks/tc4dy/CVE-2026-145459-MobileBackup-Toolkit.svg)
 
 ## CVE-2026-145705
 
