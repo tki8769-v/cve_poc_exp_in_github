@@ -18254,3 +18254,10 @@
 {"cve_id": "CVE-2026-114015", "ts": "2026-12-22T21:32:27Z", "type": "new_poc", "url": "https://github.com/Reukix/Reloc2"}
 {"cve_id": "CVE-2025-3248", "ts": "2026-12-22T21:38:06Z", "type": "new_poc", "url": "https://github.com/LoesssLR/FP_CVE-2025-3248"}
 {"cve_id": "CVE-2023-20938", "ts": "2026-12-22T21:40:08Z", "type": "new_poc", "url": "https://github.com/Cyb3rCr0wCC/cve-2023-20938"}
+{"cve_id": "CVE-2026-110929", "ts": "2026-12-23T01:26:39Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-110929", "ts": "2026-12-23T01:28:00Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-114015", "ts": "2026-12-23T01:29:27Z", "type": "new_poc", "url": "https://github.com/huami1314/mloc"}
+{"cve_id": "CVE-2026-77229", "ts": "2026-12-23T01:29:31Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-77229"}
+{"cve_id": "CVE-2026-156799", "ts": "2026-12-23T01:29:42Z", "type": "new_poc", "url": "https://github.com/t3rm1nal666/CVE-2026-156799"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-23T01:29:43Z", "type": "new_poc", "url": "https://github.com/cat-huahua/honor30pro-dehuawei"}
+{"cve_id": "CVE-2026-152979", "ts": "2026-12-23T01:29:43Z", "type": "new_poc", "url": "https://github.com/neerazz/mcp-login-check"}

@@ -5634,3 +5634,5 @@
 {"cve_id": "CVE-2024-2997", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T21:35:03Z", "url": "https://github.com/p0et08/CVE-2024-29973", "url_ids": ["CVE-2024-29973"]}
 {"cve_id": "CVE-2026-1306", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T21:40:00Z", "url": "https://github.com/oscerd/CVE-2026-130612", "url_ids": ["CVE-2026-130612"]}
 {"cve_id": "CVE-2022-2022", "reason": "prefix_conflict_evidenced", "ts": "2026-12-22T21:40:09Z", "url": "https://github.com/dsp-security-workflows/cve-2022-20223", "url_ids": ["CVE-2022-20223"]}
+{"cve_id": "CVE-2026-11587", "reason": "prefix_conflict_evidenced", "ts": "2026-12-23T01:34:31Z", "url": "https://github.com/cveForge/CVE-2026-115873", "url_ids": ["CVE-2026-115873"]}
+{"cve_id": "CVE-2026-3008", "reason": "prefix_conflict_evidenced", "ts": "2026-12-23T01:37:34Z", "url": "https://github.com/0x5t4l1n/CVE-2026-30081", "url_ids": ["CVE-2026-30081"]}

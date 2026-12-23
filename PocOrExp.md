@@ -49,6 +49,10 @@
 
 - [https://github.com/CXu0630/CVE-2026-156840_key-path_RCE_Proof-of-Concept](https://github.com/CXu0630/CVE-2026-156840_key-path_RCE_Proof-of-Concept) : ![starts](https://img.shields.io/github/stars/CXu0630/CVE-2026-156840_key-path_RCE_Proof-of-Concept.svg) ![forks](https://img.shields.io/github/forks/CXu0630/CVE-2026-156840_key-path_RCE_Proof-of-Concept.svg)
 
+## CVE-2026-156799
+
+- [https://github.com/t3rm1nal666/CVE-2026-156799](https://github.com/t3rm1nal666/CVE-2026-156799) : ![starts](https://img.shields.io/github/stars/t3rm1nal666/CVE-2026-156799.svg) ![forks](https://img.shields.io/github/forks/t3rm1nal666/CVE-2026-156799.svg)
+
 ## CVE-2026-156781
 
 - [https://github.com/googlesky/CVE-2026-156781](https://github.com/googlesky/CVE-2026-156781) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-156781.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-156781.svg)
@@ -136,6 +140,10 @@
 ## CVE-2026-154161
 
 - [https://github.com/googlesky/CVE-2026-154161](https://github.com/googlesky/CVE-2026-154161) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-154161.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-154161.svg)
+
+## CVE-2026-152979
+
+- [https://github.com/neerazz/mcp-login-check](https://github.com/neerazz/mcp-login-check) : ![starts](https://img.shields.io/github/stars/neerazz/mcp-login-check.svg) ![forks](https://img.shields.io/github/forks/neerazz/mcp-login-check.svg)
 
 ## CVE-2026-152976
 
@@ -7804,6 +7812,8 @@ Security Update for ASUS Control Center Express Agent  &#x27; section on the A
 - [https://github.com/jaikishantulswani/CVE-2026-114015-Burp-Bridge](https://github.com/jaikishantulswani/CVE-2026-114015-Burp-Bridge) : ![starts](https://img.shields.io/github/stars/jaikishantulswani/CVE-2026-114015-Burp-Bridge.svg) ![forks](https://img.shields.io/github/forks/jaikishantulswani/CVE-2026-114015-Burp-Bridge.svg)
 
 - [https://github.com/Reukix/Reloc2](https://github.com/Reukix/Reloc2) : ![starts](https://img.shields.io/github/stars/Reukix/Reloc2.svg) ![forks](https://img.shields.io/github/forks/Reukix/Reloc2.svg)
+
+- [https://github.com/huami1314/mloc](https://github.com/huami1314/mloc) : ![starts](https://img.shields.io/github/stars/huami1314/mloc.svg) ![forks](https://img.shields.io/github/forks/huami1314/mloc.svg)
 
 ## CVE-2026-113929
 
@@ -16390,6 +16400,10 @@ CVE-2025-32907 addressed memory amplification when a client repeated the same ra
 > Camunda 8.8.0 before 8.8.47, 8.9.0 before 8.9.29, 8.10.0 before 8.10.10, and 8.11.0-alpha1 contain an insecure deserialization vulnerability in the persistent web session feature, which stores session attributes as Java-serialized data in secondary storage and deserializes them via an ObjectInputStream without an ObjectInputFilter. Attackers with write access to the web session index, such as an unauthenticated Elasticsearch cluster deployed via Camunda&#x27;s docker-compose files, can plant a crafte
 
 - [https://github.com/googlesky/CVE-2026-77230](https://github.com/googlesky/CVE-2026-77230) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-77230.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-77230.svg)
+
+## CVE-2026-77229
+
+- [https://github.com/googlesky/CVE-2026-77229](https://github.com/googlesky/CVE-2026-77229) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-77229.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-77229.svg)
 
 ## CVE-2026-77179
  On macOS, the virtio-fs host server used by Docker Sandboxes improperly follows symlinks when reopening an unlinked file from a stored path. A malicious guest can replace a parent directory with a symlink, escape the shared workspace, and read or modify arbitrary host files as the VMM user, potentially achieving host code execution.
@@ -25652,6 +25666,8 @@ remove_waiter() to cure those problems.
 - [https://github.com/TheSayOL/GhostRoot](https://github.com/TheSayOL/GhostRoot) : ![starts](https://img.shields.io/github/stars/TheSayOL/GhostRoot.svg) ![forks](https://img.shields.io/github/forks/TheSayOL/GhostRoot.svg)
 
 - [https://github.com/wudi-try/rne-al00-ghostlock-root](https://github.com/wudi-try/rne-al00-ghostlock-root) : ![starts](https://img.shields.io/github/stars/wudi-try/rne-al00-ghostlock-root.svg) ![forks](https://img.shields.io/github/forks/wudi-try/rne-al00-ghostlock-root.svg)
+
+- [https://github.com/cat-huahua/honor30pro-dehuawei](https://github.com/cat-huahua/honor30pro-dehuawei) : ![starts](https://img.shields.io/github/stars/cat-huahua/honor30pro-dehuawei.svg) ![forks](https://img.shields.io/github/forks/cat-huahua/honor30pro-dehuawei.svg)
 
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:
