@@ -19,9 +19,21 @@
 
 - [https://github.com/SangSenimanWartefak/CVE-2026-490949](https://github.com/SangSenimanWartefak/CVE-2026-490949) : ![starts](https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-490949.svg) ![forks](https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-490949.svg)
 
+## CVE-2026-158336
+
+- [https://github.com/googlesky/CVE-2026-158336](https://github.com/googlesky/CVE-2026-158336) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-158336.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-158336.svg)
+
 ## CVE-2026-158251
 
 - [https://github.com/googlesky/CVE-2026-158251](https://github.com/googlesky/CVE-2026-158251) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-158251.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-158251.svg)
+
+## CVE-2026-158243
+
+- [https://github.com/googlesky/CVE-2026-158243](https://github.com/googlesky/CVE-2026-158243) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-158243.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-158243.svg)
+
+## CVE-2026-157914
+
+- [https://github.com/dinosn/CVE-2026-157914](https://github.com/dinosn/CVE-2026-157914) : ![starts](https://img.shields.io/github/stars/dinosn/CVE-2026-157914.svg) ![forks](https://img.shields.io/github/forks/dinosn/CVE-2026-157914.svg)
 
 ## CVE-2026-157312
 
@@ -70,6 +82,8 @@
 - [https://github.com/0x45dd/CVE-2026-156569](https://github.com/0x45dd/CVE-2026-156569) : ![starts](https://img.shields.io/github/stars/0x45dd/CVE-2026-156569.svg) ![forks](https://img.shields.io/github/forks/0x45dd/CVE-2026-156569.svg)
 
 - [https://github.com/thehackerwire/CVE-2026-156569](https://github.com/thehackerwire/CVE-2026-156569) : ![starts](https://img.shields.io/github/stars/thehackerwire/CVE-2026-156569.svg) ![forks](https://img.shields.io/github/forks/thehackerwire/CVE-2026-156569.svg)
+
+- [https://github.com/YuzuSa1t/CVE-2026-156569-webmin](https://github.com/YuzuSa1t/CVE-2026-156569-webmin) : ![starts](https://img.shields.io/github/stars/YuzuSa1t/CVE-2026-156569-webmin.svg) ![forks](https://img.shields.io/github/forks/YuzuSa1t/CVE-2026-156569-webmin.svg)
 
 ## CVE-2026-156554
 
@@ -327,6 +341,7 @@
 - [https://github.com/yuwkaaa/CVE-2026-149801](https://github.com/yuwkaaa/CVE-2026-149801) : ![starts](https://img.shields.io/github/stars/yuwkaaa/CVE-2026-149801.svg) ![forks](https://img.shields.io/github/forks/yuwkaaa/CVE-2026-149801.svg)
 
 ## CVE-2026-149781
+> Two paths in Pydantic AI converted data back into its file types by its shape. A mapping that a tool returned as data, that a CodeMode snippet built, or that an external answer to a deferred tool call carried, could come back as a file that the next model request downloads or references. A third party who controls such data could make the application download a URL on its local network, or make the model provider read an s3:// object or uploaded file with the application&#x27;s credentials. This is t
 
 - [https://github.com/xuange-hu/typesmuggle](https://github.com/xuange-hu/typesmuggle) : ![starts](https://img.shields.io/github/stars/xuange-hu/typesmuggle.svg) ![forks](https://img.shields.io/github/forks/xuange-hu/typesmuggle.svg)
 
@@ -699,6 +714,10 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 
 - [https://github.com/D7EAD/CVE-2026-145535](https://github.com/D7EAD/CVE-2026-145535) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-145535.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-145535.svg)
 
+## CVE-2026-145459
+
+- [https://github.com/iCrazeiOS/MobileBackupFix](https://github.com/iCrazeiOS/MobileBackupFix) : ![starts](https://img.shields.io/github/stars/iCrazeiOS/MobileBackupFix.svg) ![forks](https://img.shields.io/github/forks/iCrazeiOS/MobileBackupFix.svg)
+
 ## CVE-2026-145441
 
 - [https://github.com/spencerzach70-sketch/cve-2026-145441-appleavd](https://github.com/spencerzach70-sketch/cve-2026-145441-appleavd) : ![starts](https://img.shields.io/github/stars/spencerzach70-sketch/cve-2026-145441-appleavd.svg) ![forks](https://img.shields.io/github/forks/spencerzach70-sketch/cve-2026-145441-appleavd.svg)
@@ -935,6 +954,8 @@ let&#x27;s disallow
 - [https://github.com/mingyu0401/CVE-2026-143204-WinPad](https://github.com/mingyu0401/CVE-2026-143204-WinPad) : ![starts](https://img.shields.io/github/stars/mingyu0401/CVE-2026-143204-WinPad.svg) ![forks](https://img.shields.io/github/forks/mingyu0401/CVE-2026-143204-WinPad.svg)
 
 - [https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged](https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged) : ![starts](https://img.shields.io/github/stars/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged.svg) ![forks](https://img.shields.io/github/forks/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged.svg)
+
+- [https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh](https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh) : ![starts](https://img.shields.io/github/stars/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh.svg) ![forks](https://img.shields.io/github/forks/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh.svg)
 
 ## CVE-2026-143152
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -1516,6 +1537,12 @@ For example, five AH tunnel st
 
 - [https://github.com/nemesiis-cve/nemesiis-cve-2026-142748-Patch](https://github.com/nemesiis-cve/nemesiis-cve-2026-142748-Patch) : ![starts](https://img.shields.io/github/stars/nemesiis-cve/nemesiis-cve-2026-142748-Patch.svg) ![forks](https://img.shields.io/github/forks/nemesiis-cve/nemesiis-cve-2026-142748-Patch.svg)
 
+- [https://github.com/owencherry/CVE-2026-142748-Defender](https://github.com/owencherry/CVE-2026-142748-Defender) : ![starts](https://img.shields.io/github/stars/owencherry/CVE-2026-142748-Defender.svg) ![forks](https://img.shields.io/github/forks/owencherry/CVE-2026-142748-Defender.svg)
+
+- [https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening](https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening) : ![starts](https://img.shields.io/github/stars/owencherry/ASPNET-CVE-2026-142748-Hardening.svg) ![forks](https://img.shields.io/github/forks/owencherry/ASPNET-CVE-2026-142748-Hardening.svg)
+
+- [https://github.com/MythicCaretakerTally/xkxmgu](https://github.com/MythicCaretakerTally/xkxmgu) : ![starts](https://img.shields.io/github/stars/MythicCaretakerTally/xkxmgu.svg) ![forks](https://img.shields.io/github/forks/MythicCaretakerTally/xkxmgu.svg)
+
 ## CVE-2026-142711
 > A vulnerability was determined in YouPin898 UURent 3.2.39.232. This impacts an unknown function in the library usafe.sys of the component Minifilter Driver. This manipulation causes improper authentication. The attack is restricted to local execution. The exploit has been publicly disclosed and may be utilized.
 
@@ -1942,6 +1969,14 @@ Header field.
 - [https://github.com/basesixtythree/B63-POC-CVE-2026-137827](https://github.com/basesixtythree/B63-POC-CVE-2026-137827) : ![starts](https://img.shields.io/github/stars/basesixtythree/B63-POC-CVE-2026-137827.svg) ![forks](https://img.shields.io/github/forks/basesixtythree/B63-POC-CVE-2026-137827.svg)
 
 - [https://github.com/ashrafzaryouh/CVE-2026-137827](https://github.com/ashrafzaryouh/CVE-2026-137827) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-137827.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-137827.svg)
+
+## CVE-2026-137824
+
+- [https://github.com/st4inl3s5/CVE-2026-137824-Yordam-OPAC-SSRF](https://github.com/st4inl3s5/CVE-2026-137824-Yordam-OPAC-SSRF) : ![starts](https://img.shields.io/github/stars/st4inl3s5/CVE-2026-137824-Yordam-OPAC-SSRF.svg) ![forks](https://img.shields.io/github/forks/st4inl3s5/CVE-2026-137824-Yordam-OPAC-SSRF.svg)
+
+## CVE-2026-137819
+
+- [https://github.com/st4inl3s5/CVE-2026-137819-Yordam-OPAC-REST-System-Record](https://github.com/st4inl3s5/CVE-2026-137819-Yordam-OPAC-REST-System-Record) : ![starts](https://img.shields.io/github/stars/st4inl3s5/CVE-2026-137819-Yordam-OPAC-REST-System-Record.svg) ![forks](https://img.shields.io/github/forks/st4inl3s5/CVE-2026-137819-Yordam-OPAC-REST-System-Record.svg)
 
 ## CVE-2026-137390
 > Mail2000 developed by Openfind has an OS Command Injection vulnerability.Authenticated remote attackers can inject arbitrary OS commands and execute them on the server.
@@ -3419,6 +3454,10 @@ Th
 
 - [https://github.com/googlesky/CVE-2026-133620](https://github.com/googlesky/CVE-2026-133620) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-133620.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-133620.svg)
 
+## CVE-2026-133614
+
+- [https://github.com/st4inl3s5/CVE-2026-133614-Yordam-Medas-CWP-Bridge](https://github.com/st4inl3s5/CVE-2026-133614-Yordam-Medas-CWP-Bridge) : ![starts](https://img.shields.io/github/stars/st4inl3s5/CVE-2026-133614-Yordam-Medas-CWP-Bridge.svg) ![forks](https://img.shields.io/github/forks/st4inl3s5/CVE-2026-133614-Yordam-Medas-CWP-Bridge.svg)
+
 ## CVE-2026-133528
 > BeamNG.drive before 0.40.6 contains an out-of-bounds write vulnerability because JIT-compiled LuaJIT traces omit FFI array bounds checks, letting untrusted Lua escape the sandbox. Attackers supplying a malicious mod can JIT-compile an FFI store loop, write out of range using a tostring() address leak, re-enable ffi.load, and run commands as the game user.
 
@@ -3704,6 +3743,10 @@ To remediate this issue, users should upgrade to version 2.9.5 or later.
 
 - [https://github.com/capivara-research/CVE-2026-133112](https://github.com/capivara-research/CVE-2026-133112) : ![starts](https://img.shields.io/github/stars/capivara-research/CVE-2026-133112.svg) ![forks](https://img.shields.io/github/forks/capivara-research/CVE-2026-133112.svg)
 
+## CVE-2026-133008
+
+- [https://github.com/st4inl3s5/CVE-2026-133008-Yordam-Medas-File-Upload-RCE](https://github.com/st4inl3s5/CVE-2026-133008-Yordam-Medas-File-Upload-RCE) : ![starts](https://img.shields.io/github/stars/st4inl3s5/CVE-2026-133008-Yordam-Medas-File-Upload-RCE.svg) ![forks](https://img.shields.io/github/forks/st4inl3s5/CVE-2026-133008-Yordam-Medas-File-Upload-RCE.svg)
+
 ## CVE-2026-133005
 > Deserialization of Untrusted Data vulnerability in Apache Camel Redis component.
 
@@ -3716,6 +3759,10 @@ This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.
 camel-redis RedisAggregationRepository.doStart() built its Redisson client without setting a codec, so Redisson installed Kryo5Codec with registration not required and a JavaSerializer registered for Throwable, and every value the repository read back from Redis (at route start-up, from the aggregat
 
 - [https://github.com/oscerd/CVE-2026-133005](https://github.com/oscerd/CVE-2026-133005) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-133005.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-133005.svg)
+
+## CVE-2026-132852
+
+- [https://github.com/st4inl3s5/CVE-2026-132852-Yordam-Medas-Path-Traversal](https://github.com/st4inl3s5/CVE-2026-132852-Yordam-Medas-Path-Traversal) : ![starts](https://img.shields.io/github/stars/st4inl3s5/CVE-2026-132852-Yordam-Medas-Path-Traversal.svg) ![forks](https://img.shields.io/github/forks/st4inl3s5/CVE-2026-132852-Yordam-Medas-Path-Traversal.svg)
 
 ## CVE-2026-132829
 > Improper Certificate Validation vulnerability in Apache Camel FTP component.
@@ -3967,6 +4014,8 @@ This vulnerability is due to insufficient protections in the email headers parsi
 - [https://github.com/MrMusaaa/cve-2026-131524-recon](https://github.com/MrMusaaa/cve-2026-131524-recon) : ![starts](https://img.shields.io/github/stars/MrMusaaa/cve-2026-131524-recon.svg) ![forks](https://img.shields.io/github/forks/MrMusaaa/cve-2026-131524-recon.svg)
 
 - [https://github.com/donxud/Cisco-ASA-FTD-CVE-2026-131524-Defensive-Playbook](https://github.com/donxud/Cisco-ASA-FTD-CVE-2026-131524-Defensive-Playbook) : ![starts](https://img.shields.io/github/stars/donxud/Cisco-ASA-FTD-CVE-2026-131524-Defensive-Playbook.svg) ![forks](https://img.shields.io/github/forks/donxud/Cisco-ASA-FTD-CVE-2026-131524-Defensive-Playbook.svg)
+
+- [https://github.com/H7m0ng/asav-9202-mirror](https://github.com/H7m0ng/asav-9202-mirror) : ![starts](https://img.shields.io/github/stars/H7m0ng/asav-9202-mirror.svg) ![forks](https://img.shields.io/github/forks/H7m0ng/asav-9202-mirror.svg)
 
 ## CVE-2026-130848
 > Dolibarr ERP CRM through 24.0.3 contains a code injection vulnerability in Website::importWebSite() that allows website editors without PHP permission to execute code by importing templates. Attackers can import a template zip whose javascript.js.php contains PHP code, which the public javascript.js.php endpoint includes, executing code as the web server user.
@@ -6137,6 +6186,7 @@ Note: Software versions which have rea
 - [https://github.com/youssefmohamed552/KeyCloak-CVE-2026-120984-poc](https://github.com/youssefmohamed552/KeyCloak-CVE-2026-120984-poc) : ![starts](https://img.shields.io/github/stars/youssefmohamed552/KeyCloak-CVE-2026-120984-poc.svg) ![forks](https://img.shields.io/github/forks/youssefmohamed552/KeyCloak-CVE-2026-120984-poc.svg)
 
 ## CVE-2026-120972
+> A **missing check** of the session user during SMB reauthentication has been found in the smbd_smb2_reauth_generic_return() function in smb2_sesssetup.c of the SMB file server in the **Samba** package. This occurs because reauthentication keeps the session the first client opened and assigns that session to the user from the new login. A network attacker can open an anonymous session on the file server without an account. The victim has to connect to an SMB or HTTP server that the attacker contr
 
 - [https://github.com/hashgraph-online/cve-2026-120972-samba-session-reauthentication](https://github.com/hashgraph-online/cve-2026-120972-samba-session-reauthentication) : ![starts](https://img.shields.io/github/stars/hashgraph-online/cve-2026-120972-samba-session-reauthentication.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/cve-2026-120972-samba-session-reauthentication.svg)
 
@@ -6180,6 +6230,11 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 > GeoServer is an open source server that allows users to share and edit geospatial data. Prior to &quot;org.geoserver:gs-wfs-core&quot; versions 2.27.7, 2.28.6, and 3.0.2 and prior to &quot;org.geotools:gt-metadata&quot; versions 33.7, 34.6, and 35.2, GeoServer exposes the built-in WFS 2.0 stored query urn:ogc:def:query:OGC-WFS::GetFeatureById through the public GetFeature operation. The stored query substituted the caller&#x27;s ID parameter into an XML template without escaping, then parsed the result without GeoServer
 
 - [https://github.com/googlesky/CVE-2026-120705](https://github.com/googlesky/CVE-2026-120705) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-120705.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-120705.svg)
+
+## CVE-2026-120704
+> GeoServer is an open source server that allows users to share and edit geospatial data. Prior to versions 2.27.7, 2.28.6, and 3.0.2, the JDBC user and group service, role service, and authentication provider accepted administrator-supplied connection URLs and absolute DML and DDL property-file paths without validation. AbstractJDBCService.initializeDSFromConfig() passed the driver and URL directly to the connection pool, while checkORCreateJDBCPropertyFile() accepted absolute paths, so selecting
+
+- [https://github.com/rimuruA1/CVE-2026-120704](https://github.com/rimuruA1/CVE-2026-120704) : ![starts](https://img.shields.io/github/stars/rimuruA1/CVE-2026-120704.svg) ![forks](https://img.shields.io/github/forks/rimuruA1/CVE-2026-120704.svg)
 
 ## CVE-2026-120681
 > The Mang Board plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 2.4.7. This is due to the plugin not properly verifying that a user is authorized to perform an action. This makes it possible for unauthenticated attackers to delete any board post — including administrator-owned content — along with its associated comments and file links. A nonce sufficient to pass the initial nonce check is publicly exposed on any board listing page, meaning no prio
@@ -7826,6 +7881,8 @@ Security Update for ASUS Control Center Express Agent  &#x27; section on the A
 - [https://github.com/Reukix/Reloc2](https://github.com/Reukix/Reloc2) : ![starts](https://img.shields.io/github/stars/Reukix/Reloc2.svg) ![forks](https://img.shields.io/github/forks/Reukix/Reloc2.svg)
 
 - [https://github.com/huami1314/mloc](https://github.com/huami1314/mloc) : ![starts](https://img.shields.io/github/stars/huami1314/mloc.svg) ![forks](https://img.shields.io/github/forks/huami1314/mloc.svg)
+
+- [https://github.com/Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork](https://github.com/Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork) : ![starts](https://img.shields.io/github/stars/Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork.svg) ![forks](https://img.shields.io/github/forks/Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork.svg)
 
 ## CVE-2026-113929
 
@@ -11914,6 +11971,8 @@ pointers:
 
 - [https://github.com/lcx266/xiaojing-root](https://github.com/lcx266/xiaojing-root) : ![starts](https://img.shields.io/github/stars/lcx266/xiaojing-root.svg) ![forks](https://img.shields.io/github/forks/lcx266/xiaojing-root.svg)
 
+- [https://github.com/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot](https://github.com/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot) : ![starts](https://img.shields.io/github/stars/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot.svg) ![forks](https://img.shields.io/github/forks/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot.svg)
+
 ## CVE-2026-99489
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -12703,6 +12762,8 @@ but the node is still queued on tsk, which
 - [https://github.com/ohitsahmad/dzl1-gate-checker](https://github.com/ohitsahmad/dzl1-gate-checker) : ![starts](https://img.shields.io/github/stars/ohitsahmad/dzl1-gate-checker.svg) ![forks](https://img.shields.io/github/forks/ohitsahmad/dzl1-gate-checker.svg)
 
 - [https://github.com/murordev/MuraByte](https://github.com/murordev/MuraByte) : ![starts](https://img.shields.io/github/stars/murordev/MuraByte.svg) ![forks](https://img.shields.io/github/forks/murordev/MuraByte.svg)
+
+- [https://github.com/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot](https://github.com/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot) : ![starts](https://img.shields.io/github/stars/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot.svg) ![forks](https://img.shields.io/github/forks/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot.svg)
 
 ## CVE-2026-98258
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -20065,6 +20126,10 @@ Users are recommended to upgrade to version 4.22.0, which fixes the issue. If us
 
 - [https://github.com/gyubin02/cve-2026-59891-control-lab](https://github.com/gyubin02/cve-2026-59891-control-lab) : ![starts](https://img.shields.io/github/stars/gyubin02/cve-2026-59891-control-lab.svg) ![forks](https://img.shields.io/github/forks/gyubin02/cve-2026-59891-control-lab.svg)
 
+## CVE-2026-59890
+
+- [https://github.com/Quaerendir/cve-2026-59890-setuptools-audit](https://github.com/Quaerendir/cve-2026-59890-setuptools-audit) : ![starts](https://img.shields.io/github/stars/Quaerendir/cve-2026-59890-setuptools-audit.svg) ![forks](https://img.shields.io/github/forks/Quaerendir/cve-2026-59890-setuptools-audit.svg)
+
 ## CVE-2026-59889
  jackson-databind contains the general-purpose data-binding functionality and tree-model for Jackson Data Processor. From 2.18.0 until 2.18.9, 2.21.5, 2.22.1, 3.1.5, and 3.2.1, UnwrappedPropertyHandler.processUnwrapped() replays buffered JSON for a @JsonUnwrapped property and calls prop.deserializeAndSet() without a prop.visibleInView(ctxt.getActiveView()) guard, allowing a property annotated with both @JsonView and @JsonUnwrapped to be written from attacker JSON under a less-privileged active view. This issue is fixed in versions 2.18.9, 2.21.5, 2.22.1, 3.1.5, and 3.2.1.
 
@@ -25682,6 +25747,10 @@ remove_waiter() to cure those problems.
 - [https://github.com/cat-huahua/honor30pro-dehuawei](https://github.com/cat-huahua/honor30pro-dehuawei) : ![starts](https://img.shields.io/github/stars/cat-huahua/honor30pro-dehuawei.svg) ![forks](https://img.shields.io/github/forks/cat-huahua/honor30pro-dehuawei.svg)
 
 - [https://github.com/viperulez/tcl-32s5k-root](https://github.com/viperulez/tcl-32s5k-root) : ![starts](https://img.shields.io/github/stars/viperulez/tcl-32s5k-root.svg) ![forks](https://img.shields.io/github/forks/viperulez/tcl-32s5k-root.svg)
+
+- [https://github.com/Hakuin123/GhostLock-XYAO](https://github.com/Hakuin123/GhostLock-XYAO) : ![starts](https://img.shields.io/github/stars/Hakuin123/GhostLock-XYAO.svg) ![forks](https://img.shields.io/github/forks/Hakuin123/GhostLock-XYAO.svg)
+
+- [https://github.com/ssaasec-eng/GhostLock-PD1950](https://github.com/ssaasec-eng/GhostLock-PD1950) : ![starts](https://img.shields.io/github/stars/ssaasec-eng/GhostLock-PD1950.svg) ![forks](https://img.shields.io/github/forks/ssaasec-eng/GhostLock-PD1950.svg)
 
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:
@@ -92489,6 +92558,8 @@ Discovered by Eugene Lim of GovTech Singapore.
 
 - [https://github.com/Th3D4rkst4r/CVE-2021-41773](https://github.com/Th3D4rkst4r/CVE-2021-41773) : ![starts](https://img.shields.io/github/stars/Th3D4rkst4r/CVE-2021-41773.svg) ![forks](https://img.shields.io/github/forks/Th3D4rkst4r/CVE-2021-41773.svg)
 
+- [https://github.com/Sadia-tahir2309/nuclei-cve-2021-41773](https://github.com/Sadia-tahir2309/nuclei-cve-2021-41773) : ![starts](https://img.shields.io/github/stars/Sadia-tahir2309/nuclei-cve-2021-41773.svg) ![forks](https://img.shields.io/github/forks/Sadia-tahir2309/nuclei-cve-2021-41773.svg)
+
 ## CVE-2021-41753
  A denial-of-service attack in WPA2, and WPA3-SAE authentication methods in D-Link DIR-X1560, v1.04B04, and DIR-X6060, v1.11B04 allows a remote unauthenticated attacker to disconnect a wireless client via sending specific spoofed SAE authentication frames.
 
@@ -106352,6 +106423,8 @@ use after free.
 
 - [https://github.com/piecar21/CVE-2019-18935](https://github.com/piecar21/CVE-2019-18935) : ![starts](https://img.shields.io/github/stars/piecar21/CVE-2019-18935.svg) ![forks](https://img.shields.io/github/forks/piecar21/CVE-2019-18935.svg)
 
+- [https://github.com/Jammysk8/CVE-2019-18935](https://github.com/Jammysk8/CVE-2019-18935) : ![starts](https://img.shields.io/github/stars/Jammysk8/CVE-2019-18935.svg) ![forks](https://img.shields.io/github/forks/Jammysk8/CVE-2019-18935.svg)
+
 ## CVE-2019-18890
  A SQL injection vulnerability in Redmine through 3.2.9 and 3.3.x before 3.3.10 allows Redmine users to access protected information via a crafted object query.
 
@@ -118871,6 +118944,8 @@ Only traffic directed to the affected system can be used to exploit this vulnera
 
 - [https://github.com/googlesky/CVE-2017-5638](https://github.com/googlesky/CVE-2017-5638) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2017-5638.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2017-5638.svg)
 
+- [https://github.com/mrcanyildirim/CVE-2017-5638-struts2-lab](https://github.com/mrcanyildirim/CVE-2017-5638-struts2-lab) : ![starts](https://img.shields.io/github/stars/mrcanyildirim/CVE-2017-5638-struts2-lab.svg) ![forks](https://img.shields.io/github/forks/mrcanyildirim/CVE-2017-5638-struts2-lab.svg)
+
 ## CVE-2017-5633
  Multiple cross-site request forgery (CSRF) vulnerabilities on the D-Link DI-524 Wireless Router with firmware 9.01 allow remote attackers to (1) change the admin password, (2) reboot the device, or (3) possibly have unspecified other impact via crafted requests to CGI programs.
 
@@ -124267,6 +124342,8 @@ Exploitation of this vulnerability requires that a user or application run or in
 - [https://github.com/CyberCTF/vulhub-php-cve-2012-1823](https://github.com/CyberCTF/vulhub-php-cve-2012-1823) : ![starts](https://img.shields.io/github/stars/CyberCTF/vulhub-php-cve-2012-1823.svg) ![forks](https://img.shields.io/github/forks/CyberCTF/vulhub-php-cve-2012-1823.svg)
 
 - [https://github.com/yilmaz8596/metasploitable-vulnerability-assessment](https://github.com/yilmaz8596/metasploitable-vulnerability-assessment) : ![starts](https://img.shields.io/github/stars/yilmaz8596/metasploitable-vulnerability-assessment.svg) ![forks](https://img.shields.io/github/forks/yilmaz8596/metasploitable-vulnerability-assessment.svg)
+
+- [https://github.com/Benz0o0/cve-2012-1823-php-cgi-lab](https://github.com/Benz0o0/cve-2012-1823-php-cgi-lab) : ![starts](https://img.shields.io/github/stars/Benz0o0/cve-2012-1823-php-cgi-lab.svg) ![forks](https://img.shields.io/github/forks/Benz0o0/cve-2012-1823-php-cgi-lab.svg)
 
 ## CVE-2012-1803
  RuggedCom Rugged Operating System (ROS) 3.10.x and earlier has a factory account with a password derived from the MAC Address field in the banner, which makes it easier for remote attackers to obtain access by performing a calculation on this address value, and then establishing a (1) TELNET, (2) remote shell (aka rsh), or (3) serial-console session.

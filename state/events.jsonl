@@ -18272,3 +18272,33 @@
 {"cve_id": "CVE-2026-110929", "ts": "2026-12-23T02:06:10Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-143204", "ts": "2026-12-23T02:09:40Z", "type": "new_poc", "url": "https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged"}
 {"cve_id": "CVE-2026-158251", "ts": "2026-12-23T02:09:40Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-158251"}
+{"cve_id": "CVE-2026-110929", "ts": "2026-12-23T12:17:12Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-148920", "ts": "2026-12-23T12:18:40Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-110929", "ts": "2026-12-23T12:21:02Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-148920", "ts": "2026-12-23T12:22:39Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-23T12:25:04Z", "type": "new_poc", "url": "https://github.com/owencherry/CVE-2026-142748-Defender"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-23T12:25:05Z", "type": "new_poc", "url": "https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening"}
+{"cve_id": "CVE-2026-156569", "ts": "2026-12-23T12:25:05Z", "type": "new_poc", "url": "https://github.com/YuzuSa1t/CVE-2026-156569-webmin"}
+{"cve_id": "CVE-2026-157914", "ts": "2026-12-23T12:25:05Z", "type": "new_poc", "url": "https://github.com/dinosn/CVE-2026-157914"}
+{"cve_id": "CVE-2026-145459", "ts": "2026-12-23T12:25:06Z", "type": "new_poc", "url": "https://github.com/iCrazeiOS/MobileBackupFix"}
+{"cve_id": "CVE-2026-120704", "ts": "2026-12-23T12:25:06Z", "type": "new_poc", "url": "https://github.com/rimuruA1/CVE-2026-120704"}
+{"cve_id": "CVE-2026-158243", "ts": "2026-12-23T12:25:06Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-158243"}
+{"cve_id": "CVE-2026-158336", "ts": "2026-12-23T12:25:07Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-158336"}
+{"cve_id": "CVE-2019-18935", "ts": "2026-12-23T12:25:07Z", "type": "new_poc", "url": "https://github.com/Jammysk8/CVE-2019-18935"}
+{"cve_id": "CVE-2021-41773", "ts": "2026-12-23T12:25:07Z", "type": "new_poc", "url": "https://github.com/Sadia-tahir2309/nuclei-cve-2021-41773"}
+{"cve_id": "CVE-2026-59890", "ts": "2026-12-23T12:25:07Z", "type": "new_poc", "url": "https://github.com/Quaerendir/cve-2026-59890-setuptools-audit"}
+{"cve_id": "CVE-2017-5638", "ts": "2026-12-23T12:25:08Z", "type": "new_poc", "url": "https://github.com/mrcanyildirim/CVE-2017-5638-struts2-lab"}
+{"cve_id": "CVE-2012-1823", "ts": "2026-12-23T12:25:08Z", "type": "new_poc", "url": "https://github.com/Benz0o0/cve-2012-1823-php-cgi-lab"}
+{"cve_id": "CVE-2026-137824", "ts": "2026-12-23T12:25:08Z", "type": "new_poc", "url": "https://github.com/st4inl3s5/CVE-2026-137824-Yordam-OPAC-SSRF"}
+{"cve_id": "CVE-2026-114015", "ts": "2026-12-23T12:25:08Z", "type": "new_poc", "url": "https://github.com/Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork"}
+{"cve_id": "CVE-2026-132852", "ts": "2026-12-23T12:25:09Z", "type": "new_poc", "url": "https://github.com/st4inl3s5/CVE-2026-132852-Yordam-Medas-Path-Traversal"}
+{"cve_id": "CVE-2026-133614", "ts": "2026-12-23T12:25:09Z", "type": "new_poc", "url": "https://github.com/st4inl3s5/CVE-2026-133614-Yordam-Medas-CWP-Bridge"}
+{"cve_id": "CVE-2026-133008", "ts": "2026-12-23T12:25:09Z", "type": "new_poc", "url": "https://github.com/st4inl3s5/CVE-2026-133008-Yordam-Medas-File-Upload-RCE"}
+{"cve_id": "CVE-2026-137819", "ts": "2026-12-23T12:25:09Z", "type": "new_poc", "url": "https://github.com/st4inl3s5/CVE-2026-137819-Yordam-OPAC-REST-System-Record"}
+{"cve_id": "CVE-2026-143204", "ts": "2026-12-23T12:25:09Z", "type": "new_poc", "url": "https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh"}
+{"cve_id": "CVE-2026-131524", "ts": "2026-12-23T12:25:10Z", "type": "new_poc", "url": "https://github.com/H7m0ng/asav-9202-mirror"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-23T12:25:10Z", "type": "new_poc", "url": "https://github.com/Hakuin123/GhostLock-XYAO"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-23T12:25:11Z", "type": "new_poc", "url": "https://github.com/ssaasec-eng/GhostLock-PD1950"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-23T12:25:11Z", "type": "new_poc", "url": "https://github.com/MythicCaretakerTally/xkxmgu"}
+{"cve_id": "CVE-2026-98260", "ts": "2026-12-23T12:25:36Z", "type": "new_poc", "url": "https://github.com/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot"}
+{"cve_id": "CVE-2026-99490", "ts": "2026-12-23T12:25:37Z", "type": "new_poc", "url": "https://github.com/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot"}
