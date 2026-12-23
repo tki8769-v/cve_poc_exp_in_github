@@ -834,6 +834,19 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 
 - [https://github.com/olise-j/CVE-2026-143945-poc](https://github.com/olise-j/CVE-2026-143945-poc) : ![starts](https://img.shields.io/github/stars/olise-j/CVE-2026-143945-poc.svg) ![forks](https://img.shields.io/github/forks/olise-j/CVE-2026-143945-poc.svg)
 
+## CVE-2026-143665
+> In the Linux kernel, the following vulnerability has been resolved:
+
+block: fix BLKSECDISCARD zero-length range causing page cache invalidation
+
+Commit 697ba0b6ec4a (&quot;block: fix integer overflow in BLKSECDISCARD&quot;) fixed
+the start+len overflow via check_add_overflow() but did not handle the
+start=0, len=0 case. There, start + len = 0, so end = 0 passes all checks,
+and truncate_bdev_range()-&gt;truncate_inode_pages_range() is then called with
+lend=UINT64_MAX, whitch is the &quot;truncate to the end of fil
+
+- [https://github.com/devansh0703/CVE-2026-143665-poc](https://github.com/devansh0703/CVE-2026-143665-poc) : ![starts](https://img.shields.io/github/stars/devansh0703/CVE-2026-143665-poc.svg) ![forks](https://img.shields.io/github/forks/devansh0703/CVE-2026-143665-poc.svg)
+
 ## CVE-2026-143532
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -11462,6 +11475,11 @@ Note that this vulnerability can only be exploited prior to the device being onb
 
 - [https://github.com/d4kw1n/CVE-2026-102607-ZoneMinder](https://github.com/d4kw1n/CVE-2026-102607-ZoneMinder) : ![starts](https://img.shields.io/github/stars/d4kw1n/CVE-2026-102607-ZoneMinder.svg) ![forks](https://img.shields.io/github/forks/d4kw1n/CVE-2026-102607-ZoneMinder.svg)
 
+## CVE-2026-102578
+> A flaw was found in Moodle. An authenticated attacker with access to the question bank web service can submit unsanitized input directly into database queries, resulting in a SQL (Structured Query Language) injection vulnerability. This issue could allow an attacker to view, alter, or delete sensitive data stored in the underlying database.
+
+- [https://github.com/caveeroo/CVE-2026-102578](https://github.com/caveeroo/CVE-2026-102578) : ![starts](https://img.shields.io/github/stars/caveeroo/CVE-2026-102578.svg) ![forks](https://img.shields.io/github/forks/caveeroo/CVE-2026-102578.svg)
+
 ## CVE-2026-102498
 
 - [https://github.com/sweetpotatohack/CVE-2026-102498](https://github.com/sweetpotatohack/CVE-2026-102498) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-102498.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-102498.svg)
@@ -12840,6 +12858,8 @@ During automatic scan, enable is
 - [https://github.com/sweetpotatohack/CVE-2026-98232](https://github.com/sweetpotatohack/CVE-2026-98232) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-98232.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-98232.svg)
 
 - [https://github.com/donxud/USB2Shell-CVE-2026-98232-Defensive-Playbook](https://github.com/donxud/USB2Shell-CVE-2026-98232-Defensive-Playbook) : ![starts](https://img.shields.io/github/stars/donxud/USB2Shell-CVE-2026-98232-Defensive-Playbook.svg) ![forks](https://img.shields.io/github/forks/donxud/USB2Shell-CVE-2026-98232-Defensive-Playbook.svg)
+
+- [https://github.com/ashrafzaryouh/CVE-2026-98232](https://github.com/ashrafzaryouh/CVE-2026-98232) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-98232.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-98232.svg)
 
 ## CVE-2026-98180
 > In the Linux kernel, the following vulnerability has been resolved:

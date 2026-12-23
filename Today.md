@@ -19,6 +19,11 @@
 
 - [https://github.com/Sadia-tahir2309/nuclei-cve-2021-41773](https://github.com/Sadia-tahir2309/nuclei-cve-2021-41773) : ![starts](https://img.shields.io/github/stars/Sadia-tahir2309/nuclei-cve-2021-41773.svg) ![forks](https://img.shields.io/github/forks/Sadia-tahir2309/nuclei-cve-2021-41773.svg)
 
+## CVE-2026-102578
+> A flaw was found in Moodle. An authenticated attacker with access to the question bank web service can submit unsanitized input directly into database queries, resulting in a SQL (Structured Query Language) injection vulnerability. This issue could allow an attacker to view, alter, or delete sensitive data stored in the underlying database.
+
+- [https://github.com/caveeroo/CVE-2026-102578](https://github.com/caveeroo/CVE-2026-102578) : ![starts](https://img.shields.io/github/stars/caveeroo/CVE-2026-102578.svg) ![forks](https://img.shields.io/github/forks/caveeroo/CVE-2026-102578.svg)
+
 ## CVE-2026-114015
 
 - [https://github.com/Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork](https://github.com/Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork) : ![starts](https://img.shields.io/github/stars/Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork.svg) ![forks](https://img.shields.io/github/forks/Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork.svg)
@@ -78,6 +83,19 @@ let&#x27;s disallow
 
 - [https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh](https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh) : ![starts](https://img.shields.io/github/stars/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh.svg) ![forks](https://img.shields.io/github/forks/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh.svg)
 - [https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged](https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged) : ![starts](https://img.shields.io/github/stars/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged.svg) ![forks](https://img.shields.io/github/forks/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged.svg)
+
+## CVE-2026-143665
+> In the Linux kernel, the following vulnerability has been resolved:
+
+block: fix BLKSECDISCARD zero-length range causing page cache invalidation
+
+Commit 697ba0b6ec4a (&quot;block: fix integer overflow in BLKSECDISCARD&quot;) fixed
+the start+len overflow via check_add_overflow() but did not handle the
+start=0, len=0 case. There, start + len = 0, so end = 0 passes all checks,
+and truncate_bdev_range()-&gt;truncate_inode_pages_range() is then called with
+lend=UINT64_MAX, whitch is the &quot;truncate to the end of fil
+
+- [https://github.com/devansh0703/CVE-2026-143665-poc](https://github.com/devansh0703/CVE-2026-143665-poc) : ![starts](https://img.shields.io/github/stars/devansh0703/CVE-2026-143665-poc.svg) ![forks](https://img.shields.io/github/forks/devansh0703/CVE-2026-143665-poc.svg)
 
 ## CVE-2026-145459
 
@@ -142,6 +160,21 @@ problems:
 ## CVE-2026-77229
 
 - [https://github.com/googlesky/CVE-2026-77229](https://github.com/googlesky/CVE-2026-77229) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-77229.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-77229.svg)
+
+## CVE-2026-98232
+> In the Linux kernel, the following vulnerability has been resolved:
+
+scsi: core: Validate MODE SENSE lengths in scsi_cdl_enable()
+
+scsi_cdl_enable() uses length fields returned by MODE SENSE to locate
+the ATA feature mode page in a 64-byte stack buffer. A target can report
+a total length shorter than its mode header and block descriptors. The
+unsigned subtraction used for the MODE SELECT length can wrap, and the
+separately computed buf_data can point beyond buf.
+
+During automatic scan, enable is
+
+- [https://github.com/ashrafzaryouh/CVE-2026-98232](https://github.com/ashrafzaryouh/CVE-2026-98232) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-98232.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-98232.svg)
 
 ## CVE-2026-98260
 > In the Linux kernel, the following vulnerability has been resolved:
