@@ -18267,3 +18267,8 @@
 {"cve_id": "CVE-2026-146652", "ts": "2026-12-23T01:48:17Z", "type": "new_poc", "url": "https://github.com/Structured-Faultline/CVE-2026-146652"}
 {"cve_id": "CVE-2026-43499", "ts": "2026-12-23T01:49:04Z", "type": "new_poc", "url": "https://github.com/viperulez/tcl-32s5k-root"}
 {"cve_id": "CVE-2020-29661", "ts": "2026-12-23T01:50:48Z", "type": "new_poc", "url": "https://github.com/kellyelton/gillbreak"}
+{"cve_id": "CVE-2026-110929", "ts": "2026-12-23T02:00:43Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-110929", "ts": "2026-12-23T02:03:24Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-110929", "ts": "2026-12-23T02:06:10Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143204", "ts": "2026-12-23T02:09:40Z", "type": "new_poc", "url": "https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged"}
+{"cve_id": "CVE-2026-158251", "ts": "2026-12-23T02:09:40Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-158251"}
