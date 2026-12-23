@@ -7836,6 +7836,8 @@ the client's API server credentials to third parties.
 
 - [https://github.com/r0lh/kygocera](https://github.com/r0lh/kygocera) : ![starts](https://img.shields.io/github/stars/r0lh/kygocera.svg) ![forks](https://img.shields.io/github/forks/r0lh/kygocera.svg)
 
+- [https://github.com/VictorAzariah/Kyocera-Net-View-Address-Book-Exposure](https://github.com/VictorAzariah/Kyocera-Net-View-Address-Book-Exposure) : ![starts](https://img.shields.io/github/stars/VictorAzariah/Kyocera-Net-View-Address-Book-Exposure.svg) ![forks](https://img.shields.io/github/forks/VictorAzariah/Kyocera-Net-View-Address-Book-Exposure.svg)
+
 ## CVE-2022-1015
  A flaw was found in the Linux kernel in linux/net/netfilter/nf_tables_api.c of the netfilter subsystem. This flaw allows a local user to cause an out-of-bounds write issue.
 

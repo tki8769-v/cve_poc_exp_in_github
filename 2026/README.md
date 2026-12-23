@@ -18,6 +18,14 @@
 
 - [https://github.com/SangSenimanWartefak/CVE-2026-490949](https://github.com/SangSenimanWartefak/CVE-2026-490949) : ![starts](https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-490949.svg) ![forks](https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-490949.svg)
 
+## CVE-2026-158941
+
+- [https://github.com/D7EAD/CVE-2026-158941](https://github.com/D7EAD/CVE-2026-158941) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-158941.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-158941.svg)
+
+## CVE-2026-158813
+
+- [https://github.com/googlesky/CVE-2026-158813](https://github.com/googlesky/CVE-2026-158813) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-158813.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-158813.svg)
+
 ## CVE-2026-158336
 
 - [https://github.com/googlesky/CVE-2026-158336](https://github.com/googlesky/CVE-2026-158336) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-158336.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-158336.svg)
@@ -683,6 +691,8 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 
 - [https://github.com/godylockz/CVE-2026-145705](https://github.com/godylockz/CVE-2026-145705) : ![starts](https://img.shields.io/github/stars/godylockz/CVE-2026-145705.svg) ![forks](https://img.shields.io/github/forks/godylockz/CVE-2026-145705.svg)
 
+- [https://github.com/hackpatato/CVE-2026-145705-iis2bleed](https://github.com/hackpatato/CVE-2026-145705-iis2bleed) : ![starts](https://img.shields.io/github/stars/hackpatato/CVE-2026-145705-iis2bleed.svg) ![forks](https://img.shields.io/github/forks/hackpatato/CVE-2026-145705-iis2bleed.svg)
+
 ## CVE-2026-145693
 
 - [https://github.com/AmesianX/CVE-2026-145693-poc](https://github.com/AmesianX/CVE-2026-145693-poc) : ![starts](https://img.shields.io/github/stars/AmesianX/CVE-2026-145693-poc.svg) ![forks](https://img.shields.io/github/forks/AmesianX/CVE-2026-145693-poc.svg)
@@ -718,6 +728,8 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 ## CVE-2026-145459
 
 - [https://github.com/iCrazeiOS/MobileBackupFix](https://github.com/iCrazeiOS/MobileBackupFix) : ![starts](https://img.shields.io/github/stars/iCrazeiOS/MobileBackupFix.svg) ![forks](https://img.shields.io/github/forks/iCrazeiOS/MobileBackupFix.svg)
+
+- [https://github.com/acheong08/CVE-2026-145459](https://github.com/acheong08/CVE-2026-145459) : ![starts](https://img.shields.io/github/stars/acheong08/CVE-2026-145459.svg) ![forks](https://img.shields.io/github/forks/acheong08/CVE-2026-145459.svg)
 
 ## CVE-2026-145441
 
@@ -916,6 +928,22 @@ option byte. The effects include:
 
 - [https://github.com/llgsjsm/CVE-2026-143382](https://github.com/llgsjsm/CVE-2026-143382) : ![starts](https://img.shields.io/github/stars/llgsjsm/CVE-2026-143382.svg) ![forks](https://img.shields.io/github/forks/llgsjsm/CVE-2026-143382.svg)
 
+## CVE-2026-143210
+> In the Linux kernel, the following vulnerability has been resolved:
+
+net: skbuff: uncharge trimmed zerocopy frags on error
+
+__zerocopy_sg_from_iter() accounts for the frags that it adds even when
+it returns an error: it adds the growth of skb-&gt;truesize to
+sk_wmem_queued and, unless the skb is pure zerocopy, charges it to the
+socket.
+
+On error, skb_zerocopy_iter_stream() cannot free the skb, as it may hold
+data from an earlier send. It trims the new frags, but leaves
+skb-&gt;truesize and their accou
+
+- [https://github.com/FuckYourAndroid/CVE-2026-143210](https://github.com/FuckYourAndroid/CVE-2026-143210) : ![starts](https://img.shields.io/github/stars/FuckYourAndroid/CVE-2026-143210.svg) ![forks](https://img.shields.io/github/forks/FuckYourAndroid/CVE-2026-143210.svg)
+
 ## CVE-2026-143204
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -970,6 +998,8 @@ let&#x27;s disallow
 - [https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged](https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged) : ![starts](https://img.shields.io/github/stars/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged.svg) ![forks](https://img.shields.io/github/forks/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged.svg)
 
 - [https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh](https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh) : ![starts](https://img.shields.io/github/stars/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh.svg) ![forks](https://img.shields.io/github/forks/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh.svg)
+
+- [https://github.com/aeroheaven/uar-elevate](https://github.com/aeroheaven/uar-elevate) : ![starts](https://img.shields.io/github/stars/aeroheaven/uar-elevate.svg) ![forks](https://img.shields.io/github/forks/aeroheaven/uar-elevate.svg)
 
 ## CVE-2026-143152
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -2178,6 +2208,8 @@ Header field.
 - [https://github.com/foxcornlab/teamcity-scanner](https://github.com/foxcornlab/teamcity-scanner) : ![starts](https://img.shields.io/github/stars/foxcornlab/teamcity-scanner.svg) ![forks](https://img.shields.io/github/forks/foxcornlab/teamcity-scanner.svg)
 
 - [https://github.com/pr0metheusunbound/teamcity-agent-check](https://github.com/pr0metheusunbound/teamcity-agent-check) : ![starts](https://img.shields.io/github/stars/pr0metheusunbound/teamcity-agent-check.svg) ![forks](https://img.shields.io/github/forks/pr0metheusunbound/teamcity-agent-check.svg)
+
+- [https://github.com/Fl0sec/CVE-2026-136858](https://github.com/Fl0sec/CVE-2026-136858) : ![starts](https://img.shields.io/github/stars/Fl0sec/CVE-2026-136858.svg) ![forks](https://img.shields.io/github/forks/Fl0sec/CVE-2026-136858.svg)
 
 ## CVE-2026-136716
 > Improper Check for Unusual or Exceptional Conditions vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.23, from 11.0.0 to 11.3.23, from 11.4.0 to 11.4.14.
@@ -7898,6 +7930,18 @@ Security Update for ASUS Control Center Express Agent  &#x27; section on the A
 
 - [https://github.com/Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork](https://github.com/Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork) : ![starts](https://img.shields.io/github/stars/Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork.svg) ![forks](https://img.shields.io/github/forks/Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork.svg)
 
+- [https://github.com/taisuii/cve-2026-114015-capture](https://github.com/taisuii/cve-2026-114015-capture) : ![starts](https://img.shields.io/github/stars/taisuii/cve-2026-114015-capture.svg) ![forks](https://img.shields.io/github/forks/taisuii/cve-2026-114015-capture.svg)
+
+- [https://github.com/sionnx/CVE-2026-114015-openwrt-mitmcap](https://github.com/sionnx/CVE-2026-114015-openwrt-mitmcap) : ![starts](https://img.shields.io/github/stars/sionnx/CVE-2026-114015-openwrt-mitmcap.svg) ![forks](https://img.shields.io/github/forks/sionnx/CVE-2026-114015-openwrt-mitmcap.svg)
+
+- [https://github.com/0x24a/boringfail-checker](https://github.com/0x24a/boringfail-checker) : ![starts](https://img.shields.io/github/stars/0x24a/boringfail-checker.svg) ![forks](https://img.shields.io/github/forks/0x24a/boringfail-checker.svg)
+
+- [https://github.com/Mr-xn/mitmcap-CVE-2026-114015](https://github.com/Mr-xn/mitmcap-CVE-2026-114015) : ![starts](https://img.shields.io/github/stars/Mr-xn/mitmcap-CVE-2026-114015.svg) ![forks](https://img.shields.io/github/forks/Mr-xn/mitmcap-CVE-2026-114015.svg)
+
+- [https://github.com/Officeyutong/cve-2026-114015-fix](https://github.com/Officeyutong/cve-2026-114015-fix) : ![starts](https://img.shields.io/github/stars/Officeyutong/cve-2026-114015-fix.svg) ![forks](https://img.shields.io/github/forks/Officeyutong/cve-2026-114015-fix.svg)
+
+- [https://github.com/Victor-Tau/cve-2026-114015-x-app-report](https://github.com/Victor-Tau/cve-2026-114015-x-app-report) : ![starts](https://img.shields.io/github/stars/Victor-Tau/cve-2026-114015-x-app-report.svg) ![forks](https://img.shields.io/github/forks/Victor-Tau/cve-2026-114015-x-app-report.svg)
+
 ## CVE-2026-113929
 
 - [https://github.com/leos733/CVE-2026-113929](https://github.com/leos733/CVE-2026-113929) : ![starts](https://img.shields.io/github/stars/leos733/CVE-2026-113929.svg) ![forks](https://img.shields.io/github/forks/leos733/CVE-2026-113929.svg)
@@ -12138,6 +12182,22 @@ check. They do not check whether the new object is hashed. If t
 
 - [https://github.com/donxud/NoisyTCP-Blue-Team-Playbook](https://github.com/donxud/NoisyTCP-Blue-Team-Playbook) : ![starts](https://img.shields.io/github/stars/donxud/NoisyTCP-Blue-Team-Playbook.svg) ![forks](https://img.shields.io/github/forks/donxud/NoisyTCP-Blue-Team-Playbook.svg)
 
+## CVE-2026-99284
+> In the Linux kernel, the following vulnerability has been resolved:
+
+net: skbuff: propagate shared-frag marker in skb_zerocopy()
+
+skb_zerocopy() moves frag descriptors from @from into @to and takes a
+reference on each frag, but it does not copy skb_shinfo(from)-&gt;flags into
+skb_shinfo(to)-&gt;flags.  A destination skb holding the same page-cache
+backed frags as the source therefore reports skb_has_shared_frag() as
+false.
+
+That breaks the invariant relied on by later in-place writers.  ESP input
+chec
+
+- [https://github.com/Foresight5247/CVE-2026-99284-alpine-poc](https://github.com/Foresight5247/CVE-2026-99284-alpine-poc) : ![starts](https://img.shields.io/github/stars/Foresight5247/CVE-2026-99284-alpine-poc.svg) ![forks](https://img.shields.io/github/forks/Foresight5247/CVE-2026-99284-alpine-poc.svg)
+
 ## CVE-2026-99273
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -12183,6 +12243,8 @@ hist_data is not the histogram it creates. It is one that was al
 - [https://github.com/xiaohainb666/cve-2026-99235-vivo6.12](https://github.com/xiaohainb666/cve-2026-99235-vivo6.12) : ![starts](https://img.shields.io/github/stars/xiaohainb666/cve-2026-99235-vivo6.12.svg) ![forks](https://img.shields.io/github/forks/xiaohainb666/cve-2026-99235-vivo6.12.svg)
 
 - [https://github.com/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra](https://github.com/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra) : ![starts](https://img.shields.io/github/stars/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra.svg) ![forks](https://img.shields.io/github/forks/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra.svg)
+
+- [https://github.com/xiaohainb666/railgun-app](https://github.com/xiaohainb666/railgun-app) : ![starts](https://img.shields.io/github/stars/xiaohainb666/railgun-app.svg) ![forks](https://img.shields.io/github/forks/xiaohainb666/railgun-app.svg)
 
 ## CVE-2026-99233
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -12784,6 +12846,10 @@ but the node is still queued on tsk, which
 
 - [https://github.com/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot](https://github.com/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot) : ![starts](https://img.shields.io/github/stars/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot.svg) ![forks](https://img.shields.io/github/forks/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot.svg)
 
+- [https://github.com/mrlihx/galaxy-s24-root](https://github.com/mrlihx/galaxy-s24-root) : ![starts](https://img.shields.io/github/stars/mrlihx/galaxy-s24-root.svg) ![forks](https://img.shields.io/github/forks/mrlihx/galaxy-s24-root.svg)
+
+- [https://github.com/sofa7320/CVE-2026-98260-for-nova6](https://github.com/sofa7320/CVE-2026-98260-for-nova6) : ![starts](https://img.shields.io/github/stars/sofa7320/CVE-2026-98260-for-nova6.svg) ![forks](https://img.shields.io/github/forks/sofa7320/CVE-2026-98260-for-nova6.svg)
+
 ## CVE-2026-98258
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -12891,6 +12957,27 @@ an object to the slab, insert the slab to the partial list, then
 allocated an object f
 
 - [https://github.com/ylh440104/InfinityCore-Android-CVE-2026-97941](https://github.com/ylh440104/InfinityCore-Android-CVE-2026-97941) : ![starts](https://img.shields.io/github/stars/ylh440104/InfinityCore-Android-CVE-2026-97941.svg) ![forks](https://img.shields.io/github/forks/ylh440104/InfinityCore-Android-CVE-2026-97941.svg)
+
+## CVE-2026-97935
+> In the Linux kernel, the following vulnerability has been resolved:
+
+tracing: Set the trace clock before registering the histogram trigger
+
+hist_register_trigger() puts the trigger on the global named_triggers
+list in cmd_ops-&gt;init(), and only then sets the trace clock:
+
+	if (data-&gt;cmd_ops-&gt;init) {
+		ret = data-&gt;cmd_ops-&gt;init(data);
+		if (ret &lt; 0)
+			goto out;
+	}
+
+	if (hist_data-&gt;enable_timestamps) {
+		ret = tracing_set_clock(file-&gt;tr, hist_data-&gt;attrs-&gt;clock);
+		if (ret) {
+			hist_err(tr, HIST_
+
+- [https://github.com/fvhfn-ai/CVE-2026-97935](https://github.com/fvhfn-ai/CVE-2026-97935) : ![starts](https://img.shields.io/github/stars/fvhfn-ai/CVE-2026-97935.svg) ![forks](https://img.shields.io/github/forks/fvhfn-ai/CVE-2026-97935.svg)
 
 ## CVE-2026-97859
 > Seven Gitea API routes under `/api/v1/users/{username}` (followers, following, following/{target}, starred, subscriptions, keys and gpg_keys) were registered without the `individualPermsChecker` middleware that enforces the visibility of the target user. An authenticated user could therefore read the followers, following list, starred and watched repositories and public SSH and GPG keys of a user with limited or private visibility, whom they could not otherwise see. The issue was fixed in 1.27.3
@@ -14777,6 +14864,8 @@ path involving usernames that begin with a prohibited character, allowing for th
 - [https://github.com/bahirul/cve-2026-86060](https://github.com/bahirul/cve-2026-86060) : ![starts](https://img.shields.io/github/stars/bahirul/cve-2026-86060.svg) ![forks](https://img.shields.io/github/forks/bahirul/cve-2026-86060.svg)
 
 - [https://github.com/digiprosec/MicroTrick](https://github.com/digiprosec/MicroTrick) : ![starts](https://img.shields.io/github/stars/digiprosec/MicroTrick.svg) ![forks](https://img.shields.io/github/forks/digiprosec/MicroTrick.svg)
+
+- [https://github.com/VictorAzariah/MikroTik-RouterOS-CVE-2026-86060](https://github.com/VictorAzariah/MikroTik-RouterOS-CVE-2026-86060) : ![starts](https://img.shields.io/github/stars/VictorAzariah/MikroTik-RouterOS-CVE-2026-86060.svg) ![forks](https://img.shields.io/github/forks/VictorAzariah/MikroTik-RouterOS-CVE-2026-86060.svg)
 
 ## CVE-2026-85984
 > The miniOrange OTP Login, Verification and SMS Notifications plugin for WordPress is vulnerable to Authentication Bypass via the mo_wp_login_intent parameter in all versions up to, and including, 5.5.5. This is due to a missing password-intent guard in the skip_pass_fallback-enabled configuration branch of the mo_by_pass_login() function, which treats administrator role membership alone as sufficient authentication whenever the unauthenticated, unverified POST parameter mo_wp_login_intent is sub
@@ -17379,6 +17468,7 @@ an OOB write past the allocated kernel buffer.  Add
 - [https://github.com/achrafzaryouh/CVE-2026-72018](https://github.com/achrafzaryouh/CVE-2026-72018) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-72018.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-72018.svg)
 
 ## CVE-2026-72002
+> Homarr from 1.65.0 prior to 2.5.0 contains a cross-site request forgery vulnerability in the MCP OAuth authorization endpoint that allows unauthenticated attackers to obtain a persistent API key bound to a logged-in user. The GET /api/mcp/oauth/authorize handler issues an authorization code for any session cookie sent with the request, without a consent step or origin check, and dynamic client registration is unauthenticated. Attackers can register a client with their own redirect URI and lure a
 
 - [https://github.com/hashgraph-online/homarr-72002-mcp-oauth-csrf](https://github.com/hashgraph-online/homarr-72002-mcp-oauth-csrf) : ![starts](https://img.shields.io/github/stars/hashgraph-online/homarr-72002-mcp-oauth-csrf.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/homarr-72002-mcp-oauth-csrf.svg)
 
@@ -24660,6 +24750,8 @@ Not affected:
  Wing FTP Server before 8.1.3 contains an authenticated remote code execution vulnerability in the session serialization mechanism that allows authenticated administrators to inject arbitrary Lua code through the domain admin mydirectory field. Attackers can exploit unsafe serialization of session values into Lua source code without proper escaping of closing delimiters, causing the injected code to be executed when the poisoned session is loaded via loadfile().
 
 - [https://github.com/ZemarKhos/CVE-2026-44403-WingFTP-v8.1.2-POC-Exploit](https://github.com/ZemarKhos/CVE-2026-44403-WingFTP-v8.1.2-POC-Exploit) : ![starts](https://img.shields.io/github/stars/ZemarKhos/CVE-2026-44403-WingFTP-v8.1.2-POC-Exploit.svg) ![forks](https://img.shields.io/github/forks/ZemarKhos/CVE-2026-44403-WingFTP-v8.1.2-POC-Exploit.svg)
+
+- [https://github.com/thiagosmith/CVE-2026-44403](https://github.com/thiagosmith/CVE-2026-44403) : ![starts](https://img.shields.io/github/stars/thiagosmith/CVE-2026-44403.svg) ![forks](https://img.shields.io/github/forks/thiagosmith/CVE-2026-44403.svg)
 
 ## CVE-2026-44402
  Voltronic Power SNMP Web Pro 1.1 contains an unauthenticated remote code execution vulnerability in the upload.cgi firmware update endpoint that allows remote attackers to execute arbitrary commands as root by uploading a crafted tar archive without valid credentials. Attackers can supply a malicious tar archive containing arbitrary executable files that are extracted to a privileged directory and executed as root, achieving full system compromise.
@@ -36295,6 +36387,10 @@ This issue affects pardus-software: from = 1.0.4 before 1.0.5.
  The Embed Google Photos album WordPress plugin through 2.2.1 does not escape a shortcode attribute value before outputting it inside an HTML attribute, allowing users with the Contributor role or above to inject arbitrary JavaScript that executes in the browser of any user, including administrators, who views the affected post.
 
 - [https://github.com/gduma-phData/patch-CVE-2026-14290](https://github.com/gduma-phData/patch-CVE-2026-14290) : ![starts](https://img.shields.io/github/stars/gduma-phData/patch-CVE-2026-14290.svg) ![forks](https://img.shields.io/github/forks/gduma-phData/patch-CVE-2026-14290.svg)
+
+## CVE-2026-14284
+
+- [https://github.com/googlesky/CVE-2026-14284](https://github.com/googlesky/CVE-2026-14284) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-14284.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-14284.svg)
 
 ## CVE-2026-14282
  The GoDAM – Organize WordPress Media Library & File Manager with Unlimited Folders for Images, Videos & more plugin for WordPress is vulnerable to arbitrary file uploads in versions up to, and including, 1.12.2. This is due to insufficient file type validation in the save_video_file() function hooked into WPForms' public wpforms_process_before_filter, which trusts the attacker-supplied multipart Content-Type header, preserves the original filename via wp_unique_filename(), and moves the raw upload with $wp_filesystem-move() into a web-served directory — bypassing wp_handle_upload()'s MIME/extension allowlist. This makes it possible for unauthenticated attackers to upload arbitrary files on the affected site's server which may make remote code execution possible.

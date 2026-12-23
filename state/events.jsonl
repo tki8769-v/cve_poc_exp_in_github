@@ -18313,3 +18313,33 @@
 {"cve_id": "CVE-2026-143665", "ts": "2026-12-23T13:24:08Z", "type": "new_poc", "url": "https://github.com/devansh0703/CVE-2026-143665-poc"}
 {"cve_id": "CVE-2026-102578", "ts": "2026-12-23T13:24:24Z", "type": "new_poc", "url": "https://github.com/caveeroo/CVE-2026-102578"}
 {"cve_id": "CVE-2026-98232", "ts": "2026-12-23T13:28:25Z", "type": "new_poc", "url": "https://github.com/ashrafzaryouh/CVE-2026-98232"}
+{"cve_id": "CVE-2026-110929", "ts": "2026-12-23T19:36:50Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-148920", "ts": "2026-12-23T19:53:48Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-93553", "ts": "2026-12-23T19:57:23Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-114015", "ts": "2026-12-23T20:07:47Z", "type": "new_poc", "url": "https://github.com/taisuii/cve-2026-114015-capture"}
+{"cve_id": "CVE-2026-145459", "ts": "2026-12-23T20:07:48Z", "type": "new_poc", "url": "https://github.com/acheong08/CVE-2026-145459"}
+{"cve_id": "CVE-2026-114015", "ts": "2026-12-23T20:07:48Z", "type": "new_poc", "url": "https://github.com/sionnx/CVE-2026-114015-openwrt-mitmcap"}
+{"cve_id": "CVE-2026-98260", "ts": "2026-12-23T20:07:49Z", "type": "new_poc", "url": "https://github.com/sofa7320/CVE-2026-98260-for-nova6"}
+{"cve_id": "CVE-2026-145705", "ts": "2026-12-23T20:07:50Z", "type": "new_poc", "url": "https://github.com/hackpatato/CVE-2026-145705-iis2bleed"}
+{"cve_id": "CVE-2026-143210", "ts": "2026-12-23T20:07:51Z", "type": "new_poc", "url": "https://github.com/FuckYourAndroid/CVE-2026-143210"}
+{"cve_id": "CVE-2026-158941", "ts": "2026-12-23T20:07:51Z", "type": "new_poc", "url": "https://github.com/D7EAD/CVE-2026-158941"}
+{"cve_id": "CVE-2026-44403", "ts": "2026-12-23T20:07:52Z", "type": "new_poc", "url": "https://github.com/thiagosmith/CVE-2026-44403"}
+{"cve_id": "CVE-2026-136858", "ts": "2026-12-23T20:07:52Z", "type": "new_poc", "url": "https://github.com/Fl0sec/CVE-2026-136858"}
+{"cve_id": "CVE-2023-31059", "ts": "2026-12-23T20:07:53Z", "type": "new_poc", "url": "https://github.com/thiagosmith/CVE-2023-31059"}
+{"cve_id": "CVE-2026-14284", "ts": "2026-12-23T20:07:53Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-14284"}
+{"cve_id": "CVE-2026-158813", "ts": "2026-12-23T20:07:54Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-158813"}
+{"cve_id": "CVE-2021-29447", "ts": "2026-12-23T20:07:54Z", "type": "new_poc", "url": "https://github.com/hvmin1/CVE-2021-29447-lab"}
+{"cve_id": "CVE-2026-114015", "ts": "2026-12-23T20:07:54Z", "type": "new_poc", "url": "https://github.com/Officeyutong/cve-2026-114015-fix"}
+{"cve_id": "CVE-2026-114015", "ts": "2026-12-23T20:07:55Z", "type": "new_poc", "url": "https://github.com/Mr-xn/mitmcap-CVE-2026-114015"}
+{"cve_id": "CVE-2026-99284", "ts": "2026-12-23T20:07:55Z", "type": "new_poc", "url": "https://github.com/Foresight5247/CVE-2026-99284-alpine-poc"}
+{"cve_id": "CVE-2026-114015", "ts": "2026-12-23T20:07:56Z", "type": "new_poc", "url": "https://github.com/Victor-Tau/cve-2026-114015-x-app-report"}
+{"cve_id": "CVE-2026-114015", "ts": "2026-12-23T20:07:57Z", "type": "new_poc", "url": "https://github.com/0x24a/boringfail-checker"}
+{"cve_id": "CVE-2026-86060", "ts": "2026-12-23T20:07:58Z", "type": "new_poc", "url": "https://github.com/VictorAzariah/MikroTik-RouterOS-CVE-2026-86060"}
+{"cve_id": "CVE-2024-54772", "ts": "2026-12-23T20:07:58Z", "type": "new_poc", "url": "https://github.com/VictorAzariah/MikroTik-RouterOS-CVE-2024-54772"}
+{"cve_id": "CVE-2026-99235", "ts": "2026-12-23T20:08:00Z", "type": "new_poc", "url": "https://github.com/xiaohainb666/railgun-app"}
+{"cve_id": "CVE-2022-1026", "ts": "2026-12-23T20:08:01Z", "type": "new_poc", "url": "https://github.com/VictorAzariah/Kyocera-Net-View-Address-Book-Exposure"}
+{"cve_id": "CVE-2026-143204", "ts": "2026-12-23T20:08:01Z", "type": "new_poc", "url": "https://github.com/aeroheaven/uar-elevate"}
+{"cve_id": "CVE-2008-4309", "ts": "2026-12-23T20:08:02Z", "type": "new_poc", "url": "https://github.com/VictorAzariah/SNMP-GETBULK-Reflection-DDoS"}
+{"cve_id": "CVE-2026-98260", "ts": "2026-12-23T20:08:24Z", "type": "new_poc", "url": "https://github.com/mrlihx/galaxy-s24-root"}
+{"cve_id": "CVE-2015-4133", "ts": "2026-12-23T20:08:29Z", "type": "new_poc", "url": "https://github.com/Akshit0203/CVE-2015-4133-wordpress-Reflex-Gallery-plugin-RCE-PoC"}
+{"cve_id": "CVE-2026-97935", "ts": "2026-12-23T20:08:31Z", "type": "new_poc", "url": "https://github.com/fvhfn-ai/CVE-2026-97935"}

@@ -537,6 +537,8 @@
 
 - [https://github.com/sug4r-wr41th/CVE-2015-4133](https://github.com/sug4r-wr41th/CVE-2015-4133) : ![starts](https://img.shields.io/github/stars/sug4r-wr41th/CVE-2015-4133.svg) ![forks](https://img.shields.io/github/forks/sug4r-wr41th/CVE-2015-4133.svg)
 
+- [https://github.com/Akshit0203/CVE-2015-4133-wordpress-Reflex-Gallery-plugin-RCE-PoC](https://github.com/Akshit0203/CVE-2015-4133-wordpress-Reflex-Gallery-plugin-RCE-PoC) : ![starts](https://img.shields.io/github/stars/Akshit0203/CVE-2015-4133-wordpress-Reflex-Gallery-plugin-RCE-PoC.svg) ![forks](https://img.shields.io/github/forks/Akshit0203/CVE-2015-4133-wordpress-Reflex-Gallery-plugin-RCE-PoC.svg)
+
 ## CVE-2015-4077
  The (1) mdare64_48.sys, (2) mdare32_48.sys, (3) mdare32_52.sys, and (4) mdare64_52.sys drivers in Fortinet FortiClient before 5.2.4 allow local users to read arbitrary kernel memory via a 0x22608C ioctl call.
 

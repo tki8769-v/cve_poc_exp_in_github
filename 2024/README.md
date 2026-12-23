@@ -562,6 +562,8 @@ Tomcat 11.0.3, 10.1.35 and 9.0.99 onwards will include checks that sun.io.useCa
 
 - [https://github.com/Seven11Eleven/CVE-2024-54772](https://github.com/Seven11Eleven/CVE-2024-54772) : ![starts](https://img.shields.io/github/stars/Seven11Eleven/CVE-2024-54772.svg) ![forks](https://img.shields.io/github/forks/Seven11Eleven/CVE-2024-54772.svg)
 
+- [https://github.com/VictorAzariah/MikroTik-RouterOS-CVE-2024-54772](https://github.com/VictorAzariah/MikroTik-RouterOS-CVE-2024-54772) : ![starts](https://img.shields.io/github/stars/VictorAzariah/MikroTik-RouterOS-CVE-2024-54772.svg) ![forks](https://img.shields.io/github/forks/VictorAzariah/MikroTik-RouterOS-CVE-2024-54772.svg)
+
 ## CVE-2024-54767
 
 - [https://github.com/sysadmin420/AVM-FRITZ-Box-CVE-2024-54767-Exploit](https://github.com/sysadmin420/AVM-FRITZ-Box-CVE-2024-54767-Exploit) : ![starts](https://img.shields.io/github/stars/sysadmin420/AVM-FRITZ-Box-CVE-2024-54767-Exploit.svg) ![forks](https://img.shields.io/github/forks/sysadmin420/AVM-FRITZ-Box-CVE-2024-54767-Exploit.svg)
