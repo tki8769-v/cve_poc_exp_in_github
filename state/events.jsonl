@@ -18348,3 +18348,6 @@
 {"cve_id": "CVE-2026-93553", "ts": "2026-12-23T20:38:54Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-145459", "ts": "2026-12-23T20:49:40Z", "type": "new_poc", "url": "https://github.com/tc4dy/CVE-2026-145459-MobileBackup-Toolkit"}
 {"cve_id": "CVE-2021-4034", "ts": "2026-12-23T20:55:08Z", "type": "new_poc", "url": "https://github.com/Pinkish-Warrior/pwnkit-privesc-writeup"}
+{"cve_id": "CVE-2026-110929", "ts": "2026-12-23T20:57:31Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-148920", "ts": "2026-12-23T21:14:36Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-93553", "ts": "2026-12-23T21:19:29Z", "type": "cve_rejected"}
