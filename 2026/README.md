@@ -315,10 +315,12 @@
 - [https://github.com/dotlinux26/pathway-disclosure](https://github.com/dotlinux26/pathway-disclosure) : ![starts](https://img.shields.io/github/stars/dotlinux26/pathway-disclosure.svg) ![forks](https://img.shields.io/github/forks/dotlinux26/pathway-disclosure.svg)
 
 ## CVE-2026-150137
+> CESNET libnetconf2 2.0.1 through 4.6.4 contains a type confusion vulnerability in nc_server_recv_hello_io() and nc_client_recv_hello_io() that allows heap out-of-bounds reads by never validating the hello root element. Authenticated SSH clients can send a known data tree such as yang-library on the netconf subsystem to crash the server, and malicious servers can crash connecting clients.
 
 - [https://github.com/D7EAD/CVE-2026-150137](https://github.com/D7EAD/CVE-2026-150137) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-150137.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-150137.svg)
 
 ## CVE-2026-150136
+> libnetconf2 3.5.1 through 4.6.4 contains an access of uninitialized pointer vulnerability in build_module_info_yl() that leaves features and submodules pointers of an added nc-notifications entry holding stale heap contents. Malicious NETCONF servers can advertise the notification capability while omitting notifications modules from yang-library data, causing free_module_info() to free stale pointers and crash connecting clients during session setup.
 
 - [https://github.com/D7EAD/CVE-2026-150136](https://github.com/D7EAD/CVE-2026-150136) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-150136.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-150136.svg)
 

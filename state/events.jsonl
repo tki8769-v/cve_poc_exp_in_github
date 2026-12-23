@@ -18302,3 +18302,8 @@
 {"cve_id": "CVE-2026-142748", "ts": "2026-12-23T12:25:11Z", "type": "new_poc", "url": "https://github.com/MythicCaretakerTally/xkxmgu"}
 {"cve_id": "CVE-2026-98260", "ts": "2026-12-23T12:25:36Z", "type": "new_poc", "url": "https://github.com/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot"}
 {"cve_id": "CVE-2026-99490", "ts": "2026-12-23T12:25:37Z", "type": "new_poc", "url": "https://github.com/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot"}
+{"cve_id": "CVE-2026-110929", "ts": "2026-12-23T12:36:57Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-148920", "ts": "2026-12-23T12:38:37Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-110929", "ts": "2026-12-23T12:41:47Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-148920", "ts": "2026-12-23T12:43:44Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-93553", "ts": "2026-12-23T12:45:48Z", "type": "cve_rejected"}
