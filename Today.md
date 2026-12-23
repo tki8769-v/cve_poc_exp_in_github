@@ -1,7 +1,15 @@
 # Update 2026-12-23
+## CVE-2020-29661
+
+- [https://github.com/kellyelton/gillbreak](https://github.com/kellyelton/gillbreak) : ![starts](https://img.shields.io/github/stars/kellyelton/gillbreak.svg) ![forks](https://img.shields.io/github/forks/kellyelton/gillbreak.svg)
+
 ## CVE-2026-114015
 
 - [https://github.com/huami1314/mloc](https://github.com/huami1314/mloc) : ![starts](https://img.shields.io/github/stars/huami1314/mloc.svg) ![forks](https://img.shields.io/github/forks/huami1314/mloc.svg)
+
+## CVE-2026-146652
+
+- [https://github.com/Structured-Faultline/CVE-2026-146652](https://github.com/Structured-Faultline/CVE-2026-146652) : ![starts](https://img.shields.io/github/stars/Structured-Faultline/CVE-2026-146652.svg) ![forks](https://img.shields.io/github/forks/Structured-Faultline/CVE-2026-146652.svg)
 
 ## CVE-2026-152979
 
@@ -27,6 +35,7 @@ problems:
   1) the rbtree dequeue happens without waiter::task::pi_l
 
 - [https://github.com/cat-huahua/honor30pro-dehuawei](https://github.com/cat-huahua/honor30pro-dehuawei) : ![starts](https://img.shields.io/github/stars/cat-huahua/honor30pro-dehuawei.svg) ![forks](https://img.shields.io/github/forks/cat-huahua/honor30pro-dehuawei.svg)
+- [https://github.com/viperulez/tcl-32s5k-root](https://github.com/viperulez/tcl-32s5k-root) : ![starts](https://img.shields.io/github/stars/viperulez/tcl-32s5k-root.svg) ![forks](https://img.shields.io/github/forks/viperulez/tcl-32s5k-root.svg)
 
 ## CVE-2026-77229
 

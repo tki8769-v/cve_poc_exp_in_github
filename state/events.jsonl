@@ -18261,3 +18261,9 @@
 {"cve_id": "CVE-2026-156799", "ts": "2026-12-23T01:29:42Z", "type": "new_poc", "url": "https://github.com/t3rm1nal666/CVE-2026-156799"}
 {"cve_id": "CVE-2026-43499", "ts": "2026-12-23T01:29:43Z", "type": "new_poc", "url": "https://github.com/cat-huahua/honor30pro-dehuawei"}
 {"cve_id": "CVE-2026-152979", "ts": "2026-12-23T01:29:43Z", "type": "new_poc", "url": "https://github.com/neerazz/mcp-login-check"}
+{"cve_id": "CVE-2026-110929", "ts": "2026-12-23T01:41:35Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-110929", "ts": "2026-12-23T01:43:15Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-110929", "ts": "2026-12-23T01:45:16Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-146652", "ts": "2026-12-23T01:48:17Z", "type": "new_poc", "url": "https://github.com/Structured-Faultline/CVE-2026-146652"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-23T01:49:04Z", "type": "new_poc", "url": "https://github.com/viperulez/tcl-32s5k-root"}
+{"cve_id": "CVE-2020-29661", "ts": "2026-12-23T01:50:48Z", "type": "new_poc", "url": "https://github.com/kellyelton/gillbreak"}

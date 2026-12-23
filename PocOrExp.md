@@ -496,6 +496,10 @@ Preconditions:
 
 - [https://github.com/rahulreddykarne/CVE-2026-146654-DataHub](https://github.com/rahulreddykarne/CVE-2026-146654-DataHub) : ![starts](https://img.shields.io/github/stars/rahulreddykarne/CVE-2026-146654-DataHub.svg) ![forks](https://img.shields.io/github/forks/rahulreddykarne/CVE-2026-146654-DataHub.svg)
 
+## CVE-2026-146652
+
+- [https://github.com/Structured-Faultline/CVE-2026-146652](https://github.com/Structured-Faultline/CVE-2026-146652) : ![starts](https://img.shields.io/github/stars/Structured-Faultline/CVE-2026-146652.svg) ![forks](https://img.shields.io/github/forks/Structured-Faultline/CVE-2026-146652.svg)
+
 ## CVE-2026-146594
 > FreeRDP 2.0.0 before 3.34.0 contains a heap-based buffer overflow in freerdp_dsp_decode_mp3 that allows malicious RDP servers to corrupt client memory by sending oversized MP3 audio. Attackers can send an rdpsnd Wave PDU with roughly 30 KiB of low-bitrate MP3 so LAME writes attacker-chosen samples past the PCM heap buffer on clients with sound redirection enabled.
 
@@ -777,6 +781,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 - [https://github.com/googlesky/CVE-2026-144408](https://github.com/googlesky/CVE-2026-144408) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-144408.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-144408.svg)
 
 ## CVE-2026-144346
+> The JetAppointment (jet-appointments-booking) plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 2.5.3 via deserialization of untrusted input in the appointment booking submission. The public booking-form endpoint is reachable without authentication (it is served to unauthenticated visitors via wp_ajax_nopriv_ and gated only by a nonce emitted on the public booking page). The submitted appointment JSON is JSON-decoded without sanitizing its &#x27;ID&#x27; or &#x27;
 
 - [https://github.com/im0xfay/CVE-2026-144346](https://github.com/im0xfay/CVE-2026-144346) : ![starts](https://img.shields.io/github/stars/im0xfay/CVE-2026-144346.svg) ![forks](https://img.shields.io/github/forks/im0xfay/CVE-2026-144346.svg)
 
@@ -25668,6 +25673,8 @@ remove_waiter() to cure those problems.
 - [https://github.com/wudi-try/rne-al00-ghostlock-root](https://github.com/wudi-try/rne-al00-ghostlock-root) : ![starts](https://img.shields.io/github/stars/wudi-try/rne-al00-ghostlock-root.svg) ![forks](https://img.shields.io/github/forks/wudi-try/rne-al00-ghostlock-root.svg)
 
 - [https://github.com/cat-huahua/honor30pro-dehuawei](https://github.com/cat-huahua/honor30pro-dehuawei) : ![starts](https://img.shields.io/github/stars/cat-huahua/honor30pro-dehuawei.svg) ![forks](https://img.shields.io/github/forks/cat-huahua/honor30pro-dehuawei.svg)
+
+- [https://github.com/viperulez/tcl-32s5k-root](https://github.com/viperulez/tcl-32s5k-root) : ![starts](https://img.shields.io/github/stars/viperulez/tcl-32s5k-root.svg) ![forks](https://img.shields.io/github/forks/viperulez/tcl-32s5k-root.svg)
 
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:
@@ -53447,6 +53454,7 @@ The specific flaw exists within the handling of symbolic links in ZIP files. Cra
 - [https://github.com/jFriedli/CVE-2025-10294](https://github.com/jFriedli/CVE-2025-10294) : ![starts](https://img.shields.io/github/stars/jFriedli/CVE-2025-10294.svg) ![forks](https://img.shields.io/github/forks/jFriedli/CVE-2025-10294.svg)
 
 ## CVE-2025-10263
+> Arm C1-Ultra, C1-Premium, Neoverse V3 &amp; V3AE, Neoverse V2, Neoverse V1, Neoverse-N2, Neoverse-N1, Cortex-X925, Cortex-X4, Cortex-X3, Cortex-X2, Cortex-X1 &amp; X1C, Cortex-A710, Cortex-A78, A78AE &amp; A78C, Cortex-A77, Cortex-A76 &amp; A76A may allow writes to resources owned by a higher exception level.
 
 - [https://github.com/mikedejesushuembesrodriguez-max/erratumcheck](https://github.com/mikedejesushuembesrodriguez-max/erratumcheck) : ![starts](https://img.shields.io/github/stars/mikedejesushuembesrodriguez-max/erratumcheck.svg) ![forks](https://img.shields.io/github/forks/mikedejesushuembesrodriguez-max/erratumcheck.svg)
 
@@ -99456,6 +99464,8 @@ UPDATE August 10, 2021: Microsoft has completed the investigation and has releas
  A locking issue was discovered in the tty subsystem of the Linux kernel through 5.9.13. drivers/tty/tty_jobctrl.c allows a use-after-free attack against TIOCSPGRP, aka CID-54ffccbf053b.
 
 - [https://github.com/wojkos9/arm-CVE-2020-29661](https://github.com/wojkos9/arm-CVE-2020-29661) : ![starts](https://img.shields.io/github/stars/wojkos9/arm-CVE-2020-29661.svg) ![forks](https://img.shields.io/github/forks/wojkos9/arm-CVE-2020-29661.svg)
+
+- [https://github.com/kellyelton/gillbreak](https://github.com/kellyelton/gillbreak) : ![starts](https://img.shields.io/github/stars/kellyelton/gillbreak.svg) ![forks](https://img.shields.io/github/forks/kellyelton/gillbreak.svg)
 
 ## CVE-2020-29607
  A file upload restriction bypass vulnerability in Pluck CMS before 4.7.13 allows an admin privileged user to gain access in the host through the "manage files" functionality, which may result in remote code execution.

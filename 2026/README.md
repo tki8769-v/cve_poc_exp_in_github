@@ -495,6 +495,10 @@ Preconditions:
 
 - [https://github.com/rahulreddykarne/CVE-2026-146654-DataHub](https://github.com/rahulreddykarne/CVE-2026-146654-DataHub) : ![starts](https://img.shields.io/github/stars/rahulreddykarne/CVE-2026-146654-DataHub.svg) ![forks](https://img.shields.io/github/forks/rahulreddykarne/CVE-2026-146654-DataHub.svg)
 
+## CVE-2026-146652
+
+- [https://github.com/Structured-Faultline/CVE-2026-146652](https://github.com/Structured-Faultline/CVE-2026-146652) : ![starts](https://img.shields.io/github/stars/Structured-Faultline/CVE-2026-146652.svg) ![forks](https://img.shields.io/github/forks/Structured-Faultline/CVE-2026-146652.svg)
+
 ## CVE-2026-146594
 > FreeRDP 2.0.0 before 3.34.0 contains a heap-based buffer overflow in freerdp_dsp_decode_mp3 that allows malicious RDP servers to corrupt client memory by sending oversized MP3 audio. Attackers can send an rdpsnd Wave PDU with roughly 30 KiB of low-bitrate MP3 so LAME writes attacker-chosen samples past the PCM heap buffer on clients with sound redirection enabled.
 
@@ -776,6 +780,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 - [https://github.com/googlesky/CVE-2026-144408](https://github.com/googlesky/CVE-2026-144408) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-144408.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-144408.svg)
 
 ## CVE-2026-144346
+> The JetAppointment (jet-appointments-booking) plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 2.5.3 via deserialization of untrusted input in the appointment booking submission. The public booking-form endpoint is reachable without authentication (it is served to unauthenticated visitors via wp_ajax_nopriv_ and gated only by a nonce emitted on the public booking page). The submitted appointment JSON is JSON-decoded without sanitizing its &#x27;ID&#x27; or &#x27;
 
 - [https://github.com/im0xfay/CVE-2026-144346](https://github.com/im0xfay/CVE-2026-144346) : ![starts](https://img.shields.io/github/stars/im0xfay/CVE-2026-144346.svg) ![forks](https://img.shields.io/github/forks/im0xfay/CVE-2026-144346.svg)
 
@@ -25667,6 +25672,8 @@ remove_waiter() to cure those problems.
 - [https://github.com/wudi-try/rne-al00-ghostlock-root](https://github.com/wudi-try/rne-al00-ghostlock-root) : ![starts](https://img.shields.io/github/stars/wudi-try/rne-al00-ghostlock-root.svg) ![forks](https://img.shields.io/github/forks/wudi-try/rne-al00-ghostlock-root.svg)
 
 - [https://github.com/cat-huahua/honor30pro-dehuawei](https://github.com/cat-huahua/honor30pro-dehuawei) : ![starts](https://img.shields.io/github/stars/cat-huahua/honor30pro-dehuawei.svg) ![forks](https://img.shields.io/github/forks/cat-huahua/honor30pro-dehuawei.svg)
+
+- [https://github.com/viperulez/tcl-32s5k-root](https://github.com/viperulez/tcl-32s5k-root) : ![starts](https://img.shields.io/github/stars/viperulez/tcl-32s5k-root.svg) ![forks](https://img.shields.io/github/forks/viperulez/tcl-32s5k-root.svg)
 
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:

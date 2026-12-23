@@ -12926,6 +12926,7 @@ The specific flaw exists within the handling of symbolic links in ZIP files. Cra
 - [https://github.com/jFriedli/CVE-2025-10294](https://github.com/jFriedli/CVE-2025-10294) : ![starts](https://img.shields.io/github/stars/jFriedli/CVE-2025-10294.svg) ![forks](https://img.shields.io/github/forks/jFriedli/CVE-2025-10294.svg)
 
 ## CVE-2025-10263
+> Arm C1-Ultra, C1-Premium, Neoverse V3 &amp; V3AE, Neoverse V2, Neoverse V1, Neoverse-N2, Neoverse-N1, Cortex-X925, Cortex-X4, Cortex-X3, Cortex-X2, Cortex-X1 &amp; X1C, Cortex-A710, Cortex-A78, A78AE &amp; A78C, Cortex-A77, Cortex-A76 &amp; A76A may allow writes to resources owned by a higher exception level.
 
 - [https://github.com/mikedejesushuembesrodriguez-max/erratumcheck](https://github.com/mikedejesushuembesrodriguez-max/erratumcheck) : ![starts](https://img.shields.io/github/stars/mikedejesushuembesrodriguez-max/erratumcheck.svg) ![forks](https://img.shields.io/github/forks/mikedejesushuembesrodriguez-max/erratumcheck.svg)
 
