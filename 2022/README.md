@@ -1851,6 +1851,8 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 
 - [https://github.com/DazBot13-boopt/sc9863a-flash-free](https://github.com/DazBot13-boopt/sc9863a-flash-free) : ![starts](https://img.shields.io/github/stars/DazBot13-boopt/sc9863a-flash-free.svg) ![forks](https://img.shields.io/github/forks/DazBot13-boopt/sc9863a-flash-free.svg)
 
+- [https://github.com/PawelKowalsky/acepad-a145-2024-lineageos-gsi](https://github.com/PawelKowalsky/acepad-a145-2024-lineageos-gsi) : ![starts](https://img.shields.io/github/stars/PawelKowalsky/acepad-a145-2024-lineageos-gsi.svg) ![forks](https://img.shields.io/github/forks/PawelKowalsky/acepad-a145-2024-lineageos-gsi.svg)
+
 ## CVE-2022-38691
  In BootROM, there is a possible missing validation for Certificate Type 0. This could lead to local escalation of privilege with no additional execution privileges needed.
 

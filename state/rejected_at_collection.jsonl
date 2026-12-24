@@ -5745,3 +5745,4 @@
 {"cve_id": "CVE-2026-1434", "reason": "prefix_conflict_evidenced", "ts": "2026-12-24T19:41:54Z", "url": "https://github.com/wnstify/cve-2026-143466-addrform-block", "url_ids": ["CVE-2026-143466"]}
 {"cve_id": "CVE-2018-1259", "reason": "prefix_conflict_evidenced", "ts": "2026-12-24T19:54:36Z", "url": "https://github.com/alt3kx/CVE-2018-12597", "url_ids": ["CVE-2018-12597"]}
 {"cve_id": "CVE-2018-1259", "reason": "prefix_conflict_evidenced", "ts": "2026-12-24T19:54:36Z", "url": "https://github.com/alt3kx/CVE-2018-12598", "url_ids": ["CVE-2018-12598"]}
+{"cve_id": "CVE-2025-4396", "reason": "prefix_conflict_evidenced", "ts": "2026-12-24T20:19:45Z", "url": "https://github.com/far00t01/CVE-2025-43960", "url_ids": ["CVE-2025-43960"]}

@@ -18414,3 +18414,5 @@
 {"cve_id": "CVE-2026-5432", "ts": "2026-12-24T19:37:27Z", "type": "new_poc", "url": "https://github.com/George0Papasotiriou/CVE-2026-5432-GraphQL-Batching-Alias-Confusion-SQL-Injection"}
 {"cve_id": "CVE-2024-53900", "ts": "2026-12-24T19:37:36Z", "type": "new_poc", "url": "https://github.com/Fr35aaa/CVE-2024-53900"}
 {"cve_id": "CVE-2026-77622", "ts": "2026-12-24T19:59:42Z", "type": "new_poc", "url": "https://github.com/Squ1shification/PNGbomb"}
+{"cve_id": "CVE-2022-38694", "ts": "2026-12-24T20:11:28Z", "type": "new_poc", "url": "https://github.com/PawelKowalsky/acepad-a145-2024-lineageos-gsi"}
+{"cve_id": "CVE-2016-5195", "ts": "2026-12-24T20:11:51Z", "type": "new_poc", "url": "https://github.com/vluxdev/lenovo-a1000g-mt8317-A412_01_09_130907-kernel-3.4.0-root-cve-2016-5195"}
