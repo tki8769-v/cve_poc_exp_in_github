@@ -2459,6 +2459,8 @@ Users are recommended to upgrade to pyfory version 0.12.3 or later, which has re
 
 - [https://github.com/0pepsi/CVE-2025-60458](https://github.com/0pepsi/CVE-2025-60458) : ![starts](https://img.shields.io/github/stars/0pepsi/CVE-2025-60458.svg) ![forks](https://img.shields.io/github/forks/0pepsi/CVE-2025-60458.svg)
 
+- [https://github.com/ayjaytech/CVE-2025-60458](https://github.com/ayjaytech/CVE-2025-60458) : ![starts](https://img.shields.io/github/stars/ayjaytech/CVE-2025-60458.svg) ![forks](https://img.shields.io/github/forks/ayjaytech/CVE-2025-60458.svg)
+
 ## CVE-2025-60425
  Nagios Fusion v2024R1.2 and v2024R2 does not invalidate already existing session tokens when the two-factor authentication mechanism is enabled, allowing attackers to perform a session hijacking attack.
 

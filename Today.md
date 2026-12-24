@@ -19,6 +19,10 @@
 
 - [https://github.com/SpiralBL0CK/CVE-2025-48815](https://github.com/SpiralBL0CK/CVE-2025-48815) : ![starts](https://img.shields.io/github/stars/SpiralBL0CK/CVE-2025-48815.svg) ![forks](https://img.shields.io/github/forks/SpiralBL0CK/CVE-2025-48815.svg)
 
+## CVE-2025-60458
+
+- [https://github.com/ayjaytech/CVE-2025-60458](https://github.com/ayjaytech/CVE-2025-60458) : ![starts](https://img.shields.io/github/stars/ayjaytech/CVE-2025-60458.svg) ![forks](https://img.shields.io/github/forks/ayjaytech/CVE-2025-60458.svg)
+
 ## CVE-2025-69599
 
 - [https://github.com/Var-Group-Iberia/CVE-2025-69599](https://github.com/Var-Group-Iberia/CVE-2025-69599) : ![starts](https://img.shields.io/github/stars/Var-Group-Iberia/CVE-2025-69599.svg) ![forks](https://img.shields.io/github/forks/Var-Group-Iberia/CVE-2025-69599.svg)
@@ -26,6 +30,10 @@
 ## CVE-2026-114015
 
 - [https://github.com/Reukix/mitmhub](https://github.com/Reukix/mitmhub) : ![starts](https://img.shields.io/github/stars/Reukix/mitmhub.svg) ![forks](https://img.shields.io/github/forks/Reukix/mitmhub.svg)
+
+## CVE-2026-138269
+
+- [https://github.com/DesignMaster-Solutions/whmcs-audit-queries](https://github.com/DesignMaster-Solutions/whmcs-audit-queries) : ![starts](https://img.shields.io/github/stars/DesignMaster-Solutions/whmcs-audit-queries.svg) ![forks](https://img.shields.io/github/forks/DesignMaster-Solutions/whmcs-audit-queries.svg)
 
 ## CVE-2026-138429
 > A weakness has been identified in sosedoff pgweb up to 0.17.0. Impacted is the function RunQuery of the file pkg/api/routes.go of the component API. Executing a manipulation of the argument Query can lead to missing authentication. The attack can be launched remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.
@@ -45,9 +53,17 @@
 
 - [https://github.com/googlesky/CVE-2026-155832](https://github.com/googlesky/CVE-2026-155832) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-155832.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-155832.svg)
 
+## CVE-2026-159159
+
+- [https://github.com/googlesky/CVE-2026-159159](https://github.com/googlesky/CVE-2026-159159) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-159159.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-159159.svg)
+
 ## CVE-2026-18389
 
 - [https://github.com/aastikgakhar/CVE-2026-18389](https://github.com/aastikgakhar/CVE-2026-18389) : ![starts](https://img.shields.io/github/stars/aastikgakhar/CVE-2026-18389.svg) ![forks](https://img.shields.io/github/forks/aastikgakhar/CVE-2026-18389.svg)
+
+## CVE-2026-40579
+
+- [https://github.com/zebbernCVE/CVE-2026-40579](https://github.com/zebbernCVE/CVE-2026-40579) : ![starts](https://img.shields.io/github/stars/zebbernCVE/CVE-2026-40579.svg) ![forks](https://img.shields.io/github/forks/zebbernCVE/CVE-2026-40579.svg)
 
 ## CVE-2026-67467
 

@@ -18,6 +18,10 @@
 
 - [https://github.com/SangSenimanWartefak/CVE-2026-490949](https://github.com/SangSenimanWartefak/CVE-2026-490949) : ![starts](https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-490949.svg) ![forks](https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-490949.svg)
 
+## CVE-2026-159159
+
+- [https://github.com/googlesky/CVE-2026-159159](https://github.com/googlesky/CVE-2026-159159) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-159159.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-159159.svg)
+
 ## CVE-2026-158941
 
 - [https://github.com/D7EAD/CVE-2026-158941](https://github.com/D7EAD/CVE-2026-158941) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-158941.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-158941.svg)
@@ -267,22 +271,27 @@
 - [https://github.com/1337Skid/CVE-2026-150704](https://github.com/1337Skid/CVE-2026-150704) : ![starts](https://img.shields.io/github/stars/1337Skid/CVE-2026-150704.svg) ![forks](https://img.shields.io/github/forks/1337Skid/CVE-2026-150704.svg)
 
 ## CVE-2026-150683
+> Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS certificate holders to impersonate other users by supplying X-Incus-forwarded-* headers on forwarded cluster requests. Attackers can send requests targeting instances on another member with headers claiming local administrator identity, passing permission checks and gaining unrestricted cluster access.
 
 - [https://github.com/googlesky/CVE-2026-150683](https://github.com/googlesky/CVE-2026-150683) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-150683.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-150683.svg)
 
 ## CVE-2026-150678
+> Gitoxide gix before 0.91.0 contains a trust bypass vulnerability in ThreadSafeRepository::open_from_paths that keeps repository-local config at full trust after worktree-induced trust demotion. Attackers supplying a repository with a foreign or missing worktree can have filter drivers, core.sshCommand, or credential.helper honored, executing commands during checkout or filtering.
 
 - [https://github.com/hashgraph-online/gix-150678-trust-bypass](https://github.com/hashgraph-online/gix-150678-trust-bypass) : ![starts](https://img.shields.io/github/stars/hashgraph-online/gix-150678-trust-bypass.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/gix-150678-trust-bypass.svg)
 
 ## CVE-2026-150674
+> better-auth 1.3.7 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 contains an authentication bypass vulnerability in the emailOTP plugin that allows unauthenticated attackers to reset victims&#x27; passwords. Attackers controlling an accent-variant email address can request a reset via requestPasswordResetEmailOTP or forgetPasswordEmailOTP on accent-insensitive databases, receiving the victim&#x27;s OTP to take over the account.
 
 - [https://github.com/googlesky/CVE-2026-150674](https://github.com/googlesky/CVE-2026-150674) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-150674.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-150674.svg)
 
 ## CVE-2026-150649
+> Letta through 0.16.8 contains an insecure default configuration in compose.yaml that exposes the letta_db PostgreSQL superuser on port 5432 with default letta/letta credentials. Remote unauthenticated attackers can log in to read and modify every tenant&#x27;s agents, messages and secrets, and run OS commands via COPY FROM PROGRAM.
 
 - [https://github.com/hashgraph-online/letta-150649-default-database](https://github.com/hashgraph-online/letta-150649-default-database) : ![starts](https://img.shields.io/github/stars/hashgraph-online/letta-150649-default-database.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/letta-150649-default-database.svg)
 
 ## CVE-2026-150648
+> SGLang 0.5.9 through 1.0.0 with the Mori disaggregation backend contains a missing authentication vulnerability in MoriKVManager&#x27;s bootstrap worker, which accepts REGISTER and TRANSFER messages from any peer. Network-adjacent attackers can read the ZMQ socket address from the bootstrap /route endpoint and send uncapped registration frames to exhaust prefill memory or forge transfer entries.
 
 - [https://github.com/hashgraph-online/sglang-mori-150648](https://github.com/hashgraph-online/sglang-mori-150648) : ![starts](https://img.shields.io/github/stars/hashgraph-online/sglang-mori-150648.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/sglang-mori-150648.svg)
 
@@ -1977,6 +1986,10 @@ Header field.
 > A vulnerability was detected in ComputerUseAgent AutoCua up to 0.1.9. The affected element is the function _is_owner_chat of the file AutoCua/mac/remote_connection/telegram/service.py of the component Telegram Remote-Control Service. The manipulation results in improper authentication. It is possible to launch the attack remotely. Upgrading to version 0.2.0 is sufficient to fix this issue. The patch is identified as c3191faadf0922f0a446196a0f4aec6877431a6f. It is advisable to upgrade the affecte
 
 - [https://github.com/googlesky/CVE-2026-138286](https://github.com/googlesky/CVE-2026-138286) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-138286.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-138286.svg)
+
+## CVE-2026-138269
+
+- [https://github.com/DesignMaster-Solutions/whmcs-audit-queries](https://github.com/DesignMaster-Solutions/whmcs-audit-queries) : ![starts](https://img.shields.io/github/stars/DesignMaster-Solutions/whmcs-audit-queries.svg) ![forks](https://img.shields.io/github/forks/DesignMaster-Solutions/whmcs-audit-queries.svg)
 
 ## CVE-2026-138223
 > A security vulnerability has been detected in David-Crty Databasement up to 1.7.12. This impacts the function toast of the file app/Traits/Toast.php of the component Toast Notification Helper. The manipulation of the argument icon leads to improper neutralization of special elements used in a template engine. The attack can be initiated remotely. Upgrading to version 1.7.13 will fix this issue. The identifier of the patch is 713f71f5336663493e8c4dc07e7f3e96a291775b. The affected component should
@@ -27484,6 +27497,10 @@ The JIRA ticket:  https://issues.apache.org/jira/browse/CAMEL-23322  refers to t
  Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.
 
 - [https://github.com/edgecases-PurpleHax/cve-images](https://github.com/edgecases-PurpleHax/cve-images) : ![starts](https://img.shields.io/github/stars/edgecases-PurpleHax/cve-images.svg) ![forks](https://img.shields.io/github/forks/edgecases-PurpleHax/cve-images.svg)
+
+## CVE-2026-40579
+
+- [https://github.com/zebbernCVE/CVE-2026-40579](https://github.com/zebbernCVE/CVE-2026-40579) : ![starts](https://img.shields.io/github/stars/zebbernCVE/CVE-2026-40579.svg) ![forks](https://img.shields.io/github/forks/zebbernCVE/CVE-2026-40579.svg)
 
 ## CVE-2026-40564
  Files or Directories Accessible to External Parties, Server-Side Request Forgery (SSRF) vulnerability in Apache Flink Kubernetes Operator.

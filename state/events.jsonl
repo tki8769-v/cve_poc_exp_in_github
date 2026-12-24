@@ -18364,3 +18364,7 @@
 {"cve_id": "CVE-2026-138431", "ts": "2026-12-24T01:52:22Z", "type": "new_poc", "url": "https://github.com/QiLiLab/kodbox-unauthenticated-ssrf"}
 {"cve_id": "CVE-2025-20700", "ts": "2026-12-24T01:54:53Z", "type": "new_poc", "url": "https://github.com/srioo10/budcheck"}
 {"cve_id": "CVE-2025-69599", "ts": "2026-12-24T01:58:58Z", "type": "new_poc", "url": "https://github.com/Var-Group-Iberia/CVE-2025-69599"}
+{"cve_id": "CVE-2026-159159", "ts": "2026-12-24T02:12:32Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-159159"}
+{"cve_id": "CVE-2026-138269", "ts": "2026-12-24T02:12:54Z", "type": "new_poc", "url": "https://github.com/DesignMaster-Solutions/whmcs-audit-queries"}
+{"cve_id": "CVE-2026-40579", "ts": "2026-12-24T02:12:56Z", "type": "new_poc", "url": "https://github.com/zebbernCVE/CVE-2026-40579"}
+{"cve_id": "CVE-2025-60458", "ts": "2026-12-24T02:17:19Z", "type": "new_poc", "url": "https://github.com/ayjaytech/CVE-2025-60458"}
