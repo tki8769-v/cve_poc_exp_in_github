@@ -9388,6 +9388,10 @@ code in the context of the current process.
 
 - [https://github.com/kuangxiaotu/CVE-H3C-Report](https://github.com/kuangxiaotu/CVE-H3C-Report) : ![starts](https://img.shields.io/github/stars/kuangxiaotu/CVE-H3C-Report.svg) ![forks](https://img.shields.io/github/forks/kuangxiaotu/CVE-H3C-Report.svg)
 
+## CVE-2023-5139
+
+- [https://github.com/SpiralBL0CK/CVE-2023-5139](https://github.com/SpiralBL0CK/CVE-2023-5139) : ![starts](https://img.shields.io/github/stars/SpiralBL0CK/CVE-2023-5139.svg) ![forks](https://img.shields.io/github/forks/SpiralBL0CK/CVE-2023-5139.svg)
+
 ## CVE-2023-5129
  This CVE ID has been rejected or withdrawn by its CVE Numbering Authority. Duplicate of CVE-2023-4863.
 

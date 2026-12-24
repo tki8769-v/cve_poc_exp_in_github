@@ -691,6 +691,8 @@ availability.
 
 - [https://github.com/www-spam/CVE-2024-53900](https://github.com/www-spam/CVE-2024-53900) : ![starts](https://img.shields.io/github/stars/www-spam/CVE-2024-53900.svg) ![forks](https://img.shields.io/github/forks/www-spam/CVE-2024-53900.svg)
 
+- [https://github.com/Fr35aaa/CVE-2024-53900](https://github.com/Fr35aaa/CVE-2024-53900) : ![starts](https://img.shields.io/github/stars/Fr35aaa/CVE-2024-53900.svg) ![forks](https://img.shields.io/github/forks/Fr35aaa/CVE-2024-53900.svg)
+
 ## CVE-2024-53704
  An Improper Authentication vulnerability in the SSLVPN authentication mechanism allows a remote attacker to bypass authentication.
 

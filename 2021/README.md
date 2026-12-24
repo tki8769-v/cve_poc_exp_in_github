@@ -276,6 +276,10 @@
 
 - [https://github.com/dnr6419/CVE-2021-45416](https://github.com/dnr6419/CVE-2021-45416) : ![starts](https://img.shields.io/github/stars/dnr6419/CVE-2021-45416.svg) ![forks](https://img.shields.io/github/forks/dnr6419/CVE-2021-45416.svg)
 
+## CVE-2021-45346
+
+- [https://github.com/SpiralBL0CK/CVE-2021-45346](https://github.com/SpiralBL0CK/CVE-2021-45346) : ![starts](https://img.shields.io/github/stars/SpiralBL0CK/CVE-2021-45346.svg) ![forks](https://img.shields.io/github/forks/SpiralBL0CK/CVE-2021-45346.svg)
+
 ## CVE-2021-45232
  In Apache APISIX Dashboard before 2.10.1, the Manager API uses two frameworks and introduces framework `droplet` on the basis of framework `gin`, all APIs and authentication middleware are developed based on framework `droplet`, but some API directly use the interface of framework `gin` thus bypassing the authentication.
 
@@ -9244,6 +9248,8 @@ UPDATE August 10, 2021: Microsoft has completed the investigation and has releas
 - [https://github.com/jxfyouxiang/Redmi-note-7-root](https://github.com/jxfyouxiang/Redmi-note-7-root) : ![starts](https://img.shields.io/github/stars/jxfyouxiang/Redmi-note-7-root.svg) ![forks](https://img.shields.io/github/forks/jxfyouxiang/Redmi-note-7-root.svg)
 
 - [https://github.com/kaislate/lg-g7-thinq-root](https://github.com/kaislate/lg-g7-thinq-root) : ![starts](https://img.shields.io/github/stars/kaislate/lg-g7-thinq-root.svg) ![forks](https://img.shields.io/github/forks/kaislate/lg-g7-thinq-root.svg)
+
+- [https://github.com/HarcicYang/miwatch-baiji-rescue](https://github.com/HarcicYang/miwatch-baiji-rescue) : ![starts](https://img.shields.io/github/stars/HarcicYang/miwatch-baiji-rescue.svg) ![forks](https://img.shields.io/github/forks/HarcicYang/miwatch-baiji-rescue.svg)
 
 ## CVE-2021-1883
  This issue was addressed with improved checks. This issue is fixed in Security Update 2021-004 Mojave, iOS 14.5 and iPadOS 14.5, watchOS 7.4, Security Update 2021-003 Catalina, tvOS 14.5, macOS Big Sur 11.3. Processing maliciously crafted server messages may lead to heap corruption.

@@ -1001,6 +1001,8 @@
 
 - [https://github.com/yaikgz18/wp-file-manager-cve-2020-25213](https://github.com/yaikgz18/wp-file-manager-cve-2020-25213) : ![starts](https://img.shields.io/github/stars/yaikgz18/wp-file-manager-cve-2020-25213.svg) ![forks](https://img.shields.io/github/forks/yaikgz18/wp-file-manager-cve-2020-25213.svg)
 
+- [https://github.com/zen-studi/CVE-2020-25213-PoC](https://github.com/zen-studi/CVE-2020-25213-PoC) : ![starts](https://img.shields.io/github/stars/zen-studi/CVE-2020-25213-PoC.svg) ![forks](https://img.shields.io/github/forks/zen-studi/CVE-2020-25213-PoC.svg)
+
 ## CVE-2020-25200
  Pritunl 1.29.2145.25 allows attackers to enumerate valid VPN usernames via a series of /auth/session login attempts. Initially, the server will return error 401. However, if the username is valid, then after 20 login attempts, the server will start responding with error 400. Invalid usernames will receive error 401 indefinitely. Note: This has been disputed by the vendor as not a vulnerability. They argue that this is an intended design
 

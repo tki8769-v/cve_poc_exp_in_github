@@ -5736,3 +5736,10 @@
 {"cve_id": "CVE-2025-5781", "reason": "prefix_conflict_evidenced", "ts": "2026-12-24T13:00:35Z", "url": "https://github.com/shivammittal2403/cve-2025-57819-freepbx-range", "url_ids": ["CVE-2025-57819"]}
 {"cve_id": "CVE-2025-5781", "reason": "prefix_conflict_evidenced", "ts": "2026-12-24T13:00:35Z", "url": "https://github.com/Sucuri-Labs/CVE-2025-57819-ioc-check", "url_ids": ["CVE-2025-57819"]}
 {"cve_id": "CVE-2025-6018", "reason": "prefix_conflict_evidenced", "ts": "2026-12-24T13:21:06Z", "url": "https://github.com/m4sh-wacker/CVE-2025-60188-Atarim-Plugin-Exploit", "url_ids": ["CVE-2025-60188"]}
+{"cve_id": "CVE-2026-1434", "reason": "prefix_conflict_evidenced", "ts": "2026-12-24T19:41:54Z", "url": "https://github.com/xplicit-dev/CVE-2026-143466-UAR-Android", "url_ids": ["CVE-2026-143466"]}
+{"cve_id": "CVE-2026-1434", "reason": "prefix_conflict_evidenced", "ts": "2026-12-24T19:41:54Z", "url": "https://github.com/FuckYourAndroid/CVE-2026-143466", "url_ids": ["CVE-2026-143466"]}
+{"cve_id": "CVE-2026-1434", "reason": "prefix_conflict_evidenced", "ts": "2026-12-24T19:41:54Z", "url": "https://github.com/ylh440104/UAR-Android-CVE-2026-143466", "url_ids": ["CVE-2026-143466"]}
+{"cve_id": "CVE-2026-1434", "reason": "prefix_conflict_evidenced", "ts": "2026-12-24T19:41:54Z", "url": "https://github.com/AwesomeHyper/CVE-2026-143466", "url_ids": ["CVE-2026-143466"]}
+{"cve_id": "CVE-2026-1434", "reason": "prefix_conflict_evidenced", "ts": "2026-12-24T19:41:54Z", "url": "https://github.com/BeiChouA/UAR-Android-CVE-2026-143466", "url_ids": ["CVE-2026-143466"]}
+{"cve_id": "CVE-2026-1434", "reason": "prefix_conflict_evidenced", "ts": "2026-12-24T19:41:54Z", "url": "https://github.com/mingyu0401/CVE-2026-143466-6.12.81", "url_ids": ["CVE-2026-143466"]}
+{"cve_id": "CVE-2026-1434", "reason": "prefix_conflict_evidenced", "ts": "2026-12-24T19:41:54Z", "url": "https://github.com/wnstify/cve-2026-143466-addrform-block", "url_ids": ["CVE-2026-143466"]}

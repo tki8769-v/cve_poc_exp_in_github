@@ -188,6 +188,8 @@
 
 - [https://github.com/BrunoCoelho-dev/lab-samba-metasploitable2](https://github.com/BrunoCoelho-dev/lab-samba-metasploitable2) : ![starts](https://img.shields.io/github/stars/BrunoCoelho-dev/lab-samba-metasploitable2.svg) ![forks](https://img.shields.io/github/forks/BrunoCoelho-dev/lab-samba-metasploitable2.svg)
 
+- [https://github.com/titlir729-glitch/metasploitable2-samba-pentest](https://github.com/titlir729-glitch/metasploitable2-samba-pentest) : ![starts](https://img.shields.io/github/stars/titlir729-glitch/metasploitable2-samba-pentest.svg) ![forks](https://img.shields.io/github/forks/titlir729-glitch/metasploitable2-samba-pentest.svg)
+
 ## CVE-2007-1858
  The default SSL cipher configuration in Apache Tomcat 4.1.28 through 4.1.31, 5.0.0 through 5.0.30, and 5.5.0 through 5.5.17 uses certain insecure ciphers, including the anonymous cipher, which allows remote attackers to obtain sensitive information or have other, unspecified impacts.
 

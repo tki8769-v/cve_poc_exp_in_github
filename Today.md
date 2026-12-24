@@ -1,4 +1,8 @@
 # Update 2026-12-24
+## CVE-2007-2447
+
+- [https://github.com/titlir729-glitch/metasploitable2-samba-pentest](https://github.com/titlir729-glitch/metasploitable2-samba-pentest) : ![starts](https://img.shields.io/github/stars/titlir729-glitch/metasploitable2-samba-pentest.svg) ![forks](https://img.shields.io/github/forks/titlir729-glitch/metasploitable2-samba-pentest.svg)
+
 ## CVE-2017-10951
 
 - [https://github.com/SpiralBL0CK/CVE-2017-10951](https://github.com/SpiralBL0CK/CVE-2017-10951) : ![starts](https://img.shields.io/github/stars/SpiralBL0CK/CVE-2017-10951.svg) ![forks](https://img.shields.io/github/forks/SpiralBL0CK/CVE-2017-10951.svg)
@@ -7,6 +11,18 @@
 
 - [https://github.com/Ahm1t/cve-2019-11932-lab](https://github.com/Ahm1t/cve-2019-11932-lab) : ![starts](https://img.shields.io/github/stars/Ahm1t/cve-2019-11932-lab.svg) ![forks](https://img.shields.io/github/forks/Ahm1t/cve-2019-11932-lab.svg)
 
+## CVE-2020-25213
+
+- [https://github.com/zen-studi/CVE-2020-25213-PoC](https://github.com/zen-studi/CVE-2020-25213-PoC) : ![starts](https://img.shields.io/github/stars/zen-studi/CVE-2020-25213-PoC.svg) ![forks](https://img.shields.io/github/forks/zen-studi/CVE-2020-25213-PoC.svg)
+
+## CVE-2021-1905
+
+- [https://github.com/HarcicYang/miwatch-baiji-rescue](https://github.com/HarcicYang/miwatch-baiji-rescue) : ![starts](https://img.shields.io/github/stars/HarcicYang/miwatch-baiji-rescue.svg) ![forks](https://img.shields.io/github/forks/HarcicYang/miwatch-baiji-rescue.svg)
+
+## CVE-2021-45346
+
+- [https://github.com/SpiralBL0CK/CVE-2021-45346](https://github.com/SpiralBL0CK/CVE-2021-45346) : ![starts](https://img.shields.io/github/stars/SpiralBL0CK/CVE-2021-45346.svg) ![forks](https://img.shields.io/github/forks/SpiralBL0CK/CVE-2021-45346.svg)
+
 ## CVE-2023-2982
 
 - [https://github.com/wshinkle-archive/CVE-2023-2982](https://github.com/wshinkle-archive/CVE-2023-2982) : ![starts](https://img.shields.io/github/stars/wshinkle-archive/CVE-2023-2982.svg) ![forks](https://img.shields.io/github/forks/wshinkle-archive/CVE-2023-2982.svg)
@@ -14,6 +30,14 @@
 ## CVE-2023-32784
 
 - [https://github.com/KAIT07/keepass-dump-forensics](https://github.com/KAIT07/keepass-dump-forensics) : ![starts](https://img.shields.io/github/stars/KAIT07/keepass-dump-forensics.svg) ![forks](https://img.shields.io/github/forks/KAIT07/keepass-dump-forensics.svg)
+
+## CVE-2023-5139
+
+- [https://github.com/SpiralBL0CK/CVE-2023-5139](https://github.com/SpiralBL0CK/CVE-2023-5139) : ![starts](https://img.shields.io/github/stars/SpiralBL0CK/CVE-2023-5139.svg) ![forks](https://img.shields.io/github/forks/SpiralBL0CK/CVE-2023-5139.svg)
+
+## CVE-2024-53900
+
+- [https://github.com/Fr35aaa/CVE-2024-53900](https://github.com/Fr35aaa/CVE-2024-53900) : ![starts](https://img.shields.io/github/stars/Fr35aaa/CVE-2024-53900.svg) ![forks](https://img.shields.io/github/forks/Fr35aaa/CVE-2024-53900.svg)
 
 ## CVE-2025-20700
 
@@ -58,6 +82,12 @@ Panorama and Cloud NGFW are not impacted by these issues.
 
 - [https://github.com/AGame43/luci-app-mitmproxy](https://github.com/AGame43/luci-app-mitmproxy) : ![starts](https://img.shields.io/github/stars/AGame43/luci-app-mitmproxy.svg) ![forks](https://img.shields.io/github/forks/AGame43/luci-app-mitmproxy.svg)
 - [https://github.com/Reukix/mitmhub](https://github.com/Reukix/mitmhub) : ![starts](https://img.shields.io/github/stars/Reukix/mitmhub.svg) ![forks](https://img.shields.io/github/forks/Reukix/mitmhub.svg)
+
+## CVE-2026-126983
+> A **nonce reuse** flaw has been found in the smb2_signing_calc_signature() function in libcli/smb/smb2_signing.c of SMB3 signing in the **Samba** package. AES-128-GMAC builds its signature nonce from the SMB message id. Those ids are unique on one connection and start again when the session is bound to another connection, while the binding exchange stays on the existing session&#x27;s signing key. The server also signs the error reply to a session-setup request that carries an invalid signature, usin
+
+- [https://github.com/dinosn/CVE-2026-126983](https://github.com/dinosn/CVE-2026-126983) : ![starts](https://img.shields.io/github/stars/dinosn/CVE-2026-126983.svg) ![forks](https://img.shields.io/github/forks/dinosn/CVE-2026-126983.svg)
+- [https://github.com/hasan-Adibara/CVE-2026-126983-SAMBA](https://github.com/hasan-Adibara/CVE-2026-126983-SAMBA) : ![starts](https://img.shields.io/github/stars/hasan-Adibara/CVE-2026-126983-SAMBA.svg) ![forks](https://img.shields.io/github/forks/hasan-Adibara/CVE-2026-126983-SAMBA.svg)
 
 ## CVE-2026-129448
 > Deserialization of Untrusted Data in Apache Roller versions 4.0.0 through 6.1.4 allows an unauthenticated remote attacker to execute arbitrary code. The XML-RPC endpoint accepts vendor extension types and deserializes them before authenticating the requester.
@@ -122,6 +152,10 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 
 - [https://github.com/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717](https://github.com/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717) : ![starts](https://img.shields.io/github/stars/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717.svg) ![forks](https://img.shields.io/github/forks/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717.svg)
 
+## CVE-2026-146388
+
+- [https://github.com/Quaerendir/cve-2026-146388-146391-tuntap-audit](https://github.com/Quaerendir/cve-2026-146388-146391-tuntap-audit) : ![starts](https://img.shields.io/github/stars/Quaerendir/cve-2026-146388-146391-tuntap-audit.svg) ![forks](https://img.shields.io/github/forks/Quaerendir/cve-2026-146388-146391-tuntap-audit.svg)
+
 ## CVE-2026-153512
 
 - [https://github.com/7Ragnarok7/CVE-2026-153512](https://github.com/7Ragnarok7/CVE-2026-153512) : ![starts](https://img.shields.io/github/stars/7Ragnarok7/CVE-2026-153512.svg) ![forks](https://img.shields.io/github/forks/7Ragnarok7/CVE-2026-153512.svg)
@@ -136,11 +170,20 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 
 ## CVE-2026-155101
 
+- [https://github.com/Christbowel/CVE-2026-155101-POC](https://github.com/Christbowel/CVE-2026-155101-POC) : ![starts](https://img.shields.io/github/stars/Christbowel/CVE-2026-155101-POC.svg) ![forks](https://img.shields.io/github/forks/Christbowel/CVE-2026-155101-POC.svg)
 - [https://github.com/Dannners/CVE-2026-155101_POC](https://github.com/Dannners/CVE-2026-155101_POC) : ![starts](https://img.shields.io/github/stars/Dannners/CVE-2026-155101_POC.svg) ![forks](https://img.shields.io/github/forks/Dannners/CVE-2026-155101_POC.svg)
+
+## CVE-2026-155421
+
+- [https://github.com/TheMalwareGuardian/CVE-2026-155421](https://github.com/TheMalwareGuardian/CVE-2026-155421) : ![starts](https://img.shields.io/github/stars/TheMalwareGuardian/CVE-2026-155421.svg) ![forks](https://img.shields.io/github/forks/TheMalwareGuardian/CVE-2026-155421.svg)
 
 ## CVE-2026-155832
 
 - [https://github.com/googlesky/CVE-2026-155832](https://github.com/googlesky/CVE-2026-155832) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-155832.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-155832.svg)
+
+## CVE-2026-157425
+
+- [https://github.com/Quaerendir/cve-2026-157425-iscsi-target-audit](https://github.com/Quaerendir/cve-2026-157425-iscsi-target-audit) : ![starts](https://img.shields.io/github/stars/Quaerendir/cve-2026-157425-iscsi-target-audit.svg) ![forks](https://img.shields.io/github/forks/Quaerendir/cve-2026-157425-iscsi-target-audit.svg)
 
 ## CVE-2026-158826
 
@@ -150,9 +193,17 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 
 - [https://github.com/googlesky/CVE-2026-159159](https://github.com/googlesky/CVE-2026-159159) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-159159.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-159159.svg)
 
+## CVE-2026-159417
+
+- [https://github.com/googlesky/CVE-2026-159417](https://github.com/googlesky/CVE-2026-159417) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-159417.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-159417.svg)
+
 ## CVE-2026-18389
 
 - [https://github.com/aastikgakhar/CVE-2026-18389](https://github.com/aastikgakhar/CVE-2026-18389) : ![starts](https://img.shields.io/github/stars/aastikgakhar/CVE-2026-18389.svg) ![forks](https://img.shields.io/github/forks/aastikgakhar/CVE-2026-18389.svg)
+
+## CVE-2026-27946
+
+- [https://github.com/MhdAsfan/cve-hall-of-fame](https://github.com/MhdAsfan/cve-hall-of-fame) : ![starts](https://img.shields.io/github/stars/MhdAsfan/cve-hall-of-fame.svg) ![forks](https://img.shields.io/github/forks/MhdAsfan/cve-hall-of-fame.svg)
 
 ## CVE-2026-31431
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -168,6 +219,7 @@ all the complexity added for in-place operation and just copy the
 AD directly.
 
 - [https://github.com/1m1ssher/copy-fail-python](https://github.com/1m1ssher/copy-fail-python) : ![starts](https://img.shields.io/github/stars/1m1ssher/copy-fail-python.svg) ![forks](https://img.shields.io/github/forks/1m1ssher/copy-fail-python.svg)
+- [https://github.com/yora1928/afalg-pagecache-write-CVE-2026-31431](https://github.com/yora1928/afalg-pagecache-write-CVE-2026-31431) : ![starts](https://img.shields.io/github/stars/yora1928/afalg-pagecache-write-CVE-2026-31431.svg) ![forks](https://img.shields.io/github/forks/yora1928/afalg-pagecache-write-CVE-2026-31431.svg)
 
 ## CVE-2026-35628
 
@@ -211,6 +263,7 @@ problems:
 - [https://github.com/466pdx/JEF-Nova7-Exploit](https://github.com/466pdx/JEF-Nova7-Exploit) : ![starts](https://img.shields.io/github/stars/466pdx/JEF-Nova7-Exploit.svg) ![forks](https://img.shields.io/github/forks/466pdx/JEF-Nova7-Exploit.svg)
 - [https://github.com/KippCodes/s10-ghostlock](https://github.com/KippCodes/s10-ghostlock) : ![starts](https://img.shields.io/github/stars/KippCodes/s10-ghostlock.svg) ![forks](https://img.shields.io/github/forks/KippCodes/s10-ghostlock.svg)
 - [https://github.com/PRTS168/nubia-Z40Pro-toolbox](https://github.com/PRTS168/nubia-Z40Pro-toolbox) : ![starts](https://img.shields.io/github/stars/PRTS168/nubia-Z40Pro-toolbox.svg) ![forks](https://img.shields.io/github/forks/PRTS168/nubia-Z40Pro-toolbox.svg)
+- [https://github.com/ddrfj5696/mi10-jailbreak-umi](https://github.com/ddrfj5696/mi10-jailbreak-umi) : ![starts](https://img.shields.io/github/stars/ddrfj5696/mi10-jailbreak-umi.svg) ![forks](https://img.shields.io/github/forks/ddrfj5696/mi10-jailbreak-umi.svg)
 
 ## CVE-2026-52910
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -229,6 +282,38 @@ multiple stages while cBPF prog is freed immediately by
 
 - [https://github.com/FuckYourAndroid/CVE-2026-52910](https://github.com/FuckYourAndroid/CVE-2026-52910) : ![starts](https://img.shields.io/github/stars/FuckYourAndroid/CVE-2026-52910.svg) ![forks](https://img.shields.io/github/forks/FuckYourAndroid/CVE-2026-52910.svg)
 
+## CVE-2026-53361
+> In the Linux kernel, the following vulnerability has been resolved:
+
+af_unix: Set gc_in_progress to true in unix_gc().
+
+Igor Ushakov reported that unix_gc() could run with gc_in_progress
+being false if the work is scheduled while running:
+
+  Thread 1         Thread 2                     Thread 3
+  --------         --------                     --------
+                   unix_schedule_gc()           unix_schedule_gc()
+                   `- if (!gc_in_progress)      `- if (!gc_in_progress)
+       
+
+- [https://github.com/AwesomeHyper/CVE-2026-53361](https://github.com/AwesomeHyper/CVE-2026-53361) : ![starts](https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-53361.svg) ![forks](https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-53361.svg)
+
+## CVE-2026-5432
+> The Honeywell Experion PKS contains an out-of-bounds read. An
+attacker could potentially exploit this vulnerability by manipulating the data input, leading to system crash. 
+
+
+
+
+Honeywell recommends updating to the most recent version of 
+
+Honeywell Experion PKS.
+
+
+The affected Experion PKS products are C300 PCNT05, CN100, C300H, C300PM, EIM, UOC, EHPMX, UEA, and UVA.  The Experion PKS versions affected are from 520.2 through 520.2 TCU7 and from 530 through 530 TCU1.
+
+- [https://github.com/George0Papasotiriou/CVE-2026-5432-GraphQL-Batching-Alias-Confusion-SQL-Injection](https://github.com/George0Papasotiriou/CVE-2026-5432-GraphQL-Batching-Alias-Confusion-SQL-Injection) : ![starts](https://img.shields.io/github/stars/George0Papasotiriou/CVE-2026-5432-GraphQL-Batching-Alias-Confusion-SQL-Injection.svg) ![forks](https://img.shields.io/github/forks/George0Papasotiriou/CVE-2026-5432-GraphQL-Batching-Alias-Confusion-SQL-Injection.svg)
+
 ## CVE-2026-67467
 
 - [https://github.com/Dannners/CVE-2026-67467_POC](https://github.com/Dannners/CVE-2026-67467_POC) : ![starts](https://img.shields.io/github/stars/Dannners/CVE-2026-67467_POC.svg) ![forks](https://img.shields.io/github/forks/Dannners/CVE-2026-67467_POC.svg)
@@ -245,6 +330,22 @@ multiple stages while cBPF prog is freed immediately by
 This issue affects RUT: from 7.22 through 7.24.2; RUTX: from 7.22 through 7.24.2; RUTM: from 7.22 through 7.24.2; RUT
 
 - [https://github.com/Christbowel/CVE-2026-82104-POC](https://github.com/Christbowel/CVE-2026-82104-POC) : ![starts](https://img.shields.io/github/stars/Christbowel/CVE-2026-82104-POC.svg) ![forks](https://img.shields.io/github/forks/Christbowel/CVE-2026-82104-POC.svg)
+
+## CVE-2026-89791
+> In the Linux kernel, the following vulnerability has been resolved:
+
+perf: Fix use-after-free when perf mmap() revival races with the last munmap()
+
+perf_mmap_close() drops rb-&gt;mmap_count *without* holding
+event-&gt;mmap_mutex (the refcount_dec_and_test() right before the
+refcount_dec_and_mutex_lock() of event-&gt;mmap_count). A concurrent
+perf_mmap_rb() can slot its entire &quot;revival&quot; path into that window
+(perf_mmap holds event-&gt;mmap_mutex for its whole duration, including
+rb_alloc):
+
+  munmap side (p
+
+- [https://github.com/FuckYourAndroid/CVE-2026-89791](https://github.com/FuckYourAndroid/CVE-2026-89791) : ![starts](https://img.shields.io/github/stars/FuckYourAndroid/CVE-2026-89791.svg) ![forks](https://img.shields.io/github/forks/FuckYourAndroid/CVE-2026-89791.svg)
 
 ## CVE-2026-99491
 > In the Linux kernel, the following vulnerability has been resolved:
