@@ -6107,6 +6107,10 @@ Impact: Successful exploitation of this vulnerability may affect availability.
 
 - [https://github.com/wiseep/CVE-2025-48827](https://github.com/wiseep/CVE-2025-48827) : ![starts](https://img.shields.io/github/stars/wiseep/CVE-2025-48827.svg) ![forks](https://img.shields.io/github/forks/wiseep/CVE-2025-48827.svg)
 
+## CVE-2025-48815
+
+- [https://github.com/SpiralBL0CK/CVE-2025-48815](https://github.com/SpiralBL0CK/CVE-2025-48815) : ![starts](https://img.shields.io/github/stars/SpiralBL0CK/CVE-2025-48815.svg) ![forks](https://img.shields.io/github/forks/SpiralBL0CK/CVE-2025-48815.svg)
+
 ## CVE-2025-48804
  Acceptance of extraneous untrusted data with trusted data in Windows BitLocker allows an unauthorized attacker to bypass a security feature with a physical attack.
 
@@ -6617,6 +6621,10 @@ Users are recommended to upgrade to version 11.0.7, 10.1.41 or 9.0.105, which fi
  Apache Commons Text versions prior to 1.10.0 included interpolation features that could be abused when applications passed untrusted input into the text-substitution API. Because some interpolators could trigger actions like executing commands or accessing external resources, an attacker could potentially achieve remote code execution. This vulnerability has been fully addressed in FileMaker Server 22.0.4.
 
 - [https://github.com/soliantconsulting/CVE-2025-46295-fix-fms](https://github.com/soliantconsulting/CVE-2025-46295-fix-fms) : ![starts](https://img.shields.io/github/stars/soliantconsulting/CVE-2025-46295-fix-fms.svg) ![forks](https://img.shields.io/github/forks/soliantconsulting/CVE-2025-46295-fix-fms.svg)
+
+## CVE-2025-46279
+
+- [https://github.com/SpiralBL0CK/CVE-2025-46279](https://github.com/SpiralBL0CK/CVE-2025-46279) : ![starts](https://img.shields.io/github/stars/SpiralBL0CK/CVE-2025-46279.svg) ![forks](https://img.shields.io/github/forks/SpiralBL0CK/CVE-2025-46279.svg)
 
 ## CVE-2025-46271
  UNI-NMS-Lite is vulnerable to a command injection attack that could 
@@ -10007,6 +10015,10 @@ This vulnerability affects Windows users of `path.join` API.
 - [https://github.com/absholi7ly/CVE-2025-27210_NodeJS_Path_Traversal_Exploit](https://github.com/absholi7ly/CVE-2025-27210_NodeJS_Path_Traversal_Exploit) : ![starts](https://img.shields.io/github/stars/absholi7ly/CVE-2025-27210_NodeJS_Path_Traversal_Exploit.svg) ![forks](https://img.shields.io/github/forks/absholi7ly/CVE-2025-27210_NodeJS_Path_Traversal_Exploit.svg)
 
 - [https://github.com/mindeddu/Vulnerable-CVE-2025-27210](https://github.com/mindeddu/Vulnerable-CVE-2025-27210) : ![starts](https://img.shields.io/github/stars/mindeddu/Vulnerable-CVE-2025-27210.svg) ![forks](https://img.shields.io/github/forks/mindeddu/Vulnerable-CVE-2025-27210.svg)
+
+## CVE-2025-27209
+
+- [https://github.com/SpiralBL0CK/CVE-2025-27209](https://github.com/SpiralBL0CK/CVE-2025-27209) : ![starts](https://img.shields.io/github/stars/SpiralBL0CK/CVE-2025-27209.svg) ![forks](https://img.shields.io/github/forks/SpiralBL0CK/CVE-2025-27209.svg)
 
 ## CVE-2025-27152
  axios is a promise based HTTP client for the browser and node.js. The issue occurs when passing absolute URLs rather than protocol-relative URLs to axios. Even if ⁠baseURL is set, axios sends the request to the specified absolute URL, potentially causing SSRF and credential leakage. This issue impacts both server-side and client-side usage of axios. This issue is fixed in 1.8.2.

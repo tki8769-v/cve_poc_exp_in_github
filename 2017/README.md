@@ -1444,6 +1444,10 @@
 
 - [https://github.com/afbase/CVE-2017-10952](https://github.com/afbase/CVE-2017-10952) : ![starts](https://img.shields.io/github/stars/afbase/CVE-2017-10952.svg) ![forks](https://img.shields.io/github/forks/afbase/CVE-2017-10952.svg)
 
+## CVE-2017-10951
+
+- [https://github.com/SpiralBL0CK/CVE-2017-10951](https://github.com/SpiralBL0CK/CVE-2017-10951) : ![starts](https://img.shields.io/github/stars/SpiralBL0CK/CVE-2017-10951.svg) ![forks](https://img.shields.io/github/forks/SpiralBL0CK/CVE-2017-10951.svg)
+
 ## CVE-2017-10910
  MQTT.js 2.x.x prior to 2.15.0 issue in handling PUBLISH tickets may lead to an attacker causing a denial-of-service condition.
 

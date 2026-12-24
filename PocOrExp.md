@@ -125,6 +125,10 @@
 
 - [https://github.com/googlesky/CVE-2026-155908](https://github.com/googlesky/CVE-2026-155908) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-155908.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-155908.svg)
 
+## CVE-2026-155832
+
+- [https://github.com/googlesky/CVE-2026-155832](https://github.com/googlesky/CVE-2026-155832) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-155832.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-155832.svg)
+
 ## CVE-2026-155645
 
 - [https://github.com/googlesky/CVE-2026-155645](https://github.com/googlesky/CVE-2026-155645) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-155645.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-155645.svg)
@@ -140,6 +144,10 @@
 ## CVE-2026-155121
 
 - [https://github.com/dinosn/CVE-2026-155121](https://github.com/dinosn/CVE-2026-155121) : ![starts](https://img.shields.io/github/stars/dinosn/CVE-2026-155121.svg) ![forks](https://img.shields.io/github/forks/dinosn/CVE-2026-155121.svg)
+
+## CVE-2026-155101
+
+- [https://github.com/Dannners/CVE-2026-155101_POC](https://github.com/Dannners/CVE-2026-155101_POC) : ![starts](https://img.shields.io/github/stars/Dannners/CVE-2026-155101_POC.svg) ![forks](https://img.shields.io/github/forks/Dannners/CVE-2026-155101_POC.svg)
 
 ## CVE-2026-154878
 
@@ -7946,6 +7954,8 @@ Security Update for ASUS Control Center Express Agent  &#x27; section on the A
 - [https://github.com/Officeyutong/cve-2026-114015-fix](https://github.com/Officeyutong/cve-2026-114015-fix) : ![starts](https://img.shields.io/github/stars/Officeyutong/cve-2026-114015-fix.svg) ![forks](https://img.shields.io/github/forks/Officeyutong/cve-2026-114015-fix.svg)
 
 - [https://github.com/Victor-Tau/cve-2026-114015-x-app-report](https://github.com/Victor-Tau/cve-2026-114015-x-app-report) : ![starts](https://img.shields.io/github/stars/Victor-Tau/cve-2026-114015-x-app-report.svg) ![forks](https://img.shields.io/github/forks/Victor-Tau/cve-2026-114015-x-app-report.svg)
+
+- [https://github.com/Reukix/mitmhub](https://github.com/Reukix/mitmhub) : ![starts](https://img.shields.io/github/stars/Reukix/mitmhub.svg) ![forks](https://img.shields.io/github/forks/Reukix/mitmhub.svg)
 
 ## CVE-2026-113929
 
@@ -18158,6 +18168,10 @@ removed.
 > FrontMCP is a TypeScript-first framework for the Model Context Protocol. Prior to 1.5.4, verifyTransparentToken() in libs/auth/src/jwks/jwks.service.ts decoded the unverified JWT iss claim and appended it to the allowed issuers passed to jwtVerify, making issuer validation accept any claim on a token signed by a configured JWKS key. session:verify in libs/sdk/src/auth/flows/session.verify.flow.ts accepted successful transparent-mode verification, and the transparent-mode flow did not validate JW
 
 - [https://github.com/hashgraph-online/frontmcp-67532-jwt-bypass](https://github.com/hashgraph-online/frontmcp-67532-jwt-bypass) : ![starts](https://img.shields.io/github/stars/hashgraph-online/frontmcp-67532-jwt-bypass.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/frontmcp-67532-jwt-bypass.svg)
+
+## CVE-2026-67467
+
+- [https://github.com/Dannners/CVE-2026-67467_POC](https://github.com/Dannners/CVE-2026-67467_POC) : ![starts](https://img.shields.io/github/stars/Dannners/CVE-2026-67467_POC.svg) ![forks](https://img.shields.io/github/forks/Dannners/CVE-2026-67467_POC.svg)
 
 ## CVE-2026-67429
 
@@ -46833,6 +46847,10 @@ Impact: Successful exploitation of this vulnerability may affect availability.
 
 - [https://github.com/wiseep/CVE-2025-48827](https://github.com/wiseep/CVE-2025-48827) : ![starts](https://img.shields.io/github/stars/wiseep/CVE-2025-48827.svg) ![forks](https://img.shields.io/github/forks/wiseep/CVE-2025-48827.svg)
 
+## CVE-2025-48815
+
+- [https://github.com/SpiralBL0CK/CVE-2025-48815](https://github.com/SpiralBL0CK/CVE-2025-48815) : ![starts](https://img.shields.io/github/stars/SpiralBL0CK/CVE-2025-48815.svg) ![forks](https://img.shields.io/github/forks/SpiralBL0CK/CVE-2025-48815.svg)
+
 ## CVE-2025-48804
  Acceptance of extraneous untrusted data with trusted data in Windows BitLocker allows an unauthorized attacker to bypass a security feature with a physical attack.
 
@@ -47343,6 +47361,10 @@ Users are recommended to upgrade to version 11.0.7, 10.1.41 or 9.0.105, which fi
  Apache Commons Text versions prior to 1.10.0 included interpolation features that could be abused when applications passed untrusted input into the text-substitution API. Because some interpolators could trigger actions like executing commands or accessing external resources, an attacker could potentially achieve remote code execution. This vulnerability has been fully addressed in FileMaker Server 22.0.4.
 
 - [https://github.com/soliantconsulting/CVE-2025-46295-fix-fms](https://github.com/soliantconsulting/CVE-2025-46295-fix-fms) : ![starts](https://img.shields.io/github/stars/soliantconsulting/CVE-2025-46295-fix-fms.svg) ![forks](https://img.shields.io/github/forks/soliantconsulting/CVE-2025-46295-fix-fms.svg)
+
+## CVE-2025-46279
+
+- [https://github.com/SpiralBL0CK/CVE-2025-46279](https://github.com/SpiralBL0CK/CVE-2025-46279) : ![starts](https://img.shields.io/github/stars/SpiralBL0CK/CVE-2025-46279.svg) ![forks](https://img.shields.io/github/forks/SpiralBL0CK/CVE-2025-46279.svg)
 
 ## CVE-2025-46271
  UNI-NMS-Lite is vulnerable to a command injection attack that could 
@@ -50733,6 +50755,10 @@ This vulnerability affects Windows users of `path.join` API.
 - [https://github.com/absholi7ly/CVE-2025-27210_NodeJS_Path_Traversal_Exploit](https://github.com/absholi7ly/CVE-2025-27210_NodeJS_Path_Traversal_Exploit) : ![starts](https://img.shields.io/github/stars/absholi7ly/CVE-2025-27210_NodeJS_Path_Traversal_Exploit.svg) ![forks](https://img.shields.io/github/forks/absholi7ly/CVE-2025-27210_NodeJS_Path_Traversal_Exploit.svg)
 
 - [https://github.com/mindeddu/Vulnerable-CVE-2025-27210](https://github.com/mindeddu/Vulnerable-CVE-2025-27210) : ![starts](https://img.shields.io/github/stars/mindeddu/Vulnerable-CVE-2025-27210.svg) ![forks](https://img.shields.io/github/forks/mindeddu/Vulnerable-CVE-2025-27210.svg)
+
+## CVE-2025-27209
+
+- [https://github.com/SpiralBL0CK/CVE-2025-27209](https://github.com/SpiralBL0CK/CVE-2025-27209) : ![starts](https://img.shields.io/github/stars/SpiralBL0CK/CVE-2025-27209.svg) ![forks](https://img.shields.io/github/forks/SpiralBL0CK/CVE-2025-27209.svg)
 
 ## CVE-2025-27152
  axios is a promise based HTTP client for the browser and node.js. The issue occurs when passing absolute URLs rather than protocol-relative URLs to axios. Even if ⁠baseURL is set, axios sends the request to the specified absolute URL, potentially causing SSRF and credential leakage. This issue impacts both server-side and client-side usage of axios. This issue is fixed in 1.8.2.
@@ -117537,6 +117563,10 @@ There is a vulnerability in 21.328.01.00.00 version of the E5573Cs-322. Remote a
  This vulnerability allows remote attackers to execute arbitrary code on vulnerable installations of Foxit Reader 8.2.0.2051. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the saveAs JavaScript function. The issue results from the lack of proper validation of user-supplied data, which can lead to writing arbitrary files into attacker controlled locations. An attacker can leverage this vulnerability to execute code under the context of the current process. Was ZDI-CAN-4518.
 
 - [https://github.com/afbase/CVE-2017-10952](https://github.com/afbase/CVE-2017-10952) : ![starts](https://img.shields.io/github/stars/afbase/CVE-2017-10952.svg) ![forks](https://img.shields.io/github/forks/afbase/CVE-2017-10952.svg)
+
+## CVE-2017-10951
+
+- [https://github.com/SpiralBL0CK/CVE-2017-10951](https://github.com/SpiralBL0CK/CVE-2017-10951) : ![starts](https://img.shields.io/github/stars/SpiralBL0CK/CVE-2017-10951.svg) ![forks](https://img.shields.io/github/forks/SpiralBL0CK/CVE-2017-10951.svg)
 
 ## CVE-2017-10910
  MQTT.js 2.x.x prior to 2.15.0 issue in handling PUBLISH tickets may lead to an attacker causing a denial-of-service condition.

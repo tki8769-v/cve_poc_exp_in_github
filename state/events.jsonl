@@ -18351,3 +18351,11 @@
 {"cve_id": "CVE-2026-110929", "ts": "2026-12-23T20:57:31Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-148920", "ts": "2026-12-23T21:14:36Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-93553", "ts": "2026-12-23T21:19:29Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-114015", "ts": "2026-12-24T01:32:44Z", "type": "new_poc", "url": "https://github.com/Reukix/mitmhub"}
+{"cve_id": "CVE-2025-27209", "ts": "2026-12-24T01:32:46Z", "type": "new_poc", "url": "https://github.com/SpiralBL0CK/CVE-2025-27209"}
+{"cve_id": "CVE-2026-155832", "ts": "2026-12-24T01:32:48Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-155832"}
+{"cve_id": "CVE-2025-48815", "ts": "2026-12-24T01:32:49Z", "type": "new_poc", "url": "https://github.com/SpiralBL0CK/CVE-2025-48815"}
+{"cve_id": "CVE-2026-155101", "ts": "2026-12-24T01:32:50Z", "type": "new_poc", "url": "https://github.com/Dannners/CVE-2026-155101_POC"}
+{"cve_id": "CVE-2017-10951", "ts": "2026-12-24T01:32:56Z", "type": "new_poc", "url": "https://github.com/SpiralBL0CK/CVE-2017-10951"}
+{"cve_id": "CVE-2025-46279", "ts": "2026-12-24T01:32:56Z", "type": "new_poc", "url": "https://github.com/SpiralBL0CK/CVE-2025-46279"}
+{"cve_id": "CVE-2026-67467", "ts": "2026-12-24T01:32:56Z", "type": "new_poc", "url": "https://github.com/Dannners/CVE-2026-67467_POC"}
