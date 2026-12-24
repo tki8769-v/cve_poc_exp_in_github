@@ -43,6 +43,13 @@
 
 - [https://github.com/Var-Group-Iberia/CVE-2025-69599](https://github.com/Var-Group-Iberia/CVE-2025-69599) : ![starts](https://img.shields.io/github/stars/Var-Group-Iberia/CVE-2025-69599.svg) ![forks](https://img.shields.io/github/forks/Var-Group-Iberia/CVE-2025-69599.svg)
 
+## CVE-2026-0257
+> Authentication bypass vulnerabilities in the GlobalProtect portal and gateway of Palo Alto Networks PAN-OS® software allows the attacker to bypass security restrictions and establish an unauthorized VPN connection.
+
+Panorama and Cloud NGFW are not impacted by these issues.
+
+- [https://github.com/Keller-EC/CVE-2026-0257](https://github.com/Keller-EC/CVE-2026-0257) : ![starts](https://img.shields.io/github/stars/Keller-EC/CVE-2026-0257.svg) ![forks](https://img.shields.io/github/forks/Keller-EC/CVE-2026-0257.svg)
+
 ## CVE-2026-114015
 
 - [https://github.com/AGame43/luci-app-mitmproxy](https://github.com/AGame43/luci-app-mitmproxy) : ![starts](https://img.shields.io/github/stars/AGame43/luci-app-mitmproxy.svg) ![forks](https://img.shields.io/github/forks/AGame43/luci-app-mitmproxy.svg)
@@ -198,6 +205,8 @@ problems:
   1) the rbtree dequeue happens without waiter::task::pi_l
 
 - [https://github.com/466pdx/JEF-Nova7-Exploit](https://github.com/466pdx/JEF-Nova7-Exploit) : ![starts](https://img.shields.io/github/stars/466pdx/JEF-Nova7-Exploit.svg) ![forks](https://img.shields.io/github/forks/466pdx/JEF-Nova7-Exploit.svg)
+- [https://github.com/KippCodes/s10-ghostlock](https://github.com/KippCodes/s10-ghostlock) : ![starts](https://img.shields.io/github/stars/KippCodes/s10-ghostlock.svg) ![forks](https://img.shields.io/github/forks/KippCodes/s10-ghostlock.svg)
+- [https://github.com/PRTS168/nubia-Z40Pro-toolbox](https://github.com/PRTS168/nubia-Z40Pro-toolbox) : ![starts](https://img.shields.io/github/stars/PRTS168/nubia-Z40Pro-toolbox.svg) ![forks](https://img.shields.io/github/forks/PRTS168/nubia-Z40Pro-toolbox.svg)
 
 ## CVE-2026-52910
 > In the Linux kernel, the following vulnerability has been resolved:

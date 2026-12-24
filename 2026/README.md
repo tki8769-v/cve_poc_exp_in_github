@@ -279,6 +279,7 @@
 - [https://github.com/fuckth3w0r1d/nfdump-memory-leak](https://github.com/fuckth3w0r1d/nfdump-memory-leak) : ![starts](https://img.shields.io/github/stars/fuckth3w0r1d/nfdump-memory-leak.svg) ![forks](https://img.shields.io/github/forks/fuckth3w0r1d/nfdump-memory-leak.svg)
 
 ## CVE-2026-150704
+> Gin through 1.12.0 contains an improper input validation vulnerability that allows unauthenticated remote attackers to bypass struct-tag validation because bsonBinding.BindBody in binding/bson.go skips validate(obj). Attackers can send request bodies with Content-Type application/bson to handlers using ShouldBind or Bind so the application accepts values violating binding tags like required or max.
 
 - [https://github.com/1337Skid/CVE-2026-150704](https://github.com/1337Skid/CVE-2026-150704) : ![starts](https://img.shields.io/github/stars/1337Skid/CVE-2026-150704.svg) ![forks](https://img.shields.io/github/forks/1337Skid/CVE-2026-150704.svg)
 
@@ -810,6 +811,9 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 - [https://github.com/googlesky/CVE-2026-145240](https://github.com/googlesky/CVE-2026-145240) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-145240.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-145240.svg)
 
 ## CVE-2026-144982
+> Improper certificate validation vulnerability in elixir-mint mint allows a network attacker to impersonate any host to a client whose trust store contains an end-entity certificate, and read and modify its traffic.
+
+Mint installs a default partial_chain handler that returns as the trusted anchor any certificate in the server&#x27;s chain whose public key matches a certificate in the trust store. When that certificate is the server&#x27;s own end-entity certificate, OTP validates an empty path from it and 
 
 - [https://github.com/hashgraph-online/mint-144982-cert-validation](https://github.com/hashgraph-online/mint-144982-cert-validation) : ![starts](https://img.shields.io/github/stars/hashgraph-online/mint-144982-cert-validation.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/mint-144982-cert-validation.svg)
 
@@ -25948,6 +25952,10 @@ remove_waiter() to cure those problems.
 
 - [https://github.com/466pdx/JEF-Nova7-Exploit](https://github.com/466pdx/JEF-Nova7-Exploit) : ![starts](https://img.shields.io/github/stars/466pdx/JEF-Nova7-Exploit.svg) ![forks](https://img.shields.io/github/forks/466pdx/JEF-Nova7-Exploit.svg)
 
+- [https://github.com/KippCodes/s10-ghostlock](https://github.com/KippCodes/s10-ghostlock) : ![starts](https://img.shields.io/github/stars/KippCodes/s10-ghostlock.svg) ![forks](https://img.shields.io/github/forks/KippCodes/s10-ghostlock.svg)
+
+- [https://github.com/PRTS168/nubia-Z40Pro-toolbox](https://github.com/PRTS168/nubia-Z40Pro-toolbox) : ![starts](https://img.shields.io/github/stars/PRTS168/nubia-Z40Pro-toolbox.svg) ![forks](https://img.shields.io/github/forks/PRTS168/nubia-Z40Pro-toolbox.svg)
+
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:
 
@@ -40668,6 +40676,8 @@ Panorama and Cloud NGFW are not impacted by these issues.
 - [https://github.com/ashrafzaryouh/CVE-2026-0257](https://github.com/ashrafzaryouh/CVE-2026-0257) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-0257.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-0257.svg)
 
 - [https://github.com/achrafzaryouh/CVE-2026-0257](https://github.com/achrafzaryouh/CVE-2026-0257) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-0257.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-0257.svg)
+
+- [https://github.com/Keller-EC/CVE-2026-0257](https://github.com/Keller-EC/CVE-2026-0257) : ![starts](https://img.shields.io/github/stars/Keller-EC/CVE-2026-0257.svg) ![forks](https://img.shields.io/github/forks/Keller-EC/CVE-2026-0257.svg)
 
 ## CVE-2026-0227
  A vulnerability in Palo Alto Networks PAN-OS software enables an unauthenticated attacker to cause a denial of service (DoS) to the firewall. Repeated attempts to trigger this issue results in the firewall entering into maintenance mode.

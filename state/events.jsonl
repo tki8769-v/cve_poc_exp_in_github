@@ -18389,3 +18389,6 @@
 {"cve_id": "CVE-2026-129448", "ts": "2026-12-24T12:35:07Z", "type": "new_poc", "url": "https://github.com/psikoma/CVE-2026-129448-RCE-apache-xmlrpc"}
 {"cve_id": "CVE-2023-2982", "ts": "2026-12-24T12:35:51Z", "type": "new_poc", "url": "https://github.com/wshinkle-archive/CVE-2023-2982"}
 {"cve_id": "CVE-2026-31431", "ts": "2026-12-24T12:41:14Z", "type": "new_poc", "url": "https://github.com/1m1ssher/copy-fail-python"}
+{"cve_id": "CVE-2026-0257", "ts": "2026-12-24T12:52:11Z", "type": "new_poc", "url": "https://github.com/Keller-EC/CVE-2026-0257"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-24T12:59:58Z", "type": "new_poc", "url": "https://github.com/KippCodes/s10-ghostlock"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-24T12:59:58Z", "type": "new_poc", "url": "https://github.com/PRTS168/nubia-Z40Pro-toolbox"}
