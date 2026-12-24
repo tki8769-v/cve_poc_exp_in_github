@@ -27,6 +27,10 @@
 
 - [https://github.com/D7EAD/CVE-2026-158941](https://github.com/D7EAD/CVE-2026-158941) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-158941.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-158941.svg)
 
+## CVE-2026-158826
+
+- [https://github.com/jennofrie/cve-2026-158826](https://github.com/jennofrie/cve-2026-158826) : ![starts](https://img.shields.io/github/stars/jennofrie/cve-2026-158826.svg) ![forks](https://img.shields.io/github/forks/jennofrie/cve-2026-158826.svg)
+
 ## CVE-2026-158813
 
 - [https://github.com/googlesky/CVE-2026-158813](https://github.com/googlesky/CVE-2026-158813) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-158813.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-158813.svg)
@@ -161,6 +165,10 @@
 
 - [https://github.com/ManoelVictorD/somente-leitura-mcp](https://github.com/ManoelVictorD/somente-leitura-mcp) : ![starts](https://img.shields.io/github/stars/ManoelVictorD/somente-leitura-mcp.svg) ![forks](https://img.shields.io/github/forks/ManoelVictorD/somente-leitura-mcp.svg)
 
+## CVE-2026-154740
+
+- [https://github.com/3j27/sqlite2shell](https://github.com/3j27/sqlite2shell) : ![starts](https://img.shields.io/github/stars/3j27/sqlite2shell.svg) ![forks](https://img.shields.io/github/forks/3j27/sqlite2shell.svg)
+
 ## CVE-2026-154719
 
 - [https://github.com/googlesky/CVE-2026-154719](https://github.com/googlesky/CVE-2026-154719) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-154719.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-154719.svg)
@@ -178,6 +186,10 @@
 ## CVE-2026-154161
 
 - [https://github.com/googlesky/CVE-2026-154161](https://github.com/googlesky/CVE-2026-154161) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-154161.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-154161.svg)
+
+## CVE-2026-153512
+
+- [https://github.com/7Ragnarok7/CVE-2026-153512](https://github.com/7Ragnarok7/CVE-2026-153512) : ![starts](https://img.shields.io/github/stars/7Ragnarok7/CVE-2026-153512.svg) ![forks](https://img.shields.io/github/forks/7Ragnarok7/CVE-2026-153512.svg)
 
 ## CVE-2026-152979
 
@@ -674,6 +686,8 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 
 - [https://github.com/Sable-Research/CVE-2026-145717](https://github.com/Sable-Research/CVE-2026-145717) : ![starts](https://img.shields.io/github/stars/Sable-Research/CVE-2026-145717.svg) ![forks](https://img.shields.io/github/forks/Sable-Research/CVE-2026-145717.svg)
 
+- [https://github.com/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717](https://github.com/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717) : ![starts](https://img.shields.io/github/stars/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717.svg) ![forks](https://img.shields.io/github/forks/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717.svg)
+
 ## CVE-2026-145705
 
 - [https://github.com/Ibonok/CVE-2026-145705-Poc](https://github.com/Ibonok/CVE-2026-145705-Poc) : ![starts](https://img.shields.io/github/stars/Ibonok/CVE-2026-145705-Poc.svg) ![forks](https://img.shields.io/github/forks/Ibonok/CVE-2026-145705-Poc.svg)
@@ -1023,6 +1037,8 @@ let&#x27;s disallow
 - [https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh](https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh) : ![starts](https://img.shields.io/github/stars/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh.svg) ![forks](https://img.shields.io/github/forks/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh.svg)
 
 - [https://github.com/aeroheaven/uar-elevate](https://github.com/aeroheaven/uar-elevate) : ![starts](https://img.shields.io/github/stars/aeroheaven/uar-elevate.svg) ![forks](https://img.shields.io/github/forks/aeroheaven/uar-elevate.svg)
+
+- [https://github.com/misavv/BingsuQuest3sRoot](https://github.com/misavv/BingsuQuest3sRoot) : ![starts](https://img.shields.io/github/stars/misavv/BingsuQuest3sRoot.svg) ![forks](https://img.shields.io/github/forks/misavv/BingsuQuest3sRoot.svg)
 
 ## CVE-2026-143152
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -1646,6 +1662,10 @@ For example, five AH tunnel st
 > The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin &amp; Cart Abandonment plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.1.17 This is due to the `[fboxNavigationMenu]` and `[firebox.navigationMenu]` shortcode handler, `Shortcodes::NavigationMenu()`, applying only `sanitize_text_field()` to the attacker-supplied `fallback_cb` attribute — which strips HTML tags but preserves bare WordPress funct
 
 - [https://github.com/Nxploited/CVE-2026-142640](https://github.com/Nxploited/CVE-2026-142640) : ![starts](https://img.shields.io/github/stars/Nxploited/CVE-2026-142640.svg) ![forks](https://img.shields.io/github/forks/Nxploited/CVE-2026-142640.svg)
+
+## CVE-2026-142621
+
+- [https://github.com/Christbowel/CVE-2026-142621-POC](https://github.com/Christbowel/CVE-2026-142621-POC) : ![starts](https://img.shields.io/github/stars/Christbowel/CVE-2026-142621-POC.svg) ![forks](https://img.shields.io/github/forks/Christbowel/CVE-2026-142621-POC.svg)
 
 ## CVE-2026-142612
 
@@ -4100,6 +4120,8 @@ This vulnerability is due to insufficient protections in the email headers parsi
 
 - [https://github.com/H7m0ng/asav-9202-mirror](https://github.com/H7m0ng/asav-9202-mirror) : ![starts](https://img.shields.io/github/stars/H7m0ng/asav-9202-mirror.svg) ![forks](https://img.shields.io/github/forks/H7m0ng/asav-9202-mirror.svg)
 
+- [https://github.com/abbishal/cve-2026-131524](https://github.com/abbishal/cve-2026-131524) : ![starts](https://img.shields.io/github/stars/abbishal/cve-2026-131524.svg) ![forks](https://img.shields.io/github/forks/abbishal/cve-2026-131524.svg)
+
 ## CVE-2026-130848
 > Dolibarr ERP CRM through 24.0.3 contains a code injection vulnerability in Website::importWebSite() that allows website editors without PHP permission to execute code by importing templates. Attackers can import a template zip whose javascript.js.php contains PHP code, which the public javascript.js.php endpoint includes, executing code as the web server user.
 
@@ -4356,6 +4378,8 @@ Users are recommended to upgrade to Apache Roller 6.1.6 or later, which disables
 - [https://github.com/cveForge/CVE-2026-129448](https://github.com/cveForge/CVE-2026-129448) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-129448.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-129448.svg)
 
 - [https://github.com/Jonathan1010/CVE-2026-129448](https://github.com/Jonathan1010/CVE-2026-129448) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-129448.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-129448.svg)
+
+- [https://github.com/psikoma/CVE-2026-129448-RCE-apache-xmlrpc](https://github.com/psikoma/CVE-2026-129448-RCE-apache-xmlrpc) : ![starts](https://img.shields.io/github/stars/psikoma/CVE-2026-129448-RCE-apache-xmlrpc.svg) ![forks](https://img.shields.io/github/forks/psikoma/CVE-2026-129448-RCE-apache-xmlrpc.svg)
 
 ## CVE-2026-129360
 > A weakness has been identified in Linux Foundation Magma up to 1.9.0. The impacted element is an unknown function of the file orc8r/cloud/go/services/obsidian/access/operator.go of the component Obsidian REST. Executing a manipulation of the argument X-Magma-Client-Cert-Serial can lead to authentication bypass by spoofing. The attack can be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way.
@@ -7980,6 +8004,8 @@ Security Update for ASUS Control Center Express Agent  &#x27; section on the A
 - [https://github.com/Victor-Tau/cve-2026-114015-x-app-report](https://github.com/Victor-Tau/cve-2026-114015-x-app-report) : ![starts](https://img.shields.io/github/stars/Victor-Tau/cve-2026-114015-x-app-report.svg) ![forks](https://img.shields.io/github/forks/Victor-Tau/cve-2026-114015-x-app-report.svg)
 
 - [https://github.com/Reukix/mitmhub](https://github.com/Reukix/mitmhub) : ![starts](https://img.shields.io/github/stars/Reukix/mitmhub.svg) ![forks](https://img.shields.io/github/forks/Reukix/mitmhub.svg)
+
+- [https://github.com/AGame43/luci-app-mitmproxy](https://github.com/AGame43/luci-app-mitmproxy) : ![starts](https://img.shields.io/github/stars/AGame43/luci-app-mitmproxy.svg) ![forks](https://img.shields.io/github/forks/AGame43/luci-app-mitmproxy.svg)
 
 ## CVE-2026-113929
 
@@ -12045,6 +12071,8 @@ dereferences the freed pointer, leading to a Use-Afte
 
 - [https://github.com/lyu323/x100spro-pd2324j-one-tap-root](https://github.com/lyu323/x100spro-pd2324j-one-tap-root) : ![starts](https://img.shields.io/github/stars/lyu323/x100spro-pd2324j-one-tap-root.svg) ![forks](https://img.shields.io/github/forks/lyu323/x100spro-pd2324j-one-tap-root.svg)
 
+- [https://github.com/RXHrxh520/honor-pad-ndlw09-root](https://github.com/RXHrxh520/honor-pad-ndlw09-root) : ![starts](https://img.shields.io/github/stars/RXHrxh520/honor-pad-ndlw09-root.svg) ![forks](https://img.shields.io/github/forks/RXHrxh520/honor-pad-ndlw09-root.svg)
+
 ## CVE-2026-99490
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -15663,6 +15691,15 @@ This issue affects GiveWP: from n/a through 4.16.7.1.
 This issue affects vSRM: from 14.08.1 before 14.08.3.
 
 - [https://github.com/cveForge/CVE-2026-82216](https://github.com/cveForge/CVE-2026-82216) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-82216.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-82216.svg)
+
+## CVE-2026-82104
+> In Teltonika Networks RUTOS devices running versions from 7.22 through 7.24.2 and TSWOS devices running versions 1.9 through 1.10, a vulnerability exists whereby an unauthenticated user can directly call LUA functions, bypassing validations that might be called under normal API requests. Due to those requests not following proper flows, this could lead to OS command execution.
+
+
+
+This issue affects RUT: from 7.22 through 7.24.2; RUTX: from 7.22 through 7.24.2; RUTM: from 7.22 through 7.24.2; RUT
+
+- [https://github.com/Christbowel/CVE-2026-82104-POC](https://github.com/Christbowel/CVE-2026-82104-POC) : ![starts](https://img.shields.io/github/stars/Christbowel/CVE-2026-82104-POC.svg) ![forks](https://img.shields.io/github/forks/Christbowel/CVE-2026-82104-POC.svg)
 
 ## CVE-2026-82090
  Pocket through 8.33.0.0 allows XSS because "Save to Pocket" injects external HTML into the DOM.  JavaScript code can alter the application state via native bridge methods.
@@ -22402,6 +22439,8 @@ R10: 0000000000000000 R11:
 
 - [https://github.com/seguridadentrerios/CVE-2026-52910](https://github.com/seguridadentrerios/CVE-2026-52910) : ![starts](https://img.shields.io/github/stars/seguridadentrerios/CVE-2026-52910.svg) ![forks](https://img.shields.io/github/forks/seguridadentrerios/CVE-2026-52910.svg)
 
+- [https://github.com/FuckYourAndroid/CVE-2026-52910](https://github.com/FuckYourAndroid/CVE-2026-52910) : ![starts](https://img.shields.io/github/stars/FuckYourAndroid/CVE-2026-52910.svg) ![forks](https://img.shields.io/github/forks/FuckYourAndroid/CVE-2026-52910.svg)
+
 ## CVE-2026-52887
  NocoBase is an AI-powered no-code/low-code platform for building business applications and enterprise solutions. Prior to 2.0.61, NocoBase @nocobase/plugin-notification-in-app-message exposed GET /api/myInAppChannels:list, where the filter[latestMsgReceiveTimestamp][$lt] value was inserted into a Sequelize.literal() template string without escaping or parameter binding, allowing a signed-up authenticated user to run stacked PostgreSQL statements and potentially execute commands with COPY ... TO PROGRAM. This vulnerability is fixed in 2.0.61.
 
@@ -25908,6 +25947,8 @@ remove_waiter() to cure those problems.
 
 - [https://github.com/ssaasec-eng/GhostLock-PD1950](https://github.com/ssaasec-eng/GhostLock-PD1950) : ![starts](https://img.shields.io/github/stars/ssaasec-eng/GhostLock-PD1950.svg) ![forks](https://img.shields.io/github/forks/ssaasec-eng/GhostLock-PD1950.svg)
 
+- [https://github.com/466pdx/JEF-Nova7-Exploit](https://github.com/466pdx/JEF-Nova7-Exploit) : ![starts](https://img.shields.io/github/stars/466pdx/JEF-Nova7-Exploit.svg) ![forks](https://img.shields.io/github/forks/466pdx/JEF-Nova7-Exploit.svg)
+
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:
 
@@ -26218,6 +26259,8 @@ destination-frag path or fall back to skb_cow_data().
 - [https://github.com/achrafzaryouh/CVE-2026-43284](https://github.com/achrafzaryouh/CVE-2026-43284) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-43284.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-43284.svg)
 
 - [https://github.com/fthomys/samsung-firmware-analyzer](https://github.com/fthomys/samsung-firmware-analyzer) : ![starts](https://img.shields.io/github/stars/fthomys/samsung-firmware-analyzer.svg) ![forks](https://img.shields.io/github/forks/fthomys/samsung-firmware-analyzer.svg)
+
+- [https://github.com/HarshalR8/dfroot-s21-ultra-snapdragon](https://github.com/HarshalR8/dfroot-s21-ultra-snapdragon) : ![starts](https://img.shields.io/github/stars/HarshalR8/dfroot-s21-ultra-snapdragon.svg) ![forks](https://img.shields.io/github/forks/HarshalR8/dfroot-s21-ultra-snapdragon.svg)
 
 ## CVE-2026-43074
  In the Linux kernel, the following vulnerability has been resolved:
@@ -28426,6 +28469,10 @@ Users are recommended to upgrade to version 4.20.0, which fixes the issue. If us
  Incorrect access control in the web management interface of T3 Technology CPE models T625Pro v1.0.07, T6825G v1.0.03, and T7281 v1.0.03 allows unauthorized attackers to enable the Telnet service via sending a crafted request to a vulnerable CGI component.
 
 - [https://github.com/PwnOnu/T3-Technology-CPE-Advisories](https://github.com/PwnOnu/T3-Technology-CPE-Advisories) : ![starts](https://img.shields.io/github/stars/PwnOnu/T3-Technology-CPE-Advisories.svg) ![forks](https://img.shields.io/github/forks/PwnOnu/T3-Technology-CPE-Advisories.svg)
+
+## CVE-2026-35628
+
+- [https://github.com/Halimovku/CVE-2026-35628-Demon-Atack](https://github.com/Halimovku/CVE-2026-35628-Demon-Atack) : ![starts](https://img.shields.io/github/stars/Halimovku/CVE-2026-35628-Demon-Atack.svg) ![forks](https://img.shields.io/github/forks/Halimovku/CVE-2026-35628-Demon-Atack.svg)
 
 ## CVE-2026-35616
  A improper access control vulnerability in Fortinet FortiClientEMS 7.4.5 through 7.4.6 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted requests.
@@ -30828,6 +30875,8 @@ AD directly.
 - [https://github.com/K3ysTr0K3R/CVE-2026-31431-EXPLOIT](https://github.com/K3ysTr0K3R/CVE-2026-31431-EXPLOIT) : ![starts](https://img.shields.io/github/stars/K3ysTr0K3R/CVE-2026-31431-EXPLOIT.svg) ![forks](https://img.shields.io/github/forks/K3ysTr0K3R/CVE-2026-31431-EXPLOIT.svg)
 
 - [https://github.com/timvmaudit-rgb/cve-2026-31431](https://github.com/timvmaudit-rgb/cve-2026-31431) : ![starts](https://img.shields.io/github/stars/timvmaudit-rgb/cve-2026-31431.svg) ![forks](https://img.shields.io/github/forks/timvmaudit-rgb/cve-2026-31431.svg)
+
+- [https://github.com/1m1ssher/copy-fail-python](https://github.com/1m1ssher/copy-fail-python) : ![starts](https://img.shields.io/github/stars/1m1ssher/copy-fail-python.svg) ![forks](https://img.shields.io/github/forks/1m1ssher/copy-fail-python.svg)
 
 ## CVE-2026-31429
  In the Linux kernel, the following vulnerability has been resolved:
@@ -36199,6 +36248,8 @@ lsass.exe, and terminate PPL-protected security processes.
 - [https://github.com/Jonathan1010/CVE-2026-15409](https://github.com/Jonathan1010/CVE-2026-15409) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-15409.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-15409.svg)
 
 - [https://github.com/achrafzaryouh/CVE-2026-15409](https://github.com/achrafzaryouh/CVE-2026-15409) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-15409.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-15409.svg)
+
+- [https://github.com/Keller-EC/CVE-2026-15409](https://github.com/Keller-EC/CVE-2026-15409) : ![starts](https://img.shields.io/github/stars/Keller-EC/CVE-2026-15409.svg) ![forks](https://img.shields.io/github/forks/Keller-EC/CVE-2026-15409.svg)
 
 ## CVE-2026-15347
 > The Easy Upload Files During Checkout plugin for WordPress is vulnerable to generic SQL Injection via the &#x27;eufdc&#x27; parameter in all versions up to and including 3.0.3 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. The vulnerability is exploi
@@ -49245,6 +49296,8 @@ This issue affects Command Center Innovation Release: 11.38.0 to 11.38.20. The v
 - [https://github.com/achrafzaryouh/CVE-2025-32463](https://github.com/achrafzaryouh/CVE-2025-32463) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2025-32463.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2025-32463.svg)
 
 - [https://github.com/jonathan-k05/CVE-2025-32463](https://github.com/jonathan-k05/CVE-2025-32463) : ![starts](https://img.shields.io/github/stars/jonathan-k05/CVE-2025-32463.svg) ![forks](https://img.shields.io/github/forks/jonathan-k05/CVE-2025-32463.svg)
+
+- [https://github.com/DeddCode31251/CVE-2025-32463-Sudo-Chroot-Privilege-Escalation.](https://github.com/DeddCode31251/CVE-2025-32463-Sudo-Chroot-Privilege-Escalation.) : ![starts](https://img.shields.io/github/stars/DeddCode31251/CVE-2025-32463-Sudo-Chroot-Privilege-Escalation..svg) ![forks](https://img.shields.io/github/forks/DeddCode31251/CVE-2025-32463-Sudo-Chroot-Privilege-Escalation..svg)
 
 ## CVE-2025-32462
  Sudo before 1.9.17p1, when used with a sudoers file that specifies a host that is neither the current host nor ALL, allows listed users to execute commands on unintended machines.
@@ -75338,6 +75391,8 @@ To prevent these attacks, users are recommended to upgrade to version 5.1.1 or a
 
 - [https://github.com/exploitcartel/network-memory-forensics-keepass-writeup](https://github.com/exploitcartel/network-memory-forensics-keepass-writeup) : ![starts](https://img.shields.io/github/stars/exploitcartel/network-memory-forensics-keepass-writeup.svg) ![forks](https://img.shields.io/github/forks/exploitcartel/network-memory-forensics-keepass-writeup.svg)
 
+- [https://github.com/KAIT07/keepass-dump-forensics](https://github.com/KAIT07/keepass-dump-forensics) : ![starts](https://img.shields.io/github/stars/KAIT07/keepass-dump-forensics.svg) ![forks](https://img.shields.io/github/forks/KAIT07/keepass-dump-forensics.svg)
+
 ## CVE-2023-32749
  Pydio Cells allows users by default to create so-called external users in order to share files with them. By modifying the HTTP request sent when creating such an external user, it is possible to assign the new user arbitrary roles. By assigning all roles to a newly created user, access to all cells and non-personal workspaces is granted.
 
@@ -80394,6 +80449,8 @@ This issue affects Lockcell: before 15.
 - [https://github.com/LoaiEsam37/CVE-2023-2982](https://github.com/LoaiEsam37/CVE-2023-2982) : ![starts](https://img.shields.io/github/stars/LoaiEsam37/CVE-2023-2982.svg) ![forks](https://img.shields.io/github/forks/LoaiEsam37/CVE-2023-2982.svg)
 
 - [https://github.com/wshinkle/CVE-2023-2982](https://github.com/wshinkle/CVE-2023-2982) : ![starts](https://img.shields.io/github/stars/wshinkle/CVE-2023-2982.svg) ![forks](https://img.shields.io/github/forks/wshinkle/CVE-2023-2982.svg)
+
+- [https://github.com/wshinkle-archive/CVE-2023-2982](https://github.com/wshinkle-archive/CVE-2023-2982) : ![starts](https://img.shields.io/github/stars/wshinkle-archive/CVE-2023-2982.svg) ![forks](https://img.shields.io/github/forks/wshinkle-archive/CVE-2023-2982.svg)
 
 ## CVE-2023-2951
  A vulnerability classified as critical has been found in code-projects Bus Dispatch and Information System 1.0. Affected is an unknown function of the file delete_bus.php. The manipulation of the argument busid leads to sql injection. It is possible to launch the attack remotely. The exploit has been disclosed to the public and may be used. The identifier of this vulnerability is VDB-230112.
@@ -108436,6 +108493,8 @@ use after free.
 - [https://github.com/starling021/CVE-2019-11932-SupportApp](https://github.com/starling021/CVE-2019-11932-SupportApp) : ![starts](https://img.shields.io/github/stars/starling021/CVE-2019-11932-SupportApp.svg) ![forks](https://img.shields.io/github/forks/starling021/CVE-2019-11932-SupportApp.svg)
 
 - [https://github.com/k3vinlusec/WhatsApp-Double-Free-Vulnerability_CVE-2019-11932](https://github.com/k3vinlusec/WhatsApp-Double-Free-Vulnerability_CVE-2019-11932) : ![starts](https://img.shields.io/github/stars/k3vinlusec/WhatsApp-Double-Free-Vulnerability_CVE-2019-11932.svg) ![forks](https://img.shields.io/github/forks/k3vinlusec/WhatsApp-Double-Free-Vulnerability_CVE-2019-11932.svg)
+
+- [https://github.com/Ahm1t/cve-2019-11932-lab](https://github.com/Ahm1t/cve-2019-11932-lab) : ![starts](https://img.shields.io/github/stars/Ahm1t/cve-2019-11932-lab.svg) ![forks](https://img.shields.io/github/forks/Ahm1t/cve-2019-11932-lab.svg)
 
 ## CVE-2019-11931
  A stack-based buffer overflow could be triggered in WhatsApp by sending a specially crafted MP4 file to a WhatsApp user. The issue was present in parsing the elementary stream metadata of an MP4 file and could result in a DoS or RCE. This affects Android versions prior to 2.19.274, iOS versions prior to 2.19.100, Enterprise Client versions prior to 2.25.3, Business for Android versions prior to 2.19.104 and Business for iOS versions prior to 2.19.100.

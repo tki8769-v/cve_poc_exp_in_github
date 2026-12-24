@@ -5711,3 +5711,6 @@
 {"cve_id": "CVE-2022-2296", "reason": "prefix_conflict_evidenced", "ts": "2026-12-24T02:20:19Z", "url": "https://github.com/Shakur1314/CVE-2022-22965-Spring4Shell-Security-Operations-Analysis", "url_ids": ["CVE-2022-22965"]}
 {"cve_id": "CVE-2026-1502", "reason": "prefix_conflict_evidenced", "ts": "2026-12-24T02:22:20Z", "url": "https://github.com/googlesky/CVE-2026-150239", "url_ids": ["CVE-2026-150239"]}
 {"cve_id": "CVE-2026-1502", "reason": "prefix_conflict_evidenced", "ts": "2026-12-24T02:22:20Z", "url": "https://github.com/begzaad/CVE-2026-150222-poc", "url_ids": ["CVE-2026-150222"]}
+{"cve_id": "CVE-2026-3925", "reason": "prefix_conflict_evidenced", "ts": "2026-12-24T12:35:54Z", "url": "https://github.com/yousif-IQ/CVE-2026-39259", "url_ids": ["CVE-2026-39259"]}
+{"cve_id": "CVE-2026-3925", "reason": "prefix_conflict_evidenced", "ts": "2026-12-24T12:35:54Z", "url": "https://github.com/timtimxs/CVE-2026-39253-Advisory", "url_ids": ["CVE-2026-39253"]}
+{"cve_id": "CVE-2018-1156", "reason": "prefix_conflict_evidenced", "ts": "2026-12-24T12:38:49Z", "url": "https://github.com/GeunSam2/CVE-2018-11564", "url_ids": ["CVE-2018-11564"]}
