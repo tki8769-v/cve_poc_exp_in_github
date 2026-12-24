@@ -156,6 +156,16 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 
 - [https://github.com/Quaerendir/cve-2026-146388-146391-tuntap-audit](https://github.com/Quaerendir/cve-2026-146388-146391-tuntap-audit) : ![starts](https://img.shields.io/github/stars/Quaerendir/cve-2026-146388-146391-tuntap-audit.svg) ![forks](https://img.shields.io/github/forks/Quaerendir/cve-2026-146388-146391-tuntap-audit.svg)
 
+## CVE-2026-150469
+> A weakness has been identified in modified eCommerce Shopsoftware up to 3.3.0. This impacts an unknown function of the file admin/countries.php of the component Countries Administrative Panel. This manipulation of the argument countries_name causes cross site scripting. The attack is possible to be carried out remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.
+
+- [https://github.com/domcabral9/modified-shop-3.3.0-stored-xss-admin-countries](https://github.com/domcabral9/modified-shop-3.3.0-stored-xss-admin-countries) : ![starts](https://img.shields.io/github/stars/domcabral9/modified-shop-3.3.0-stored-xss-admin-countries.svg) ![forks](https://img.shields.io/github/forks/domcabral9/modified-shop-3.3.0-stored-xss-admin-countries.svg)
+
+## CVE-2026-150471
+> A vulnerability was detected in modified eCommerce Shopsoftware up to 3.3.0. Affected by this vulnerability is an unknown functionality of the file admin/module_export.php of the component Admin Module Configuration. Performing a manipulation of the argument configuration results in sql injection. It is possible to initiate the attack remotely. The exploit is now public and may be used. The patch is named 0337f941e3db3d035f8d947d8bea86de80a75de3. To fix this issue, it is recommended to deploy a 
+
+- [https://github.com/domcabral9/modified-shop-3.3.0-sqli-admin-module-export](https://github.com/domcabral9/modified-shop-3.3.0-sqli-admin-module-export) : ![starts](https://img.shields.io/github/stars/domcabral9/modified-shop-3.3.0-sqli-admin-module-export.svg) ![forks](https://img.shields.io/github/forks/domcabral9/modified-shop-3.3.0-sqli-admin-module-export.svg)
+
 ## CVE-2026-153512
 
 - [https://github.com/7Ragnarok7/CVE-2026-153512](https://github.com/7Ragnarok7/CVE-2026-153512) : ![starts](https://img.shields.io/github/stars/7Ragnarok7/CVE-2026-153512.svg) ![forks](https://img.shields.io/github/forks/7Ragnarok7/CVE-2026-153512.svg)
@@ -321,6 +331,11 @@ The affected Experion PKS products are C300 PCNT05, CN100, C300H, C300PM, EIM, 
 ## CVE-2026-6952
 
 - [https://github.com/ggottes/zyxel_ex3501-t0_root](https://github.com/ggottes/zyxel_ex3501-t0_root) : ![starts](https://img.shields.io/github/stars/ggottes/zyxel_ex3501-t0_root.svg) ![forks](https://img.shields.io/github/forks/ggottes/zyxel_ex3501-t0_root.svg)
+
+## CVE-2026-77622
+> Sliver is a command and control framework. Prior to 1.7.6, an HTTP(S) listener using the PNG encoder accepts attacker-controlled PNG dimensions without an effective decoded-size or pixel limit in util/encoders/images.go, while the listener nonce space implemented in server/encoders/encoders.go is small enough to search remotely. An unauthenticated attacker who identifies a valid nonce can submit a highly compressed image to PNGEncoder.Decode, where it expands during png.Decode, exhausting server
+
+- [https://github.com/Squ1shification/PNGbomb](https://github.com/Squ1shification/PNGbomb) : ![starts](https://img.shields.io/github/stars/Squ1shification/PNGbomb.svg) ![forks](https://img.shields.io/github/forks/Squ1shification/PNGbomb.svg)
 
 ## CVE-2026-82104
 > In Teltonika Networks RUTOS devices running versions from 7.22 through 7.24.2 and TSWOS devices running versions 1.9 through 1.10, a vulnerability exists whereby an unauthenticated user can directly call LUA functions, bypassing validations that might be called under normal API requests. Due to those requests not following proper flows, this could lead to OS command execution.

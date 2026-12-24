@@ -5743,3 +5743,5 @@
 {"cve_id": "CVE-2026-1434", "reason": "prefix_conflict_evidenced", "ts": "2026-12-24T19:41:54Z", "url": "https://github.com/BeiChouA/UAR-Android-CVE-2026-143466", "url_ids": ["CVE-2026-143466"]}
 {"cve_id": "CVE-2026-1434", "reason": "prefix_conflict_evidenced", "ts": "2026-12-24T19:41:54Z", "url": "https://github.com/mingyu0401/CVE-2026-143466-6.12.81", "url_ids": ["CVE-2026-143466"]}
 {"cve_id": "CVE-2026-1434", "reason": "prefix_conflict_evidenced", "ts": "2026-12-24T19:41:54Z", "url": "https://github.com/wnstify/cve-2026-143466-addrform-block", "url_ids": ["CVE-2026-143466"]}
+{"cve_id": "CVE-2018-1259", "reason": "prefix_conflict_evidenced", "ts": "2026-12-24T19:54:36Z", "url": "https://github.com/alt3kx/CVE-2018-12597", "url_ids": ["CVE-2018-12597"]}
+{"cve_id": "CVE-2018-1259", "reason": "prefix_conflict_evidenced", "ts": "2026-12-24T19:54:36Z", "url": "https://github.com/alt3kx/CVE-2018-12598", "url_ids": ["CVE-2018-12598"]}

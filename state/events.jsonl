@@ -18413,3 +18413,4 @@
 {"cve_id": "CVE-2026-53361", "ts": "2026-12-24T19:37:21Z", "type": "new_poc", "url": "https://github.com/AwesomeHyper/CVE-2026-53361"}
 {"cve_id": "CVE-2026-5432", "ts": "2026-12-24T19:37:27Z", "type": "new_poc", "url": "https://github.com/George0Papasotiriou/CVE-2026-5432-GraphQL-Batching-Alias-Confusion-SQL-Injection"}
 {"cve_id": "CVE-2024-53900", "ts": "2026-12-24T19:37:36Z", "type": "new_poc", "url": "https://github.com/Fr35aaa/CVE-2024-53900"}
+{"cve_id": "CVE-2026-77622", "ts": "2026-12-24T19:59:42Z", "type": "new_poc", "url": "https://github.com/Squ1shification/PNGbomb"}

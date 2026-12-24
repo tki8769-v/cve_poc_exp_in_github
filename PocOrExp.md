@@ -340,6 +340,16 @@
 
 - [https://github.com/begzaad/CVE-2026-150504-poc](https://github.com/begzaad/CVE-2026-150504-poc) : ![starts](https://img.shields.io/github/stars/begzaad/CVE-2026-150504-poc.svg) ![forks](https://img.shields.io/github/forks/begzaad/CVE-2026-150504-poc.svg)
 
+## CVE-2026-150471
+> A vulnerability was detected in modified eCommerce Shopsoftware up to 3.3.0. Affected by this vulnerability is an unknown functionality of the file admin/module_export.php of the component Admin Module Configuration. Performing a manipulation of the argument configuration results in sql injection. It is possible to initiate the attack remotely. The exploit is now public and may be used. The patch is named 0337f941e3db3d035f8d947d8bea86de80a75de3. To fix this issue, it is recommended to deploy a 
+
+- [https://github.com/domcabral9/modified-shop-3.3.0-sqli-admin-module-export](https://github.com/domcabral9/modified-shop-3.3.0-sqli-admin-module-export) : ![starts](https://img.shields.io/github/stars/domcabral9/modified-shop-3.3.0-sqli-admin-module-export.svg) ![forks](https://img.shields.io/github/forks/domcabral9/modified-shop-3.3.0-sqli-admin-module-export.svg)
+
+## CVE-2026-150469
+> A weakness has been identified in modified eCommerce Shopsoftware up to 3.3.0. This impacts an unknown function of the file admin/countries.php of the component Countries Administrative Panel. This manipulation of the argument countries_name causes cross site scripting. The attack is possible to be carried out remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.
+
+- [https://github.com/domcabral9/modified-shop-3.3.0-stored-xss-admin-countries](https://github.com/domcabral9/modified-shop-3.3.0-stored-xss-admin-countries) : ![starts](https://img.shields.io/github/stars/domcabral9/modified-shop-3.3.0-stored-xss-admin-countries.svg) ![forks](https://img.shields.io/github/forks/domcabral9/modified-shop-3.3.0-stored-xss-admin-countries.svg)
+
 ## CVE-2026-150447
 > parse-nested-form-data from 1.0.0 before 1.1.0 contains an inefficient algorithmic complexity vulnerability in parseFormData that allows unauthenticated remote attackers to block the Node.js event loop. Attackers can submit a form field name with a large array index, forcing sparse array compaction via flat and splice to stall the server and deny service.
 
@@ -16532,6 +16542,8 @@ CVE-2025-32907 addressed memory amplification when a client repeated the same ra
 > Sliver is a command and control framework. Prior to 1.7.6, an HTTP(S) listener using the PNG encoder accepts attacker-controlled PNG dimensions without an effective decoded-size or pixel limit in util/encoders/images.go, while the listener nonce space implemented in server/encoders/encoders.go is small enough to search remotely. An unauthenticated attacker who identifies a valid nonce can submit a highly compressed image to PNGEncoder.Decode, where it expands during png.Decode, exhausting server
 
 - [https://github.com/Squ1shification/PNGboomer-CVE-2026-77622](https://github.com/Squ1shification/PNGboomer-CVE-2026-77622) : ![starts](https://img.shields.io/github/stars/Squ1shification/PNGboomer-CVE-2026-77622.svg) ![forks](https://img.shields.io/github/forks/Squ1shification/PNGboomer-CVE-2026-77622.svg)
+
+- [https://github.com/Squ1shification/PNGbomb](https://github.com/Squ1shification/PNGbomb) : ![starts](https://img.shields.io/github/stars/Squ1shification/PNGbomb.svg) ![forks](https://img.shields.io/github/forks/Squ1shification/PNGbomb.svg)
 
 ## CVE-2026-77557
  A malicious actor with access to the network could exploit an Improper Access Control vulnerability found in UniFi Protect AI Key to escalate privileges on the device.
