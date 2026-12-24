@@ -35,6 +35,10 @@
 
 - [https://github.com/SpiralBL0CK/CVE-2025-48815](https://github.com/SpiralBL0CK/CVE-2025-48815) : ![starts](https://img.shields.io/github/stars/SpiralBL0CK/CVE-2025-48815.svg) ![forks](https://img.shields.io/github/forks/SpiralBL0CK/CVE-2025-48815.svg)
 
+## CVE-2025-53770
+
+- [https://github.com/amirmohammadtaji/CS50-Cybersecurity-Final-Project](https://github.com/amirmohammadtaji/CS50-Cybersecurity-Final-Project) : ![starts](https://img.shields.io/github/stars/amirmohammadtaji/CS50-Cybersecurity-Final-Project.svg) ![forks](https://img.shields.io/github/forks/amirmohammadtaji/CS50-Cybersecurity-Final-Project.svg)
+
 ## CVE-2025-60458
 
 - [https://github.com/ayjaytech/CVE-2025-60458](https://github.com/ayjaytech/CVE-2025-60458) : ![starts](https://img.shields.io/github/stars/ayjaytech/CVE-2025-60458.svg) ![forks](https://img.shields.io/github/forks/ayjaytech/CVE-2025-60458.svg)
@@ -228,6 +232,10 @@ multiple stages while cBPF prog is freed immediately by
 ## CVE-2026-67467
 
 - [https://github.com/Dannners/CVE-2026-67467_POC](https://github.com/Dannners/CVE-2026-67467_POC) : ![starts](https://img.shields.io/github/stars/Dannners/CVE-2026-67467_POC.svg) ![forks](https://img.shields.io/github/forks/Dannners/CVE-2026-67467_POC.svg)
+
+## CVE-2026-6952
+
+- [https://github.com/ggottes/zyxel_ex3501-t0_root](https://github.com/ggottes/zyxel_ex3501-t0_root) : ![starts](https://img.shields.io/github/stars/ggottes/zyxel_ex3501-t0_root.svg) ![forks](https://img.shields.io/github/forks/ggottes/zyxel_ex3501-t0_root.svg)
 
 ## CVE-2026-82104
 > In Teltonika Networks RUTOS devices running versions from 7.22 through 7.24.2 and TSWOS devices running versions 1.9 through 1.10, a vulnerability exists whereby an unauthenticated user can directly call LUA functions, bypassing validations that might be called under normal API requests. Due to those requests not following proper flows, this could lead to OS command execution.

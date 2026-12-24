@@ -38213,6 +38213,8 @@ The bug may be exploitable by an unprivileged user to obtain superuser privilege
 
 - [https://github.com/stevejiang0509/zyxel-cve-2026-6952-model-scope](https://github.com/stevejiang0509/zyxel-cve-2026-6952-model-scope) : ![starts](https://img.shields.io/github/stars/stevejiang0509/zyxel-cve-2026-6952-model-scope.svg) ![forks](https://img.shields.io/github/forks/stevejiang0509/zyxel-cve-2026-6952-model-scope.svg)
 
+- [https://github.com/ggottes/zyxel_ex3501-t0_root](https://github.com/ggottes/zyxel_ex3501-t0_root) : ![starts](https://img.shields.io/github/stars/ggottes/zyxel_ex3501-t0_root.svg) ![forks](https://img.shields.io/github/forks/ggottes/zyxel_ex3501-t0_root.svg)
+
 ## CVE-2026-6951
 
 - [https://github.com/EQSTLab/CVE-2026-6951](https://github.com/EQSTLab/CVE-2026-6951) : ![starts](https://img.shields.io/github/stars/EQSTLab/CVE-2026-6951.svg) ![forks](https://img.shields.io/github/forks/EQSTLab/CVE-2026-6951.svg)
@@ -45963,6 +45965,8 @@ Microsoft is preparing and fully testing a comprehensive update to address this 
 - [https://github.com/thiconickid/sharepoint-zero-day-cs50-cybersecurity](https://github.com/thiconickid/sharepoint-zero-day-cs50-cybersecurity) : ![starts](https://img.shields.io/github/stars/thiconickid/sharepoint-zero-day-cs50-cybersecurity.svg) ![forks](https://img.shields.io/github/forks/thiconickid/sharepoint-zero-day-cs50-cybersecurity.svg)
 
 - [https://github.com/alinaclark672377250/CVE-2025-53770](https://github.com/alinaclark672377250/CVE-2025-53770) : ![starts](https://img.shields.io/github/stars/alinaclark672377250/CVE-2025-53770.svg) ![forks](https://img.shields.io/github/forks/alinaclark672377250/CVE-2025-53770.svg)
+
+- [https://github.com/amirmohammadtaji/CS50-Cybersecurity-Final-Project](https://github.com/amirmohammadtaji/CS50-Cybersecurity-Final-Project) : ![starts](https://img.shields.io/github/stars/amirmohammadtaji/CS50-Cybersecurity-Final-Project.svg) ![forks](https://img.shields.io/github/forks/amirmohammadtaji/CS50-Cybersecurity-Final-Project.svg)
 
 ## CVE-2025-53766
  Heap-based buffer overflow in Windows GDI+ allows an unauthorized attacker to execute code over a network.

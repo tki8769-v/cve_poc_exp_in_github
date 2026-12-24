@@ -18392,3 +18392,5 @@
 {"cve_id": "CVE-2026-0257", "ts": "2026-12-24T12:52:11Z", "type": "new_poc", "url": "https://github.com/Keller-EC/CVE-2026-0257"}
 {"cve_id": "CVE-2026-43499", "ts": "2026-12-24T12:59:58Z", "type": "new_poc", "url": "https://github.com/KippCodes/s10-ghostlock"}
 {"cve_id": "CVE-2026-43499", "ts": "2026-12-24T12:59:58Z", "type": "new_poc", "url": "https://github.com/PRTS168/nubia-Z40Pro-toolbox"}
+{"cve_id": "CVE-2026-6952", "ts": "2026-12-24T13:11:54Z", "type": "new_poc", "url": "https://github.com/ggottes/zyxel_ex3501-t0_root"}
+{"cve_id": "CVE-2025-53770", "ts": "2026-12-24T13:19:12Z", "type": "new_poc", "url": "https://github.com/amirmohammadtaji/CS50-Cybersecurity-Final-Project"}

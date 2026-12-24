@@ -5131,6 +5131,8 @@ Microsoft is preparing and fully testing a comprehensive update to address this 
 
 - [https://github.com/alinaclark672377250/CVE-2025-53770](https://github.com/alinaclark672377250/CVE-2025-53770) : ![starts](https://img.shields.io/github/stars/alinaclark672377250/CVE-2025-53770.svg) ![forks](https://img.shields.io/github/forks/alinaclark672377250/CVE-2025-53770.svg)
 
+- [https://github.com/amirmohammadtaji/CS50-Cybersecurity-Final-Project](https://github.com/amirmohammadtaji/CS50-Cybersecurity-Final-Project) : ![starts](https://img.shields.io/github/stars/amirmohammadtaji/CS50-Cybersecurity-Final-Project.svg) ![forks](https://img.shields.io/github/forks/amirmohammadtaji/CS50-Cybersecurity-Final-Project.svg)
+
 ## CVE-2025-53766
  Heap-based buffer overflow in Windows GDI+ allows an unauthorized attacker to execute code over a network.
 

@@ -5735,3 +5735,4 @@
 {"cve_id": "CVE-2025-5781", "reason": "prefix_conflict_evidenced", "ts": "2026-12-24T13:00:35Z", "url": "https://github.com/SamWang8891/CVE-2025-57819-poc", "url_ids": ["CVE-2025-57819"]}
 {"cve_id": "CVE-2025-5781", "reason": "prefix_conflict_evidenced", "ts": "2026-12-24T13:00:35Z", "url": "https://github.com/shivammittal2403/cve-2025-57819-freepbx-range", "url_ids": ["CVE-2025-57819"]}
 {"cve_id": "CVE-2025-5781", "reason": "prefix_conflict_evidenced", "ts": "2026-12-24T13:00:35Z", "url": "https://github.com/Sucuri-Labs/CVE-2025-57819-ioc-check", "url_ids": ["CVE-2025-57819"]}
+{"cve_id": "CVE-2025-6018", "reason": "prefix_conflict_evidenced", "ts": "2026-12-24T13:21:06Z", "url": "https://github.com/m4sh-wacker/CVE-2025-60188-Atarim-Plugin-Exploit", "url_ids": ["CVE-2025-60188"]}
