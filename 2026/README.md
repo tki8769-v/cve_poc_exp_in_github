@@ -291,6 +291,7 @@
 - [https://github.com/Attack-Phantom/php-cve-2026-150630-150691-repro](https://github.com/Attack-Phantom/php-cve-2026-150630-150691-repro) : ![starts](https://img.shields.io/github/stars/Attack-Phantom/php-cve-2026-150630-150691-repro.svg) ![forks](https://img.shields.io/github/forks/Attack-Phantom/php-cve-2026-150630-150691-repro.svg)
 
 ## CVE-2026-150603
+> Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In versions 0.2.0 through 0.41.0, nvm downloads each node.js or io.js archive to a fixed path derived from its name, verifies its checksum there, and then uses it. curl opens its output file only when the response body begins, so the download of an earlier, still running `nvm install` of the same version can open that path after a later install has removed it, and write into it after the later 
 
 - [https://github.com/hashgraph-online/cve-2026-150603-nvm-checksum-race](https://github.com/hashgraph-online/cve-2026-150603-nvm-checksum-race) : ![starts](https://img.shields.io/github/stars/hashgraph-online/cve-2026-150603-nvm-checksum-race.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/cve-2026-150603-nvm-checksum-race.svg)
 
@@ -1951,6 +1952,16 @@ Header field.
 > CHGNet through 0.4.2 contains an insecure deserialization vulnerability that allows attackers to execute code because CHGNet.from_file() calls torch.load() with weights_only=False. Attackers can supply a crafted .pth.tar model file containing a pickle __reduce__ gadget to execute code with the privileges of the user loading it.
 
 - [https://github.com/googlesky/CVE-2026-138444](https://github.com/googlesky/CVE-2026-138444) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-138444.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-138444.svg)
+
+## CVE-2026-138431
+> A vulnerability was detected in kalcaddle kodbox up to 1.68.10. The impacted element is the function fileGet of the file app/controller/explorer/share.class.php of the component Explorer. The manipulation of the argument path results in server-side request forgery. The attack may be launched remotely. The exploit is now public and may be used.
+
+- [https://github.com/QiLiLab/kodbox-unauthenticated-ssrf](https://github.com/QiLiLab/kodbox-unauthenticated-ssrf) : ![starts](https://img.shields.io/github/stars/QiLiLab/kodbox-unauthenticated-ssrf.svg) ![forks](https://img.shields.io/github/forks/QiLiLab/kodbox-unauthenticated-ssrf.svg)
+
+## CVE-2026-138429
+> A weakness has been identified in sosedoff pgweb up to 0.17.0. Impacted is the function RunQuery of the file pkg/api/routes.go of the component API. Executing a manipulation of the argument Query can lead to missing authentication. The attack can be launched remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.
+
+- [https://github.com/QiLiLab/pgweb-unauthenticated-sql-rce](https://github.com/QiLiLab/pgweb-unauthenticated-sql-rce) : ![starts](https://img.shields.io/github/stars/QiLiLab/pgweb-unauthenticated-sql-rce.svg) ![forks](https://img.shields.io/github/forks/QiLiLab/pgweb-unauthenticated-sql-rce.svg)
 
 ## CVE-2026-138378
 > react-native-pure-jwt before 3.1.1 on Android contains a signature verification bypass vulnerability that allows unauthenticated attackers to forge tokens because RNPureJwtModule decode() calls JJWT parse() without algorithm pinning. Attackers can craft a token with header alg none and an empty signature to have arbitrary claims accepted as verified, forging identities or roles.
@@ -35740,6 +35751,10 @@ This issue affects N-central: through 2026.1.
 ## CVE-2026-18407
 
 - [https://github.com/hashgraph-online/wkhtmltopdf-18407-command-injection](https://github.com/hashgraph-online/wkhtmltopdf-18407-command-injection) : ![starts](https://img.shields.io/github/stars/hashgraph-online/wkhtmltopdf-18407-command-injection.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/wkhtmltopdf-18407-command-injection.svg)
+
+## CVE-2026-18389
+
+- [https://github.com/aastikgakhar/CVE-2026-18389](https://github.com/aastikgakhar/CVE-2026-18389) : ![starts](https://img.shields.io/github/stars/aastikgakhar/CVE-2026-18389.svg) ![forks](https://img.shields.io/github/forks/aastikgakhar/CVE-2026-18389.svg)
 
 ## CVE-2026-18366
  The Events Manager  WordPress plugin before 7.4.1 does not properly scope its capability mapping, discarding the access control decisions WordPress already made for unrelated privileged actions, which allows unauthenticated users to change the password of, escalate to Administrator, or delete any account whose user ID happens to match the ID of one of the Events Manager  WordPress plugin before 7.4.1's own posts.

@@ -215,6 +215,8 @@
 
 - [https://github.com/Wise-Security/CVE-2025-69599](https://github.com/Wise-Security/CVE-2025-69599) : ![starts](https://img.shields.io/github/stars/Wise-Security/CVE-2025-69599.svg) ![forks](https://img.shields.io/github/forks/Wise-Security/CVE-2025-69599.svg)
 
+- [https://github.com/Var-Group-Iberia/CVE-2025-69599](https://github.com/Var-Group-Iberia/CVE-2025-69599) : ![starts](https://img.shields.io/github/stars/Var-Group-Iberia/CVE-2025-69599.svg) ![forks](https://img.shields.io/github/forks/Var-Group-Iberia/CVE-2025-69599.svg)
+
 ## CVE-2025-69581
  An issue was discovered in Chamillo LMS 1.11.2. The Social Network /personal_data endpoint exposes full sensitive user information even after logout because proper cache-control is missing. Using the browser back button restores all personal data, allowing unauthorized users on the same device to view confidential information. This leads to profiling, impersonation, targeted attacks, and significant privacy risks.
 
@@ -11732,6 +11734,8 @@ index an Out-Of-Bound class in ets_class_from_arg() when passed clid of
  In the Airoha Bluetooth audio SDK, there is a possible permission bypass that allows access critical data of RACE protocol through Bluetooth LE GATT service. This could lead to remote escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.
 
 - [https://github.com/SpiritualMachines/buds-audit](https://github.com/SpiritualMachines/buds-audit) : ![starts](https://img.shields.io/github/stars/SpiritualMachines/buds-audit.svg) ![forks](https://img.shields.io/github/forks/SpiritualMachines/buds-audit.svg)
+
+- [https://github.com/srioo10/budcheck](https://github.com/srioo10/budcheck) : ![starts](https://img.shields.io/github/stars/srioo10/budcheck.svg) ![forks](https://img.shields.io/github/forks/srioo10/budcheck.svg)
 
 ## CVE-2025-20393
  A vulnerability in the Spam Quarantine feature of Cisco AsyncOS Software for Cisco Secure Email Gateway and Cisco Secure Email and Web Manager could allow an unauthenticated, remote attacker to execute arbitrary system commands on an affected device with root privileges.

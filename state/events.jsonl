@@ -18359,3 +18359,8 @@
 {"cve_id": "CVE-2017-10951", "ts": "2026-12-24T01:32:56Z", "type": "new_poc", "url": "https://github.com/SpiralBL0CK/CVE-2017-10951"}
 {"cve_id": "CVE-2025-46279", "ts": "2026-12-24T01:32:56Z", "type": "new_poc", "url": "https://github.com/SpiralBL0CK/CVE-2025-46279"}
 {"cve_id": "CVE-2026-67467", "ts": "2026-12-24T01:32:56Z", "type": "new_poc", "url": "https://github.com/Dannners/CVE-2026-67467_POC"}
+{"cve_id": "CVE-2026-18389", "ts": "2026-12-24T01:51:27Z", "type": "new_poc", "url": "https://github.com/aastikgakhar/CVE-2026-18389"}
+{"cve_id": "CVE-2026-138429", "ts": "2026-12-24T01:52:21Z", "type": "new_poc", "url": "https://github.com/QiLiLab/pgweb-unauthenticated-sql-rce"}
+{"cve_id": "CVE-2026-138431", "ts": "2026-12-24T01:52:22Z", "type": "new_poc", "url": "https://github.com/QiLiLab/kodbox-unauthenticated-ssrf"}
+{"cve_id": "CVE-2025-20700", "ts": "2026-12-24T01:54:53Z", "type": "new_poc", "url": "https://github.com/srioo10/budcheck"}
+{"cve_id": "CVE-2025-69599", "ts": "2026-12-24T01:58:58Z", "type": "new_poc", "url": "https://github.com/Var-Group-Iberia/CVE-2025-69599"}
