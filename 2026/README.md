@@ -302,6 +302,7 @@
 - [https://github.com/foxcornlab/fusionpbx-scanner](https://github.com/foxcornlab/fusionpbx-scanner) : ![starts](https://img.shields.io/github/stars/foxcornlab/fusionpbx-scanner.svg) ![forks](https://img.shields.io/github/forks/foxcornlab/fusionpbx-scanner.svg)
 
 ## CVE-2026-151114
+> A security vulnerability has been detected in BeikeShop up to 2.0.0.32. This impacts the function verifyAndChangePassword of the file beike/Shop/Services/AccountService.php of the component Password Recovery. Such manipulation of the argument code leads to incorrect comparison. The attack may be performed from remote. The exploit has been disclosed publicly and may be used. The name of the patch is 1d0d946e992522b748d44818335d8a7af21708a3. Upgrading the affected component is advised.
 
 - [https://github.com/Usama-Hanif131/CVE-2026-151114](https://github.com/Usama-Hanif131/CVE-2026-151114) : ![starts](https://img.shields.io/github/stars/Usama-Hanif131/CVE-2026-151114.svg) ![forks](https://img.shields.io/github/forks/Usama-Hanif131/CVE-2026-151114.svg)
 
@@ -1792,6 +1793,7 @@ For example, five AH tunnel st
 - [https://github.com/0x45dd/CVE-2026-142383](https://github.com/0x45dd/CVE-2026-142383) : ![starts](https://img.shields.io/github/stars/0x45dd/CVE-2026-142383.svg) ![forks](https://img.shields.io/github/forks/0x45dd/CVE-2026-142383.svg)
 
 ## CVE-2026-142142
+> Joomla Extension - fabrikar.com - Remote code execution via user placeholders in evaluated templates in Fabrik 1.0.0-4.7.9, 5.0.0-5.5.0 - User placeholders such as {$my-&gt;name} were inserted into evaluated PHP and SQL templates without escaping, allowing a registered user to execute arbitrary PHP code by setting a crafted display name if an administrator uses such a placeholder in an evaluated template.
 
 - [https://github.com/im0xfay/CVE-2026-142142](https://github.com/im0xfay/CVE-2026-142142) : ![starts](https://img.shields.io/github/stars/im0xfay/CVE-2026-142142.svg) ![forks](https://img.shields.io/github/forks/im0xfay/CVE-2026-142142.svg)
 
@@ -2487,6 +2489,7 @@ In affected versions of the camel-undertow component, the WebSocket handler scop
 - [https://github.com/oscerd/CVE-2026-135915](https://github.com/oscerd/CVE-2026-135915) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-135915.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-135915.svg)
 
 ## CVE-2026-135912
+> Apache CXF’s JMS transport refuses inbound ObjectMessages unless allowObjectMessages is enabled, but it always read inbound StreamMessages with StreamMessage.readObject(). With JMS providers whose StreamMessage implementation can decode serialized Java objects, such as the RabbitMQ JMS client in its default configuration, an attacker who can publish messages to a destination consumed by a CXF JMS endpoint or client can trigger Java deserialization, even when allowObjectMessages is disabled. This
 
 - [https://github.com/CaptainAI-Labs/CVE-2026-135912](https://github.com/CaptainAI-Labs/CVE-2026-135912) : ![starts](https://img.shields.io/github/stars/CaptainAI-Labs/CVE-2026-135912.svg) ![forks](https://img.shields.io/github/forks/CaptainAI-Labs/CVE-2026-135912.svg)
 
