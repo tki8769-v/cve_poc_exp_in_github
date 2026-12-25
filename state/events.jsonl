@@ -18477,3 +18477,31 @@
 {"cve_id": "CVE-2026-159626", "ts": "2026-12-25T12:55:53Z", "type": "new_poc", "url": "https://github.com/superslop/CVE-2026-159626"}
 {"cve_id": "CVE-2026-159640", "ts": "2026-12-25T12:55:53Z", "type": "new_poc", "url": "https://github.com/superslop/CVE-2026-159640"}
 {"cve_id": "CVE-2026-145358", "ts": "2026-12-25T13:02:01Z", "type": "new_poc", "url": "https://github.com/Teycir/markdownify-mcp-repo-ssrf"}
+{"cve_id": "CVE-2026-109955", "ts": "2026-12-25T19:18:25Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143467", "ts": "2026-12-25T19:19:36Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-74645", "ts": "2026-12-25T19:22:41Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-77213", "ts": "2026-12-25T19:22:43Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-93105", "ts": "2026-12-25T19:22:54Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-97951", "ts": "2026-12-25T19:22:57Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98231", "ts": "2026-12-25T19:22:58Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98828", "ts": "2026-12-25T19:23:01Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98890", "ts": "2026-12-25T19:23:03Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98980", "ts": "2026-12-25T19:23:05Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-99491", "ts": "2026-12-25T19:24:30Z", "type": "new_poc", "url": "https://github.com/R0rt1z2/CVE-2026-99491"}
+{"cve_id": "CVE-2026-147724", "ts": "2026-12-25T19:24:32Z", "type": "new_poc", "url": "https://github.com/im0xfay/CVE-2026-147724"}
+{"cve_id": "CVE-2026-93603", "ts": "2026-12-25T19:24:33Z", "type": "new_poc", "url": "https://github.com/olise-j/CVE-2026-93603"}
+{"cve_id": "CVE-2027-20601", "ts": "2026-12-25T19:24:33Z", "type": "new_poc", "url": "https://github.com/nullbyter19/CVE-2027-20601"}
+{"cve_id": "CVE-2026-159651", "ts": "2026-12-25T19:24:34Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-159651"}
+{"cve_id": "CVE-2018-25031", "ts": "2026-12-25T19:24:35Z", "type": "new_poc", "url": "https://github.com/sp1r1tt/swagger-CVE-2018-25031"}
+{"cve_id": "CVE-2026-99490", "ts": "2026-12-25T19:24:36Z", "type": "new_poc", "url": "https://github.com/sofa7320/CVE-2026-99490-for-nova6"}
+{"cve_id": "CVE-2026-145930", "ts": "2026-12-25T19:24:37Z", "type": "new_poc", "url": "https://github.com/Koshmare-Blossom/DirtyWrap-go"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-25T19:24:37Z", "type": "new_poc", "url": "https://github.com/av1acp/CVE-2026-43499-root-KernelSU-nabu"}
+{"cve_id": "CVE-2026-63077", "ts": "2026-12-25T19:24:38Z", "type": "new_poc", "url": "https://github.com/estebanzarate/CVE-2026-63077-JetBrains-TeamCity-Unauthenticated-RCE-PoC"}
+{"cve_id": "CVE-2021-44228", "ts": "2026-12-25T19:24:38Z", "type": "new_poc", "url": "https://github.com/ihussainb/log4shell-cybersecurity-case-study"}
+{"cve_id": "CVE-2026-98260", "ts": "2026-12-25T19:24:39Z", "type": "new_poc", "url": "https://github.com/p0rt39/98260AutoBreacher"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-25T19:24:39Z", "type": "new_poc", "url": "https://github.com/Sasni/ghostlock-z3s"}
+{"cve_id": "CVE-2026-143204", "ts": "2026-12-25T19:24:40Z", "type": "new_poc", "url": "https://github.com/lingling1145145/K90Max-Dimensity-Root"}
+{"cve_id": "CVE-2021-36050", "ts": "2026-12-25T19:24:51Z", "type": "new_poc", "url": "https://github.com/phishdestroy/taylor-wessing-data-breach-toolkit"}
+{"cve_id": "CVE-2023-33107", "ts": "2026-12-25T19:24:56Z", "type": "new_poc", "url": "https://github.com/Angelkawaii2/byd-dilink3-root"}
+{"cve_id": "CVE-2026-59309", "ts": "2026-12-25T19:24:57Z", "type": "new_poc", "url": "https://github.com/nullbyter19/CVE-2026-59309"}
+{"cve_id": "CVE-2022-22947", "ts": "2026-12-25T19:27:39Z", "type": "new_poc", "url": "https://github.com/nanaao/CVE-2022-22947-POC-1"}

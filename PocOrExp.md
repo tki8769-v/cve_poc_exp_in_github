@@ -1,3 +1,8 @@
+## 2027
+## CVE-2027-20601
+
+- [https://github.com/nullbyter19/CVE-2027-20601](https://github.com/nullbyter19/CVE-2027-20601) : ![starts](https://img.shields.io/github/stars/nullbyter19/CVE-2027-20601.svg) ![forks](https://img.shields.io/github/forks/nullbyter19/CVE-2027-20601.svg)
+
 ## 2026
 ## CVE-2026-73737373
 
@@ -34,6 +39,8 @@
 - [https://github.com/superslop/CVE-2026-159651](https://github.com/superslop/CVE-2026-159651) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-159651.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-159651.svg)
 
 - [https://github.com/williamdocarmo/lab-porta-na-mensagem](https://github.com/williamdocarmo/lab-porta-na-mensagem) : ![starts](https://img.shields.io/github/stars/williamdocarmo/lab-porta-na-mensagem.svg) ![forks](https://img.shields.io/github/forks/williamdocarmo/lab-porta-na-mensagem.svg)
+
+- [https://github.com/sweetpotatohack/CVE-2026-159651](https://github.com/sweetpotatohack/CVE-2026-159651) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-159651.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-159651.svg)
 
 ## CVE-2026-159640
 
@@ -423,6 +430,7 @@
 - [https://github.com/begzaad/CVE-2026-150222-poc](https://github.com/begzaad/CVE-2026-150222-poc) : ![starts](https://img.shields.io/github/stars/begzaad/CVE-2026-150222-poc.svg) ![forks](https://img.shields.io/github/forks/begzaad/CVE-2026-150222-poc.svg)
 
 ## CVE-2026-150220
+> Pathway versions 0.17.0 through 0.34.0 contain an insecure deserialization vulnerability in its input connectors that unpickles pw.PyObjectWrapper column values without integrity verification. Attackers who can write data to a source that a pipeline reads into a PyObjectWrapper column, such as a Kafka topic, object store bucket, file, or database table, can supply a crafted base64-encoded bincode payload that is passed to pickle.loads, executing arbitrary Python code in the Pathway engine proces
 
 - [https://github.com/dotlinux26/pathway-disclosure](https://github.com/dotlinux26/pathway-disclosure) : ![starts](https://img.shields.io/github/stars/dotlinux26/pathway-disclosure.svg) ![forks](https://img.shields.io/github/forks/dotlinux26/pathway-disclosure.svg)
 
@@ -569,6 +577,10 @@ This affects applications that use PlaywrightBrowser (from pydantic-ai-harness 0
 
 - [https://github.com/YongSheng109/CVE-2026-147791](https://github.com/YongSheng109/CVE-2026-147791) : ![starts](https://img.shields.io/github/stars/YongSheng109/CVE-2026-147791.svg) ![forks](https://img.shields.io/github/forks/YongSheng109/CVE-2026-147791.svg)
 
+## CVE-2026-147724
+
+- [https://github.com/im0xfay/CVE-2026-147724](https://github.com/im0xfay/CVE-2026-147724) : ![starts](https://img.shields.io/github/stars/im0xfay/CVE-2026-147724.svg) ![forks](https://img.shields.io/github/forks/im0xfay/CVE-2026-147724.svg)
+
 ## CVE-2026-147579
 > AIO Sandbox through 1.11.0 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to skip API-key checks because the nginx static-file exemption regex matches $request_uri including the query string. Attackers can append ?x=.json to protected GET endpoints like /v1/file/download and /v1/shell/ws to read arbitrary files and obtain a gem user shell with passwordless sudo to root.
 
@@ -712,6 +724,8 @@ Preconditions:
 - [https://github.com/xiaoyi954/aln80-timerroot-bakasu](https://github.com/xiaoyi954/aln80-timerroot-bakasu) : ![starts](https://img.shields.io/github/stars/xiaoyi954/aln80-timerroot-bakasu.svg) ![forks](https://img.shields.io/github/forks/xiaoyi954/aln80-timerroot-bakasu.svg)
 
 - [https://github.com/ChrishSec/DirtyWrap](https://github.com/ChrishSec/DirtyWrap) : ![starts](https://img.shields.io/github/stars/ChrishSec/DirtyWrap.svg) ![forks](https://img.shields.io/github/forks/ChrishSec/DirtyWrap.svg)
+
+- [https://github.com/Koshmare-Blossom/DirtyWrap-go](https://github.com/Koshmare-Blossom/DirtyWrap-go) : ![starts](https://img.shields.io/github/stars/Koshmare-Blossom/DirtyWrap-go.svg) ![forks](https://img.shields.io/github/forks/Koshmare-Blossom/DirtyWrap-go.svg)
 
 ## CVE-2026-145824
 > Red Star OS 3.0 contains a privilege escalation vulnerability in securityd, which listens on a world-writable Unix socket without checking callers. Local users can send an ExecuteWithPrivileges message naming a controlled script that the daemon executes as root.
@@ -1124,6 +1138,8 @@ let&#x27;s disallow
 - [https://github.com/aeroheaven/uar-elevate](https://github.com/aeroheaven/uar-elevate) : ![starts](https://img.shields.io/github/stars/aeroheaven/uar-elevate.svg) ![forks](https://img.shields.io/github/forks/aeroheaven/uar-elevate.svg)
 
 - [https://github.com/misavv/BingsuQuest3sRoot](https://github.com/misavv/BingsuQuest3sRoot) : ![starts](https://img.shields.io/github/stars/misavv/BingsuQuest3sRoot.svg) ![forks](https://img.shields.io/github/forks/misavv/BingsuQuest3sRoot.svg)
+
+- [https://github.com/lingling1145145/K90Max-Dimensity-Root](https://github.com/lingling1145145/K90Max-Dimensity-Root) : ![starts](https://img.shields.io/github/stars/lingling1145145/K90Max-Dimensity-Root.svg) ![forks](https://img.shields.io/github/forks/lingling1145145/K90Max-Dimensity-Root.svg)
 
 ## CVE-2026-143152
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -7607,6 +7623,7 @@ Session upload progress, when enabled, can store attacker-controlled data in a s
 - [https://github.com/elmatador27/cve-2026-115499-gcloud-mcp-check](https://github.com/elmatador27/cve-2026-115499-gcloud-mcp-check) : ![starts](https://img.shields.io/github/stars/elmatador27/cve-2026-115499-gcloud-mcp-check.svg) ![forks](https://img.shields.io/github/forks/elmatador27/cve-2026-115499-gcloud-mcp-check.svg)
 
 ## CVE-2026-115487
+> Missing authentication for critical function in Google MCP Toolbox (genai-toolbox) versions 0.26.0 through 1.14.0 allows unauthenticated remote attackers to execute privileged tools and modify downstream Google Cloud resources via tool-level Authorized() method overrides when UseClientOAuth is disabled.
 
 - [https://github.com/foxcornlab/mcp-toolbox-scanner](https://github.com/foxcornlab/mcp-toolbox-scanner) : ![starts](https://img.shields.io/github/stars/foxcornlab/mcp-toolbox-scanner.svg) ![forks](https://img.shields.io/github/forks/foxcornlab/mcp-toolbox-scanner.svg)
 
@@ -12185,6 +12202,8 @@ dereferences the freed pointer, leading to a Use-Afte
 
 - [https://github.com/RXHrxh520/honor-pad-ndlw09-root](https://github.com/RXHrxh520/honor-pad-ndlw09-root) : ![starts](https://img.shields.io/github/stars/RXHrxh520/honor-pad-ndlw09-root.svg) ![forks](https://img.shields.io/github/forks/RXHrxh520/honor-pad-ndlw09-root.svg)
 
+- [https://github.com/R0rt1z2/CVE-2026-99491](https://github.com/R0rt1z2/CVE-2026-99491) : ![starts](https://img.shields.io/github/stars/R0rt1z2/CVE-2026-99491.svg) ![forks](https://img.shields.io/github/forks/R0rt1z2/CVE-2026-99491.svg)
+
 ## CVE-2026-99490
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -12214,6 +12233,8 @@ pointers:
 - [https://github.com/lcx266/xiaojing-root](https://github.com/lcx266/xiaojing-root) : ![starts](https://img.shields.io/github/stars/lcx266/xiaojing-root.svg) ![forks](https://img.shields.io/github/forks/lcx266/xiaojing-root.svg)
 
 - [https://github.com/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot](https://github.com/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot) : ![starts](https://img.shields.io/github/stars/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot.svg) ![forks](https://img.shields.io/github/forks/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot.svg)
+
+- [https://github.com/sofa7320/CVE-2026-99490-for-nova6](https://github.com/sofa7320/CVE-2026-99490-for-nova6) : ![starts](https://img.shields.io/github/stars/sofa7320/CVE-2026-99490-for-nova6.svg) ![forks](https://img.shields.io/github/forks/sofa7320/CVE-2026-99490-for-nova6.svg)
 
 ## CVE-2026-99489
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -13028,6 +13049,8 @@ but the node is still queued on tsk, which
 - [https://github.com/mrlihx/galaxy-s24-root](https://github.com/mrlihx/galaxy-s24-root) : ![starts](https://img.shields.io/github/stars/mrlihx/galaxy-s24-root.svg) ![forks](https://img.shields.io/github/forks/mrlihx/galaxy-s24-root.svg)
 
 - [https://github.com/sofa7320/CVE-2026-98260-for-nova6](https://github.com/sofa7320/CVE-2026-98260-for-nova6) : ![starts](https://img.shields.io/github/stars/sofa7320/CVE-2026-98260-for-nova6.svg) ![forks](https://img.shields.io/github/forks/sofa7320/CVE-2026-98260-for-nova6.svg)
+
+- [https://github.com/p0rt39/98260AutoBreacher](https://github.com/p0rt39/98260AutoBreacher) : ![starts](https://img.shields.io/github/stars/p0rt39/98260AutoBreacher.svg) ![forks](https://img.shields.io/github/forks/p0rt39/98260AutoBreacher.svg)
 
 ## CVE-2026-98258
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -13947,6 +13970,8 @@ This vulnerability allows an unauthenticated attacker to perform remot
 > vm2 through 3.12.0 (fixed in 3.12.1) does not correctly handle a nullish `this` receiver in the apply trap of its bridge (lib/bridge.js): when sandboxed code calls a host-provided non-strict (sloppy-mode) function without a receiver — e.g. `fn()`, a detached method, `fn.call()`, `fn.apply(undefined)`, `Reflect.apply(fn, undefined, [])`, or `fn.bind()()` — the undefined receiver is passed straight through to the host call, and V8 substitutes the host realm&#x27;s global object for `this`. vm2 then wra
 
 - [https://github.com/googlesky/CVE-2026-93603](https://github.com/googlesky/CVE-2026-93603) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-93603.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-93603.svg)
+
+- [https://github.com/olise-j/CVE-2026-93603](https://github.com/olise-j/CVE-2026-93603) : ![starts](https://img.shields.io/github/stars/olise-j/CVE-2026-93603.svg) ![forks](https://img.shields.io/github/forks/olise-j/CVE-2026-93603.svg)
 
 ## CVE-2026-93528
 > The NP Quote Request for WooCommerce WordPress plugin before 2.4.16 does not verify order ownership before rendering an order&#x27;s details, allowing unauthenticated attackers to view another customer&#x27;s order using the order&#x27;s key.
@@ -19696,6 +19721,8 @@ Users are recommended to upgrade to version 2.4.69, which fixes this issue.
 
 - [https://github.com/araizcorp/CVE-2026-63077-HADES-TC](https://github.com/araizcorp/CVE-2026-63077-HADES-TC) : ![starts](https://img.shields.io/github/stars/araizcorp/CVE-2026-63077-HADES-TC.svg) ![forks](https://img.shields.io/github/forks/araizcorp/CVE-2026-63077-HADES-TC.svg)
 
+- [https://github.com/estebanzarate/CVE-2026-63077-JetBrains-TeamCity-Unauthenticated-RCE-PoC](https://github.com/estebanzarate/CVE-2026-63077-JetBrains-TeamCity-Unauthenticated-RCE-PoC) : ![starts](https://img.shields.io/github/stars/estebanzarate/CVE-2026-63077-JetBrains-TeamCity-Unauthenticated-RCE-PoC.svg) ![forks](https://img.shields.io/github/forks/estebanzarate/CVE-2026-63077-JetBrains-TeamCity-Unauthenticated-RCE-PoC.svg)
+
 ## CVE-2026-63072
  Issue summary: OpenSSL CMS decryption sizes the key-unwrap output buffer based
 on querying the unwrapped key size, but the AES-WRAP-PAD unwrap primitive
@@ -20678,6 +20705,8 @@ recognize several non-globally-reachable addre
 - [https://github.com/JHenryArcaneCipher/CVE-2026-59309-PoC](https://github.com/JHenryArcaneCipher/CVE-2026-59309-PoC) : ![starts](https://img.shields.io/github/stars/JHenryArcaneCipher/CVE-2026-59309-PoC.svg) ![forks](https://img.shields.io/github/forks/JHenryArcaneCipher/CVE-2026-59309-PoC.svg)
 
 - [https://github.com/nullbyter19/vcenter-vmdir-srp-bypass](https://github.com/nullbyter19/vcenter-vmdir-srp-bypass) : ![starts](https://img.shields.io/github/stars/nullbyter19/vcenter-vmdir-srp-bypass.svg) ![forks](https://img.shields.io/github/forks/nullbyter19/vcenter-vmdir-srp-bypass.svg)
+
+- [https://github.com/nullbyter19/CVE-2026-59309](https://github.com/nullbyter19/CVE-2026-59309) : ![starts](https://img.shields.io/github/stars/nullbyter19/CVE-2026-59309.svg) ![forks](https://img.shields.io/github/forks/nullbyter19/CVE-2026-59309.svg)
 
 ## CVE-2026-59273
 > ELRequestMatcher evaluates a provided SpEL expression against an unrestricted evaluation context that grants full reflection, type references, and arbitrary method invocation, rather than a context limited to its documented request-matching operations.
@@ -26110,6 +26139,10 @@ remove_waiter() to cure those problems.
 - [https://github.com/EliasGabr/ghostlock54-OPPO-Find-X3-Pro-CPH2173](https://github.com/EliasGabr/ghostlock54-OPPO-Find-X3-Pro-CPH2173) : ![starts](https://img.shields.io/github/stars/EliasGabr/ghostlock54-OPPO-Find-X3-Pro-CPH2173.svg) ![forks](https://img.shields.io/github/forks/EliasGabr/ghostlock54-OPPO-Find-X3-Pro-CPH2173.svg)
 
 - [https://github.com/SinoKiwi/HW-ELS-AN00-KSU](https://github.com/SinoKiwi/HW-ELS-AN00-KSU) : ![starts](https://img.shields.io/github/stars/SinoKiwi/HW-ELS-AN00-KSU.svg) ![forks](https://img.shields.io/github/forks/SinoKiwi/HW-ELS-AN00-KSU.svg)
+
+- [https://github.com/Sasni/ghostlock-z3s](https://github.com/Sasni/ghostlock-z3s) : ![starts](https://img.shields.io/github/stars/Sasni/ghostlock-z3s.svg) ![forks](https://img.shields.io/github/forks/Sasni/ghostlock-z3s.svg)
+
+- [https://github.com/av1acp/CVE-2026-43499-root-KernelSU-nabu](https://github.com/av1acp/CVE-2026-43499-root-KernelSU-nabu) : ![starts](https://img.shields.io/github/stars/av1acp/CVE-2026-43499-root-KernelSU-nabu.svg) ![forks](https://img.shields.io/github/forks/av1acp/CVE-2026-43499-root-KernelSU-nabu.svg)
 
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:
@@ -75554,6 +75587,8 @@ To prevent these attacks, users are recommended to upgrade to version 5.1.1 or a
 
 - [https://github.com/Ray9426/sog02-temp-root](https://github.com/Ray9426/sog02-temp-root) : ![starts](https://img.shields.io/github/stars/Ray9426/sog02-temp-root.svg) ![forks](https://img.shields.io/github/forks/Ray9426/sog02-temp-root.svg)
 
+- [https://github.com/Angelkawaii2/byd-dilink3-root](https://github.com/Angelkawaii2/byd-dilink3-root) : ![starts](https://img.shields.io/github/stars/Angelkawaii2/byd-dilink3-root.svg) ![forks](https://img.shields.io/github/forks/Angelkawaii2/byd-dilink3-root.svg)
+
 ## CVE-2023-33105
  Transient DOS in WLAN Host and Firmware when large number of open authentication frames are sent with an invalid transaction sequence number.
 
@@ -87585,6 +87620,8 @@ The ping process runs in a capability mode sandbox on all affected versions of 
 
 - [https://github.com/windshock/spring-actuator-attack-lab](https://github.com/windshock/spring-actuator-attack-lab) : ![starts](https://img.shields.io/github/stars/windshock/spring-actuator-attack-lab.svg) ![forks](https://img.shields.io/github/forks/windshock/spring-actuator-attack-lab.svg)
 
+- [https://github.com/nanaao/CVE-2022-22947-POC-1](https://github.com/nanaao/CVE-2022-22947-POC-1) : ![starts](https://img.shields.io/github/stars/nanaao/CVE-2022-22947-POC-1.svg) ![forks](https://img.shields.io/github/forks/nanaao/CVE-2022-22947-POC-1.svg)
+
 ## CVE-2022-22932
  Apache Karaf obr:* commands and run goal on the karaf-maven-plugin have partial path traversal which allows to break out of expected folder. The risk is low as obr:* commands are not very used and the entry is set by user. This has been fixed in revision: https://gitbox.apache.org/repos/asf?p=karaf.git;h=36a2bc4 https://gitbox.apache.org/repos/asf?p=karaf.git;h=52b70cf Mitigation: Apache Karaf users should upgrade to 4.2.15 or 4.3.6 or later as soon as possible, or use correct path. JIRA Tickets: https://issues.apache.org/jira/browse/KARAF-7326
 
@@ -91670,6 +91707,8 @@ Discovered by Eugene Lim of GovTech Singapore.
 
 - [https://github.com/s-papanya/Log4j-Demo](https://github.com/s-papanya/Log4j-Demo) : ![starts](https://img.shields.io/github/stars/s-papanya/Log4j-Demo.svg) ![forks](https://img.shields.io/github/forks/s-papanya/Log4j-Demo.svg)
 
+- [https://github.com/ihussainb/log4shell-cybersecurity-case-study](https://github.com/ihussainb/log4shell-cybersecurity-case-study) : ![starts](https://img.shields.io/github/stars/ihussainb/log4shell-cybersecurity-case-study.svg) ![forks](https://img.shields.io/github/forks/ihussainb/log4shell-cybersecurity-case-study.svg)
+
 ## CVE-2021-44217
  In Ericsson CodeChecker through 6.18.0, a Stored Cross-site scripting (XSS) vulnerability in the comments component of the reports viewer allows remote attackers to inject arbitrary web script or HTML via the POST JSON data of the /CodeCheckerService API.
 
@@ -94309,6 +94348,10 @@ After installing this security update, you must manually delete all shadow copie
 - [https://github.com/code-msga/HikvisionExploiter_fixed](https://github.com/code-msga/HikvisionExploiter_fixed) : ![starts](https://img.shields.io/github/stars/code-msga/HikvisionExploiter_fixed.svg) ![forks](https://img.shields.io/github/forks/code-msga/HikvisionExploiter_fixed.svg)
 
 - [https://github.com/ZeroHackOrg/camera-hacking](https://github.com/ZeroHackOrg/camera-hacking) : ![starts](https://img.shields.io/github/stars/ZeroHackOrg/camera-hacking.svg) ![forks](https://img.shields.io/github/forks/ZeroHackOrg/camera-hacking.svg)
+
+## CVE-2021-36050
+
+- [https://github.com/phishdestroy/taylor-wessing-data-breach-toolkit](https://github.com/phishdestroy/taylor-wessing-data-breach-toolkit) : ![starts](https://img.shields.io/github/stars/phishdestroy/taylor-wessing-data-breach-toolkit.svg) ![forks](https://img.shields.io/github/forks/phishdestroy/taylor-wessing-data-breach-toolkit.svg)
 
 ## CVE-2021-35956
  Stored cross-site scripting (XSS) in the embedded webserver of AKCP sensorProbe before SP480-20210624 enables remote authenticated attackers to introduce arbitrary JavaScript via the Sensor Description, Email (from/to/cc), System Name, and System Location fields.
@@ -112191,6 +112234,8 @@ The security update addresses the vulnerability by correcting how Hyper-V valida
 - [https://github.com/h4ckt0m/CVE-2018-25031-test](https://github.com/h4ckt0m/CVE-2018-25031-test) : ![starts](https://img.shields.io/github/stars/h4ckt0m/CVE-2018-25031-test.svg) ![forks](https://img.shields.io/github/forks/h4ckt0m/CVE-2018-25031-test.svg)
 
 - [https://github.com/johnlaurance/CVE-2018-25031-test2](https://github.com/johnlaurance/CVE-2018-25031-test2) : ![starts](https://img.shields.io/github/stars/johnlaurance/CVE-2018-25031-test2.svg) ![forks](https://img.shields.io/github/forks/johnlaurance/CVE-2018-25031-test2.svg)
+
+- [https://github.com/sp1r1tt/swagger-CVE-2018-25031](https://github.com/sp1r1tt/swagger-CVE-2018-25031) : ![starts](https://img.shields.io/github/stars/sp1r1tt/swagger-CVE-2018-25031.svg) ![forks](https://img.shields.io/github/forks/sp1r1tt/swagger-CVE-2018-25031.svg)
 
 ## CVE-2018-21268
  The traceroute (aka node-traceroute) package through 1.0.0 for Node.js allows remote command injection via the host parameter. This occurs because the Child.exec() method, which is considered to be not entirely safe, is used. In particular, an OS command can be placed after a newline character.

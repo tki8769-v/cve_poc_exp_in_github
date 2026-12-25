@@ -1768,6 +1768,8 @@
 
 - [https://github.com/s-papanya/Log4j-Demo](https://github.com/s-papanya/Log4j-Demo) : ![starts](https://img.shields.io/github/stars/s-papanya/Log4j-Demo.svg) ![forks](https://img.shields.io/github/forks/s-papanya/Log4j-Demo.svg)
 
+- [https://github.com/ihussainb/log4shell-cybersecurity-case-study](https://github.com/ihussainb/log4shell-cybersecurity-case-study) : ![starts](https://img.shields.io/github/stars/ihussainb/log4shell-cybersecurity-case-study.svg) ![forks](https://img.shields.io/github/forks/ihussainb/log4shell-cybersecurity-case-study.svg)
+
 ## CVE-2021-44217
  In Ericsson CodeChecker through 6.18.0, a Stored Cross-site scripting (XSS) vulnerability in the comments component of the reports viewer allows remote attackers to inject arbitrary web script or HTML via the POST JSON data of the /CodeCheckerService API.
 
@@ -4407,6 +4409,10 @@ After installing this security update, you must manually delete all shadow copie
 - [https://github.com/code-msga/HikvisionExploiter_fixed](https://github.com/code-msga/HikvisionExploiter_fixed) : ![starts](https://img.shields.io/github/stars/code-msga/HikvisionExploiter_fixed.svg) ![forks](https://img.shields.io/github/forks/code-msga/HikvisionExploiter_fixed.svg)
 
 - [https://github.com/ZeroHackOrg/camera-hacking](https://github.com/ZeroHackOrg/camera-hacking) : ![starts](https://img.shields.io/github/stars/ZeroHackOrg/camera-hacking.svg) ![forks](https://img.shields.io/github/forks/ZeroHackOrg/camera-hacking.svg)
+
+## CVE-2021-36050
+
+- [https://github.com/phishdestroy/taylor-wessing-data-breach-toolkit](https://github.com/phishdestroy/taylor-wessing-data-breach-toolkit) : ![starts](https://img.shields.io/github/stars/phishdestroy/taylor-wessing-data-breach-toolkit.svg) ![forks](https://img.shields.io/github/forks/phishdestroy/taylor-wessing-data-breach-toolkit.svg)
 
 ## CVE-2021-35956
  Stored cross-site scripting (XSS) in the embedded webserver of AKCP sensorProbe before SP480-20210624 enables remote authenticated attackers to introduce arbitrary JavaScript via the Sensor Description, Email (from/to/cc), System Name, and System Location fields.

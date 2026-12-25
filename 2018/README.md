@@ -245,6 +245,8 @@
 
 - [https://github.com/johnlaurance/CVE-2018-25031-test2](https://github.com/johnlaurance/CVE-2018-25031-test2) : ![starts](https://img.shields.io/github/stars/johnlaurance/CVE-2018-25031-test2.svg) ![forks](https://img.shields.io/github/forks/johnlaurance/CVE-2018-25031-test2.svg)
 
+- [https://github.com/sp1r1tt/swagger-CVE-2018-25031](https://github.com/sp1r1tt/swagger-CVE-2018-25031) : ![starts](https://img.shields.io/github/stars/sp1r1tt/swagger-CVE-2018-25031.svg) ![forks](https://img.shields.io/github/forks/sp1r1tt/swagger-CVE-2018-25031.svg)
+
 ## CVE-2018-21268
  The traceroute (aka node-traceroute) package through 1.0.0 for Node.js allows remote command injection via the host parameter. This occurs because the Child.exec() method, which is considered to be not entirely safe, is used. In particular, an OS command can be placed after a newline character.
 
