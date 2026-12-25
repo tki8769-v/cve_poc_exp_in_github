@@ -39,6 +39,12 @@
 
 - [https://github.com/googlesky/CVE-2026-159640](https://github.com/googlesky/CVE-2026-159640) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-159640.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-159640.svg)
 
+- [https://github.com/superslop/CVE-2026-159640](https://github.com/superslop/CVE-2026-159640) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-159640.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-159640.svg)
+
+## CVE-2026-159626
+
+- [https://github.com/superslop/CVE-2026-159626](https://github.com/superslop/CVE-2026-159626) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-159626.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-159626.svg)
+
 ## CVE-2026-159580
 
 - [https://github.com/googlesky/CVE-2026-159580](https://github.com/googlesky/CVE-2026-159580) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-159580.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-159580.svg)
@@ -290,6 +296,7 @@
 - [https://github.com/googlesky/CVE-2026-151973](https://github.com/googlesky/CVE-2026-151973) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-151973.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-151973.svg)
 
 ## CVE-2026-151641
+> ToolJet before 4.0.11-lts contains an sql injection vulnerability that allows builder accounts to execute SQL as the ToolJet Database admin by injecting unescaped join and column default values. Attackers can inject SQL through buildJoinQuery() join_tables fields, column defaults, or privilege-check schema names to access other workspaces&#x27; tables or execute host commands when superuser.
 
 - [https://github.com/googlesky/CVE-2026-151641](https://github.com/googlesky/CVE-2026-151641) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-151641.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-151641.svg)
 
@@ -862,6 +869,11 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 > MCPJungle 0.1.11 through 0.4.7 contains a missing authentication vulnerability in the POST /init endpoint that allows unauthenticated attackers to initialize uninitialized enterprise-mode servers. Attackers can obtain the admin access token or switch to development mode to disable authentication, then register STDIO MCP servers for remote code execution.
 
 - [https://github.com/Teycir/mcpjungle-init-rce](https://github.com/Teycir/mcpjungle-init-rce) : ![starts](https://img.shields.io/github/stars/Teycir/mcpjungle-init-rce.svg) ![forks](https://img.shields.io/github/forks/Teycir/mcpjungle-init-rce.svg)
+
+## CVE-2026-145358
+> markdownify-mcp before 2.0.0 contains an uncontrolled resource consumption vulnerability that allows attackers to exhaust server memory or hang requests by supplying URLs to slow or oversized responses. Attackers can steer an LLM agent via prompt injection into calling webpage-to-markdown or related tools, causing safeFetch() to buffer unbounded bodies without timeout and crash the MCP server.
+
+- [https://github.com/Teycir/markdownify-mcp-repo-ssrf](https://github.com/Teycir/markdownify-mcp-repo-ssrf) : ![starts](https://img.shields.io/github/stars/Teycir/markdownify-mcp-repo-ssrf.svg) ![forks](https://img.shields.io/github/forks/Teycir/markdownify-mcp-repo-ssrf.svg)
 
 ## CVE-2026-145357
 > Metorial Platform from commit 7d5d360 before 8cfba7b contains an egress policy bypass vulnerability that allows authenticated tenant users to send OAuth secrets to blocked hosts by abusing the direct-egress OAuth token handling in oauthUtils.ts. Attackers can create a remote OAuth connection whose refreshAccessToken calls skip assertUrlAllowedByEgressPolicy, or redirect exchangeCodeForTokens via cross-host 307/308 responses, exfiltrating client secrets, refresh tokens, and authorization codes.

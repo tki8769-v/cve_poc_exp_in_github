@@ -18457,3 +18457,23 @@
 {"cve_id": "CVE-2026-43499", "ts": "2026-12-25T12:17:17Z", "type": "new_poc", "url": "https://github.com/EliasGabr/ghostlock54-OPPO-Find-X3-Pro-CPH2173"}
 {"cve_id": "CVE-2019-8341", "ts": "2026-12-25T12:17:17Z", "type": "new_poc", "url": "https://github.com/xunjiangze/med-monitor"}
 {"cve_id": "CVE-2026-29000", "ts": "2026-12-25T12:26:29Z", "type": "new_poc", "url": "https://github.com/heyyasir10/CVE-2026-29000"}
+{"cve_id": "CVE-2026-143467", "ts": "2026-12-25T12:47:05Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-74645", "ts": "2026-12-25T12:49:05Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-93105", "ts": "2026-12-25T12:49:11Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-97951", "ts": "2026-12-25T12:49:13Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98231", "ts": "2026-12-25T12:49:15Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98828", "ts": "2026-12-25T12:49:18Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98890", "ts": "2026-12-25T12:49:19Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98980", "ts": "2026-12-25T12:49:21Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-109955", "ts": "2026-12-25T12:50:28Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143467", "ts": "2026-12-25T12:51:29Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-74645", "ts": "2026-12-25T12:54:15Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-93105", "ts": "2026-12-25T12:54:26Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-97951", "ts": "2026-12-25T12:54:28Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98231", "ts": "2026-12-25T12:54:30Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98828", "ts": "2026-12-25T12:54:33Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98890", "ts": "2026-12-25T12:54:34Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98980", "ts": "2026-12-25T12:54:36Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-159626", "ts": "2026-12-25T12:55:53Z", "type": "new_poc", "url": "https://github.com/superslop/CVE-2026-159626"}
+{"cve_id": "CVE-2026-159640", "ts": "2026-12-25T12:55:53Z", "type": "new_poc", "url": "https://github.com/superslop/CVE-2026-159640"}
+{"cve_id": "CVE-2026-145358", "ts": "2026-12-25T13:02:01Z", "type": "new_poc", "url": "https://github.com/Teycir/markdownify-mcp-repo-ssrf"}

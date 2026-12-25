@@ -59,6 +59,11 @@ Also
 
 - [https://github.com/NanalyCollins/cve-2026-143466-sukisu-nova](https://github.com/NanalyCollins/cve-2026-143466-sukisu-nova) : ![starts](https://img.shields.io/github/stars/NanalyCollins/cve-2026-143466-sukisu-nova.svg) ![forks](https://img.shields.io/github/forks/NanalyCollins/cve-2026-143466-sukisu-nova.svg)
 
+## CVE-2026-145358
+> markdownify-mcp before 2.0.0 contains an uncontrolled resource consumption vulnerability that allows attackers to exhaust server memory or hang requests by supplying URLs to slow or oversized responses. Attackers can steer an LLM agent via prompt injection into calling webpage-to-markdown or related tools, causing safeFetch() to buffer unbounded bodies without timeout and crash the MCP server.
+
+- [https://github.com/Teycir/markdownify-mcp-repo-ssrf](https://github.com/Teycir/markdownify-mcp-repo-ssrf) : ![starts](https://img.shields.io/github/stars/Teycir/markdownify-mcp-repo-ssrf.svg) ![forks](https://img.shields.io/github/forks/Teycir/markdownify-mcp-repo-ssrf.svg)
+
 ## CVE-2026-155101
 
 - [https://github.com/gagaltotal/CVE-2026-155101-poc](https://github.com/gagaltotal/CVE-2026-155101-poc) : ![starts](https://img.shields.io/github/stars/gagaltotal/CVE-2026-155101-poc.svg) ![forks](https://img.shields.io/github/forks/gagaltotal/CVE-2026-155101-poc.svg)
@@ -79,9 +84,14 @@ Also
 
 - [https://github.com/googlesky/CVE-2026-159580](https://github.com/googlesky/CVE-2026-159580) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-159580.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-159580.svg)
 
+## CVE-2026-159626
+
+- [https://github.com/superslop/CVE-2026-159626](https://github.com/superslop/CVE-2026-159626) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-159626.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-159626.svg)
+
 ## CVE-2026-159640
 
 - [https://github.com/googlesky/CVE-2026-159640](https://github.com/googlesky/CVE-2026-159640) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-159640.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-159640.svg)
+- [https://github.com/superslop/CVE-2026-159640](https://github.com/superslop/CVE-2026-159640) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-159640.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-159640.svg)
 
 ## CVE-2026-159651
 
