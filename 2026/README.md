@@ -605,6 +605,7 @@ This affects applications that use PlaywrightBrowser (from pydantic-ai-harness 0
 - [https://github.com/gabrielwonheld/CVE-2026-147463](https://github.com/gabrielwonheld/CVE-2026-147463) : ![starts](https://img.shields.io/github/stars/gabrielwonheld/CVE-2026-147463.svg) ![forks](https://img.shields.io/github/forks/gabrielwonheld/CVE-2026-147463.svg)
 
 ## CVE-2026-147453
+> In Eclipse Mojarra versions 2.3.3.102 through 4.0.31, 4.1.0 through 4.1.22 and 5.0.0-M1 through 5.0.0-M14, the Facelets `c:set` tag evaluates the expressions in its body and then evaluates the resulting text a second time as an Expression Language expression. When the body of a `c:set` tag refers to data which a client can influence, such as a request parameter or a stored value, a client can supply an expression which the server evaluates, with access to the objects and methods reachable from t
 
 - [https://github.com/googlesky/CVE-2026-147453](https://github.com/googlesky/CVE-2026-147453) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-147453.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-147453.svg)
 
