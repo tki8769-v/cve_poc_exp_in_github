@@ -18505,3 +18505,13 @@
 {"cve_id": "CVE-2023-33107", "ts": "2026-12-25T19:24:56Z", "type": "new_poc", "url": "https://github.com/Angelkawaii2/byd-dilink3-root"}
 {"cve_id": "CVE-2026-59309", "ts": "2026-12-25T19:24:57Z", "type": "new_poc", "url": "https://github.com/nullbyter19/CVE-2026-59309"}
 {"cve_id": "CVE-2022-22947", "ts": "2026-12-25T19:27:39Z", "type": "new_poc", "url": "https://github.com/nanaao/CVE-2022-22947-POC-1"}
+{"cve_id": "CVE-2026-109955", "ts": "2026-12-25T19:35:29Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143467", "ts": "2026-12-25T19:36:47Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-74645", "ts": "2026-12-25T19:40:15Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-77213", "ts": "2026-12-25T19:40:17Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-93105", "ts": "2026-12-25T19:40:28Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-97951", "ts": "2026-12-25T19:40:31Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98231", "ts": "2026-12-25T19:40:33Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98828", "ts": "2026-12-25T19:40:36Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98890", "ts": "2026-12-25T19:40:37Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98980", "ts": "2026-12-25T19:40:39Z", "type": "cve_rejected"}
