@@ -19,9 +19,17 @@
 
 - [https://github.com/SangSenimanWartefak/CVE-2026-490949](https://github.com/SangSenimanWartefak/CVE-2026-490949) : ![starts](https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-490949.svg) ![forks](https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-490949.svg)
 
+## CVE-2026-159651
+
+- [https://github.com/ul0gic/anacron-check](https://github.com/ul0gic/anacron-check) : ![starts](https://img.shields.io/github/stars/ul0gic/anacron-check.svg) ![forks](https://img.shields.io/github/forks/ul0gic/anacron-check.svg)
+
 ## CVE-2026-159417
 
 - [https://github.com/googlesky/CVE-2026-159417](https://github.com/googlesky/CVE-2026-159417) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-159417.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-159417.svg)
+
+## CVE-2026-159278
+
+- [https://github.com/googlesky/CVE-2026-159278](https://github.com/googlesky/CVE-2026-159278) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-159278.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-159278.svg)
 
 ## CVE-2026-159159
 
@@ -13085,6 +13093,8 @@ list in cmd_ops-&gt;init(), and only then sets the trace clock:
 
 - [https://github.com/fvhfn-ai/CVE-2026-97935](https://github.com/fvhfn-ai/CVE-2026-97935) : ![starts](https://img.shields.io/github/stars/fvhfn-ai/CVE-2026-97935.svg) ![forks](https://img.shields.io/github/forks/fvhfn-ai/CVE-2026-97935.svg)
 
+- [https://github.com/AwesomeHyper/CVE-2026-97935](https://github.com/AwesomeHyper/CVE-2026-97935) : ![starts](https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-97935.svg) ![forks](https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-97935.svg)
+
 ## CVE-2026-97859
 > Seven Gitea API routes under `/api/v1/users/{username}` (followers, following, following/{target}, starred, subscriptions, keys and gpg_keys) were registered without the `individualPermsChecker` middleware that enforces the visibility of the target user. An authenticated user could therefore read the followers, following list, starred and watched repositories and public SSH and GPG keys of a user with limited or private visibility, whom they could not otherwise see. The issue was fixed in 1.27.3
 
@@ -26014,6 +26024,8 @@ remove_waiter() to cure those problems.
 
 - [https://github.com/ddrfj5696/mi10-jailbreak-umi](https://github.com/ddrfj5696/mi10-jailbreak-umi) : ![starts](https://img.shields.io/github/stars/ddrfj5696/mi10-jailbreak-umi.svg) ![forks](https://img.shields.io/github/forks/ddrfj5696/mi10-jailbreak-umi.svg)
 
+- [https://github.com/zz1231me/ghostlock-a54x-CVE-2026-43499](https://github.com/zz1231me/ghostlock-a54x-CVE-2026-43499) : ![starts](https://img.shields.io/github/stars/zz1231me/ghostlock-a54x-CVE-2026-43499.svg) ![forks](https://img.shields.io/github/forks/zz1231me/ghostlock-a54x-CVE-2026-43499.svg)
+
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:
 
@@ -32516,6 +32528,8 @@ You should upgrade to 9.22.0 version of provider if you use AWS Auth Manager.
 - [https://github.com/Starry2233/cve-2026-25262-poc](https://github.com/Starry2233/cve-2026-25262-poc) : ![starts](https://img.shields.io/github/stars/Starry2233/cve-2026-25262-poc.svg) ![forks](https://img.shields.io/github/forks/Starry2233/cve-2026-25262-poc.svg)
 
 - [https://github.com/shuumaku/programmers](https://github.com/shuumaku/programmers) : ![starts](https://img.shields.io/github/stars/shuumaku/programmers.svg) ![forks](https://img.shields.io/github/forks/shuumaku/programmers.svg)
+
+- [https://github.com/Amir1453/sh-03l-cve-2026-25262](https://github.com/Amir1453/sh-03l-cve-2026-25262) : ![starts](https://img.shields.io/github/stars/Amir1453/sh-03l-cve-2026-25262.svg) ![forks](https://img.shields.io/github/forks/Amir1453/sh-03l-cve-2026-25262.svg)
 
 ## CVE-2026-25253
  OpenClaw (aka clawdbot or Moltbot) before 2026.1.29 obtains a gatewayUrl value from a query string and automatically makes a WebSocket connection without prompting, sending a token value.
@@ -120981,6 +120995,10 @@ Only traffic directed to the affected system can be used to exploit this vulnera
 - [https://github.com/CyberCTF/vulhub-shiro-cve-2016-4437](https://github.com/CyberCTF/vulhub-shiro-cve-2016-4437) : ![starts](https://img.shields.io/github/stars/CyberCTF/vulhub-shiro-cve-2016-4437.svg) ![forks](https://img.shields.io/github/forks/CyberCTF/vulhub-shiro-cve-2016-4437.svg)
 
 - [https://github.com/googlesky/CVE-2016-4437](https://github.com/googlesky/CVE-2016-4437) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2016-4437.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2016-4437.svg)
+
+## CVE-2016-4323
+
+- [https://github.com/SpiralBL0CK/CVE-2016-4323](https://github.com/SpiralBL0CK/CVE-2016-4323) : ![starts](https://img.shields.io/github/stars/SpiralBL0CK/CVE-2016-4323.svg) ![forks](https://img.shields.io/github/forks/SpiralBL0CK/CVE-2016-4323.svg)
 
 ## CVE-2016-4117
  Adobe Flash Player 21.0.0.226 and earlier allows remote attackers to execute arbitrary code via unspecified vectors, as exploited in the wild in May 2016.

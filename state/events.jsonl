@@ -18416,3 +18416,9 @@
 {"cve_id": "CVE-2026-77622", "ts": "2026-12-24T19:59:42Z", "type": "new_poc", "url": "https://github.com/Squ1shification/PNGbomb"}
 {"cve_id": "CVE-2022-38694", "ts": "2026-12-24T20:11:28Z", "type": "new_poc", "url": "https://github.com/PawelKowalsky/acepad-a145-2024-lineageos-gsi"}
 {"cve_id": "CVE-2016-5195", "ts": "2026-12-24T20:11:51Z", "type": "new_poc", "url": "https://github.com/vluxdev/lenovo-a1000g-mt8317-A412_01_09_130907-kernel-3.4.0-root-cve-2016-5195"}
+{"cve_id": "CVE-2016-4323", "ts": "2026-12-25T01:24:45Z", "type": "new_poc", "url": "https://github.com/SpiralBL0CK/CVE-2016-4323"}
+{"cve_id": "CVE-2026-159278", "ts": "2026-12-25T01:24:47Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-159278"}
+{"cve_id": "CVE-2026-25262", "ts": "2026-12-25T01:24:48Z", "type": "new_poc", "url": "https://github.com/Amir1453/sh-03l-cve-2026-25262"}
+{"cve_id": "CVE-2026-159651", "ts": "2026-12-25T01:24:51Z", "type": "new_poc", "url": "https://github.com/ul0gic/anacron-check"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-25T01:24:52Z", "type": "new_poc", "url": "https://github.com/zz1231me/ghostlock-a54x-CVE-2026-43499"}
+{"cve_id": "CVE-2026-97935", "ts": "2026-12-25T01:25:08Z", "type": "new_poc", "url": "https://github.com/AwesomeHyper/CVE-2026-97935"}
