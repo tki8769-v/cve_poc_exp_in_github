@@ -3588,6 +3588,8 @@ use after free.
 
 - [https://github.com/adindrabkin/llama_facts](https://github.com/adindrabkin/llama_facts) : ![starts](https://img.shields.io/github/stars/adindrabkin/llama_facts.svg) ![forks](https://img.shields.io/github/forks/adindrabkin/llama_facts.svg)
 
+- [https://github.com/xunjiangze/med-monitor](https://github.com/xunjiangze/med-monitor) : ![starts](https://img.shields.io/github/stars/xunjiangze/med-monitor.svg) ![forks](https://img.shields.io/github/forks/xunjiangze/med-monitor.svg)
+
 ## CVE-2019-8331
  In Bootstrap before 3.4.1 and 4.3.x before 4.3.1, XSS is possible in the tooltip or popover data-template attribute.
 

@@ -9547,6 +9547,10 @@ Users are recommended to upgrade to version 1.15.1, which fixes the issue.
 
 - [https://github.com/0x45dd/CVE-2025-29927](https://github.com/0x45dd/CVE-2025-29927) : ![starts](https://img.shields.io/github/stars/0x45dd/CVE-2025-29927.svg) ![forks](https://img.shields.io/github/forks/0x45dd/CVE-2025-29927.svg)
 
+## CVE-2025-29891
+
+- [https://github.com/DilshanAberathna/offsec-CVE-2025-29891](https://github.com/DilshanAberathna/offsec-CVE-2025-29891) : ![starts](https://img.shields.io/github/stars/DilshanAberathna/offsec-CVE-2025-29891.svg) ![forks](https://img.shields.io/github/forks/DilshanAberathna/offsec-CVE-2025-29891.svg)
+
 ## CVE-2025-29824
  Use after free in Windows Common Log File System Driver allows an authorized attacker to elevate privileges locally.
 
