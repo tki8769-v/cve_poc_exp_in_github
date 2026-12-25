@@ -17746,6 +17746,8 @@ Users are recommended to upgrade to version 4.22.0, which fixes the issue. If us
 
 - [https://github.com/Nel-droid/CVE-2026-71206-PoC](https://github.com/Nel-droid/CVE-2026-71206-PoC) : ![starts](https://img.shields.io/github/stars/Nel-droid/CVE-2026-71206-PoC.svg) ![forks](https://img.shields.io/github/forks/Nel-droid/CVE-2026-71206-PoC.svg)
 
+- [https://github.com/cipheryx/CVE-2026-71206-PoC](https://github.com/cipheryx/CVE-2026-71206-PoC) : ![starts](https://img.shields.io/github/stars/cipheryx/CVE-2026-71206-PoC.svg) ![forks](https://img.shields.io/github/forks/cipheryx/CVE-2026-71206-PoC.svg)
+
 ## CVE-2026-71205
  changedetection.io's /login route checks the submitted password against a single PBKDF2-HMAC-SHA256 hash with no per-IP or per-session rate limiting, failed-attempt counter, or lockout (no rate-limiting library is present in requirements.txt).
 
@@ -17758,10 +17760,14 @@ Users are recommended to upgrade to version 4.22.0, which fixes the issue. If us
 
 - [https://github.com/Nel-droid/CVE-2026-71204-PoC](https://github.com/Nel-droid/CVE-2026-71204-PoC) : ![starts](https://img.shields.io/github/stars/Nel-droid/CVE-2026-71204-PoC.svg) ![forks](https://img.shields.io/github/forks/Nel-droid/CVE-2026-71204-PoC.svg)
 
+- [https://github.com/cipheryx/CVE-2026-71204-PoC](https://github.com/cipheryx/CVE-2026-71204-PoC) : ![starts](https://img.shields.io/github/stars/cipheryx/CVE-2026-71204-PoC.svg) ![forks](https://img.shields.io/github/forks/cipheryx/CVE-2026-71204-PoC.svg)
+
 ## CVE-2026-71203
  changedetection.io's REST API resources are protected by an @auth.check_token decorator validating the caller's x-api-key header, except the Spec resource registered at /api/v1/full-spec (changedetectionio/api/Spec.py), whose get method carries neither @auth.check_token nor @validate_openapi_request.
 
 - [https://github.com/Nel-droid/CVE-2026-71203-PoC](https://github.com/Nel-droid/CVE-2026-71203-PoC) : ![starts](https://img.shields.io/github/stars/Nel-droid/CVE-2026-71203-PoC.svg) ![forks](https://img.shields.io/github/forks/Nel-droid/CVE-2026-71203-PoC.svg)
+
+- [https://github.com/cipheryx/CVE-2026-71203-PoC](https://github.com/cipheryx/CVE-2026-71203-PoC) : ![starts](https://img.shields.io/github/stars/cipheryx/CVE-2026-71203-PoC.svg) ![forks](https://img.shields.io/github/forks/cipheryx/CVE-2026-71203-PoC.svg)
 
 ## CVE-2026-71195
 > In OpenStack Manila before 23.0.1, multiple Manila API operations on public shares do not verify that the caller owns the share. The API controllers authorize operations against the caller&#x27;s own project context, then load a foreign public share without re-authorizing against the share&#x27;s actual owner. This affects the following operations: allow_access: grant data-plane read/write access to another tenant&#x27;s share; deny_access: revoke the owner&#x27;s existing access rules; update_access: escalate acce
@@ -52670,6 +52676,8 @@ index an Out-Of-Bound class in ets_class_from_arg() when passed clid of
 - [https://github.com/SpiritualMachines/buds-audit](https://github.com/SpiritualMachines/buds-audit) : ![starts](https://img.shields.io/github/stars/SpiritualMachines/buds-audit.svg) ![forks](https://img.shields.io/github/forks/SpiritualMachines/buds-audit.svg)
 
 - [https://github.com/srioo10/budcheck](https://github.com/srioo10/budcheck) : ![starts](https://img.shields.io/github/stars/srioo10/budcheck.svg) ![forks](https://img.shields.io/github/forks/srioo10/budcheck.svg)
+
+- [https://github.com/srioo10/earshot](https://github.com/srioo10/earshot) : ![starts](https://img.shields.io/github/stars/srioo10/earshot.svg) ![forks](https://img.shields.io/github/forks/srioo10/earshot.svg)
 
 ## CVE-2025-20393
  A vulnerability in the Spam Quarantine feature of Cisco AsyncOS Software for Cisco Secure Email Gateway and Cisco Secure Email and Web Manager could allow an unauthenticated, remote attacker to execute arbitrary system commands on an affected device with root privileges.

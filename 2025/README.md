@@ -11743,6 +11743,8 @@ index an Out-Of-Bound class in ets_class_from_arg() when passed clid of
 
 - [https://github.com/srioo10/budcheck](https://github.com/srioo10/budcheck) : ![starts](https://img.shields.io/github/stars/srioo10/budcheck.svg) ![forks](https://img.shields.io/github/forks/srioo10/budcheck.svg)
 
+- [https://github.com/srioo10/earshot](https://github.com/srioo10/earshot) : ![starts](https://img.shields.io/github/stars/srioo10/earshot.svg) ![forks](https://img.shields.io/github/forks/srioo10/earshot.svg)
+
 ## CVE-2025-20393
  A vulnerability in the Spam Quarantine feature of Cisco AsyncOS Software for Cisco Secure Email Gateway and Cisco Secure Email and Web Manager could allow an unauthenticated, remote attacker to execute arbitrary system commands on an affected device with root privileges.
 

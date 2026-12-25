@@ -3,6 +3,10 @@
 
 - [https://github.com/SpiralBL0CK/CVE-2016-4323](https://github.com/SpiralBL0CK/CVE-2016-4323) : ![starts](https://img.shields.io/github/stars/SpiralBL0CK/CVE-2016-4323.svg) ![forks](https://img.shields.io/github/forks/SpiralBL0CK/CVE-2016-4323.svg)
 
+## CVE-2025-20700
+
+- [https://github.com/srioo10/earshot](https://github.com/srioo10/earshot) : ![starts](https://img.shields.io/github/stars/srioo10/earshot.svg) ![forks](https://img.shields.io/github/forks/srioo10/earshot.svg)
+
 ## CVE-2026-159278
 
 - [https://github.com/googlesky/CVE-2026-159278](https://github.com/googlesky/CVE-2026-159278) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-159278.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-159278.svg)
@@ -32,6 +36,18 @@ problems:
   1) the rbtree dequeue happens without waiter::task::pi_l
 
 - [https://github.com/zz1231me/ghostlock-a54x-CVE-2026-43499](https://github.com/zz1231me/ghostlock-a54x-CVE-2026-43499) : ![starts](https://img.shields.io/github/stars/zz1231me/ghostlock-a54x-CVE-2026-43499.svg) ![forks](https://img.shields.io/github/forks/zz1231me/ghostlock-a54x-CVE-2026-43499.svg)
+
+## CVE-2026-71203
+
+- [https://github.com/cipheryx/CVE-2026-71203-PoC](https://github.com/cipheryx/CVE-2026-71203-PoC) : ![starts](https://img.shields.io/github/stars/cipheryx/CVE-2026-71203-PoC.svg) ![forks](https://img.shields.io/github/forks/cipheryx/CVE-2026-71203-PoC.svg)
+
+## CVE-2026-71204
+
+- [https://github.com/cipheryx/CVE-2026-71204-PoC](https://github.com/cipheryx/CVE-2026-71204-PoC) : ![starts](https://img.shields.io/github/stars/cipheryx/CVE-2026-71204-PoC.svg) ![forks](https://img.shields.io/github/forks/cipheryx/CVE-2026-71204-PoC.svg)
+
+## CVE-2026-71206
+
+- [https://github.com/cipheryx/CVE-2026-71206-PoC](https://github.com/cipheryx/CVE-2026-71206-PoC) : ![starts](https://img.shields.io/github/stars/cipheryx/CVE-2026-71206-PoC.svg) ![forks](https://img.shields.io/github/forks/cipheryx/CVE-2026-71206-PoC.svg)
 
 ## CVE-2026-97935
 > In the Linux kernel, the following vulnerability has been resolved:

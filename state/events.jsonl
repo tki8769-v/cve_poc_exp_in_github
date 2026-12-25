@@ -18422,3 +18422,7 @@
 {"cve_id": "CVE-2026-159651", "ts": "2026-12-25T01:24:51Z", "type": "new_poc", "url": "https://github.com/ul0gic/anacron-check"}
 {"cve_id": "CVE-2026-43499", "ts": "2026-12-25T01:24:52Z", "type": "new_poc", "url": "https://github.com/zz1231me/ghostlock-a54x-CVE-2026-43499"}
 {"cve_id": "CVE-2026-97935", "ts": "2026-12-25T01:25:08Z", "type": "new_poc", "url": "https://github.com/AwesomeHyper/CVE-2026-97935"}
+{"cve_id": "CVE-2026-71203", "ts": "2026-12-25T01:44:26Z", "type": "new_poc", "url": "https://github.com/cipheryx/CVE-2026-71203-PoC"}
+{"cve_id": "CVE-2026-71204", "ts": "2026-12-25T01:44:26Z", "type": "new_poc", "url": "https://github.com/cipheryx/CVE-2026-71204-PoC"}
+{"cve_id": "CVE-2026-71206", "ts": "2026-12-25T01:44:27Z", "type": "new_poc", "url": "https://github.com/cipheryx/CVE-2026-71206-PoC"}
+{"cve_id": "CVE-2025-20700", "ts": "2026-12-25T01:44:29Z", "type": "new_poc", "url": "https://github.com/srioo10/earshot"}
