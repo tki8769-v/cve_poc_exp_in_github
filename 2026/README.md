@@ -265,6 +265,7 @@
 - [https://github.com/googlesky/CVE-2026-151641](https://github.com/googlesky/CVE-2026-151641) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-151641.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-151641.svg)
 
 ## CVE-2026-151154
+> FusionPBX through 5.6.5 contains an OS command injection vulnerability in the inbound fax hangup hook hangup_rx.lua that allows unauthenticated remote attackers to execute commands via a crafted caller ID name. Attackers can call an inbound fax destination with a whitespace-free shell payload that bypasses quote() and shell_esc() escaping, so os.execute() runs it as the FreeSWITCH service account.
 
 - [https://github.com/googlesky/CVE-2026-151154](https://github.com/googlesky/CVE-2026-151154) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-151154.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-151154.svg)
 
@@ -297,6 +298,7 @@
 - [https://github.com/Saku0512/CVE-2026-151056-poc](https://github.com/Saku0512/CVE-2026-151056-poc) : ![starts](https://img.shields.io/github/stars/Saku0512/CVE-2026-151056-poc.svg) ![forks](https://img.shields.io/github/forks/Saku0512/CVE-2026-151056-poc.svg)
 
 ## CVE-2026-150796
+> A vulnerability was determined in nfdump up to 1.7.10. This impacts the function Process_ipfix_template_add/Process_ipfix_option_templates of the file src/netflow/ipfix.c of the component IPFIX Parser. This manipulation causes memory leak. The attack is possible to be carried out remotely. The exploit has been publicly disclosed and may be utilized. Patch name: b945a322593cccfc00de17f9286d1f1eccf1d507. To fix this issue, it is recommended to deploy a patch.
 
 - [https://github.com/fuckth3w0r1d/nfdump-memory-leak](https://github.com/fuckth3w0r1d/nfdump-memory-leak) : ![starts](https://img.shields.io/github/stars/fuckth3w0r1d/nfdump-memory-leak.svg) ![forks](https://img.shields.io/github/forks/fuckth3w0r1d/nfdump-memory-leak.svg)
 
