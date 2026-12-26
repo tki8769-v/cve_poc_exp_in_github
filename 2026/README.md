@@ -18,6 +18,10 @@
 
 - [https://github.com/SangSenimanWartefak/CVE-2026-490949](https://github.com/SangSenimanWartefak/CVE-2026-490949) : ![starts](https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-490949.svg) ![forks](https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-490949.svg)
 
+## CVE-2026-160212
+
+- [https://github.com/superslop/CVE-2026-160212](https://github.com/superslop/CVE-2026-160212) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160212.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160212.svg)
+
 ## CVE-2026-160093
 
 - [https://github.com/superslop/CVE-2026-160093](https://github.com/superslop/CVE-2026-160093) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160093.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160093.svg)
@@ -43,6 +47,8 @@
 ## CVE-2026-160082
 
 - [https://github.com/superslop/CVE-2026-160082](https://github.com/superslop/CVE-2026-160082) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160082.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160082.svg)
+
+- [https://github.com/googlesky/CVE-2026-160082](https://github.com/googlesky/CVE-2026-160082) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-160082.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-160082.svg)
 
 ## CVE-2026-159710
 
@@ -758,6 +764,8 @@ Preconditions:
 - [https://github.com/ChrishSec/DirtyWrap](https://github.com/ChrishSec/DirtyWrap) : ![starts](https://img.shields.io/github/stars/ChrishSec/DirtyWrap.svg) ![forks](https://img.shields.io/github/forks/ChrishSec/DirtyWrap.svg)
 
 - [https://github.com/Koshmare-Blossom/DirtyWrap-go](https://github.com/Koshmare-Blossom/DirtyWrap-go) : ![starts](https://img.shields.io/github/stars/Koshmare-Blossom/DirtyWrap-go.svg) ![forks](https://img.shields.io/github/forks/Koshmare-Blossom/DirtyWrap-go.svg)
+
+- [https://github.com/Luscious8/-CVE-2026-145930](https://github.com/Luscious8/-CVE-2026-145930) : ![starts](https://img.shields.io/github/stars/Luscious8/-CVE-2026-145930.svg) ![forks](https://img.shields.io/github/forks/Luscious8/-CVE-2026-145930.svg)
 
 ## CVE-2026-145824
 > Red Star OS 3.0 contains a privilege escalation vulnerability in securityd, which listens on a world-writable Unix socket without checking callers. Local users can send an ExecuteWithPrivileges message naming a controlled script that the daemon executes as root.
@@ -1764,6 +1772,10 @@ For example, five AH tunnel st
 - [https://github.com/MythicCaretakerTally/xkxmgu](https://github.com/MythicCaretakerTally/xkxmgu) : ![starts](https://img.shields.io/github/stars/MythicCaretakerTally/xkxmgu.svg) ![forks](https://img.shields.io/github/forks/MythicCaretakerTally/xkxmgu.svg)
 
 - [https://github.com/Keller-EC/CVE-2026-142748](https://github.com/Keller-EC/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/Keller-EC/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/Keller-EC/CVE-2026-142748.svg)
+
+- [https://github.com/estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE](https://github.com/estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE) : ![starts](https://img.shields.io/github/stars/estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE.svg) ![forks](https://img.shields.io/github/forks/estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE.svg)
+
+- [https://github.com/shakiba-cp/CVE-2026-142748](https://github.com/shakiba-cp/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/shakiba-cp/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/shakiba-cp/CVE-2026-142748.svg)
 
 ## CVE-2026-142711
 > A vulnerability was determined in YouPin898 UURent 3.2.39.232. This impacts an unknown function in the library usafe.sys of the component Minifilter Driver. This manipulation causes improper authentication. The attack is restricted to local execution. The exploit has been publicly disclosed and may be utilized.
@@ -12310,6 +12322,8 @@ pointers:
 - [https://github.com/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot](https://github.com/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot) : ![starts](https://img.shields.io/github/stars/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot.svg) ![forks](https://img.shields.io/github/forks/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot.svg)
 
 - [https://github.com/sofa7320/CVE-2026-99490-for-nova6](https://github.com/sofa7320/CVE-2026-99490-for-nova6) : ![starts](https://img.shields.io/github/stars/sofa7320/CVE-2026-99490-for-nova6.svg) ![forks](https://img.shields.io/github/forks/sofa7320/CVE-2026-99490-for-nova6.svg)
+
+- [https://github.com/bili2233-bili/cve-2026-99490-shizuku-root](https://github.com/bili2233-bili/cve-2026-99490-shizuku-root) : ![starts](https://img.shields.io/github/stars/bili2233-bili/cve-2026-99490-shizuku-root.svg) ![forks](https://img.shields.io/github/forks/bili2233-bili/cve-2026-99490-shizuku-root.svg)
 
 ## CVE-2026-99489
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -41024,6 +41038,10 @@ Panorama and Cloud NGFW are not impacted by these issues.
  In writeAocCommand of AocAudioCodec.cpp, there is a possible memory safety issue due to a missing bounds check. This could lead to remote denial of service with no additional execution privileges needed. User interaction is not needed for exploitation.
 
 - [https://github.com/gduma-phData/patch-CVE-2026-01443](https://github.com/gduma-phData/patch-CVE-2026-01443) : ![starts](https://img.shields.io/github/stars/gduma-phData/patch-CVE-2026-01443.svg) ![forks](https://img.shields.io/github/forks/gduma-phData/patch-CVE-2026-01443.svg)
+
+## CVE-2026-0124
+
+- [https://github.com/z905888415-beep/pixel8pro-arb-unbrick-guide](https://github.com/z905888415-beep/pixel8pro-arb-unbrick-guide) : ![starts](https://img.shields.io/github/stars/z905888415-beep/pixel8pro-arb-unbrick-guide.svg) ![forks](https://img.shields.io/github/forks/z905888415-beep/pixel8pro-arb-unbrick-guide.svg)
 
 ## CVE-2026-0101
 > Improper validation of specified quantities in input within AMD Power Management Firmware (PMFW) could allow a local attacker to pass unsanitized input, potentially resulting in a system crash or denial of service.

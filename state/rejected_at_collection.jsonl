@@ -6010,3 +6010,5 @@
 {"cve_id": "CVE-2024-4157", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T16:11:33Z", "url": "https://github.com/0k1dok1/havoc-CVE-2024-41570", "url_ids": ["CVE-2024-41570"]}
 {"cve_id": "CVE-2026-9335", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T16:25:06Z", "url": "https://github.com/InertFluid/cve-2026-93355-lab", "url_ids": ["CVE-2026-93355"]}
 {"cve_id": "CVE-2017-1182", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T16:31:47Z", "url": "https://github.com/thatskriptkid/CVE-2017-11826", "url_ids": ["CVE-2017-11826"]}
+{"cve_id": "CVE-2025-1461", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T21:02:32Z", "url": "https://github.com/pl4tyz/CVE-2025-14611-CentreStack-and-Triofox-full-Poc-Exploit", "url_ids": ["CVE-2025-14611"]}
+{"cve_id": "CVE-2026-12267", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T21:08:41Z", "url": "https://github.com/Mor-Golan/CVE-2026-122675", "url_ids": ["CVE-2026-122675"]}

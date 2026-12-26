@@ -18650,3 +18650,15 @@
 {"cve_id": "CVE-2026-135108", "ts": "2026-12-26T16:21:27Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2022-0594", "ts": "2026-12-26T16:24:40Z", "type": "new_poc", "url": "https://github.com/noctasecurity/NL-2026-002"}
 {"cve_id": "CVE-2020-13401", "ts": "2026-12-26T16:32:42Z", "type": "new_poc", "url": "https://github.com/ArminCod3r/Docker-Container-CVE-2020-13401"}
+{"cve_id": "CVE-2026-135065", "ts": "2026-12-26T20:52:26Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135108", "ts": "2026-12-26T20:52:28Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-145930", "ts": "2026-12-26T20:58:20Z", "type": "new_poc", "url": "https://github.com/Luscious8/-CVE-2026-145930"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-26T20:58:24Z", "type": "new_poc", "url": "https://github.com/shakiba-cp/CVE-2026-142748"}
+{"cve_id": "CVE-2026-160212", "ts": "2026-12-26T20:58:25Z", "type": "new_poc", "url": "https://github.com/superslop/CVE-2026-160212"}
+{"cve_id": "CVE-2026-160082", "ts": "2026-12-26T20:58:25Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-160082"}
+{"cve_id": "CVE-2021-4034", "ts": "2026-12-26T20:58:28Z", "type": "new_poc", "url": "https://github.com/Kelnor/CVE-2021-4034_Verification"}
+{"cve_id": "CVE-2026-99490", "ts": "2026-12-26T20:58:30Z", "type": "new_poc", "url": "https://github.com/bili2233-bili/cve-2026-99490-shizuku-root"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-26T20:58:30Z", "type": "new_poc", "url": "https://github.com/estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE"}
+{"cve_id": "CVE-2019-14287", "ts": "2026-12-26T20:58:31Z", "type": "new_poc", "url": "https://github.com/Wingleszy/THM-Agent-Sudo-walkthrough"}
+{"cve_id": "CVE-2023-6241", "ts": "2026-12-26T20:58:31Z", "type": "new_poc", "url": "https://github.com/XSlimeWazReal/mali-root-termux"}
+{"cve_id": "CVE-2026-0124", "ts": "2026-12-26T20:58:32Z", "type": "new_poc", "url": "https://github.com/z905888415-beep/pixel8pro-arb-unbrick-guide"}

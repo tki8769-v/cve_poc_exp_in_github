@@ -8363,6 +8363,8 @@ UPDATE August 10, 2021: Microsoft has completed the investigation and has releas
 
 - [https://github.com/Pinkish-Warrior/pwnkit-privesc-writeup](https://github.com/Pinkish-Warrior/pwnkit-privesc-writeup) : ![starts](https://img.shields.io/github/stars/Pinkish-Warrior/pwnkit-privesc-writeup.svg) ![forks](https://img.shields.io/github/forks/Pinkish-Warrior/pwnkit-privesc-writeup.svg)
 
+- [https://github.com/Kelnor/CVE-2021-4034_Verification](https://github.com/Kelnor/CVE-2021-4034_Verification) : ![starts](https://img.shields.io/github/stars/Kelnor/CVE-2021-4034_Verification.svg) ![forks](https://img.shields.io/github/forks/Kelnor/CVE-2021-4034_Verification.svg)
+
 ## CVE-2021-3975
  A use-after-free flaw was found in libvirt. The qemuMonitorUnregister() function in qemuProcessHandleMonitorEOF is called using multiple threads without being adequately protected by a monitor lock. This flaw could be triggered by the virConnectGetAllDomainStats API when the guest is shutting down. An unprivileged client with a read-only connection could use this flaw to perform a denial of service attack by causing the libvirt daemon to crash.
 

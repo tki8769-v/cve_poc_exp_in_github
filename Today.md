@@ -3,6 +3,10 @@
 
 - [https://github.com/Snat87-M/sm-t210-dirtycow-root](https://github.com/Snat87-M/sm-t210-dirtycow-root) : ![starts](https://img.shields.io/github/stars/Snat87-M/sm-t210-dirtycow-root.svg) ![forks](https://img.shields.io/github/forks/Snat87-M/sm-t210-dirtycow-root.svg)
 
+## CVE-2019-14287
+
+- [https://github.com/Wingleszy/THM-Agent-Sudo-walkthrough](https://github.com/Wingleszy/THM-Agent-Sudo-walkthrough) : ![starts](https://img.shields.io/github/stars/Wingleszy/THM-Agent-Sudo-walkthrough.svg) ![forks](https://img.shields.io/github/forks/Wingleszy/THM-Agent-Sudo-walkthrough.svg)
+
 ## CVE-2019-9053
 
 - [https://github.com/Wingleszy/THM-Simple-CTF-walkthrough](https://github.com/Wingleszy/THM-Simple-CTF-walkthrough) : ![starts](https://img.shields.io/github/stars/Wingleszy/THM-Simple-CTF-walkthrough.svg) ![forks](https://img.shields.io/github/forks/Wingleszy/THM-Simple-CTF-walkthrough.svg)
@@ -18,6 +22,10 @@
 ## CVE-2021-3156
 
 - [https://github.com/xingyuan06/CVE-2021-3156](https://github.com/xingyuan06/CVE-2021-3156) : ![starts](https://img.shields.io/github/stars/xingyuan06/CVE-2021-3156.svg) ![forks](https://img.shields.io/github/forks/xingyuan06/CVE-2021-3156.svg)
+
+## CVE-2021-4034
+
+- [https://github.com/Kelnor/CVE-2021-4034_Verification](https://github.com/Kelnor/CVE-2021-4034_Verification) : ![starts](https://img.shields.io/github/stars/Kelnor/CVE-2021-4034_Verification.svg) ![forks](https://img.shields.io/github/forks/Kelnor/CVE-2021-4034_Verification.svg)
 
 ## CVE-2021-43798
 
@@ -47,10 +55,15 @@
 
 - [https://github.com/CommandPrompt-Wang/JITBreak](https://github.com/CommandPrompt-Wang/JITBreak) : ![starts](https://img.shields.io/github/stars/CommandPrompt-Wang/JITBreak.svg) ![forks](https://img.shields.io/github/forks/CommandPrompt-Wang/JITBreak.svg)
 - [https://github.com/CommandPrompt-Wang/JITBreak-Huawei-Nova5](https://github.com/CommandPrompt-Wang/JITBreak-Huawei-Nova5) : ![starts](https://img.shields.io/github/stars/CommandPrompt-Wang/JITBreak-Huawei-Nova5.svg) ![forks](https://img.shields.io/github/forks/CommandPrompt-Wang/JITBreak-Huawei-Nova5.svg)
+- [https://github.com/XSlimeWazReal/mali-root-termux](https://github.com/XSlimeWazReal/mali-root-termux) : ![starts](https://img.shields.io/github/stars/XSlimeWazReal/mali-root-termux.svg) ![forks](https://img.shields.io/github/forks/XSlimeWazReal/mali-root-termux.svg)
 
 ## CVE-2025-69600
 
 - [https://github.com/Var-Group-Iberia/CVE-2025-69600](https://github.com/Var-Group-Iberia/CVE-2025-69600) : ![starts](https://img.shields.io/github/stars/Var-Group-Iberia/CVE-2025-69600.svg) ![forks](https://img.shields.io/github/forks/Var-Group-Iberia/CVE-2025-69600.svg)
+
+## CVE-2026-0124
+
+- [https://github.com/z905888415-beep/pixel8pro-arb-unbrick-guide](https://github.com/z905888415-beep/pixel8pro-arb-unbrick-guide) : ![starts](https://img.shields.io/github/stars/z905888415-beep/pixel8pro-arb-unbrick-guide.svg) ![forks](https://img.shields.io/github/forks/z905888415-beep/pixel8pro-arb-unbrick-guide.svg)
 
 ## CVE-2026-107803
 > ProcessMaker is an open source workflow management software suite. Prior to 2026.14.3, the `GET /api/1.0/tasks` endpoint in ProcessMaker is vulnerable to SQL injection through the order_by parameter because `ProcessMaker\Traits\TaskControllerIndexMethods::applyColumnOrdering()` concatenates a user-controlled process_requests column name into a DB::raw() SQL subquery without validation or parameter binding. Any authenticated user can use blind, time-based queries to infer and extract data accessi
@@ -100,10 +113,16 @@ Note:
 ## CVE-2026-142748
 
 - [https://github.com/Keller-EC/CVE-2026-142748](https://github.com/Keller-EC/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/Keller-EC/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/Keller-EC/CVE-2026-142748.svg)
+- [https://github.com/estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE](https://github.com/estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE) : ![starts](https://img.shields.io/github/stars/estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE.svg) ![forks](https://img.shields.io/github/forks/estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE.svg)
+- [https://github.com/shakiba-cp/CVE-2026-142748](https://github.com/shakiba-cp/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/shakiba-cp/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/shakiba-cp/CVE-2026-142748.svg)
 
 ## CVE-2026-145459
 
 - [https://github.com/joomo-enterprises/ios-cve-2026-145459](https://github.com/joomo-enterprises/ios-cve-2026-145459) : ![starts](https://img.shields.io/github/stars/joomo-enterprises/ios-cve-2026-145459.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/ios-cve-2026-145459.svg)
+
+## CVE-2026-145930
+
+- [https://github.com/Luscious8/-CVE-2026-145930](https://github.com/Luscious8/-CVE-2026-145930) : ![starts](https://img.shields.io/github/stars/Luscious8/-CVE-2026-145930.svg) ![forks](https://img.shields.io/github/forks/Luscious8/-CVE-2026-145930.svg)
 
 ## CVE-2026-146294
 
@@ -123,6 +142,7 @@ Note:
 
 ## CVE-2026-160082
 
+- [https://github.com/googlesky/CVE-2026-160082](https://github.com/googlesky/CVE-2026-160082) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-160082.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-160082.svg)
 - [https://github.com/superslop/CVE-2026-160082](https://github.com/superslop/CVE-2026-160082) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160082.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160082.svg)
 
 ## CVE-2026-160086
@@ -145,6 +165,10 @@ Note:
 ## CVE-2026-160093
 
 - [https://github.com/superslop/CVE-2026-160093](https://github.com/superslop/CVE-2026-160093) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160093.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160093.svg)
+
+## CVE-2026-160212
+
+- [https://github.com/superslop/CVE-2026-160212](https://github.com/superslop/CVE-2026-160212) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160212.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160212.svg)
 
 ## CVE-2026-23520
 
@@ -231,3 +255,21 @@ that PID. pid_task(timer-&gt;it.cpu.pid, PIDTYPE_PID) then returns NULL,
 but the node is still queued on tsk, which
 
 - [https://github.com/GetLogBy/HNMTN-Q-Jailbreak](https://github.com/GetLogBy/HNMTN-Q-Jailbreak) : ![starts](https://img.shields.io/github/stars/GetLogBy/HNMTN-Q-Jailbreak.svg) ![forks](https://img.shields.io/github/forks/GetLogBy/HNMTN-Q-Jailbreak.svg)
+
+## CVE-2026-99490
+> In the Linux kernel, the following vulnerability has been resolved:
+
+HID: wacom: Fix Use-After-Free in wacom_bamboo_pad
+
+wacom_bamboo_pad_pen_event() accesses wacom-&gt;shared-&gt;pen locklessly
+relative to wacom_remove_shared_data() which nullifies it.  This
+can lead to a Use-After-Free if the sibling device is removed while
+events are being processed.
+
+Resolve this by introducing RCU protection for pen and touch
+pointers:
+
+ - Annotate &#x27;pen&#x27; and &#x27;touch&#x27; in wacom_shared struct with __rcu.
+ - Wrap lock
+
+- [https://github.com/bili2233-bili/cve-2026-99490-shizuku-root](https://github.com/bili2233-bili/cve-2026-99490-shizuku-root) : ![starts](https://img.shields.io/github/stars/bili2233-bili/cve-2026-99490-shizuku-root.svg) ![forks](https://img.shields.io/github/forks/bili2233-bili/cve-2026-99490-shizuku-root.svg)

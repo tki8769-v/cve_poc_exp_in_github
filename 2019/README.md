@@ -1721,6 +1721,8 @@ use after free.
 
 - [https://github.com/vyndatahq/Sudo-Security-Bypass-CVE-2019-14287](https://github.com/vyndatahq/Sudo-Security-Bypass-CVE-2019-14287) : ![starts](https://img.shields.io/github/stars/vyndatahq/Sudo-Security-Bypass-CVE-2019-14287.svg) ![forks](https://img.shields.io/github/forks/vyndatahq/Sudo-Security-Bypass-CVE-2019-14287.svg)
 
+- [https://github.com/Wingleszy/THM-Agent-Sudo-walkthrough](https://github.com/Wingleszy/THM-Agent-Sudo-walkthrough) : ![starts](https://img.shields.io/github/stars/Wingleszy/THM-Agent-Sudo-walkthrough.svg) ![forks](https://img.shields.io/github/forks/Wingleszy/THM-Agent-Sudo-walkthrough.svg)
+
 ## CVE-2019-14271
  In Docker 19.03.x before 19.03.1 linked against the GNU C Library (aka glibc), code injection can occur when the nsswitch facility dynamically loads a library inside a chroot that contains the contents of the container.
 
