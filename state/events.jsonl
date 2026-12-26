@@ -18620,3 +18620,21 @@
 {"cve_id": "CVE-2026-98828", "ts": "2026-12-26T08:40:52Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-98890", "ts": "2026-12-26T08:40:54Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-98980", "ts": "2026-12-26T08:40:56Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135065", "ts": "2026-12-26T15:45:58Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-107846", "ts": "2026-12-26T15:47:26Z", "type": "new_poc", "url": "https://github.com/0xgn-stack/bitcoinjs-merkle-poc"}
+{"cve_id": "CVE-2026-157312", "ts": "2026-12-26T15:47:27Z", "type": "new_poc", "url": "https://github.com/momika233/CVE-2026-157312"}
+{"cve_id": "CVE-2023-6241", "ts": "2026-12-26T15:47:27Z", "type": "new_poc", "url": "https://github.com/CommandPrompt-Wang/JITBreak"}
+{"cve_id": "CVE-2026-160087", "ts": "2026-12-26T15:47:28Z", "type": "new_poc", "url": "https://github.com/superslop/CVE-2026-160087"}
+{"cve_id": "CVE-2026-127584", "ts": "2026-12-26T15:47:28Z", "type": "new_poc", "url": "https://github.com/gatekeeperrr/CVE-2026-127584"}
+{"cve_id": "CVE-2026-160093", "ts": "2026-12-26T15:47:29Z", "type": "new_poc", "url": "https://github.com/superslop/CVE-2026-160093"}
+{"cve_id": "CVE-2026-160086", "ts": "2026-12-26T15:47:29Z", "type": "new_poc", "url": "https://github.com/superslop/CVE-2026-160086"}
+{"cve_id": "CVE-2026-160082", "ts": "2026-12-26T15:47:29Z", "type": "new_poc", "url": "https://github.com/superslop/CVE-2026-160082"}
+{"cve_id": "CVE-2026-160089", "ts": "2026-12-26T15:47:30Z", "type": "new_poc", "url": "https://github.com/D7EAD/CVE-2026-160089"}
+{"cve_id": "CVE-2026-107803", "ts": "2026-12-26T15:47:30Z", "type": "new_poc", "url": "https://github.com/TurkiTheCreator/CVE-2026-107803"}
+{"cve_id": "CVE-2026-160088", "ts": "2026-12-26T15:47:30Z", "type": "new_poc", "url": "https://github.com/superslop/CVE-2026-160088"}
+{"cve_id": "CVE-2026-15459", "ts": "2026-12-26T15:47:32Z", "type": "new_poc", "url": "https://github.com/SomratChandraRoy/CVE-2026-15459-shell-zip"}
+{"cve_id": "CVE-2022-32845", "ts": "2026-12-26T15:47:32Z", "type": "new_poc", "url": "https://github.com/ghh-jb/anedPathTraversalFix"}
+{"cve_id": "CVE-2026-52910", "ts": "2026-12-26T15:47:33Z", "type": "new_poc", "url": "https://github.com/stripesvr/quest3s-root-4183210031400610"}
+{"cve_id": "CVE-2021-43798", "ts": "2026-12-26T15:47:33Z", "type": "new_poc", "url": "https://github.com/sideswipeishacking/dotdot-grafana"}
+{"cve_id": "CVE-2022-38694", "ts": "2026-12-26T15:47:33Z", "type": "new_poc", "url": "https://github.com/FORA444/Nokia-C01-Plus-TA1396-Bootloader-Unlock"}
+{"cve_id": "CVE-2025-69600", "ts": "2026-12-26T15:58:00Z", "type": "new_poc", "url": "https://github.com/Var-Group-Iberia/CVE-2025-69600"}

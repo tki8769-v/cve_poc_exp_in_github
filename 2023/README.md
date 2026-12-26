@@ -9196,6 +9196,8 @@ We recommend upgrading past commit 382c27f4ed28f803b1f1473ac2d8db0afc795a1b.
 
 - [https://github.com/CommandPrompt-Wang/JITBreak-Huawei-Nova5](https://github.com/CommandPrompt-Wang/JITBreak-Huawei-Nova5) : ![starts](https://img.shields.io/github/stars/CommandPrompt-Wang/JITBreak-Huawei-Nova5.svg) ![forks](https://img.shields.io/github/forks/CommandPrompt-Wang/JITBreak-Huawei-Nova5.svg)
 
+- [https://github.com/CommandPrompt-Wang/JITBreak](https://github.com/CommandPrompt-Wang/JITBreak) : ![starts](https://img.shields.io/github/stars/CommandPrompt-Wang/JITBreak.svg) ![forks](https://img.shields.io/github/forks/CommandPrompt-Wang/JITBreak.svg)
+
 ## CVE-2023-6199
  Book Stack version 23.10.2 allows filtering local files on the server. This is possible because the application is vulnerable to SSRF.
 

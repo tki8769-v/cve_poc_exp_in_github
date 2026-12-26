@@ -210,6 +210,8 @@
 
 - [https://github.com/Wise-Security/CVE-2025-69600](https://github.com/Wise-Security/CVE-2025-69600) : ![starts](https://img.shields.io/github/stars/Wise-Security/CVE-2025-69600.svg) ![forks](https://img.shields.io/github/forks/Wise-Security/CVE-2025-69600.svg)
 
+- [https://github.com/Var-Group-Iberia/CVE-2025-69600](https://github.com/Var-Group-Iberia/CVE-2025-69600) : ![starts](https://img.shields.io/github/stars/Var-Group-Iberia/CVE-2025-69600.svg) ![forks](https://img.shields.io/github/forks/Var-Group-Iberia/CVE-2025-69600.svg)
+
 ## CVE-2025-69599
  RayVentory Scan Engine through 12.6 Update 8 allows attackers to gain privileges if they control the value of the PATH environment variable. NOTE: this is disputed because ability of an attacker to control the environment is a site-specific misconfiguration.
 

@@ -24,9 +24,31 @@
 
 - [https://github.com/SangSenimanWartefak/CVE-2026-490949](https://github.com/SangSenimanWartefak/CVE-2026-490949) : ![starts](https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-490949.svg) ![forks](https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-490949.svg)
 
+## CVE-2026-160093
+
+- [https://github.com/superslop/CVE-2026-160093](https://github.com/superslop/CVE-2026-160093) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160093.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160093.svg)
+
+## CVE-2026-160089
+
+- [https://github.com/D7EAD/CVE-2026-160089](https://github.com/D7EAD/CVE-2026-160089) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-160089.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-160089.svg)
+
+## CVE-2026-160088
+
+- [https://github.com/superslop/CVE-2026-160088](https://github.com/superslop/CVE-2026-160088) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160088.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160088.svg)
+
 ## CVE-2026-160087
 
 - [https://github.com/googlesky/CVE-2026-160087](https://github.com/googlesky/CVE-2026-160087) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-160087.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-160087.svg)
+
+- [https://github.com/superslop/CVE-2026-160087](https://github.com/superslop/CVE-2026-160087) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160087.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160087.svg)
+
+## CVE-2026-160086
+
+- [https://github.com/superslop/CVE-2026-160086](https://github.com/superslop/CVE-2026-160086) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160086.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160086.svg)
+
+## CVE-2026-160082
+
+- [https://github.com/superslop/CVE-2026-160082](https://github.com/superslop/CVE-2026-160082) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160082.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160082.svg)
 
 ## CVE-2026-159710
 
@@ -115,6 +137,8 @@
 - [https://github.com/googlesky/CVE-2026-157312](https://github.com/googlesky/CVE-2026-157312) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-157312.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-157312.svg)
 
 - [https://github.com/raikoit/proxmox-console-cve-2026-157312-check](https://github.com/raikoit/proxmox-console-cve-2026-157312-check) : ![starts](https://img.shields.io/github/stars/raikoit/proxmox-console-cve-2026-157312-check.svg) ![forks](https://img.shields.io/github/forks/raikoit/proxmox-console-cve-2026-157312-check.svg)
+
+- [https://github.com/momika233/CVE-2026-157312](https://github.com/momika233/CVE-2026-157312) : ![starts](https://img.shields.io/github/stars/momika233/CVE-2026-157312.svg) ![forks](https://img.shields.io/github/forks/momika233/CVE-2026-157312.svg)
 
 ## CVE-2026-157272
 
@@ -2791,6 +2815,9 @@ In affected versions of the camel-undertow component, the WebSocket handler scop
 - [https://github.com/googlesky/CVE-2026-135703](https://github.com/googlesky/CVE-2026-135703) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135703.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135703.svg)
 
 ## CVE-2026-135702
+> Use of Less Trusted Source vulnerability in Ueberauth.Strategy.Apple in ueberauth ueberauth_apple allows an attacker with any Apple account to sign in under another user&#x27;s email address via a forged user callback parameter.
+
+handle_callback!/1 in lib/ueberauth/strategy/apple.ex merges the user JSON parameter, which the browser sends unsigned, with the claims of the verified id_token. When the id_token has no email claim, the strategy keeps the email from the user parameter and returns it as auth
 
 - [https://github.com/googlesky/CVE-2026-135702](https://github.com/googlesky/CVE-2026-135702) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-135702.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-135702.svg)
 
@@ -4910,6 +4937,10 @@ The HTTP and FTP stream wrappers recognise URL schemes case-insensitively, but e
 
 - [https://github.com/protonnegativo/CVE-2026-127750](https://github.com/protonnegativo/CVE-2026-127750) : ![starts](https://img.shields.io/github/stars/protonnegativo/CVE-2026-127750.svg) ![forks](https://img.shields.io/github/forks/protonnegativo/CVE-2026-127750.svg)
 
+## CVE-2026-127584
+
+- [https://github.com/gatekeeperrr/CVE-2026-127584](https://github.com/gatekeeperrr/CVE-2026-127584) : ![starts](https://img.shields.io/github/stars/gatekeeperrr/CVE-2026-127584.svg) ![forks](https://img.shields.io/github/forks/gatekeeperrr/CVE-2026-127584.svg)
+
 ## CVE-2026-127507
 
 - [https://github.com/Masriyan/CVE-2026-127507](https://github.com/Masriyan/CVE-2026-127507) : ![starts](https://img.shields.io/github/stars/Masriyan/CVE-2026-127507.svg) ![forks](https://img.shields.io/github/forks/Masriyan/CVE-2026-127507.svg)
@@ -6513,6 +6544,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 - [https://github.com/cveForge/CVE-2026-120539](https://github.com/cveForge/CVE-2026-120539) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-120539.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-120539.svg)
 
 ## CVE-2026-120523
+> The UserPro - Community and User Profile WordPress Plugin plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 5.1.17 via the `form_role` parameter of the `wp_ajax_nopriv_userpro_fbconnect` AJAX action. This is due to missing allow-list validation of the attacker-supplied `form_role` value in the `default_role()` function, where the only restriction is a single case-sensitive exact-match deny of the literal string `administrator`, allowing all other va
 
 - [https://github.com/im0xfay/CVE-2026-120523](https://github.com/im0xfay/CVE-2026-120523) : ![starts](https://img.shields.io/github/stars/im0xfay/CVE-2026-120523.svg) ![forks](https://img.shields.io/github/forks/im0xfay/CVE-2026-120523.svg)
 
@@ -10430,6 +10462,11 @@ When the Telegram bot token was configured on the camel-telegram component, the 
 
 - [https://github.com/googlesky/CVE-2026-107853](https://github.com/googlesky/CVE-2026-107853) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-107853.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-107853.svg)
 
+## CVE-2026-107846
+> bitcoinjs-lib is a JavaScript Bitcoin library for Node.js and browsers. From 2.3.0 until 5.2.1, 6.1.8, and 7.0.2, fastMerkleRoot pads odd Merkle-tree levels by hashing the final node with itself but does not report adjacent duplicate hashes. The affected block-root verifier was introduced as Block.checkMerkleRoot() alongside Block.calculateMerkleRoot(), while later versions expose validation through checkTxRoots() and __checkMerkleRoot; these validation paths can accept a recomputed root without
+
+- [https://github.com/0xgn-stack/bitcoinjs-merkle-poc](https://github.com/0xgn-stack/bitcoinjs-merkle-poc) : ![starts](https://img.shields.io/github/stars/0xgn-stack/bitcoinjs-merkle-poc.svg) ![forks](https://img.shields.io/github/forks/0xgn-stack/bitcoinjs-merkle-poc.svg)
+
 ## CVE-2026-107821
 > MariaDB server is a community developed fork of MySQL server. From 10.6.1 until 10.6.28, 10.11.19, 11.4.13, 11.8.9, 12.3.3, and 13.0.2, MariaDB insufficiently validated counts, offsets, lengths, and field boundaries in FRM metadata while opening binary FRM files. An attacker able to place a crafted FRM file in the data directory could trigger out-of-bounds reads or writes, crash the server, or potentially execute code. This issue is fixed in versions 10.6.28, 10.11.19, 11.4.13, 11.8.9, 12.3.3, a
 
@@ -10441,6 +10478,11 @@ When the Telegram bot token was configured on the camel-telegram component, the 
 > Nginx UI is a web user interface for the Nginx web server. From 2.3.8 until 2.5.0, an authenticated administrator with an active secure session can submit attacker-controlled portable backup key material and a matching manifest to POST /api/restore. The restore flow trusts the supplied key, decrypts attacker-controlled contents, and replaces the live app.ini, including protected nginx command settings such as TestConfigCmd. Triggering POST /api/nginx/test then executes the restored command in th
 
 - [https://github.com/murrez/CVE-2026-107806](https://github.com/murrez/CVE-2026-107806) : ![starts](https://img.shields.io/github/stars/murrez/CVE-2026-107806.svg) ![forks](https://img.shields.io/github/forks/murrez/CVE-2026-107806.svg)
+
+## CVE-2026-107803
+> ProcessMaker is an open source workflow management software suite. Prior to 2026.14.3, the `GET /api/1.0/tasks` endpoint in ProcessMaker is vulnerable to SQL injection through the order_by parameter because `ProcessMaker\Traits\TaskControllerIndexMethods::applyColumnOrdering()` concatenates a user-controlled process_requests column name into a DB::raw() SQL subquery without validation or parameter binding. Any authenticated user can use blind, time-based queries to infer and extract data accessi
+
+- [https://github.com/TurkiTheCreator/CVE-2026-107803](https://github.com/TurkiTheCreator/CVE-2026-107803) : ![starts](https://img.shields.io/github/stars/TurkiTheCreator/CVE-2026-107803.svg) ![forks](https://img.shields.io/github/forks/TurkiTheCreator/CVE-2026-107803.svg)
 
 ## CVE-2026-107784
 > On Windows, the tarfile &quot;tar&quot; and &quot;data&quot; extraction filters did not reject member names or link targets that have a drive but no root, such as &quot;C:foo&quot;. When extracting to a relative destination, such a member was written to the current working directory of that drive instead of the destination, and a symbolic link with such a target pointed outside the destination. The filters now refuse these member names and link targets with AbsolutePathError and AbsoluteLinkError.
@@ -15777,6 +15819,7 @@ The dynamic-router-control endpoint, introduced in 4.4.0, lets routing participa
 - [https://github.com/oscerd/CVE-2026-83531](https://github.com/oscerd/CVE-2026-83531) : ![starts](https://img.shields.io/github/stars/oscerd/CVE-2026-83531.svg) ![forks](https://img.shields.io/github/forks/oscerd/CVE-2026-83531.svg)
 
 ## CVE-2026-83529
+> The Front End Users plugin for WordPress is vulnerable to privilege escalation via account takeover in all versions up to, and including, 3.2.35 This is due to the plugin not properly validating a user&#x27;s identity prior to updating their details like change arbitrary users&#x27; email addresses and passwords, including administrators, and leverage that to gain access to their account. This makes it possible for unauthenticated attackers to change arbitrary user&#x27;s email addresses, including administrat
 
 - [https://github.com/im0xfay/CVE-2026-83529-FEU](https://github.com/im0xfay/CVE-2026-83529-FEU) : ![starts](https://img.shields.io/github/stars/im0xfay/CVE-2026-83529-FEU.svg) ![forks](https://img.shields.io/github/forks/im0xfay/CVE-2026-83529-FEU.svg)
 
@@ -22663,6 +22706,8 @@ R10: 0000000000000000 R11:
 - [https://github.com/seguridadentrerios/CVE-2026-52910](https://github.com/seguridadentrerios/CVE-2026-52910) : ![starts](https://img.shields.io/github/stars/seguridadentrerios/CVE-2026-52910.svg) ![forks](https://img.shields.io/github/forks/seguridadentrerios/CVE-2026-52910.svg)
 
 - [https://github.com/FuckYourAndroid/CVE-2026-52910](https://github.com/FuckYourAndroid/CVE-2026-52910) : ![starts](https://img.shields.io/github/stars/FuckYourAndroid/CVE-2026-52910.svg) ![forks](https://img.shields.io/github/forks/FuckYourAndroid/CVE-2026-52910.svg)
+
+- [https://github.com/stripesvr/quest3s-root-4183210031400610](https://github.com/stripesvr/quest3s-root-4183210031400610) : ![starts](https://img.shields.io/github/stars/stripesvr/quest3s-root-4183210031400610.svg) ![forks](https://img.shields.io/github/forks/stripesvr/quest3s-root-4183210031400610.svg)
 
 ## CVE-2026-52887
  NocoBase is an AI-powered no-code/low-code platform for building business applications and enterprise solutions. Prior to 2.0.61, NocoBase @nocobase/plugin-notification-in-app-message exposed GET /api/myInAppChannels:list, where the filter[latestMsgReceiveTimestamp][$lt] value was inserted into a Sequelize.literal() template string without escaping or parameter binding, allowing a signed-up authenticated user to run stacked PostgreSQL statements and potentially execute commands with COPY ... TO PROGRAM. This vulnerability is fixed in 2.0.61.
@@ -36482,6 +36527,10 @@ and availability.
 
 - [https://github.com/tony102741/CVE-2026-15469](https://github.com/tony102741/CVE-2026-15469) : ![starts](https://img.shields.io/github/stars/tony102741/CVE-2026-15469.svg) ![forks](https://img.shields.io/github/forks/tony102741/CVE-2026-15469.svg)
 
+## CVE-2026-15459
+
+- [https://github.com/SomratChandraRoy/CVE-2026-15459-shell-zip](https://github.com/SomratChandraRoy/CVE-2026-15459-shell-zip) : ![starts](https://img.shields.io/github/stars/SomratChandraRoy/CVE-2026-15459-shell-zip.svg) ![forks](https://img.shields.io/github/forks/SomratChandraRoy/CVE-2026-15459-shell-zip.svg)
+
 ## CVE-2026-15430
  Improper access control in the IRP_MJ_WRITE command interface in
 Wellbia XIGNCODE3 xhunter2.sys, version 2026.6.1.192, allows a local, unprivileged attacker to achieve local privilege escalation to
@@ -41323,6 +41372,8 @@ This issue affects Bifrost GPU Kernel Driver: from r41p0 through r49p5, from r50
  Command injection in Raynet rvia RayVentory Scan Engine 12.6 Update 8 and previous versions allows adversaries to execute commands via getconfig, upload, inventory, and oracle options.
 
 - [https://github.com/Wise-Security/CVE-2025-69600](https://github.com/Wise-Security/CVE-2025-69600) : ![starts](https://img.shields.io/github/stars/Wise-Security/CVE-2025-69600.svg) ![forks](https://img.shields.io/github/forks/Wise-Security/CVE-2025-69600.svg)
+
+- [https://github.com/Var-Group-Iberia/CVE-2025-69600](https://github.com/Var-Group-Iberia/CVE-2025-69600) : ![starts](https://img.shields.io/github/stars/Var-Group-Iberia/CVE-2025-69600.svg) ![forks](https://img.shields.io/github/forks/Var-Group-Iberia/CVE-2025-69600.svg)
 
 ## CVE-2025-69599
  RayVentory Scan Engine through 12.6 Update 8 allows attackers to gain privileges if they control the value of the PATH environment variable. NOTE: this is disputed because ability of an attacker to control the environment is a site-specific misconfiguration.
@@ -79668,6 +79719,8 @@ We recommend upgrading past commit 382c27f4ed28f803b1f1473ac2d8db0afc795a1b.
 
 - [https://github.com/CommandPrompt-Wang/JITBreak-Huawei-Nova5](https://github.com/CommandPrompt-Wang/JITBreak-Huawei-Nova5) : ![starts](https://img.shields.io/github/stars/CommandPrompt-Wang/JITBreak-Huawei-Nova5.svg) ![forks](https://img.shields.io/github/forks/CommandPrompt-Wang/JITBreak-Huawei-Nova5.svg)
 
+- [https://github.com/CommandPrompt-Wang/JITBreak](https://github.com/CommandPrompt-Wang/JITBreak) : ![starts](https://img.shields.io/github/stars/CommandPrompt-Wang/JITBreak.svg) ![forks](https://img.shields.io/github/forks/CommandPrompt-Wang/JITBreak.svg)
+
 ## CVE-2023-6199
  Book Stack version 23.10.2 allows filtering local files on the server. This is possible because the application is vulnerable to SSRF.
 
@@ -83360,6 +83413,8 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 
 - [https://github.com/PawelKowalsky/acepad-a145-2024-lineageos-gsi](https://github.com/PawelKowalsky/acepad-a145-2024-lineageos-gsi) : ![starts](https://img.shields.io/github/stars/PawelKowalsky/acepad-a145-2024-lineageos-gsi.svg) ![forks](https://img.shields.io/github/forks/PawelKowalsky/acepad-a145-2024-lineageos-gsi.svg)
 
+- [https://github.com/FORA444/Nokia-C01-Plus-TA1396-Bootloader-Unlock](https://github.com/FORA444/Nokia-C01-Plus-TA1396-Bootloader-Unlock) : ![starts](https://img.shields.io/github/stars/FORA444/Nokia-C01-Plus-TA1396-Bootloader-Unlock.svg) ![forks](https://img.shields.io/github/forks/FORA444/Nokia-C01-Plus-TA1396-Bootloader-Unlock.svg)
+
 ## CVE-2022-38691
  In BootROM, there is a possible missing validation for Certificate Type 0. This could lead to local escalation of privilege with no additional execution privileges needed.
 
@@ -84238,6 +84293,10 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
  This issue was addressed with improved data protection. This issue is fixed in macOS Big Sur 11.7.1, macOS Ventura 13, macOS Monterey 12.6.1. An app with root privileges may be able to access private information.
 
 - [https://github.com/rohitc33/CVE-2022-32862](https://github.com/rohitc33/CVE-2022-32862) : ![starts](https://img.shields.io/github/stars/rohitc33/CVE-2022-32862.svg) ![forks](https://img.shields.io/github/forks/rohitc33/CVE-2022-32862.svg)
+
+## CVE-2022-32845
+
+- [https://github.com/ghh-jb/anedPathTraversalFix](https://github.com/ghh-jb/anedPathTraversalFix) : ![starts](https://img.shields.io/github/stars/ghh-jb/anedPathTraversalFix.svg) ![forks](https://img.shields.io/github/forks/ghh-jb/anedPathTraversalFix.svg)
 
 ## CVE-2022-32832
  The issue was addressed with improved memory handling. This issue is fixed in iOS 15.6 and iPadOS 15.6, macOS Big Sur 11.6.8, watchOS 8.7, tvOS 15.6, macOS Monterey 12.5, Security Update 2022-005 Catalina. An app with root privileges may be able to execute arbitrary code with kernel privileges.
@@ -92032,6 +92091,8 @@ Discovered by Eugene Lim of GovTech Singapore.
 - [https://github.com/Squ1shification/Grafana-Plugin-Enumerator](https://github.com/Squ1shification/Grafana-Plugin-Enumerator) : ![starts](https://img.shields.io/github/stars/Squ1shification/Grafana-Plugin-Enumerator.svg) ![forks](https://img.shields.io/github/forks/Squ1shification/Grafana-Plugin-Enumerator.svg)
 
 - [https://github.com/airou999/CVE-2021-43798-Grafana-Directory-Traversal-PoC](https://github.com/airou999/CVE-2021-43798-Grafana-Directory-Traversal-PoC) : ![starts](https://img.shields.io/github/stars/airou999/CVE-2021-43798-Grafana-Directory-Traversal-PoC.svg) ![forks](https://img.shields.io/github/forks/airou999/CVE-2021-43798-Grafana-Directory-Traversal-PoC.svg)
+
+- [https://github.com/sideswipeishacking/dotdot-grafana](https://github.com/sideswipeishacking/dotdot-grafana) : ![starts](https://img.shields.io/github/stars/sideswipeishacking/dotdot-grafana.svg) ![forks](https://img.shields.io/github/forks/sideswipeishacking/dotdot-grafana.svg)
 
 ## CVE-2021-43789
  PrestaShop is an Open Source e-commerce web application. Versions of PrestaShop prior to 1.7.8.2 are vulnerable to blind SQL injection using search filters with `orderBy` and `sortOrder` parameters. The problem is fixed in version 1.7.8.2.

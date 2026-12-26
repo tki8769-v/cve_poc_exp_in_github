@@ -15,6 +15,18 @@
 
 - [https://github.com/xingyuan06/CVE-2021-3156](https://github.com/xingyuan06/CVE-2021-3156) : ![starts](https://img.shields.io/github/stars/xingyuan06/CVE-2021-3156.svg) ![forks](https://img.shields.io/github/forks/xingyuan06/CVE-2021-3156.svg)
 
+## CVE-2021-43798
+
+- [https://github.com/sideswipeishacking/dotdot-grafana](https://github.com/sideswipeishacking/dotdot-grafana) : ![starts](https://img.shields.io/github/stars/sideswipeishacking/dotdot-grafana.svg) ![forks](https://img.shields.io/github/forks/sideswipeishacking/dotdot-grafana.svg)
+
+## CVE-2022-32845
+
+- [https://github.com/ghh-jb/anedPathTraversalFix](https://github.com/ghh-jb/anedPathTraversalFix) : ![starts](https://img.shields.io/github/stars/ghh-jb/anedPathTraversalFix.svg) ![forks](https://img.shields.io/github/forks/ghh-jb/anedPathTraversalFix.svg)
+
+## CVE-2022-38694
+
+- [https://github.com/FORA444/Nokia-C01-Plus-TA1396-Bootloader-Unlock](https://github.com/FORA444/Nokia-C01-Plus-TA1396-Bootloader-Unlock) : ![starts](https://img.shields.io/github/stars/FORA444/Nokia-C01-Plus-TA1396-Bootloader-Unlock.svg) ![forks](https://img.shields.io/github/forks/FORA444/Nokia-C01-Plus-TA1396-Bootloader-Unlock.svg)
+
 ## CVE-2022-51037
 
 - [https://github.com/zebbernCVE/CVE-2022-51037](https://github.com/zebbernCVE/CVE-2022-51037) : ![starts](https://img.shields.io/github/stars/zebbernCVE/CVE-2022-51037.svg) ![forks](https://img.shields.io/github/forks/zebbernCVE/CVE-2022-51037.svg)
@@ -25,7 +37,22 @@
 
 ## CVE-2023-6241
 
+- [https://github.com/CommandPrompt-Wang/JITBreak](https://github.com/CommandPrompt-Wang/JITBreak) : ![starts](https://img.shields.io/github/stars/CommandPrompt-Wang/JITBreak.svg) ![forks](https://img.shields.io/github/forks/CommandPrompt-Wang/JITBreak.svg)
 - [https://github.com/CommandPrompt-Wang/JITBreak-Huawei-Nova5](https://github.com/CommandPrompt-Wang/JITBreak-Huawei-Nova5) : ![starts](https://img.shields.io/github/stars/CommandPrompt-Wang/JITBreak-Huawei-Nova5.svg) ![forks](https://img.shields.io/github/forks/CommandPrompt-Wang/JITBreak-Huawei-Nova5.svg)
+
+## CVE-2025-69600
+
+- [https://github.com/Var-Group-Iberia/CVE-2025-69600](https://github.com/Var-Group-Iberia/CVE-2025-69600) : ![starts](https://img.shields.io/github/stars/Var-Group-Iberia/CVE-2025-69600.svg) ![forks](https://img.shields.io/github/forks/Var-Group-Iberia/CVE-2025-69600.svg)
+
+## CVE-2026-107803
+> ProcessMaker is an open source workflow management software suite. Prior to 2026.14.3, the `GET /api/1.0/tasks` endpoint in ProcessMaker is vulnerable to SQL injection through the order_by parameter because `ProcessMaker\Traits\TaskControllerIndexMethods::applyColumnOrdering()` concatenates a user-controlled process_requests column name into a DB::raw() SQL subquery without validation or parameter binding. Any authenticated user can use blind, time-based queries to infer and extract data accessi
+
+- [https://github.com/TurkiTheCreator/CVE-2026-107803](https://github.com/TurkiTheCreator/CVE-2026-107803) : ![starts](https://img.shields.io/github/stars/TurkiTheCreator/CVE-2026-107803.svg) ![forks](https://img.shields.io/github/forks/TurkiTheCreator/CVE-2026-107803.svg)
+
+## CVE-2026-107846
+> bitcoinjs-lib is a JavaScript Bitcoin library for Node.js and browsers. From 2.3.0 until 5.2.1, 6.1.8, and 7.0.2, fastMerkleRoot pads odd Merkle-tree levels by hashing the final node with itself but does not report adjacent duplicate hashes. The affected block-root verifier was introduced as Block.checkMerkleRoot() alongside Block.calculateMerkleRoot(), while later versions expose validation through checkTxRoots() and __checkMerkleRoot; these validation paths can accept a recomputed root without
+
+- [https://github.com/0xgn-stack/bitcoinjs-merkle-poc](https://github.com/0xgn-stack/bitcoinjs-merkle-poc) : ![starts](https://img.shields.io/github/stars/0xgn-stack/bitcoinjs-merkle-poc.svg) ![forks](https://img.shields.io/github/forks/0xgn-stack/bitcoinjs-merkle-poc.svg)
 
 ## CVE-2026-114015
 
@@ -53,6 +80,10 @@ Note:
 
 - [https://github.com/Skidware-osint-dc/CVE-2026-127507](https://github.com/Skidware-osint-dc/CVE-2026-127507) : ![starts](https://img.shields.io/github/stars/Skidware-osint-dc/CVE-2026-127507.svg) ![forks](https://img.shields.io/github/forks/Skidware-osint-dc/CVE-2026-127507.svg)
 
+## CVE-2026-127584
+
+- [https://github.com/gatekeeperrr/CVE-2026-127584](https://github.com/gatekeeperrr/CVE-2026-127584) : ![starts](https://img.shields.io/github/stars/gatekeeperrr/CVE-2026-127584.svg) ![forks](https://img.shields.io/github/forks/gatekeeperrr/CVE-2026-127584.svg)
+
 ## CVE-2026-132450
 > An authorization issue was addressed with improved state management. This issue is fixed in iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. A shortcut may be able to use sensitive data with certain actions without prompting the user.
 
@@ -70,13 +101,42 @@ Note:
 
 - [https://github.com/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF](https://github.com/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF) : ![starts](https://img.shields.io/github/stars/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF.svg) ![forks](https://img.shields.io/github/forks/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF.svg)
 
+## CVE-2026-15459
+
+- [https://github.com/SomratChandraRoy/CVE-2026-15459-shell-zip](https://github.com/SomratChandraRoy/CVE-2026-15459-shell-zip) : ![starts](https://img.shields.io/github/stars/SomratChandraRoy/CVE-2026-15459-shell-zip.svg) ![forks](https://img.shields.io/github/forks/SomratChandraRoy/CVE-2026-15459-shell-zip.svg)
+
+## CVE-2026-157312
+
+- [https://github.com/momika233/CVE-2026-157312](https://github.com/momika233/CVE-2026-157312) : ![starts](https://img.shields.io/github/stars/momika233/CVE-2026-157312.svg) ![forks](https://img.shields.io/github/forks/momika233/CVE-2026-157312.svg)
+
 ## CVE-2026-159651
 
 - [https://github.com/joomo-enterprises/anacron-cve-2026-159651](https://github.com/joomo-enterprises/anacron-cve-2026-159651) : ![starts](https://img.shields.io/github/stars/joomo-enterprises/anacron-cve-2026-159651.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/anacron-cve-2026-159651.svg)
 
+## CVE-2026-160082
+
+- [https://github.com/superslop/CVE-2026-160082](https://github.com/superslop/CVE-2026-160082) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160082.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160082.svg)
+
+## CVE-2026-160086
+
+- [https://github.com/superslop/CVE-2026-160086](https://github.com/superslop/CVE-2026-160086) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160086.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160086.svg)
+
 ## CVE-2026-160087
 
 - [https://github.com/googlesky/CVE-2026-160087](https://github.com/googlesky/CVE-2026-160087) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-160087.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-160087.svg)
+- [https://github.com/superslop/CVE-2026-160087](https://github.com/superslop/CVE-2026-160087) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160087.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160087.svg)
+
+## CVE-2026-160088
+
+- [https://github.com/superslop/CVE-2026-160088](https://github.com/superslop/CVE-2026-160088) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160088.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160088.svg)
+
+## CVE-2026-160089
+
+- [https://github.com/D7EAD/CVE-2026-160089](https://github.com/D7EAD/CVE-2026-160089) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-160089.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-160089.svg)
+
+## CVE-2026-160093
+
+- [https://github.com/superslop/CVE-2026-160093](https://github.com/superslop/CVE-2026-160093) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160093.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160093.svg)
 
 ## CVE-2026-23520
 
@@ -121,6 +181,23 @@ problems:
 
 - [https://github.com/67833672/LIO-AN00-KernelSU](https://github.com/67833672/LIO-AN00-KernelSU) : ![starts](https://img.shields.io/github/stars/67833672/LIO-AN00-KernelSU.svg) ![forks](https://img.shields.io/github/forks/67833672/LIO-AN00-KernelSU.svg)
 - [https://github.com/asp345/pd1981-jailbreak](https://github.com/asp345/pd1981-jailbreak) : ![starts](https://img.shields.io/github/stars/asp345/pd1981-jailbreak.svg) ![forks](https://img.shields.io/github/forks/asp345/pd1981-jailbreak.svg)
+
+## CVE-2026-52910
+> In the Linux kernel, the following vulnerability has been resolved:
+
+bpf: Free reuseport cBPF prog after RCU grace period.
+
+Eulgyu Kim reported the splat below with a repro. [0]
+
+The repro sets up a UDP reuseport group with a cBPF prog and
+replaces it with a new one while another thread is sending
+a UDP packet to the group.
+
+The reuseport prog is freed by sk_reuseport_prog_free().
+bpf_prog_put() is called for &quot;e&quot;BPF prog to destruct through
+multiple stages while cBPF prog is freed immediately by
+
+- [https://github.com/stripesvr/quest3s-root-4183210031400610](https://github.com/stripesvr/quest3s-root-4183210031400610) : ![starts](https://img.shields.io/github/stars/stripesvr/quest3s-root-4183210031400610.svg) ![forks](https://img.shields.io/github/forks/stripesvr/quest3s-root-4183210031400610.svg)
 
 ## CVE-2026-72585
 

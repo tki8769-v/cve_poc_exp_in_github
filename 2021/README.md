@@ -2026,6 +2026,8 @@
 
 - [https://github.com/airou999/CVE-2021-43798-Grafana-Directory-Traversal-PoC](https://github.com/airou999/CVE-2021-43798-Grafana-Directory-Traversal-PoC) : ![starts](https://img.shields.io/github/stars/airou999/CVE-2021-43798-Grafana-Directory-Traversal-PoC.svg) ![forks](https://img.shields.io/github/forks/airou999/CVE-2021-43798-Grafana-Directory-Traversal-PoC.svg)
 
+- [https://github.com/sideswipeishacking/dotdot-grafana](https://github.com/sideswipeishacking/dotdot-grafana) : ![starts](https://img.shields.io/github/stars/sideswipeishacking/dotdot-grafana.svg) ![forks](https://img.shields.io/github/forks/sideswipeishacking/dotdot-grafana.svg)
+
 ## CVE-2021-43789
  PrestaShop is an Open Source e-commerce web application. Versions of PrestaShop prior to 1.7.8.2 are vulnerable to blind SQL injection using search filters with `orderBy` and `sortOrder` parameters. The problem is fixed in version 1.7.8.2.
 

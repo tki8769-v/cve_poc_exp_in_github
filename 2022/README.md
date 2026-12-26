@@ -1857,6 +1857,8 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 
 - [https://github.com/PawelKowalsky/acepad-a145-2024-lineageos-gsi](https://github.com/PawelKowalsky/acepad-a145-2024-lineageos-gsi) : ![starts](https://img.shields.io/github/stars/PawelKowalsky/acepad-a145-2024-lineageos-gsi.svg) ![forks](https://img.shields.io/github/forks/PawelKowalsky/acepad-a145-2024-lineageos-gsi.svg)
 
+- [https://github.com/FORA444/Nokia-C01-Plus-TA1396-Bootloader-Unlock](https://github.com/FORA444/Nokia-C01-Plus-TA1396-Bootloader-Unlock) : ![starts](https://img.shields.io/github/stars/FORA444/Nokia-C01-Plus-TA1396-Bootloader-Unlock.svg) ![forks](https://img.shields.io/github/forks/FORA444/Nokia-C01-Plus-TA1396-Bootloader-Unlock.svg)
+
 ## CVE-2022-38691
  In BootROM, there is a possible missing validation for Certificate Type 0. This could lead to local escalation of privilege with no additional execution privileges needed.
 
@@ -2735,6 +2737,10 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
  This issue was addressed with improved data protection. This issue is fixed in macOS Big Sur 11.7.1, macOS Ventura 13, macOS Monterey 12.6.1. An app with root privileges may be able to access private information.
 
 - [https://github.com/rohitc33/CVE-2022-32862](https://github.com/rohitc33/CVE-2022-32862) : ![starts](https://img.shields.io/github/stars/rohitc33/CVE-2022-32862.svg) ![forks](https://img.shields.io/github/forks/rohitc33/CVE-2022-32862.svg)
+
+## CVE-2022-32845
+
+- [https://github.com/ghh-jb/anedPathTraversalFix](https://github.com/ghh-jb/anedPathTraversalFix) : ![starts](https://img.shields.io/github/stars/ghh-jb/anedPathTraversalFix.svg) ![forks](https://img.shields.io/github/forks/ghh-jb/anedPathTraversalFix.svg)
 
 ## CVE-2022-32832
  The issue was addressed with improved memory handling. This issue is fixed in iOS 15.6 and iPadOS 15.6, macOS Big Sur 11.6.8, watchOS 8.7, tvOS 15.6, macOS Monterey 12.5, Security Update 2022-005 Catalina. An app with root privileges may be able to execute arbitrary code with kernel privileges.
