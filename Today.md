@@ -18,3 +18,25 @@
 ## CVE-2026-142748
 
 - [https://github.com/Keller-EC/CVE-2026-142748](https://github.com/Keller-EC/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/Keller-EC/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/Keller-EC/CVE-2026-142748.svg)
+
+## CVE-2026-43494
+> In the Linux kernel, the following vulnerability has been resolved:
+
+net/rds: reset op_nents when zerocopy page pin fails
+
+When iov_iter_get_pages2() fails in rds_message_zcopy_from_user(),
+the pinned pages are released with put_page(), and
+rm-&gt;data.op_mmp_znotifier is cleared.  But we fail to properly
+clear rm-&gt;data.op_nents.
+
+Later when rds_message_purge() is called from rds_sendmsg() the
+cleanup loop iterates over the incorrectly non zero number of
+op_nents and frees them again.
+
+Fix this by 
+
+- [https://github.com/Koshmare-Blossom/PinTheft-go](https://github.com/Koshmare-Blossom/PinTheft-go) : ![starts](https://img.shields.io/github/stars/Koshmare-Blossom/PinTheft-go.svg) ![forks](https://img.shields.io/github/forks/Koshmare-Blossom/PinTheft-go.svg)
+
+## CVE-2026-72585
+
+- [https://github.com/cipheryx/CVE-2026-72585-PoC](https://github.com/cipheryx/CVE-2026-72585-PoC) : ![starts](https://img.shields.io/github/stars/cipheryx/CVE-2026-72585-PoC.svg) ![forks](https://img.shields.io/github/forks/cipheryx/CVE-2026-72585-PoC.svg)

@@ -17665,6 +17665,8 @@ Users are recommended to upgrade to version 6.11.0 or 7.3.0, which fixes the iss
 
 - [https://github.com/Nel-droid/CVE-2026-72585-PoC](https://github.com/Nel-droid/CVE-2026-72585-PoC) : ![starts](https://img.shields.io/github/stars/Nel-droid/CVE-2026-72585-PoC.svg) ![forks](https://img.shields.io/github/forks/Nel-droid/CVE-2026-72585-PoC.svg)
 
+- [https://github.com/cipheryx/CVE-2026-72585-PoC](https://github.com/cipheryx/CVE-2026-72585-PoC) : ![starts](https://img.shields.io/github/stars/cipheryx/CVE-2026-72585-PoC.svg) ![forks](https://img.shields.io/github/forks/cipheryx/CVE-2026-72585-PoC.svg)
+
 ## CVE-2026-72550
  An SQL injection vulnerability in Friendica through the 2026.08-dev branch allows unauthenticated remote attackers to execute arbitrary SQL statements via the photo-view order parameter. The parameter is concatenated unescaped into a SHOW COLUMNS query via a bare PDO::query() call, enabling stacked statement injection. An unauthenticated attacker can read, modify, or delete the entire database.
 
@@ -26188,6 +26190,8 @@ rds_message_zcopy_from_user().
 - [https://github.com/ashrafzaryouh/CVE-2026-43494](https://github.com/ashrafzaryouh/CVE-2026-43494) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-43494.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-43494.svg)
 
 - [https://github.com/achrafzaryouh/CVE-2026-43494](https://github.com/achrafzaryouh/CVE-2026-43494) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-43494.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-43494.svg)
+
+- [https://github.com/Koshmare-Blossom/PinTheft-go](https://github.com/Koshmare-Blossom/PinTheft-go) : ![starts](https://img.shields.io/github/stars/Koshmare-Blossom/PinTheft-go.svg) ![forks](https://img.shields.io/github/forks/Koshmare-Blossom/PinTheft-go.svg)
 
 ## CVE-2026-43449
  In the Linux kernel, the following vulnerability has been resolved:

@@ -18540,3 +18540,15 @@
 {"cve_id": "CVE-2026-132450", "ts": "2026-12-26T01:16:59Z", "type": "new_poc", "url": "https://github.com/OwenPawling/CVE-2026-132450"}
 {"cve_id": "CVE-2019-9053", "ts": "2026-12-26T01:17:04Z", "type": "new_poc", "url": "https://github.com/Wingleszy/THM-Simple-CTF-walkthrough"}
 {"cve_id": "CVE-2026-142748", "ts": "2026-12-26T01:17:05Z", "type": "new_poc", "url": "https://github.com/Keller-EC/CVE-2026-142748"}
+{"cve_id": "CVE-2026-109955", "ts": "2026-12-26T01:28:18Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143467", "ts": "2026-12-26T01:29:38Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-74645", "ts": "2026-12-26T01:34:14Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-77213", "ts": "2026-12-26T01:34:16Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-93105", "ts": "2026-12-26T01:34:27Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-97951", "ts": "2026-12-26T01:34:29Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98231", "ts": "2026-12-26T01:34:31Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98828", "ts": "2026-12-26T01:34:33Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98890", "ts": "2026-12-26T01:34:35Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98980", "ts": "2026-12-26T01:34:37Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-72585", "ts": "2026-12-26T01:36:56Z", "type": "new_poc", "url": "https://github.com/cipheryx/CVE-2026-72585-PoC"}
+{"cve_id": "CVE-2026-43494", "ts": "2026-12-26T01:43:51Z", "type": "new_poc", "url": "https://github.com/Koshmare-Blossom/PinTheft-go"}
