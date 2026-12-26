@@ -20973,6 +20973,7 @@ Postgrex.Notifications sanitizes channel names with quote_channel/1, which doubl
 - [https://github.com/sweetpotatohack/CVE-2026-58222](https://github.com/sweetpotatohack/CVE-2026-58222) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-58222.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-58222.svg)
 
 ## CVE-2026-58221
+> A flaw was found in Samba Active Directory Domain Controller (AD DC). Improper authorization checks allow an authenticated low-privilege domain user to modify internal LDB special records through LDAP. By altering the DSDB module configuration, an attacker can bypass directory ACL enforcement on new LDAP connections and elevate privileges, potentially leading to complete domain compromise.
 
 - [https://github.com/DevAli00/CVE-2026-58221](https://github.com/DevAli00/CVE-2026-58221) : ![starts](https://img.shields.io/github/stars/DevAli00/CVE-2026-58221.svg) ![forks](https://img.shields.io/github/forks/DevAli00/CVE-2026-58221.svg)
 

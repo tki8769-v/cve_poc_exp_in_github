@@ -2544,6 +2544,8 @@ pThe update addresses the vulnerability by correcting how the Windows TCP/IP sta
 
 - [https://github.com/arax-zaeimi/Docker-Container-CVE-2020-13401](https://github.com/arax-zaeimi/Docker-Container-CVE-2020-13401) : ![starts](https://img.shields.io/github/stars/arax-zaeimi/Docker-Container-CVE-2020-13401.svg) ![forks](https://img.shields.io/github/forks/arax-zaeimi/Docker-Container-CVE-2020-13401.svg)
 
+- [https://github.com/ArminCod3r/Docker-Container-CVE-2020-13401](https://github.com/ArminCod3r/Docker-Container-CVE-2020-13401) : ![starts](https://img.shields.io/github/stars/ArminCod3r/Docker-Container-CVE-2020-13401.svg) ![forks](https://img.shields.io/github/forks/ArminCod3r/Docker-Container-CVE-2020-13401.svg)
+
 ## CVE-2020-13398
  An issue was discovered in FreeRDP before 2.1.1. An out-of-bounds (OOB) write vulnerability has been detected in crypto_rsa_common in libfreerdp/crypto/crypto.c.
 

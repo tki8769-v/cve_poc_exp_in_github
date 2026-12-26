@@ -18644,3 +18644,9 @@
 {"cve_id": "CVE-2026-135065", "ts": "2026-12-26T16:03:40Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-135108", "ts": "2026-12-26T16:03:42Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-43499", "ts": "2026-12-26T16:06:16Z", "type": "new_poc", "url": "https://github.com/LinkCo-null/ghostlock-rmx2051"}
+{"cve_id": "CVE-2026-135065", "ts": "2026-12-26T16:17:39Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135108", "ts": "2026-12-26T16:17:41Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135065", "ts": "2026-12-26T16:21:26Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135108", "ts": "2026-12-26T16:21:27Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2022-0594", "ts": "2026-12-26T16:24:40Z", "type": "new_poc", "url": "https://github.com/noctasecurity/NL-2026-002"}
+{"cve_id": "CVE-2020-13401", "ts": "2026-12-26T16:32:42Z", "type": "new_poc", "url": "https://github.com/ArminCod3r/Docker-Container-CVE-2020-13401"}

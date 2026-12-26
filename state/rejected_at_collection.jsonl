@@ -6008,3 +6008,5 @@
 {"cve_id": "CVE-2020-1584", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T16:10:21Z", "url": "https://github.com/faklad/CVE-2020-15848", "url_ids": ["CVE-2020-15848"]}
 {"cve_id": "CVE-2022-2336", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T16:10:27Z", "url": "https://github.com/ViNi0608/CVE-2022-23361", "url_ids": ["CVE-2022-23361"]}
 {"cve_id": "CVE-2024-4157", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T16:11:33Z", "url": "https://github.com/0k1dok1/havoc-CVE-2024-41570", "url_ids": ["CVE-2024-41570"]}
+{"cve_id": "CVE-2026-9335", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T16:25:06Z", "url": "https://github.com/InertFluid/cve-2026-93355-lab", "url_ids": ["CVE-2026-93355"]}
+{"cve_id": "CVE-2017-1182", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T16:31:47Z", "url": "https://github.com/thatskriptkid/CVE-2017-11826", "url_ids": ["CVE-2017-11826"]}

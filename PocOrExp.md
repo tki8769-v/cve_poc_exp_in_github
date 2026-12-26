@@ -20979,6 +20979,7 @@ Postgrex.Notifications sanitizes channel names with quote_channel/1, which doubl
 - [https://github.com/sweetpotatohack/CVE-2026-58222](https://github.com/sweetpotatohack/CVE-2026-58222) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-58222.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-58222.svg)
 
 ## CVE-2026-58221
+> A flaw was found in Samba Active Directory Domain Controller (AD DC). Improper authorization checks allow an authenticated low-privilege domain user to modify internal LDB special records through LDAP. By altering the DSDB module configuration, an attacker can bypass directory ACL enforcement on new LDAP connections and elevate privileges, potentially leading to complete domain compromise.
 
 - [https://github.com/DevAli00/CVE-2026-58221](https://github.com/DevAli00/CVE-2026-58221) : ![starts](https://img.shields.io/github/stars/DevAli00/CVE-2026-58221.svg) ![forks](https://img.shields.io/github/forks/DevAli00/CVE-2026-58221.svg)
 
@@ -89847,6 +89848,10 @@ the client's API server credentials to third parties.
 
 - [https://github.com/keyboardancer/CVE-2022-0666](https://github.com/keyboardancer/CVE-2022-0666) : ![starts](https://img.shields.io/github/stars/keyboardancer/CVE-2022-0666.svg) ![forks](https://img.shields.io/github/forks/keyboardancer/CVE-2022-0666.svg)
 
+## CVE-2022-0594
+
+- [https://github.com/noctasecurity/NL-2026-002](https://github.com/noctasecurity/NL-2026-002) : ![starts](https://img.shields.io/github/stars/noctasecurity/NL-2026-002.svg) ![forks](https://img.shields.io/github/forks/noctasecurity/NL-2026-002.svg)
+
 ## CVE-2022-0591
  The FormCraft WordPress plugin before 3.8.28 does not validate the URL parameter in the formcraft3_get AJAX action, leading to SSRF issues exploitable by unauthenticated users
 
@@ -102481,6 +102486,8 @@ pThe update addresses the vulnerability by correcting how the Windows TCP/IP sta
  An issue was discovered in Docker Engine before 19.03.11. An attacker in a container, with the CAP_NET_RAW capability, can craft IPv6 router advertisements, and consequently spoof external IPv6 hosts, obtain sensitive information, or cause a denial of service.
 
 - [https://github.com/arax-zaeimi/Docker-Container-CVE-2020-13401](https://github.com/arax-zaeimi/Docker-Container-CVE-2020-13401) : ![starts](https://img.shields.io/github/stars/arax-zaeimi/Docker-Container-CVE-2020-13401.svg) ![forks](https://img.shields.io/github/forks/arax-zaeimi/Docker-Container-CVE-2020-13401.svg)
+
+- [https://github.com/ArminCod3r/Docker-Container-CVE-2020-13401](https://github.com/ArminCod3r/Docker-Container-CVE-2020-13401) : ![starts](https://img.shields.io/github/stars/ArminCod3r/Docker-Container-CVE-2020-13401.svg) ![forks](https://img.shields.io/github/forks/ArminCod3r/Docker-Container-CVE-2020-13401.svg)
 
 ## CVE-2020-13398
  An issue was discovered in FreeRDP before 2.1.1. An out-of-bounds (OOB) write vulnerability has been detected in crypto_rsa_common in libfreerdp/crypto/crypto.c.

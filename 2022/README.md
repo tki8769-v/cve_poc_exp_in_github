@@ -8288,6 +8288,10 @@ the client's API server credentials to third parties.
 
 - [https://github.com/keyboardancer/CVE-2022-0666](https://github.com/keyboardancer/CVE-2022-0666) : ![starts](https://img.shields.io/github/stars/keyboardancer/CVE-2022-0666.svg) ![forks](https://img.shields.io/github/forks/keyboardancer/CVE-2022-0666.svg)
 
+## CVE-2022-0594
+
+- [https://github.com/noctasecurity/NL-2026-002](https://github.com/noctasecurity/NL-2026-002) : ![starts](https://img.shields.io/github/stars/noctasecurity/NL-2026-002.svg) ![forks](https://img.shields.io/github/forks/noctasecurity/NL-2026-002.svg)
+
 ## CVE-2022-0591
  The FormCraft WordPress plugin before 3.8.28 does not validate the URL parameter in the formcraft3_get AJAX action, leading to SSRF issues exploitable by unauthenticated users
 
