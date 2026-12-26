@@ -418,6 +418,7 @@
 - [https://github.com/hashgraph-online/cve-2026-150603-nvm-checksum-race](https://github.com/hashgraph-online/cve-2026-150603-nvm-checksum-race) : ![starts](https://img.shields.io/github/stars/hashgraph-online/cve-2026-150603-nvm-checksum-race.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/cve-2026-150603-nvm-checksum-race.svg)
 
 ## CVE-2026-150509
+> Komodo before 2.4.0 contains a missing authorization vulnerability that allows Read-level users to obtain resource webhook_secret values through GetBuild, GetRepo, GetStack and other read handlers. Attackers can sign forged /listener webhooks with the disclosed secret to run builds, stack deploys, syncs, procedures and actions as the administrator Git Webhook user.
 
 - [https://github.com/begzaad/CVE-2026-150509-poc](https://github.com/begzaad/CVE-2026-150509-poc) : ![starts](https://img.shields.io/github/stars/begzaad/CVE-2026-150509-poc.svg) ![forks](https://img.shields.io/github/forks/begzaad/CVE-2026-150509-poc.svg)
 
@@ -689,6 +690,7 @@ Preconditions:
 - [https://github.com/D7EAD/CVE-2026-146593](https://github.com/D7EAD/CVE-2026-146593) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-146593.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-146593.svg)
 
 ## CVE-2026-146477
+> An authentication bypass vulnerability in Security Management Servers and Multi-Domain Servers could expose Remote Access Gateways to unauthorized access.
 
 - [https://github.com/sadshade/CheckPoint-Unauthenticated-Certificate-Issuance-CVE-2026-146477](https://github.com/sadshade/CheckPoint-Unauthenticated-Certificate-Issuance-CVE-2026-146477) : ![starts](https://img.shields.io/github/stars/sadshade/CheckPoint-Unauthenticated-Certificate-Issuance-CVE-2026-146477.svg) ![forks](https://img.shields.io/github/forks/sadshade/CheckPoint-Unauthenticated-Certificate-Issuance-CVE-2026-146477.svg)
 
@@ -14596,6 +14598,8 @@ DataOffset fields with no validation against buffer bounds:
                      get_unaligned_le16(&amp;pSMBs-&gt;t2_rs
 
 - [https://github.com/woshigenm/CVE-2026-89633](https://github.com/woshigenm/CVE-2026-89633) : ![starts](https://img.shields.io/github/stars/woshigenm/CVE-2026-89633.svg) ![forks](https://img.shields.io/github/forks/woshigenm/CVE-2026-89633.svg)
+
+- [https://github.com/rockmelodies/CVE-2026-89633](https://github.com/rockmelodies/CVE-2026-89633) : ![starts](https://img.shields.io/github/stars/rockmelodies/CVE-2026-89633.svg) ![forks](https://img.shields.io/github/forks/rockmelodies/CVE-2026-89633.svg)
 
 ## CVE-2026-89324
 > The Basel Post Types plugin for WordPress is vulnerable to Authentication Bypass in all versions up to, and including, 1.18. The vulnerability exists because a missing-quotes coding error in the defined() call for SECURE_AUTH_SALT inside BASEL_Auth::get_config() causes PHP to evaluate the constant&#x27;s value rather than its name, making the check always fail and permanently falling back to the static hardcoded salt 2NlBUibcszrVtNmDnxqDbwCOpLWq91eatIz6O1O that is publicly visible in the theme source

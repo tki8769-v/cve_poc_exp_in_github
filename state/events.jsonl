@@ -18662,3 +18662,7 @@
 {"cve_id": "CVE-2019-14287", "ts": "2026-12-26T20:58:31Z", "type": "new_poc", "url": "https://github.com/Wingleszy/THM-Agent-Sudo-walkthrough"}
 {"cve_id": "CVE-2023-6241", "ts": "2026-12-26T20:58:31Z", "type": "new_poc", "url": "https://github.com/XSlimeWazReal/mali-root-termux"}
 {"cve_id": "CVE-2026-0124", "ts": "2026-12-26T20:58:32Z", "type": "new_poc", "url": "https://github.com/z905888415-beep/pixel8pro-arb-unbrick-guide"}
+{"cve_id": "CVE-2026-135065", "ts": "2026-12-26T21:10:56Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135108", "ts": "2026-12-26T21:10:58Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-89633", "ts": "2026-12-26T21:18:10Z", "type": "new_poc", "url": "https://github.com/rockmelodies/CVE-2026-89633"}
+{"cve_id": "CVE-2025-29927", "ts": "2026-12-26T21:23:34Z", "type": "new_poc", "url": "https://github.com/Fr35aaa/cve-2025-29927"}

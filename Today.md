@@ -57,6 +57,10 @@
 - [https://github.com/CommandPrompt-Wang/JITBreak-Huawei-Nova5](https://github.com/CommandPrompt-Wang/JITBreak-Huawei-Nova5) : ![starts](https://img.shields.io/github/stars/CommandPrompt-Wang/JITBreak-Huawei-Nova5.svg) ![forks](https://img.shields.io/github/forks/CommandPrompt-Wang/JITBreak-Huawei-Nova5.svg)
 - [https://github.com/XSlimeWazReal/mali-root-termux](https://github.com/XSlimeWazReal/mali-root-termux) : ![starts](https://img.shields.io/github/stars/XSlimeWazReal/mali-root-termux.svg) ![forks](https://img.shields.io/github/forks/XSlimeWazReal/mali-root-termux.svg)
 
+## CVE-2025-29927
+
+- [https://github.com/Fr35aaa/cve-2025-29927](https://github.com/Fr35aaa/cve-2025-29927) : ![starts](https://img.shields.io/github/stars/Fr35aaa/cve-2025-29927.svg) ![forks](https://img.shields.io/github/forks/Fr35aaa/cve-2025-29927.svg)
+
 ## CVE-2025-69600
 
 - [https://github.com/Var-Group-Iberia/CVE-2025-69600](https://github.com/Var-Group-Iberia/CVE-2025-69600) : ![starts](https://img.shields.io/github/stars/Var-Group-Iberia/CVE-2025-69600.svg) ![forks](https://img.shields.io/github/forks/Var-Group-Iberia/CVE-2025-69600.svg)
@@ -235,6 +239,21 @@ multiple stages while cBPF prog is freed immediately by
 ## CVE-2026-72585
 
 - [https://github.com/cipheryx/CVE-2026-72585-PoC](https://github.com/cipheryx/CVE-2026-72585-PoC) : ![starts](https://img.shields.io/github/stars/cipheryx/CVE-2026-72585-PoC.svg) ![forks](https://img.shields.io/github/forks/cipheryx/CVE-2026-72585-PoC.svg)
+
+## CVE-2026-89633
+> In the Linux kernel, the following vulnerability has been resolved:
+
+smb: client: fix OOB read/write from unvalidated DataOffset in coalesce_t2()
+
+coalesce_t2() computes data pointers directly from server-supplied
+DataOffset fields with no validation against buffer bounds:
+
+  data_area_of_tgt = (char *)&amp;pSMBt-&gt;hdr.Protocol +
+                     get_unaligned_le16(&amp;pSMBt-&gt;t2_rsp.DataOffset);
+  data_area_of_src = (char *)&amp;pSMBs-&gt;hdr.Protocol +
+                     get_unaligned_le16(&amp;pSMBs-&gt;t2_rs
+
+- [https://github.com/rockmelodies/CVE-2026-89633](https://github.com/rockmelodies/CVE-2026-89633) : ![starts](https://img.shields.io/github/stars/rockmelodies/CVE-2026-89633.svg) ![forks](https://img.shields.io/github/forks/rockmelodies/CVE-2026-89633.svg)
 
 ## CVE-2026-92543
 > Docker Engine classifies a registry hostname as insecure using an any-match DNS check. loadInsecureRegistries() injects 127.0.0.0/8 and ::1/128 as insecure CIDRs by default. isCIDRMatch resolves all of the hostname&#x27;s addresses and returns true if a single address is in the insecure CIDR list. Because the transport re-dials the hostname rather than the CIDR-matching address, a DNS answer set of one loopback IP plus a non-loopback attacker IP disables certificate verification and enables HTTP fall
