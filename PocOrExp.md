@@ -3572,6 +3572,9 @@ This allowed a sync user belonging to one organisation to remove galaxy cluster 
 - [https://github.com/googlesky/CVE-2026-134019](https://github.com/googlesky/CVE-2026-134019) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-134019.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-134019.svg)
 
 ## CVE-2026-133995
+> LM Studio MCP Tool Schema Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of LM Studio. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the processing of MCP tool schemas. The issue results from the lack of proper validation of a user-supplied schema before using it to generate code. An attacker can leverage this vulnerability to execute code in the co
 
 - [https://github.com/hashgraph-online/lm-studio-mcp-rce](https://github.com/hashgraph-online/lm-studio-mcp-rce) : ![starts](https://img.shields.io/github/stars/hashgraph-online/lm-studio-mcp-rce.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/lm-studio-mcp-rce.svg)
 
@@ -13061,6 +13064,8 @@ but the node is still queued on tsk, which
 - [https://github.com/sofa7320/CVE-2026-98260-for-nova6](https://github.com/sofa7320/CVE-2026-98260-for-nova6) : ![starts](https://img.shields.io/github/stars/sofa7320/CVE-2026-98260-for-nova6.svg) ![forks](https://img.shields.io/github/forks/sofa7320/CVE-2026-98260-for-nova6.svg)
 
 - [https://github.com/p0rt39/98260AutoBreacher](https://github.com/p0rt39/98260AutoBreacher) : ![starts](https://img.shields.io/github/stars/p0rt39/98260AutoBreacher.svg) ![forks](https://img.shields.io/github/forks/p0rt39/98260AutoBreacher.svg)
+
+- [https://github.com/GetLogBy/HNMTN-Q-Jailbreak](https://github.com/GetLogBy/HNMTN-Q-Jailbreak) : ![starts](https://img.shields.io/github/stars/GetLogBy/HNMTN-Q-Jailbreak.svg) ![forks](https://img.shields.io/github/forks/GetLogBy/HNMTN-Q-Jailbreak.svg)
 
 ## CVE-2026-98258
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -31535,6 +31540,8 @@ resulting in a denial of service.
  A vulnerability has been found in some Dahua products could allow an authenticated remote attacker to send a specially crafted packet, triggering an exception that causes the system to reboot unexpectedly, resulting in a denial of service.
 
 - [https://github.com/CrimsonfiedOfficial/CVE-2026-29115](https://github.com/CrimsonfiedOfficial/CVE-2026-29115) : ![starts](https://img.shields.io/github/stars/CrimsonfiedOfficial/CVE-2026-29115.svg) ![forks](https://img.shields.io/github/forks/CrimsonfiedOfficial/CVE-2026-29115.svg)
+
+- [https://github.com/bigbodytonka22282/CVE-2026-29115](https://github.com/bigbodytonka22282/CVE-2026-29115) : ![starts](https://img.shields.io/github/stars/bigbodytonka22282/CVE-2026-29115.svg) ![forks](https://img.shields.io/github/forks/bigbodytonka22282/CVE-2026-29115.svg)
 
 ## CVE-2026-29114
  A vulnerability has been found in some Dahua products. An attacker

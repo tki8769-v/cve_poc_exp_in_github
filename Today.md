@@ -19,6 +19,10 @@
 
 - [https://github.com/Keller-EC/CVE-2026-142748](https://github.com/Keller-EC/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/Keller-EC/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/Keller-EC/CVE-2026-142748.svg)
 
+## CVE-2026-29115
+
+- [https://github.com/bigbodytonka22282/CVE-2026-29115](https://github.com/bigbodytonka22282/CVE-2026-29115) : ![starts](https://img.shields.io/github/stars/bigbodytonka22282/CVE-2026-29115.svg) ![forks](https://img.shields.io/github/forks/bigbodytonka22282/CVE-2026-29115.svg)
+
 ## CVE-2026-43494
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -40,3 +44,18 @@ Fix this by
 ## CVE-2026-72585
 
 - [https://github.com/cipheryx/CVE-2026-72585-PoC](https://github.com/cipheryx/CVE-2026-72585-PoC) : ![starts](https://img.shields.io/github/stars/cipheryx/CVE-2026-72585-PoC.svg) ![forks](https://img.shields.io/github/forks/cipheryx/CVE-2026-72585-PoC.svg)
+
+## CVE-2026-98260
+> In the Linux kernel, the following vulnerability has been resolved:
+
+exec: Cleanup POSIX timers right after de_thread()
+
+A per-thread CPU timer holds a reference to the PID of the thread it is
+attached to and, while it is armed, its node is queued in that thread&#x27;s
+posix_cputimers. The task is looked up by that PID.
+
+When a non-leader thread exec()s, de_thread() changes which task owns
+that PID. pid_task(timer-&gt;it.cpu.pid, PIDTYPE_PID) then returns NULL,
+but the node is still queued on tsk, which
+
+- [https://github.com/GetLogBy/HNMTN-Q-Jailbreak](https://github.com/GetLogBy/HNMTN-Q-Jailbreak) : ![starts](https://img.shields.io/github/stars/GetLogBy/HNMTN-Q-Jailbreak.svg) ![forks](https://img.shields.io/github/forks/GetLogBy/HNMTN-Q-Jailbreak.svg)

@@ -18552,3 +18552,15 @@
 {"cve_id": "CVE-2026-98980", "ts": "2026-12-26T01:34:37Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-72585", "ts": "2026-12-26T01:36:56Z", "type": "new_poc", "url": "https://github.com/cipheryx/CVE-2026-72585-PoC"}
 {"cve_id": "CVE-2026-43494", "ts": "2026-12-26T01:43:51Z", "type": "new_poc", "url": "https://github.com/Koshmare-Blossom/PinTheft-go"}
+{"cve_id": "CVE-2026-109955", "ts": "2026-12-26T01:48:50Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143467", "ts": "2026-12-26T01:50:21Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-74645", "ts": "2026-12-26T01:55:47Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-77213", "ts": "2026-12-26T01:55:50Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-93105", "ts": "2026-12-26T01:56:04Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-97951", "ts": "2026-12-26T01:56:07Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98231", "ts": "2026-12-26T01:56:08Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98828", "ts": "2026-12-26T01:56:11Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98890", "ts": "2026-12-26T01:56:12Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98980", "ts": "2026-12-26T01:56:14Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98260", "ts": "2026-12-26T01:58:31Z", "type": "new_poc", "url": "https://github.com/GetLogBy/HNMTN-Q-Jailbreak"}
+{"cve_id": "CVE-2026-29115", "ts": "2026-12-26T02:04:43Z", "type": "new_poc", "url": "https://github.com/bigbodytonka22282/CVE-2026-29115"}
