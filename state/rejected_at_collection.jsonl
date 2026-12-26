@@ -6005,3 +6005,6 @@
 {"cve_id": "CVE-2026-4253", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T15:56:59Z", "url": "https://github.com/gagaltotal/CVE-2026-42533-nginx", "url_ids": ["CVE-2026-42533"]}
 {"cve_id": "CVE-2026-9368", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T15:57:08Z", "url": "https://github.com/rmhowe425/POC-CVE-2026-93680", "url_ids": ["CVE-2026-93680"]}
 {"cve_id": "CVE-2026-9368", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T15:57:08Z", "url": "https://github.com/canmenzo/cve-2026-93687-braces", "url_ids": ["CVE-2026-93687"]}
+{"cve_id": "CVE-2020-1584", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T16:10:21Z", "url": "https://github.com/faklad/CVE-2020-15848", "url_ids": ["CVE-2020-15848"]}
+{"cve_id": "CVE-2022-2336", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T16:10:27Z", "url": "https://github.com/ViNi0608/CVE-2022-23361", "url_ids": ["CVE-2022-23361"]}
+{"cve_id": "CVE-2024-4157", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T16:11:33Z", "url": "https://github.com/0k1dok1/havoc-CVE-2024-41570", "url_ids": ["CVE-2024-41570"]}

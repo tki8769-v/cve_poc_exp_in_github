@@ -180,6 +180,7 @@ problems:
   1) the rbtree dequeue happens without waiter::task::pi_l
 
 - [https://github.com/67833672/LIO-AN00-KernelSU](https://github.com/67833672/LIO-AN00-KernelSU) : ![starts](https://img.shields.io/github/stars/67833672/LIO-AN00-KernelSU.svg) ![forks](https://img.shields.io/github/forks/67833672/LIO-AN00-KernelSU.svg)
+- [https://github.com/LinkCo-null/ghostlock-rmx2051](https://github.com/LinkCo-null/ghostlock-rmx2051) : ![starts](https://img.shields.io/github/stars/LinkCo-null/ghostlock-rmx2051.svg) ![forks](https://img.shields.io/github/forks/LinkCo-null/ghostlock-rmx2051.svg)
 - [https://github.com/asp345/pd1981-jailbreak](https://github.com/asp345/pd1981-jailbreak) : ![starts](https://img.shields.io/github/stars/asp345/pd1981-jailbreak.svg) ![forks](https://img.shields.io/github/forks/asp345/pd1981-jailbreak.svg)
 
 ## CVE-2026-52910

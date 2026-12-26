@@ -18638,3 +18638,9 @@
 {"cve_id": "CVE-2021-43798", "ts": "2026-12-26T15:47:33Z", "type": "new_poc", "url": "https://github.com/sideswipeishacking/dotdot-grafana"}
 {"cve_id": "CVE-2022-38694", "ts": "2026-12-26T15:47:33Z", "type": "new_poc", "url": "https://github.com/FORA444/Nokia-C01-Plus-TA1396-Bootloader-Unlock"}
 {"cve_id": "CVE-2025-69600", "ts": "2026-12-26T15:58:00Z", "type": "new_poc", "url": "https://github.com/Var-Group-Iberia/CVE-2025-69600"}
+{"cve_id": "CVE-2026-135065", "ts": "2026-12-26T15:59:08Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135065", "ts": "2026-12-26T16:01:14Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135108", "ts": "2026-12-26T16:01:15Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135065", "ts": "2026-12-26T16:03:40Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135108", "ts": "2026-12-26T16:03:42Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-26T16:06:16Z", "type": "new_poc", "url": "https://github.com/LinkCo-null/ghostlock-rmx2051"}

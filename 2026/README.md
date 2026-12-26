@@ -7304,6 +7304,7 @@ The following versions were EOL at the time the CVE was created but are known to
 - [https://github.com/cveForge/CVE-2026-116561](https://github.com/cveForge/CVE-2026-116561) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-116561.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-116561.svg)
 
 ## CVE-2026-116521
+> The Shutter Reloaded plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the &#x27;comment (title attribute within link in comment body)&#x27; parameter in all versions up to, and including, 2.6 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This requires a classic theme or the plugin&#x27;s headload option to be acti
 
 - [https://github.com/4m3rr0r/CVE-2026-116521-poc](https://github.com/4m3rr0r/CVE-2026-116521-poc) : ![starts](https://img.shields.io/github/stars/4m3rr0r/CVE-2026-116521-poc.svg) ![forks](https://img.shields.io/github/forks/4m3rr0r/CVE-2026-116521-poc.svg)
 
@@ -26234,6 +26235,8 @@ remove_waiter() to cure those problems.
 - [https://github.com/67833672/LIO-AN00-KernelSU](https://github.com/67833672/LIO-AN00-KernelSU) : ![starts](https://img.shields.io/github/stars/67833672/LIO-AN00-KernelSU.svg) ![forks](https://img.shields.io/github/forks/67833672/LIO-AN00-KernelSU.svg)
 
 - [https://github.com/asp345/pd1981-jailbreak](https://github.com/asp345/pd1981-jailbreak) : ![starts](https://img.shields.io/github/stars/asp345/pd1981-jailbreak.svg) ![forks](https://img.shields.io/github/forks/asp345/pd1981-jailbreak.svg)
+
+- [https://github.com/LinkCo-null/ghostlock-rmx2051](https://github.com/LinkCo-null/ghostlock-rmx2051) : ![starts](https://img.shields.io/github/stars/LinkCo-null/ghostlock-rmx2051.svg) ![forks](https://img.shields.io/github/forks/LinkCo-null/ghostlock-rmx2051.svg)
 
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:

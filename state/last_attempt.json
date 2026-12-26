@@ -15,7 +15,7 @@
     },
     "clean_apply": {
       "affected_years": [],
-      "applied_at": "2026-12-26T15:58:29Z",
+      "applied_at": "2026-12-26T16:16:40Z",
       "applied_rejected": 0,
       "revoked_accepted": 0,
       "revoked_rejected": 0,
@@ -23,39 +23,39 @@
       "still_pending_meta": 0
     },
     "official_refs": {
-      "accepted": 1,
-      "candidates_total": 43871,
-      "kept_for_review": 60,
-      "meta_fetched": 61,
-      "patchlike_skipped": 89,
+      "accepted": 0,
+      "candidates_total": 43926,
+      "kept_for_review": 14,
+      "meta_fetched": 15,
+      "patchlike_skipped": 40,
       "pending_after": 0,
-      "pending_before": 150,
+      "pending_before": 55,
       "pending_by_kind": {
-        "advisory": 16,
-        "patch": 73,
-        "poc": 28,
-        "reference": 33
+        "advisory": 6,
+        "patch": 34,
+        "poc": 12,
+        "reference": 3
       },
       "pending_by_kind_after": {},
-      "processed": 61,
+      "processed": 15,
       "rejected_lead": 0,
-      "requests_used": 61,
+      "requests_used": 15,
       "stop_reason": null
     },
     "queue": {
       "due_by_priority": {
-        "0": 8488,
-        "5": 7013,
-        "8": 50919
+        "0": 8455,
+        "5": 7017,
+        "8": 50904
       },
-      "due_now": 66420,
-      "oldest_due": "2026-11-04T19:59:22Z",
+      "due_now": 66376,
+      "oldest_due": "2026-11-04T20:44:33Z",
       "oldest_due_by_priority": {
         "0": "2026-12-21T21:33:49Z",
-        "5": "2026-12-14T00:06:37Z",
-        "8": "2026-11-04T19:59:22Z"
+        "5": "2026-12-14T10:02:14Z",
+        "8": "2026-11-04T20:44:33Z"
       },
-      "tasks_total": 78777
+      "tasks_total": 78880
     },
     "recheck": {
       "conflict_evidenced": 166,
@@ -66,10 +66,10 @@
       "rule_version": "2"
     },
     "render": {
-      "changed_files": 7
+      "changed_files": 3
     },
     "repo_pushed": {
-      "accepted_existing": 24,
+      "accepted_existing": 27,
       "blocked": 0,
       "cursor_advanced": false,
       "invalid_ids": 0,
@@ -88,18 +88,18 @@
       "windows_pending": 0
     },
     "repo_watch": {
-      "accepted_existing": 13,
+      "accepted_existing": 29,
       "blocked": 0,
       "complete": true,
       "cursor_advanced": true,
       "cves_hit": 27,
       "invalid_ids": 0,
       "needs_review": 6,
-      "new_relations": 16,
+      "new_relations": 1,
       "partial_days_dropped": 0,
       "partial_days_pending": 0,
       "rejected_at_collection": 0,
-      "repos_seen": 64,
+      "repos_seen": 67,
       "requests_used": 1,
       "warning": null,
       "window": "2026-12-26..2026-12-26"
@@ -109,9 +109,9 @@
       "budget_stopped": true,
       "incomplete": 0,
       "invalid_id_skipped": 0,
-      "needs_review": 27,
-      "new_relations": 1,
-      "rejected_at_collection": 11,
+      "needs_review": 19,
+      "new_relations": 0,
+      "rejected_at_collection": 3,
       "scanned": 300,
       "scanned_by_priority": {
         "0": 151,
@@ -124,28 +124,28 @@
     "sync": {
       "budget_stopped": true,
       "continuity_warning": true,
-      "cves_seen": 172,
+      "cves_seen": 295,
       "floor_tag": "cve_2026-09-24_0700Z",
-      "last_tag": "cve_2026-12-15_0800Z",
-      "new_tasks": 125,
-      "ref_candidates_added": 150,
-      "rejected": 1,
-      "releases_processed": 9,
+      "last_tag": "cve_2026-12-15_1100Z",
+      "new_tasks": 103,
+      "ref_candidates_added": 55,
+      "rejected": 5,
+      "releases_processed": 3,
       "releases_seen": 300
     },
     "timing": {
-      "backfill_conflicts": 18.849,
-      "backfill_queue": 0.187,
-      "clean_apply": 0.252,
-      "official_refs": 42.392,
-      "queue": 0.328,
-      "recheck": 0.171,
-      "render": 0.94,
-      "repo_pushed": 14.238,
-      "repo_watch": 19.621,
-      "scan": 568.561,
-      "sync": 413.36,
-      "verify": 0.609
+      "backfill_conflicts": 18.727,
+      "backfill_queue": 0.227,
+      "clean_apply": 0.247,
+      "official_refs": 12.984,
+      "queue": 0.342,
+      "recheck": 0.178,
+      "render": 0.977,
+      "repo_pushed": 14.153,
+      "repo_watch": 8.402,
+      "scan": 576.771,
+      "sync": 446.39,
+      "verify": 0.688
     },
     "verify": {
       "downstream_checked": true,
@@ -154,5 +154,5 @@
       "problems": []
     }
   },
-  "ts": "2026-12-26T15:58:31Z"
+  "ts": "2026-12-26T16:16:42Z"
 }
