@@ -5989,3 +5989,8 @@
 {"cve_id": "CVE-2026-6295", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T08:20:24Z", "url": "https://github.com/googlesky/CVE-2026-62955", "url_ids": ["CVE-2026-62955"]}
 {"cve_id": "CVE-2018-1058", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T08:22:18Z", "url": "https://github.com/MrTaherAmine/CVE-2018-10583", "url_ids": ["CVE-2018-10583"]}
 {"cve_id": "CVE-2018-1058", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T08:22:18Z", "url": "https://github.com/octodi/CVE-2018-10583", "url_ids": ["CVE-2018-10583"]}
+{"cve_id": "CVE-2026-7867", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T08:47:57Z", "url": "https://github.com/googlesky/CVE-2026-78676", "url_ids": ["CVE-2026-78676"]}
+{"cve_id": "CVE-2023-4281", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T08:48:37Z", "url": "https://github.com/C1ph3rX13/CVE-2023-42819", "url_ids": ["CVE-2023-42819"]}
+{"cve_id": "CVE-2019-1749", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T08:51:54Z", "url": "https://github.com/JM-Lemmi/cve-2019-17497", "url_ids": ["CVE-2019-17497"]}
+{"cve_id": "CVE-2026-5281", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T08:54:58Z", "url": "https://github.com/iqx6889/CVE-2026-52813-Gogs-RCE", "url_ids": ["CVE-2026-52813"]}
+{"cve_id": "CVE-2026-5281", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T08:54:58Z", "url": "https://github.com/HORKimhab/CVE-2026-52810", "url_ids": ["CVE-2026-52810"]}
