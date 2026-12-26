@@ -18589,3 +18589,18 @@
 {"cve_id": "CVE-2026-23520", "ts": "2026-12-26T07:38:38Z", "type": "new_poc", "url": "https://github.com/parosh-sec/CVE-2026-23520"}
 {"cve_id": "CVE-2021-3156", "ts": "2026-12-26T07:47:34Z", "type": "new_poc", "url": "https://github.com/xingyuan06/CVE-2021-3156"}
 {"cve_id": "CVE-2019-9978", "ts": "2026-12-26T07:47:50Z", "type": "new_poc", "url": "https://github.com/echosso/CVE-2019-9978"}
+{"cve_id": "CVE-2026-109955", "ts": "2026-12-26T07:48:57Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143467", "ts": "2026-12-26T07:54:36Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-47108", "ts": "2026-12-26T08:04:52Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-69699", "ts": "2026-12-26T08:05:14Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-69700", "ts": "2026-12-26T08:05:16Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-73677", "ts": "2026-12-26T08:05:19Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-74645", "ts": "2026-12-26T08:05:21Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-77213", "ts": "2026-12-26T08:05:24Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-93105", "ts": "2026-12-26T08:05:54Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-97951", "ts": "2026-12-26T08:05:59Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98231", "ts": "2026-12-26T08:06:01Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98828", "ts": "2026-12-26T08:06:05Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98890", "ts": "2026-12-26T08:06:08Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98980", "ts": "2026-12-26T08:06:10Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-118028", "ts": "2026-12-26T08:11:51Z", "type": "new_poc", "url": "https://github.com/Dannners/CVE-2026-118028_POC"}

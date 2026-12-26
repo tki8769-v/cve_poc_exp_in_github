@@ -31,6 +31,24 @@
 
 - [https://github.com/viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64](https://github.com/viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64) : ![starts](https://img.shields.io/github/stars/viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64.svg) ![forks](https://img.shields.io/github/forks/viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64.svg)
 
+## CVE-2026-118028
+> Execution After Redirect (EAR) vulnerability in Apache Tomcat in RedirectValve affecting flags [F], [G] and [R].
+
+
+
+This issue affects Apache Tomcat: from 11.0.0-M18 through 11.0.27, from 10.1.20 through 10.1.61, from 9.0.87 through 9.0.123.
+
+
+
+The following versions were EOL at the time the CVE was created but are known to be affected: 8.5.100. Other unsupported versions may also be affected.
+
+
+
+Users are recommended to upgrade to version 11.0.29, 10.1.62, 9.0.124, which fixes the issue.
+Note: 
+
+- [https://github.com/Dannners/CVE-2026-118028_POC](https://github.com/Dannners/CVE-2026-118028_POC) : ![starts](https://img.shields.io/github/stars/Dannners/CVE-2026-118028_POC.svg) ![forks](https://img.shields.io/github/forks/Dannners/CVE-2026-118028_POC.svg)
+
 ## CVE-2026-127507
 
 - [https://github.com/Skidware-osint-dc/CVE-2026-127507](https://github.com/Skidware-osint-dc/CVE-2026-127507) : ![starts](https://img.shields.io/github/stars/Skidware-osint-dc/CVE-2026-127507.svg) ![forks](https://img.shields.io/github/forks/Skidware-osint-dc/CVE-2026-127507.svg)

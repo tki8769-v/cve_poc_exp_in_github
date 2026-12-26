@@ -301,10 +301,12 @@
 - [https://github.com/Christbowel/CVE-2026-152070-152079-POC](https://github.com/Christbowel/CVE-2026-152070-152079-POC) : ![starts](https://img.shields.io/github/stars/Christbowel/CVE-2026-152070-152079-POC.svg) ![forks](https://img.shields.io/github/forks/Christbowel/CVE-2026-152070-152079-POC.svg)
 
 ## CVE-2026-151977
+> Readeck through 0.23.6 contains a server-side request forgery vulnerability in the Wallabag importer that allows authenticated users to reach internal hosts by supplying a crafted url form field. Attackers can submit requests to the wallabag import endpoints so wallabag.go uses http.DefaultClient against loopback, RFC1918 and link-local addresses, mapping internal HTTP services via error messages.
 
 - [https://github.com/begzaad/CVE-2026-151977-poc](https://github.com/begzaad/CVE-2026-151977-poc) : ![starts](https://img.shields.io/github/stars/begzaad/CVE-2026-151977-poc.svg) ![forks](https://img.shields.io/github/forks/begzaad/CVE-2026-151977-poc.svg)
 
 ## CVE-2026-151973
+> Net-SNMP snmpd 5.10.pre2 before 5.10.rc2 contains a missing authorization vulnerability where Linux builds lacking netlink/route/addr.h silently drop the mibII VACM access control modules. Unauthenticated remote attackers can send SNMPv1 or SNMPv2c GET and SET requests with any community string to modify NET-SNMP-EXTEND-MIB nsExtendConfigTable and execute commands as the snmpd user.
 
 - [https://github.com/googlesky/CVE-2026-151973](https://github.com/googlesky/CVE-2026-151973) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-151973.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-151973.svg)
 
@@ -7015,6 +7017,8 @@ Note:
 - [https://github.com/LLCForge/CVE-2026-118028](https://github.com/LLCForge/CVE-2026-118028) : ![starts](https://img.shields.io/github/stars/LLCForge/CVE-2026-118028.svg) ![forks](https://img.shields.io/github/forks/LLCForge/CVE-2026-118028.svg)
 
 - [https://github.com/cveForge/CVE-2026-118028](https://github.com/cveForge/CVE-2026-118028) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-118028.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-118028.svg)
+
+- [https://github.com/Dannners/CVE-2026-118028_POC](https://github.com/Dannners/CVE-2026-118028_POC) : ![starts](https://img.shields.io/github/stars/Dannners/CVE-2026-118028_POC.svg) ![forks](https://img.shields.io/github/forks/Dannners/CVE-2026-118028_POC.svg)
 
 ## CVE-2026-117691
 > A flaw was found in the SAML HTTP-Redirect binding implementation of Keycloak. The issue occurs because the server processes percent-encoded parameter names (like %53AMLResponse) while the signature verification logic only checks literal parameter names. An attacker can use this discrepancy to provide a crafted, unsigned SAML message that the server processes instead of a legitimately signed one, leading to full account takeover of federated users.
