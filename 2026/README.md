@@ -18,6 +18,10 @@
 
 - [https://github.com/SangSenimanWartefak/CVE-2026-490949](https://github.com/SangSenimanWartefak/CVE-2026-490949) : ![starts](https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-490949.svg) ![forks](https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-490949.svg)
 
+## CVE-2026-160087
+
+- [https://github.com/googlesky/CVE-2026-160087](https://github.com/googlesky/CVE-2026-160087) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-160087.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-160087.svg)
+
 ## CVE-2026-159710
 
 - [https://github.com/tarxtuga/CVE-2026-159710](https://github.com/tarxtuga/CVE-2026-159710) : ![starts](https://img.shields.io/github/stars/tarxtuga/CVE-2026-159710.svg) ![forks](https://img.shields.io/github/forks/tarxtuga/CVE-2026-159710.svg)
@@ -35,6 +39,8 @@
 - [https://github.com/williamdocarmo/lab-porta-na-mensagem](https://github.com/williamdocarmo/lab-porta-na-mensagem) : ![starts](https://img.shields.io/github/stars/williamdocarmo/lab-porta-na-mensagem.svg) ![forks](https://img.shields.io/github/forks/williamdocarmo/lab-porta-na-mensagem.svg)
 
 - [https://github.com/sweetpotatohack/CVE-2026-159651](https://github.com/sweetpotatohack/CVE-2026-159651) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-159651.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-159651.svg)
+
+- [https://github.com/joomo-enterprises/anacron-cve-2026-159651](https://github.com/joomo-enterprises/anacron-cve-2026-159651) : ![starts](https://img.shields.io/github/stars/joomo-enterprises/anacron-cve-2026-159651.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/anacron-cve-2026-159651.svg)
 
 ## CVE-2026-159640
 
@@ -667,6 +673,10 @@ Preconditions:
 
 - [https://github.com/Quaerendir/cve-2026-146388-146391-tuntap-audit](https://github.com/Quaerendir/cve-2026-146388-146391-tuntap-audit) : ![starts](https://img.shields.io/github/stars/Quaerendir/cve-2026-146388-146391-tuntap-audit.svg) ![forks](https://img.shields.io/github/forks/Quaerendir/cve-2026-146388-146391-tuntap-audit.svg)
 
+## CVE-2026-146294
+
+- [https://github.com/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF](https://github.com/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF) : ![starts](https://img.shields.io/github/stars/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF.svg) ![forks](https://img.shields.io/github/forks/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF.svg)
+
 ## CVE-2026-145930
 
 - [https://github.com/davidwkr/CVE-2026-145930](https://github.com/davidwkr/CVE-2026-145930) : ![starts](https://img.shields.io/github/stars/davidwkr/CVE-2026-145930.svg) ![forks](https://img.shields.io/github/forks/davidwkr/CVE-2026-145930.svg)
@@ -853,11 +863,15 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 
 - [https://github.com/tc4dy/CVE-2026-145459-MobileBackup-Toolkit](https://github.com/tc4dy/CVE-2026-145459-MobileBackup-Toolkit) : ![starts](https://img.shields.io/github/stars/tc4dy/CVE-2026-145459-MobileBackup-Toolkit.svg) ![forks](https://img.shields.io/github/forks/tc4dy/CVE-2026-145459-MobileBackup-Toolkit.svg)
 
+- [https://github.com/joomo-enterprises/ios-cve-2026-145459](https://github.com/joomo-enterprises/ios-cve-2026-145459) : ![starts](https://img.shields.io/github/stars/joomo-enterprises/ios-cve-2026-145459.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/ios-cve-2026-145459.svg)
+
 ## CVE-2026-145441
+> An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing maliciously crafted web content may lead to memory corruption.
 
 - [https://github.com/spencerzach70-sketch/cve-2026-145441-appleavd](https://github.com/spencerzach70-sketch/cve-2026-145441-appleavd) : ![starts](https://img.shields.io/github/stars/spencerzach70-sketch/cve-2026-145441-appleavd.svg) ![forks](https://img.shields.io/github/forks/spencerzach70-sketch/cve-2026-145441-appleavd.svg)
 
 ## CVE-2026-145404
+> A type confusion issue was addressed with improved checks. This issue is fixed in Safari 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.
 
 - [https://github.com/speedyfriend433/CVE-2026-145404-PoC](https://github.com/speedyfriend433/CVE-2026-145404-PoC) : ![starts](https://img.shields.io/github/stars/speedyfriend433/CVE-2026-145404-PoC.svg) ![forks](https://img.shields.io/github/forks/speedyfriend433/CVE-2026-145404-PoC.svg)
 
@@ -4072,16 +4086,19 @@ System performance can degrade until the NGINX worker process is either forced t
 - [https://github.com/cveForge/CVE-2026-132658](https://github.com/cveForge/CVE-2026-132658) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-132658.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-132658.svg)
 
 ## CVE-2026-132450
+> An authorization issue was addressed with improved state management. This issue is fixed in iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. A shortcut may be able to use sensitive data with certain actions without prompting the user.
 
 - [https://github.com/OwenPawling/CVE-2026-132450](https://github.com/OwenPawling/CVE-2026-132450) : ![starts](https://img.shields.io/github/stars/OwenPawling/CVE-2026-132450.svg) ![forks](https://img.shields.io/github/forks/OwenPawling/CVE-2026-132450.svg)
 
 ## CVE-2026-132412
+> A memory initialization issue was addressed with improved memory handling. This issue is fixed in iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2. An app may be able to disclose kernel memory.
 
 - [https://github.com/ecc521/CVE-2026-132412](https://github.com/ecc521/CVE-2026-132412) : ![starts](https://img.shields.io/github/stars/ecc521/CVE-2026-132412.svg) ![forks](https://img.shields.io/github/forks/ecc521/CVE-2026-132412.svg)
 
 - [https://github.com/liyansum/probe10](https://github.com/liyansum/probe10) : ![starts](https://img.shields.io/github/stars/liyansum/probe10.svg) ![forks](https://img.shields.io/github/forks/liyansum/probe10.svg)
 
 ## CVE-2026-132409
+> A use-after-free issue was addressed with improved memory management. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to gain root privileges.
 
 - [https://github.com/VladekTw/tvos273-root](https://github.com/VladekTw/tvos273-root) : ![starts](https://img.shields.io/github/stars/VladekTw/tvos273-root.svg) ![forks](https://img.shields.io/github/forks/VladekTw/tvos273-root.svg)
 
@@ -8141,7 +8158,10 @@ Security Update for ASUS Control Center Express Agent  &#x27; section on the A
 
 - [https://github.com/xiki45/airdrop-ios-cve-2026-114015](https://github.com/xiki45/airdrop-ios-cve-2026-114015) : ![starts](https://img.shields.io/github/stars/xiki45/airdrop-ios-cve-2026-114015.svg) ![forks](https://img.shields.io/github/forks/xiki45/airdrop-ios-cve-2026-114015.svg)
 
+- [https://github.com/viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64](https://github.com/viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64) : ![starts](https://img.shields.io/github/stars/viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64.svg) ![forks](https://img.shields.io/github/forks/viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64.svg)
+
 ## CVE-2026-113929
+> A logic issue was addressed with improved checks. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges.
 
 - [https://github.com/leos733/CVE-2026-113929](https://github.com/leos733/CVE-2026-113929) : ![starts](https://img.shields.io/github/stars/leos733/CVE-2026-113929.svg) ![forks](https://img.shields.io/github/forks/leos733/CVE-2026-113929.svg)
 
@@ -8353,6 +8373,7 @@ A remote unauthenticated attacker may crash an nginx worker process or corrupt i
 - [https://github.com/Szymon120000/ISRace](https://github.com/Szymon120000/ISRace) : ![starts](https://img.shields.io/github/stars/Szymon120000/ISRace.svg) ![forks](https://img.shields.io/github/forks/Szymon120000/ISRace.svg)
 
 ## CVE-2026-112445
+> A permissions issue was addressed with additional restrictions. This issue is fixed in macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges.
 
 - [https://github.com/Mas0nShi/CVE-2026-112445](https://github.com/Mas0nShi/CVE-2026-112445) : ![starts](https://img.shields.io/github/stars/Mas0nShi/CVE-2026-112445.svg) ![forks](https://img.shields.io/github/forks/Mas0nShi/CVE-2026-112445.svg)
 
@@ -13585,6 +13606,7 @@ root privileges resulting in complete compromise o
 - [https://github.com/hashgraph-online/cve-2026-95856-circleci-mcp-server-command-injection](https://github.com/hashgraph-online/cve-2026-95856-circleci-mcp-server-command-injection) : ![starts](https://img.shields.io/github/stars/hashgraph-online/cve-2026-95856-circleci-mcp-server-command-injection.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/cve-2026-95856-circleci-mcp-server-command-injection.svg)
 
 ## CVE-2026-95855
+> CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. Prior to 0.17.0, the local HTTP transport does not validate Host and Origin headers, allowing a malicious webpage to use DNS rebinding to reach a victim local MCP endpoint and invoke tools with the server-held CircleCI Personal Access Token after the victim visits the page. The attacker can run pipelines, rerun workflows, or initiate rollbacks with the victim token permissions. This issue is fixed in version 0.17.0.
 
 - [https://github.com/ManoelVictorD/mcp-sem-rebinding](https://github.com/ManoelVictorD/mcp-sem-rebinding) : ![starts](https://img.shields.io/github/stars/ManoelVictorD/mcp-sem-rebinding.svg) ![forks](https://img.shields.io/github/forks/ManoelVictorD/mcp-sem-rebinding.svg)
 
@@ -14135,6 +14157,11 @@ Affected upstream supported versions are CRI-O 1.34 and later. Down
 This issue affects AKINSOFT WOLVOX Control Panel: from 26.02.25 before 26.02.26.
 
 - [https://github.com/Enay-Project/CVE-2026-92555](https://github.com/Enay-Project/CVE-2026-92555) : ![starts](https://img.shields.io/github/stars/Enay-Project/CVE-2026-92555.svg) ![forks](https://img.shields.io/github/forks/Enay-Project/CVE-2026-92555.svg)
+
+## CVE-2026-92543
+> Docker Engine classifies a registry hostname as insecure using an any-match DNS check. loadInsecureRegistries() injects 127.0.0.0/8 and ::1/128 as insecure CIDRs by default. isCIDRMatch resolves all of the hostname&#x27;s addresses and returns true if a single address is in the insecure CIDR list. Because the transport re-dials the hostname rather than the CIDR-matching address, a DNS answer set of one loopback IP plus a non-loopback attacker IP disables certificate verification and enables HTTP fall
+
+- [https://github.com/joomo-enterprises/docker-engine-cve-2026-92543](https://github.com/joomo-enterprises/docker-engine-cve-2026-92543) : ![starts](https://img.shields.io/github/stars/joomo-enterprises/docker-engine-cve-2026-92543.svg) ![forks](https://img.shields.io/github/forks/joomo-enterprises/docker-engine-cve-2026-92543.svg)
 
 ## CVE-2026-92424
 > The Content Egg  WordPress plugin before 11.9.0 does not verify that a user running its bulk content-import feature is authorized for the import preset they select, and switches to the preset author&#x27;s identity before creating the resulting post, allowing users with contributor-level access and above to store arbitrary web scripts unfiltered under a privileged user&#x27;s account, executing in the context of anyone who later views that content.
@@ -26155,6 +26182,10 @@ remove_waiter() to cure those problems.
 
 - [https://github.com/av1acp/CVE-2026-43499-root-KernelSU-nabu](https://github.com/av1acp/CVE-2026-43499-root-KernelSU-nabu) : ![starts](https://img.shields.io/github/stars/av1acp/CVE-2026-43499-root-KernelSU-nabu.svg) ![forks](https://img.shields.io/github/forks/av1acp/CVE-2026-43499-root-KernelSU-nabu.svg)
 
+- [https://github.com/67833672/LIO-AN00-KernelSU](https://github.com/67833672/LIO-AN00-KernelSU) : ![starts](https://img.shields.io/github/stars/67833672/LIO-AN00-KernelSU.svg) ![forks](https://img.shields.io/github/forks/67833672/LIO-AN00-KernelSU.svg)
+
+- [https://github.com/asp345/pd1981-jailbreak](https://github.com/asp345/pd1981-jailbreak) : ![starts](https://img.shields.io/github/stars/asp345/pd1981-jailbreak.svg) ![forks](https://img.shields.io/github/forks/asp345/pd1981-jailbreak.svg)
+
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:
 
@@ -33577,6 +33608,8 @@ Users are recommended to upgrade to version 4.18.0, which fixes the issue.
 - [https://github.com/Augmaster/POC-CVE-2026-23520](https://github.com/Augmaster/POC-CVE-2026-23520) : ![starts](https://img.shields.io/github/stars/Augmaster/POC-CVE-2026-23520.svg) ![forks](https://img.shields.io/github/forks/Augmaster/POC-CVE-2026-23520.svg)
 
 - [https://github.com/kikechans/-Educational-PoC-CVE-2026-23520](https://github.com/kikechans/-Educational-PoC-CVE-2026-23520) : ![starts](https://img.shields.io/github/stars/kikechans/-Educational-PoC-CVE-2026-23520.svg) ![forks](https://img.shields.io/github/forks/kikechans/-Educational-PoC-CVE-2026-23520.svg)
+
+- [https://github.com/parosh-sec/CVE-2026-23520](https://github.com/parosh-sec/CVE-2026-23520) : ![starts](https://img.shields.io/github/stars/parosh-sec/CVE-2026-23520.svg) ![forks](https://img.shields.io/github/forks/parosh-sec/CVE-2026-23520.svg)
 
 ## CVE-2026-23500
  Dolibarr is an enterprise resource planning (ERP) and customer relationship management (CRM) software package. In versions prior to 23.0.0 , the ODT to PDF conversion process in odf.php concatenates the MAIN_ODT_AS_PDF configuration constant directly into a shell command passed to exec() without sanitization. An authenticated administrator can inject arbitrary OS commands via this constant using command separators, achieving remote code execution as the web server user when any ODT template is generated. This issue has been fixed in version 23.0.0.

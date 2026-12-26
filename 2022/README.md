@@ -1,3 +1,7 @@
+## CVE-2022-51037
+
+- [https://github.com/zebbernCVE/CVE-2022-51037](https://github.com/zebbernCVE/CVE-2022-51037) : ![starts](https://img.shields.io/github/stars/zebbernCVE/CVE-2022-51037.svg) ![forks](https://img.shields.io/github/forks/zebbernCVE/CVE-2022-51037.svg)
+
 ## CVE-2022-49186
  In the Linux kernel, the following vulnerability has been resolved:
 

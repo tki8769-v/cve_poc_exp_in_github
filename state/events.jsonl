@@ -18564,3 +18564,28 @@
 {"cve_id": "CVE-2026-98980", "ts": "2026-12-26T01:56:14Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-98260", "ts": "2026-12-26T01:58:31Z", "type": "new_poc", "url": "https://github.com/GetLogBy/HNMTN-Q-Jailbreak"}
 {"cve_id": "CVE-2026-29115", "ts": "2026-12-26T02:04:43Z", "type": "new_poc", "url": "https://github.com/bigbodytonka22282/CVE-2026-29115"}
+{"cve_id": "CVE-2026-109955", "ts": "2026-12-26T07:16:04Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143467", "ts": "2026-12-26T07:21:27Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-47108", "ts": "2026-12-26T07:30:56Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-74645", "ts": "2026-12-26T07:31:18Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-77213", "ts": "2026-12-26T07:31:22Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-93105", "ts": "2026-12-26T07:31:46Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-97951", "ts": "2026-12-26T07:31:52Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98231", "ts": "2026-12-26T07:31:54Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98828", "ts": "2026-12-26T07:31:58Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98890", "ts": "2026-12-26T07:32:00Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98980", "ts": "2026-12-26T07:32:02Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-160087", "ts": "2026-12-26T07:37:21Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-160087"}
+{"cve_id": "CVE-2022-51037", "ts": "2026-12-26T07:37:22Z", "type": "new_poc", "url": "https://github.com/zebbernCVE/CVE-2022-51037"}
+{"cve_id": "CVE-2023-54429", "ts": "2026-12-26T07:37:22Z", "type": "new_poc", "url": "https://github.com/zebbernCVE/CVE-2023-54429"}
+{"cve_id": "CVE-2026-145459", "ts": "2026-12-26T07:37:23Z", "type": "new_poc", "url": "https://github.com/joomo-enterprises/ios-cve-2026-145459"}
+{"cve_id": "CVE-2026-159651", "ts": "2026-12-26T07:37:23Z", "type": "new_poc", "url": "https://github.com/joomo-enterprises/anacron-cve-2026-159651"}
+{"cve_id": "CVE-2026-92543", "ts": "2026-12-26T07:37:24Z", "type": "new_poc", "url": "https://github.com/joomo-enterprises/docker-engine-cve-2026-92543"}
+{"cve_id": "CVE-2026-114015", "ts": "2026-12-26T07:37:24Z", "type": "new_poc", "url": "https://github.com/viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64"}
+{"cve_id": "CVE-2026-146294", "ts": "2026-12-26T07:37:25Z", "type": "new_poc", "url": "https://github.com/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF"}
+{"cve_id": "CVE-2023-6241", "ts": "2026-12-26T07:37:25Z", "type": "new_poc", "url": "https://github.com/CommandPrompt-Wang/JITBreak-Huawei-Nova5"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-26T07:37:26Z", "type": "new_poc", "url": "https://github.com/asp345/pd1981-jailbreak"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-26T07:37:26Z", "type": "new_poc", "url": "https://github.com/67833672/LIO-AN00-KernelSU"}
+{"cve_id": "CVE-2026-23520", "ts": "2026-12-26T07:38:38Z", "type": "new_poc", "url": "https://github.com/parosh-sec/CVE-2026-23520"}
+{"cve_id": "CVE-2021-3156", "ts": "2026-12-26T07:47:34Z", "type": "new_poc", "url": "https://github.com/xingyuan06/CVE-2021-3156"}
+{"cve_id": "CVE-2019-9978", "ts": "2026-12-26T07:47:50Z", "type": "new_poc", "url": "https://github.com/echosso/CVE-2019-9978"}

@@ -3078,6 +3078,8 @@ use after free.
 
 - [https://github.com/B4ntGrim/Vuln_Remediation_MegaQuagga](https://github.com/B4ntGrim/Vuln_Remediation_MegaQuagga) : ![starts](https://img.shields.io/github/stars/B4ntGrim/Vuln_Remediation_MegaQuagga.svg) ![forks](https://img.shields.io/github/forks/B4ntGrim/Vuln_Remediation_MegaQuagga.svg)
 
+- [https://github.com/echosso/CVE-2019-9978](https://github.com/echosso/CVE-2019-9978) : ![starts](https://img.shields.io/github/stars/echosso/CVE-2019-9978.svg) ![forks](https://img.shields.io/github/forks/echosso/CVE-2019-9978.svg)
+
 ## CVE-2019-9896
  In PuTTY versions before 0.71 on Windows, local attackers could hijack the application by putting a malicious help file in the same directory as the executable.
 

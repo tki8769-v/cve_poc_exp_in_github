@@ -5985,3 +5985,4 @@
 {"cve_id": "CVE-2023-2313", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T01:26:25Z", "url": "https://github.com/l00neyhacker/CVE-2023-23132", "url_ids": ["CVE-2023-23132"]}
 {"cve_id": "CVE-2024-2289", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T01:39:59Z", "url": "https://github.com/Chocapikk/CVE-2024-22899-to-22903-ExploitChain", "url_ids": ["CVE-2024-22899"]}
 {"cve_id": "CVE-2026-9239", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T02:01:34Z", "url": "https://github.com/ashu7ank/CVE-2026-92392", "url_ids": ["CVE-2026-92392"]}
+{"cve_id": "CVE-2026-10187", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T07:43:27Z", "url": "https://github.com/cveForge/CVE-2026-101870", "url_ids": ["CVE-2026-101870"]}
