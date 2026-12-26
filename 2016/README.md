@@ -875,6 +875,8 @@
 
 - [https://github.com/vluxdev/lenovo-a1000g-mt8317-A412_01_09_130907-kernel-3.4.0-root-cve-2016-5195](https://github.com/vluxdev/lenovo-a1000g-mt8317-A412_01_09_130907-kernel-3.4.0-root-cve-2016-5195) : ![starts](https://img.shields.io/github/stars/vluxdev/lenovo-a1000g-mt8317-A412_01_09_130907-kernel-3.4.0-root-cve-2016-5195.svg) ![forks](https://img.shields.io/github/forks/vluxdev/lenovo-a1000g-mt8317-A412_01_09_130907-kernel-3.4.0-root-cve-2016-5195.svg)
 
+- [https://github.com/Snat87-M/sm-t210-dirtycow-root](https://github.com/Snat87-M/sm-t210-dirtycow-root) : ![starts](https://img.shields.io/github/stars/Snat87-M/sm-t210-dirtycow-root.svg) ![forks](https://img.shields.io/github/forks/Snat87-M/sm-t210-dirtycow-root.svg)
+
 ## CVE-2016-5180
  Heap-based buffer overflow in the ares_create_query function in c-ares 1.x before 1.12.0 allows remote attackers to cause a denial of service (out-of-bounds write) or possibly execute arbitrary code via a hostname with an escaped trailing dot.
 

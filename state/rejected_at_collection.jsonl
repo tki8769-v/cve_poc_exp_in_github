@@ -5976,3 +5976,10 @@
 {"cve_id": "CVE-2026-3143", "reason": "prefix_conflict_evidenced", "ts": "2026-12-25T20:05:20Z", "url": "https://github.com/YuCc777/Copy-Fail-CVE-2026-31431-Linux-exp-tools-C-EXP", "url_ids": ["CVE-2026-31431"]}
 {"cve_id": "CVE-2026-3143", "reason": "prefix_conflict_evidenced", "ts": "2026-12-25T20:05:20Z", "url": "https://github.com/iblamenear/CVE-2026-31431-Copy-Fail---Advanced-LPE-Proof-of-Concept---C-Rewrite", "url_ids": ["CVE-2026-31431"]}
 {"cve_id": "CVE-2022-4140", "reason": "prefix_conflict_evidenced", "ts": "2026-12-25T20:06:16Z", "url": "https://github.com/fdjy1234/CVE-2022-41404-DoS-Protection", "url_ids": ["CVE-2022-41404"]}
+{"cve_id": "CVE-2026-14433", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T01:19:12Z", "url": "https://github.com/rahulreddykarne/CVE-2026-144337-osticket", "url_ids": ["CVE-2026-144337"]}
+{"cve_id": "CVE-2025-2596", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T01:20:13Z", "url": "https://github.com/Sudo-Sakib/CVE-2025-25964", "url_ids": ["CVE-2025-25964"]}
+{"cve_id": "CVE-2025-2596", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T01:20:13Z", "url": "https://github.com/Sudo-Sakib/CVE-2025-25965", "url_ids": ["CVE-2025-25965"]}
+{"cve_id": "CVE-2025-2304", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T01:23:20Z", "url": "https://github.com/GabrieleDattile/CVE-2025-23040", "url_ids": ["CVE-2025-23040"]}
+{"cve_id": "CVE-2023-2313", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T01:26:25Z", "url": "https://github.com/l00neyhacker/CVE-2023-23131", "url_ids": ["CVE-2023-23131"]}
+{"cve_id": "CVE-2023-2313", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T01:26:25Z", "url": "https://github.com/l00neyhacker/CVE-2023-23130", "url_ids": ["CVE-2023-23130"]}
+{"cve_id": "CVE-2023-2313", "reason": "prefix_conflict_evidenced", "ts": "2026-12-26T01:26:25Z", "url": "https://github.com/l00neyhacker/CVE-2023-23132", "url_ids": ["CVE-2023-23132"]}

@@ -18525,3 +18525,18 @@
 {"cve_id": "CVE-2026-98828", "ts": "2026-12-25T19:58:29Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-98890", "ts": "2026-12-25T19:58:31Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-98980", "ts": "2026-12-25T19:58:33Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-109955", "ts": "2026-12-26T01:09:37Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143467", "ts": "2026-12-26T01:10:51Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-74645", "ts": "2026-12-26T01:14:48Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-77213", "ts": "2026-12-26T01:14:51Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-93105", "ts": "2026-12-26T01:15:01Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-97951", "ts": "2026-12-26T01:15:03Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98231", "ts": "2026-12-26T01:15:05Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98828", "ts": "2026-12-26T01:15:07Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98890", "ts": "2026-12-26T01:15:09Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-98980", "ts": "2026-12-26T01:15:10Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-127507", "ts": "2026-12-26T01:16:57Z", "type": "new_poc", "url": "https://github.com/Skidware-osint-dc/CVE-2026-127507"}
+{"cve_id": "CVE-2016-5195", "ts": "2026-12-26T01:16:58Z", "type": "new_poc", "url": "https://github.com/Snat87-M/sm-t210-dirtycow-root"}
+{"cve_id": "CVE-2026-132450", "ts": "2026-12-26T01:16:59Z", "type": "new_poc", "url": "https://github.com/OwenPawling/CVE-2026-132450"}
+{"cve_id": "CVE-2019-9053", "ts": "2026-12-26T01:17:04Z", "type": "new_poc", "url": "https://github.com/Wingleszy/THM-Simple-CTF-walkthrough"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-26T01:17:05Z", "type": "new_poc", "url": "https://github.com/Keller-EC/CVE-2026-142748"}

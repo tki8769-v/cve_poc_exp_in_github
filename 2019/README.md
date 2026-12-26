@@ -3413,6 +3413,8 @@ use after free.
 
 - [https://github.com/RootedByVivek/simple-ctf-thm-writeup](https://github.com/RootedByVivek/simple-ctf-thm-writeup) : ![starts](https://img.shields.io/github/stars/RootedByVivek/simple-ctf-thm-writeup.svg) ![forks](https://img.shields.io/github/forks/RootedByVivek/simple-ctf-thm-writeup.svg)
 
+- [https://github.com/Wingleszy/THM-Simple-CTF-walkthrough](https://github.com/Wingleszy/THM-Simple-CTF-walkthrough) : ![starts](https://img.shields.io/github/stars/Wingleszy/THM-Simple-CTF-walkthrough.svg) ![forks](https://img.shields.io/github/forks/Wingleszy/THM-Simple-CTF-walkthrough.svg)
+
 ## CVE-2019-8997
  An XML External Entity Injection (XXE) vulnerability in the Management System (console) of BlackBerry AtHoc versions earlier than 7.6 HF-567 could allow an attacker to potentially read arbitrary local files from the application server or make requests on the network by entering maliciously crafted XML in an existing field.
 

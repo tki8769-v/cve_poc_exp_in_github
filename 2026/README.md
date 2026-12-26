@@ -1723,6 +1723,8 @@ For example, five AH tunnel st
 
 - [https://github.com/MythicCaretakerTally/xkxmgu](https://github.com/MythicCaretakerTally/xkxmgu) : ![starts](https://img.shields.io/github/stars/MythicCaretakerTally/xkxmgu.svg) ![forks](https://img.shields.io/github/forks/MythicCaretakerTally/xkxmgu.svg)
 
+- [https://github.com/Keller-EC/CVE-2026-142748](https://github.com/Keller-EC/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/Keller-EC/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/Keller-EC/CVE-2026-142748.svg)
+
 ## CVE-2026-142711
 > A vulnerability was determined in YouPin898 UURent 3.2.39.232. This impacts an unknown function in the library usafe.sys of the component Minifilter Driver. This manipulation causes improper authentication. The attack is restricted to local execution. The exploit has been publicly disclosed and may be utilized.
 
@@ -4066,6 +4068,10 @@ System performance can degrade until the NGINX worker process is either forced t
 
 - [https://github.com/cveForge/CVE-2026-132658](https://github.com/cveForge/CVE-2026-132658) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-132658.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-132658.svg)
 
+## CVE-2026-132450
+
+- [https://github.com/OwenPawling/CVE-2026-132450](https://github.com/OwenPawling/CVE-2026-132450) : ![starts](https://img.shields.io/github/stars/OwenPawling/CVE-2026-132450.svg) ![forks](https://img.shields.io/github/forks/OwenPawling/CVE-2026-132450.svg)
+
 ## CVE-2026-132412
 
 - [https://github.com/ecc521/CVE-2026-132412](https://github.com/ecc521/CVE-2026-132412) : ![starts](https://img.shields.io/github/stars/ecc521/CVE-2026-132412.svg) ![forks](https://img.shields.io/github/forks/ecc521/CVE-2026-132412.svg)
@@ -4901,6 +4907,8 @@ The HTTP and FTP stream wrappers recognise URL schemes case-insensitively, but e
 - [https://github.com/shanon00/CVE-2026-127507-oracle19c-lab](https://github.com/shanon00/CVE-2026-127507-oracle19c-lab) : ![starts](https://img.shields.io/github/stars/shanon00/CVE-2026-127507-oracle19c-lab.svg) ![forks](https://img.shields.io/github/forks/shanon00/CVE-2026-127507-oracle19c-lab.svg)
 
 - [https://github.com/l3tchupkt/Oracle24Shell-CVE-2026-127507](https://github.com/l3tchupkt/Oracle24Shell-CVE-2026-127507) : ![starts](https://img.shields.io/github/stars/l3tchupkt/Oracle24Shell-CVE-2026-127507.svg) ![forks](https://img.shields.io/github/forks/l3tchupkt/Oracle24Shell-CVE-2026-127507.svg)
+
+- [https://github.com/Skidware-osint-dc/CVE-2026-127507](https://github.com/Skidware-osint-dc/CVE-2026-127507) : ![starts](https://img.shields.io/github/stars/Skidware-osint-dc/CVE-2026-127507.svg) ![forks](https://img.shields.io/github/forks/Skidware-osint-dc/CVE-2026-127507.svg)
 
 ## CVE-2026-127227
 
