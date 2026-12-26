@@ -18666,3 +18666,8 @@
 {"cve_id": "CVE-2026-135108", "ts": "2026-12-26T21:10:58Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-89633", "ts": "2026-12-26T21:18:10Z", "type": "new_poc", "url": "https://github.com/rockmelodies/CVE-2026-89633"}
 {"cve_id": "CVE-2025-29927", "ts": "2026-12-26T21:23:34Z", "type": "new_poc", "url": "https://github.com/Fr35aaa/cve-2025-29927"}
+{"cve_id": "CVE-2026-135065", "ts": "2026-12-26T21:30:29Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135108", "ts": "2026-12-26T21:30:31Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-75075", "ts": "2026-12-26T21:37:49Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-26T21:41:43Z", "type": "new_poc", "url": "https://github.com/sallybean/FireKernel"}
+{"cve_id": "CVE-2026-53362", "ts": "2026-12-26T21:41:44Z", "type": "new_poc", "url": "https://github.com/aix567/ipv6-fraggap-lab"}

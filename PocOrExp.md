@@ -319,6 +319,7 @@
 - [https://github.com/0x45dd/CVE-2026-152654](https://github.com/0x45dd/CVE-2026-152654) : ![starts](https://img.shields.io/github/stars/0x45dd/CVE-2026-152654.svg) ![forks](https://img.shields.io/github/forks/0x45dd/CVE-2026-152654.svg)
 
 ## CVE-2026-152634
+> Schmitech ORBIT before 2.23.1 contains an authentication bypass vulnerability that allows remote unauthenticated attackers to reach the /mcp endpoint by spoofing the Host header. Attackers can send Host: localhost to bypass MCPHostValidationMiddleware and invoke /admin, /auth, /api/files and /v1/chat routes without credentials.
 
 - [https://github.com/elmatador27/cve-2026-152634-orbit-mcp-check](https://github.com/elmatador27/cve-2026-152634-orbit-mcp-check) : ![starts](https://img.shields.io/github/stars/elmatador27/cve-2026-152634-orbit-mcp-check.svg) ![forks](https://img.shields.io/github/forks/elmatador27/cve-2026-152634-orbit-mcp-check.svg)
 
@@ -489,6 +490,23 @@
 - [https://github.com/BlackIce417/CVE-2026-150059](https://github.com/BlackIce417/CVE-2026-150059) : ![starts](https://img.shields.io/github/stars/BlackIce417/CVE-2026-150059.svg) ![forks](https://img.shields.io/github/forks/BlackIce417/CVE-2026-150059.svg)
 
 ## CVE-2026-149920
+> If you have a Craft site with a public GraphQL endpoint that allows anonymous queries, you should update immediately.
+
+
+
+If you can’t update right away, disable the public GraphQL schema or block anonymous access to the GraphQL API.
+
+
+
+Preconditions:
+
+  *  The GraphQL API is reachable, and the public schema is enabled with read access to at least one section.
+  *  Dev Mode is disabled, which is the recommended setting for production.
+
+
+Impact
+
+An attacker without an account can run any SQL query
 
 - [https://github.com/hashgraph-online/cve-2026-149920-craft-cms-graphql-sqli](https://github.com/hashgraph-online/cve-2026-149920-craft-cms-graphql-sqli) : ![starts](https://img.shields.io/github/stars/hashgraph-online/cve-2026-149920-craft-cms-graphql-sqli.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/cve-2026-149920-craft-cms-graphql-sqli.svg)
 
@@ -22182,6 +22200,8 @@ case, remove the MSG_SPLICE_PAGES exception from the negative copy check.
 
 - [https://github.com/matesz44/CVE-2026-53362](https://github.com/matesz44/CVE-2026-53362) : ![starts](https://img.shields.io/github/stars/matesz44/CVE-2026-53362.svg) ![forks](https://img.shields.io/github/forks/matesz44/CVE-2026-53362.svg)
 
+- [https://github.com/aix567/ipv6-fraggap-lab](https://github.com/aix567/ipv6-fraggap-lab) : ![starts](https://img.shields.io/github/stars/aix567/ipv6-fraggap-lab.svg) ![forks](https://img.shields.io/github/forks/aix567/ipv6-fraggap-lab.svg)
+
 ## CVE-2026-53361
  In the Linux kernel, the following vulnerability has been resolved:
 
@@ -26262,6 +26282,8 @@ remove_waiter() to cure those problems.
 - [https://github.com/asp345/pd1981-jailbreak](https://github.com/asp345/pd1981-jailbreak) : ![starts](https://img.shields.io/github/stars/asp345/pd1981-jailbreak.svg) ![forks](https://img.shields.io/github/forks/asp345/pd1981-jailbreak.svg)
 
 - [https://github.com/LinkCo-null/ghostlock-rmx2051](https://github.com/LinkCo-null/ghostlock-rmx2051) : ![starts](https://img.shields.io/github/stars/LinkCo-null/ghostlock-rmx2051.svg) ![forks](https://img.shields.io/github/forks/LinkCo-null/ghostlock-rmx2051.svg)
+
+- [https://github.com/sallybean/FireKernel](https://github.com/sallybean/FireKernel) : ![starts](https://img.shields.io/github/stars/sallybean/FireKernel.svg) ![forks](https://img.shields.io/github/forks/sallybean/FireKernel.svg)
 
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:

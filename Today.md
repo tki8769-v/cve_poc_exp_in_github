@@ -218,6 +218,7 @@ problems:
 - [https://github.com/67833672/LIO-AN00-KernelSU](https://github.com/67833672/LIO-AN00-KernelSU) : ![starts](https://img.shields.io/github/stars/67833672/LIO-AN00-KernelSU.svg) ![forks](https://img.shields.io/github/forks/67833672/LIO-AN00-KernelSU.svg)
 - [https://github.com/LinkCo-null/ghostlock-rmx2051](https://github.com/LinkCo-null/ghostlock-rmx2051) : ![starts](https://img.shields.io/github/stars/LinkCo-null/ghostlock-rmx2051.svg) ![forks](https://img.shields.io/github/forks/LinkCo-null/ghostlock-rmx2051.svg)
 - [https://github.com/asp345/pd1981-jailbreak](https://github.com/asp345/pd1981-jailbreak) : ![starts](https://img.shields.io/github/stars/asp345/pd1981-jailbreak.svg) ![forks](https://img.shields.io/github/forks/asp345/pd1981-jailbreak.svg)
+- [https://github.com/sallybean/FireKernel](https://github.com/sallybean/FireKernel) : ![starts](https://img.shields.io/github/stars/sallybean/FireKernel.svg) ![forks](https://img.shields.io/github/forks/sallybean/FireKernel.svg)
 
 ## CVE-2026-52910
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -235,6 +236,24 @@ bpf_prog_put() is called for &quot;e&quot;BPF prog to destruct through
 multiple stages while cBPF prog is freed immediately by
 
 - [https://github.com/stripesvr/quest3s-root-4183210031400610](https://github.com/stripesvr/quest3s-root-4183210031400610) : ![starts](https://img.shields.io/github/stars/stripesvr/quest3s-root-4183210031400610.svg) ![forks](https://img.shields.io/github/forks/stripesvr/quest3s-root-4183210031400610.svg)
+
+## CVE-2026-53362
+> In the Linux kernel, the following vulnerability has been resolved:
+
+ipv6: account for fraggap on the paged allocation path
+
+In __ip6_append_data(), when the paged-allocation branch is taken
+(MSG_MORE / NETIF_F_SG / large fraglen), alloclen and pagedlen are
+computed as
+
+	alloclen = fragheaderlen + transhdrlen;
+	pagedlen = datalen - transhdrlen;
+
+datalen already includes fraggap (datalen = length + fraggap). When
+fraggap is non-zero, this is not the first skb and transhdrlen is zero.
+The fraggap 
+
+- [https://github.com/aix567/ipv6-fraggap-lab](https://github.com/aix567/ipv6-fraggap-lab) : ![starts](https://img.shields.io/github/stars/aix567/ipv6-fraggap-lab.svg) ![forks](https://img.shields.io/github/forks/aix567/ipv6-fraggap-lab.svg)
 
 ## CVE-2026-72585
 
