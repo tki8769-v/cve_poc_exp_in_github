@@ -18719,3 +18719,10 @@
 {"cve_id": "CVE-2026-75075", "ts": "2026-12-27T08:14:37Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2025-55182", "ts": "2026-12-27T08:24:01Z", "type": "new_poc", "url": "https://github.com/chadzaid/CVE-2025-55182-PoC"}
 {"cve_id": "CVE-2026-43499", "ts": "2026-12-27T08:24:16Z", "type": "new_poc", "url": "https://github.com/zz1231me/ghostlock-a54x-a55x-CVE-2026-43499"}
+{"cve_id": "CVE-2026-10728", "ts": "2026-12-27T08:31:42Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135065", "ts": "2026-12-27T08:41:39Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135108", "ts": "2026-12-27T08:41:41Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-137038", "ts": "2026-12-27T08:42:33Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-151982", "ts": "2026-12-27T08:53:08Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-72706", "ts": "2026-12-27T08:55:55Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-75075", "ts": "2026-12-27T08:56:00Z", "type": "cve_rejected"}

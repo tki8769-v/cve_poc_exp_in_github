@@ -295,14 +295,17 @@
 - [https://github.com/7Ragnarok7/CVE-2026-153512](https://github.com/7Ragnarok7/CVE-2026-153512) : ![starts](https://img.shields.io/github/stars/7Ragnarok7/CVE-2026-153512.svg) ![forks](https://img.shields.io/github/forks/7Ragnarok7/CVE-2026-153512.svg)
 
 ## CVE-2026-152979
+> mcp-atlassian from 0.22.0 before 0.23.1 contains an authentication bypass vulnerability that allows unauthenticated attackers to execute tools because UserTokenMiddleware never matches the /sse and /messages paths under SSE transport. With ALLOW_GLOBAL_CRED_FALLBACK enabled, attackers can call tools like jira_search over SSE sessions to read, create, and delete Jira and Confluence content using the operator&#x27;s credentials.
 
 - [https://github.com/neerazz/mcp-login-check](https://github.com/neerazz/mcp-login-check) : ![starts](https://img.shields.io/github/stars/neerazz/mcp-login-check.svg) ![forks](https://img.shields.io/github/forks/neerazz/mcp-login-check.svg)
 
 ## CVE-2026-152976
+> mcp-atlassian from 0.22.0 before 0.24.1 contains a JQL/CQL injection vulnerability that allows MCP server users to bypass the JIRA_PROJECTS_FILTER and CONFLUENCE_SPACES_FILTER allowlists by injecting unbalanced parentheses. Attackers can supply jql, cql, or project_key values containing &#x27;) OR (&#x27; to escape the allowlist wrapper and read Jira issues or Confluence pages from restricted projects and spaces.
 
 - [https://github.com/ManoelVictorD/jira-sem-injecao-mcp](https://github.com/ManoelVictorD/jira-sem-injecao-mcp) : ![starts](https://img.shields.io/github/stars/ManoelVictorD/jira-sem-injecao-mcp.svg) ![forks](https://img.shields.io/github/forks/ManoelVictorD/jira-sem-injecao-mcp.svg)
 
 ## CVE-2026-152932
+> mcp-atlassian before 0.24.8 does not bind sse and streamable-http transport session IDs to the credential that opened them, allowing another authenticated caller who learns a session ID to end that session or inject messages into it. Unauthenticated attackers can send repeated /authorize requests to the built-in OAuth proxy, each storing about 5.6 MB of login state, and abandoned client registrations are never removed, eventually filling the disk.
 
 - [https://github.com/elmatador27/cve-2026-152932-mcp-atlassian-check](https://github.com/elmatador27/cve-2026-152932-mcp-atlassian-check) : ![starts](https://img.shields.io/github/stars/elmatador27/cve-2026-152932-mcp-atlassian-check.svg) ![forks](https://img.shields.io/github/forks/elmatador27/cve-2026-152932-mcp-atlassian-check.svg)
 
@@ -2962,6 +2965,7 @@ handle_callback!/1 in lib/ueberauth/strategy/apple.ex merges the user JSON param
 - [https://github.com/HeshamASH/CVE-2026-135414-AWS-OpenSearch-SSRF](https://github.com/HeshamASH/CVE-2026-135414-AWS-OpenSearch-SSRF) : ![starts](https://img.shields.io/github/stars/HeshamASH/CVE-2026-135414-AWS-OpenSearch-SSRF.svg) ![forks](https://img.shields.io/github/forks/HeshamASH/CVE-2026-135414-AWS-OpenSearch-SSRF.svg)
 
 ## CVE-2026-135413
+> An issue in the Okta Open Source Model Context Protocol (MCP) Server (okta-mcp-server) allows text strings within Okta System Log fields (such as the User-Agent header) to be processed by a connected Large Language Model (LLM) without demarcated content boundaries. When an administrator executes queries retrieving these log fields, the connected LLM or MCP client may process embedded text strings as instructions. This can lead to system transactions within the configured OAuth scopes and permiss
 
 - [https://github.com/elmatador27/cve-2026-135413-okta-mcp-check](https://github.com/elmatador27/cve-2026-135413-okta-mcp-check) : ![starts](https://img.shields.io/github/stars/elmatador27/cve-2026-135413-okta-mcp-check.svg) ![forks](https://img.shields.io/github/forks/elmatador27/cve-2026-135413-okta-mcp-check.svg)
 
