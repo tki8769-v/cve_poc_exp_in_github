@@ -307,6 +307,7 @@
 - [https://github.com/elmatador27/cve-2026-152932-mcp-atlassian-check](https://github.com/elmatador27/cve-2026-152932-mcp-atlassian-check) : ![starts](https://img.shields.io/github/stars/elmatador27/cve-2026-152932-mcp-atlassian-check.svg) ![forks](https://img.shields.io/github/forks/elmatador27/cve-2026-152932-mcp-atlassian-check.svg)
 
 ## CVE-2026-152920
+> Stump before 0.1.15 contains a missing authorization vulnerability in its GraphQL API that allows authenticated users to bypass per-user age restrictions and hidden-library filtering. Attackers with age-restricted accounts can send libraryById queries selecting series or queries selecting a series&#x27; oneshot book to retrieve restricted series and book metadata.
 
 - [https://github.com/begzaad/CVE-2026-152920-poc](https://github.com/begzaad/CVE-2026-152920-poc) : ![starts](https://img.shields.io/github/stars/begzaad/CVE-2026-152920-poc.svg) ![forks](https://img.shields.io/github/forks/begzaad/CVE-2026-152920-poc.svg)
 
@@ -26335,6 +26336,8 @@ remove_waiter() to cure those problems.
 - [https://github.com/LinkCo-null/ghostlock-rmx2051](https://github.com/LinkCo-null/ghostlock-rmx2051) : ![starts](https://img.shields.io/github/stars/LinkCo-null/ghostlock-rmx2051.svg) ![forks](https://img.shields.io/github/forks/LinkCo-null/ghostlock-rmx2051.svg)
 
 - [https://github.com/sallybean/FireKernel](https://github.com/sallybean/FireKernel) : ![starts](https://img.shields.io/github/stars/sallybean/FireKernel.svg) ![forks](https://img.shields.io/github/forks/sallybean/FireKernel.svg)
+
+- [https://github.com/zz1231me/ghostlock-a54x-a55x-CVE-2026-43499](https://github.com/zz1231me/ghostlock-a54x-a55x-CVE-2026-43499) : ![starts](https://img.shields.io/github/stars/zz1231me/ghostlock-a54x-a55x-CVE-2026-43499.svg) ![forks](https://img.shields.io/github/forks/zz1231me/ghostlock-a54x-a55x-CVE-2026-43499.svg)
 
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:

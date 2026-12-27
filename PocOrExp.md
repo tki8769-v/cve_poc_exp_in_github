@@ -313,6 +313,7 @@
 - [https://github.com/elmatador27/cve-2026-152932-mcp-atlassian-check](https://github.com/elmatador27/cve-2026-152932-mcp-atlassian-check) : ![starts](https://img.shields.io/github/stars/elmatador27/cve-2026-152932-mcp-atlassian-check.svg) ![forks](https://img.shields.io/github/forks/elmatador27/cve-2026-152932-mcp-atlassian-check.svg)
 
 ## CVE-2026-152920
+> Stump before 0.1.15 contains a missing authorization vulnerability in its GraphQL API that allows authenticated users to bypass per-user age restrictions and hidden-library filtering. Attackers with age-restricted accounts can send libraryById queries selecting series or queries selecting a series&#x27; oneshot book to retrieve restricted series and book metadata.
 
 - [https://github.com/begzaad/CVE-2026-152920-poc](https://github.com/begzaad/CVE-2026-152920-poc) : ![starts](https://img.shields.io/github/stars/begzaad/CVE-2026-152920-poc.svg) ![forks](https://img.shields.io/github/forks/begzaad/CVE-2026-152920-poc.svg)
 
@@ -26342,6 +26343,8 @@ remove_waiter() to cure those problems.
 
 - [https://github.com/sallybean/FireKernel](https://github.com/sallybean/FireKernel) : ![starts](https://img.shields.io/github/stars/sallybean/FireKernel.svg) ![forks](https://img.shields.io/github/forks/sallybean/FireKernel.svg)
 
+- [https://github.com/zz1231me/ghostlock-a54x-a55x-CVE-2026-43499](https://github.com/zz1231me/ghostlock-a54x-a55x-CVE-2026-43499) : ![starts](https://img.shields.io/github/stars/zz1231me/ghostlock-a54x-a55x-CVE-2026-43499.svg) ![forks](https://img.shields.io/github/forks/zz1231me/ghostlock-a54x-a55x-CVE-2026-43499.svg)
+
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:
 
@@ -45907,6 +45910,8 @@ Adopt appropriate SMB Server hardening measures.
 - [https://github.com/penthoryn/CVE-2025-55182-research](https://github.com/penthoryn/CVE-2025-55182-research) : ![starts](https://img.shields.io/github/stars/penthoryn/CVE-2025-55182-research.svg) ![forks](https://img.shields.io/github/forks/penthoryn/CVE-2025-55182-research.svg)
 
 - [https://github.com/mhdnihan/THM-REACT2SHELL-CVE-2025-55182](https://github.com/mhdnihan/THM-REACT2SHELL-CVE-2025-55182) : ![starts](https://img.shields.io/github/stars/mhdnihan/THM-REACT2SHELL-CVE-2025-55182.svg) ![forks](https://img.shields.io/github/forks/mhdnihan/THM-REACT2SHELL-CVE-2025-55182.svg)
+
+- [https://github.com/chadzaid/CVE-2025-55182-PoC](https://github.com/chadzaid/CVE-2025-55182-PoC) : ![starts](https://img.shields.io/github/stars/chadzaid/CVE-2025-55182-PoC.svg) ![forks](https://img.shields.io/github/forks/chadzaid/CVE-2025-55182-PoC.svg)
 
 ## CVE-2025-55177
  Incomplete authorization of linked device synchronization messages in WhatsApp for iOS prior to v2.25.21.73, WhatsApp Business for iOS v2.25.21.78, and WhatsApp for Mac v2.25.21.78 could have allowed an unrelated user to trigger processing of content from an arbitrary URL on a target’s device. We assess that this vulnerability, in combination with an OS-level vulnerability on Apple platforms (CVE-2025-43300), may have been exploited in a sophisticated attack against specific targeted users.

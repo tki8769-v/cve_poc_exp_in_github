@@ -18711,3 +18711,11 @@
 {"cve_id": "CVE-2020-14871", "ts": "2026-12-27T07:40:43Z", "type": "new_poc", "url": "https://github.com/SeanBurford/cve-2020-14871"}
 {"cve_id": "CVE-2026-160086", "ts": "2026-12-27T07:40:43Z", "type": "new_poc", "url": "https://github.com/Dannners/CVE-2026-160086_POC"}
 {"cve_id": "CVE-2026-115547", "ts": "2026-12-27T07:40:45Z", "type": "new_poc", "url": "https://github.com/CyberProjects341/enterprise-identity-perimeter-defense-oag-capstone"}
+{"cve_id": "CVE-2026-10728", "ts": "2026-12-27T07:51:24Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135065", "ts": "2026-12-27T08:01:12Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135108", "ts": "2026-12-27T08:01:14Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-137038", "ts": "2026-12-27T08:02:05Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-151982", "ts": "2026-12-27T08:12:22Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-75075", "ts": "2026-12-27T08:14:37Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-55182", "ts": "2026-12-27T08:24:01Z", "type": "new_poc", "url": "https://github.com/chadzaid/CVE-2025-55182-PoC"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-27T08:24:16Z", "type": "new_poc", "url": "https://github.com/zz1231me/ghostlock-a54x-a55x-CVE-2026-43499"}

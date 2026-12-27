@@ -6054,3 +6054,4 @@
 {"cve_id": "CVE-2025-1023", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T07:50:09Z", "url": "https://github.com/dptsec/CVE-2025-10230", "url_ids": ["CVE-2025-10230"]}
 {"cve_id": "CVE-2025-1023", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T07:50:09Z", "url": "https://github.com/nehkark/CVE-2025-10230", "url_ids": ["CVE-2025-10230"]}
 {"cve_id": "CVE-2025-1023", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T07:50:09Z", "url": "https://github.com/sweetpotatohack/CVE-2025-10230", "url_ids": ["CVE-2025-10230"]}
+{"cve_id": "CVE-2026-12168", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T08:26:04Z", "url": "https://github.com/im0xfay/CVE-2026-121684", "url_ids": ["CVE-2026-121684"]}
