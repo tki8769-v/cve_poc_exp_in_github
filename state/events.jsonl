@@ -18671,3 +18671,13 @@
 {"cve_id": "CVE-2026-75075", "ts": "2026-12-26T21:37:49Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-43499", "ts": "2026-12-26T21:41:43Z", "type": "new_poc", "url": "https://github.com/sallybean/FireKernel"}
 {"cve_id": "CVE-2026-53362", "ts": "2026-12-26T21:41:44Z", "type": "new_poc", "url": "https://github.com/aix567/ipv6-fraggap-lab"}
+{"cve_id": "CVE-2026-10728", "ts": "2026-12-27T00:43:48Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135065", "ts": "2026-12-27T00:44:57Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135108", "ts": "2026-12-27T00:44:59Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-75075", "ts": "2026-12-27T00:49:21Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2025-31207", "ts": "2026-12-27T00:51:46Z", "type": "new_poc", "url": "https://github.com/jsjsjwieje658-spec/AppEnumGuard"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-27T00:51:46Z", "type": "new_poc", "url": "https://github.com/Keller-EC/NemesIIS"}
+{"cve_id": "CVE-2026-41940", "ts": "2026-12-27T00:51:48Z", "type": "new_poc", "url": "https://github.com/Keller-EC/CP-41940"}
+{"cve_id": "CVE-2026-15409", "ts": "2026-12-27T00:51:48Z", "type": "new_poc", "url": "https://github.com/Keller-EC/SMA-15409"}
+{"cve_id": "CVE-2026-97555", "ts": "2026-12-27T00:53:54Z", "type": "new_poc", "url": "https://github.com/CrackerCat/CVE-2026-97555"}
+{"cve_id": "CVE-2026-98260", "ts": "2026-12-27T00:58:03Z", "type": "new_poc", "url": "https://github.com/cookedkids/honor-temp-root"}

@@ -311,6 +311,15 @@
 - [https://github.com/D7EAD/CVE-2026-152809](https://github.com/D7EAD/CVE-2026-152809) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-152809.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-152809.svg)
 
 ## CVE-2026-152762
+> XWiki Platform is a generic wiki platform. A vulnerability present in the root parameter of the Children macro allows a guest user to perform remote code execution. The vulnerability impacts XWiki since 17.3.0, and since 16.10.6 on the 16.10 branch.
+
+
+
+The vulnerability has been patched in XWiki 18.4.1, 17.10.9 and 16.10.18.
+
+
+
+A vulnerable instance can be patched without upgrading by applying the changes performed in commit  bde0c96af4613b29d8607c7f4b14835c60605f1b https://github.com/xwiki/xwik
 
 - [https://github.com/googlesky/CVE-2026-152762](https://github.com/googlesky/CVE-2026-152762) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-152762.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-152762.svg)
 
@@ -1802,6 +1811,8 @@ For example, five AH tunnel st
 - [https://github.com/estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE](https://github.com/estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE) : ![starts](https://img.shields.io/github/stars/estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE.svg) ![forks](https://img.shields.io/github/forks/estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE.svg)
 
 - [https://github.com/shakiba-cp/CVE-2026-142748](https://github.com/shakiba-cp/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/shakiba-cp/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/shakiba-cp/CVE-2026-142748.svg)
+
+- [https://github.com/Keller-EC/NemesIIS](https://github.com/Keller-EC/NemesIIS) : ![starts](https://img.shields.io/github/stars/Keller-EC/NemesIIS.svg) ![forks](https://img.shields.io/github/forks/Keller-EC/NemesIIS.svg)
 
 ## CVE-2026-142711
 > A vulnerability was determined in YouPin898 UURent 3.2.39.232. This impacts an unknown function in the library usafe.sys of the component Minifilter Driver. This manipulation causes improper authentication. The attack is restricted to local execution. The exploit has been publicly disclosed and may be utilized.
@@ -5002,6 +5013,7 @@ The HTTP and FTP stream wrappers recognise URL schemes case-insensitively, but e
 - [https://github.com/Skidware-osint-dc/CVE-2026-127507](https://github.com/Skidware-osint-dc/CVE-2026-127507) : ![starts](https://img.shields.io/github/stars/Skidware-osint-dc/CVE-2026-127507.svg) ![forks](https://img.shields.io/github/forks/Skidware-osint-dc/CVE-2026-127507.svg)
 
 ## CVE-2026-127227
+> A flaw was found in Keycloak. When completing an identity provider broker login flow, Keycloak records that the flow was finished in the authentication session without tracking which user completed it. A remote attacker with a valid brokered account can manipulate the active user in the session to bypass authentication, allowing them to log in as any local user—including realm administrators—without requiring the victim&#x27;s password or multi-factor authentication (MFA).
 
 - [https://github.com/Snizi/CVE-2026-127227-Exploitation-Guide](https://github.com/Snizi/CVE-2026-127227-Exploitation-Guide) : ![starts](https://img.shields.io/github/stars/Snizi/CVE-2026-127227-Exploitation-Guide.svg) ![forks](https://img.shields.io/github/forks/Snizi/CVE-2026-127227-Exploitation-Guide.svg)
 
@@ -8136,6 +8148,7 @@ The specific flaw exists within the handling of PUBACK packets. The issue result
 - [https://github.com/googlesky/CVE-2026-114466](https://github.com/googlesky/CVE-2026-114466) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-114466.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-114466.svg)
 
 ## CVE-2026-114461
+> A flaw was found in the WebAuthn Passwordless Authenticator component of Keycloak, which provides secure, password-free login capabilities. The issue occurs when the system fails to verify if a user identity is already set before accepting a new username during the authentication process. This allows an attacker to silently swap their identity for a victim&#x27;s identity, leading to a complete account takeover without needing the victim&#x27;s credentials.
 
 - [https://github.com/shinyColumn/CVE-2026-114461](https://github.com/shinyColumn/CVE-2026-114461) : ![starts](https://img.shields.io/github/stars/shinyColumn/CVE-2026-114461.svg) ![forks](https://img.shields.io/github/forks/shinyColumn/CVE-2026-114461.svg)
 
@@ -13169,6 +13182,8 @@ but the node is still queued on tsk, which
 
 - [https://github.com/GetLogBy/HNMTN-Q-Jailbreak](https://github.com/GetLogBy/HNMTN-Q-Jailbreak) : ![starts](https://img.shields.io/github/stars/GetLogBy/HNMTN-Q-Jailbreak.svg) ![forks](https://img.shields.io/github/forks/GetLogBy/HNMTN-Q-Jailbreak.svg)
 
+- [https://github.com/cookedkids/honor-temp-root](https://github.com/cookedkids/honor-temp-root) : ![starts](https://img.shields.io/github/stars/cookedkids/honor-temp-root.svg) ![forks](https://img.shields.io/github/forks/cookedkids/honor-temp-root.svg)
+
 ## CVE-2026-98258
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -13402,6 +13417,8 @@ Those SIDs can have up to SID_MAX_SUB_AUTHORITIES (15) sub-authorities,
 making each ACE up to 76 bytes (s
 
 - [https://github.com/woshigenm/CVE-2026-97555](https://github.com/woshigenm/CVE-2026-97555) : ![starts](https://img.shields.io/github/stars/woshigenm/CVE-2026-97555.svg) ![forks](https://img.shields.io/github/forks/woshigenm/CVE-2026-97555.svg)
+
+- [https://github.com/CrackerCat/CVE-2026-97555](https://github.com/CrackerCat/CVE-2026-97555) : ![starts](https://img.shields.io/github/stars/CrackerCat/CVE-2026-97555.svg) ![forks](https://img.shields.io/github/forks/CrackerCat/CVE-2026-97555.svg)
 
 ## CVE-2026-97359
 > HFS2 version 2.4.0 and earlier contains a template injection vulnerability in the multipart upload handler that allows unauthenticated attackers to achieve remote code execution by embedding malicious template syntax in a filename. Attackers can craft a filename containing a closing template quoting sequence followed by an exec macro, which bypasses the authorization check in the dispatcher to execute arbitrary commands on the underlying host system.
@@ -27397,6 +27414,8 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 
 - [https://github.com/Keller-EC/CVE-2026-41940](https://github.com/Keller-EC/CVE-2026-41940) : ![starts](https://img.shields.io/github/stars/Keller-EC/CVE-2026-41940.svg) ![forks](https://img.shields.io/github/forks/Keller-EC/CVE-2026-41940.svg)
 
+- [https://github.com/Keller-EC/CP-41940](https://github.com/Keller-EC/CP-41940) : ![starts](https://img.shields.io/github/stars/Keller-EC/CP-41940.svg) ![forks](https://img.shields.io/github/forks/Keller-EC/CP-41940.svg)
+
 ## CVE-2026-41901
  Thymeleaf is a server-side Java template engine for web and standalone environments. Prior to 3.1.5.RELEASE, a security bypass vulnerability exists in the expression execution mechanisms of Thymeleaf. Although the library provides mechanisms to avoid the execution of potentially dangerous expressions in some specific sandboxed (restricted) contexts, it fails to properly neutralize specific constructs that allow this kind of expressions to be executed. If an application developer passes to the template engine unsanitized variables that contain such expressions, and these values are used in sandboxed contexts inside the templates, these expressions can be executed achieving Server-Side Template Injection (SSTI). This vulnerability is fixed in 3.1.5.RELEASE.
 
@@ -36612,6 +36631,8 @@ lsass.exe, and terminate PPL-protected security processes.
 - [https://github.com/achrafzaryouh/CVE-2026-15409](https://github.com/achrafzaryouh/CVE-2026-15409) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-15409.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-15409.svg)
 
 - [https://github.com/Keller-EC/CVE-2026-15409](https://github.com/Keller-EC/CVE-2026-15409) : ![starts](https://img.shields.io/github/stars/Keller-EC/CVE-2026-15409.svg) ![forks](https://img.shields.io/github/forks/Keller-EC/CVE-2026-15409.svg)
+
+- [https://github.com/Keller-EC/SMA-15409](https://github.com/Keller-EC/SMA-15409) : ![starts](https://img.shields.io/github/stars/Keller-EC/SMA-15409.svg) ![forks](https://img.shields.io/github/forks/Keller-EC/SMA-15409.svg)
 
 ## CVE-2026-15347
 > The Easy Upload Files During Checkout plugin for WordPress is vulnerable to generic SQL Injection via the &#x27;eufdc&#x27; parameter in all versions up to and including 3.0.3 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. The vulnerability is exploi
@@ -50140,6 +50161,8 @@ Users are recommended to upgrade to version 9.0.104, 10.1.40 or 11.0.6 which fix
 - [https://github.com/iCrazeiOS/AppEnumFix](https://github.com/iCrazeiOS/AppEnumFix) : ![starts](https://img.shields.io/github/stars/iCrazeiOS/AppEnumFix.svg) ![forks](https://img.shields.io/github/forks/iCrazeiOS/AppEnumFix.svg)
 
 - [https://github.com/kolbicz/AppEnumGuard](https://github.com/kolbicz/AppEnumGuard) : ![starts](https://img.shields.io/github/stars/kolbicz/AppEnumGuard.svg) ![forks](https://img.shields.io/github/forks/kolbicz/AppEnumGuard.svg)
+
+- [https://github.com/jsjsjwieje658-spec/AppEnumGuard](https://github.com/jsjsjwieje658-spec/AppEnumGuard) : ![starts](https://img.shields.io/github/stars/jsjsjwieje658-spec/AppEnumGuard.svg) ![forks](https://img.shields.io/github/forks/jsjsjwieje658-spec/AppEnumGuard.svg)
 
 ## CVE-2025-31201
  This issue was addressed by removing the vulnerable code. This issue is fixed in iOS 18.4.1 and iPadOS 18.4.1, macOS Sequoia 15.4.1, tvOS 18.4.1, visionOS 2.4.1. An attacker with arbitrary read and write capability may be able to bypass Pointer Authentication. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on iOS.
