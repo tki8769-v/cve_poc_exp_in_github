@@ -1,7 +1,16 @@
 # Update 2026-12-27
+## CVE-2011-2523
+
+- [https://github.com/abdallahallham1/2.-metasploitable-vsftpd-234-lab](https://github.com/abdallahallham1/2.-metasploitable-vsftpd-234-lab) : ![starts](https://img.shields.io/github/stars/abdallahallham1/2.-metasploitable-vsftpd-234-lab.svg) ![forks](https://img.shields.io/github/forks/abdallahallham1/2.-metasploitable-vsftpd-234-lab.svg)
+
 ## CVE-2016-6914
 
 - [https://github.com/Root200X/CVE-2016-6914-UniFiVideo-LPE](https://github.com/Root200X/CVE-2016-6914-UniFiVideo-LPE) : ![starts](https://img.shields.io/github/stars/Root200X/CVE-2016-6914-UniFiVideo-LPE.svg) ![forks](https://img.shields.io/github/forks/Root200X/CVE-2016-6914-UniFiVideo-LPE.svg)
+
+## CVE-2020-11022
+> In jQuery starting with 1.12.0 and before 3.5.0, passing HTML from untrusted sources - even after sanitizing it - to one of jQuery&#x27;s DOM manipulation methods (i.e. .html(), .append(), and others) may execute untrusted code. This problem is patched in jQuery 3.5.0.
+
+- [https://github.com/DilaraIleri/jquery-xss-cve-2020-11022](https://github.com/DilaraIleri/jquery-xss-cve-2020-11022) : ![starts](https://img.shields.io/github/stars/DilaraIleri/jquery-xss-cve-2020-11022.svg) ![forks](https://img.shields.io/github/forks/DilaraIleri/jquery-xss-cve-2020-11022.svg)
 
 ## CVE-2020-14871
 
@@ -24,6 +33,10 @@ We recommend upgrading past commit 382c27f4ed28f803b1f1473ac2d8db0afc795a1b.
 
 - [https://github.com/jsjsjwieje658-spec/AppEnumGuard](https://github.com/jsjsjwieje658-spec/AppEnumGuard) : ![starts](https://img.shields.io/github/stars/jsjsjwieje658-spec/AppEnumGuard.svg) ![forks](https://img.shields.io/github/forks/jsjsjwieje658-spec/AppEnumGuard.svg)
 
+## CVE-2025-48757
+
+- [https://github.com/hazephoenix/agent-gate](https://github.com/hazephoenix/agent-gate) : ![starts](https://img.shields.io/github/stars/hazephoenix/agent-gate.svg) ![forks](https://img.shields.io/github/forks/hazephoenix/agent-gate.svg)
+
 ## CVE-2025-55182
 > A pre-authentication remote code execution vulnerability exists in React Server Components versions 19.0.0, 19.1.0, 19.1.1, and 19.2.0 including the following packages: react-server-dom-parcel, react-server-dom-turbopack, and react-server-dom-webpack. The vulnerable code unsafely deserializes payloads from HTTP requests to Server Function endpoints.
 
@@ -32,6 +45,14 @@ We recommend upgrading past commit 382c27f4ed28f803b1f1473ac2d8db0afc795a1b.
 ## CVE-2025-61884
 
 - [https://github.com/siddu7575/CVE-2025-61882-CVE-2025-61884](https://github.com/siddu7575/CVE-2025-61882-CVE-2025-61884) : ![starts](https://img.shields.io/github/stars/siddu7575/CVE-2025-61882-CVE-2025-61884.svg) ![forks](https://img.shields.io/github/forks/siddu7575/CVE-2025-61882-CVE-2025-61884.svg)
+
+## CVE-2025-69212
+
+- [https://github.com/Amoru-Bek/CVE-2025-69212-POC](https://github.com/Amoru-Bek/CVE-2025-69212-POC) : ![starts](https://img.shields.io/github/stars/Amoru-Bek/CVE-2025-69212-POC.svg) ![forks](https://img.shields.io/github/forks/Amoru-Bek/CVE-2025-69212-POC.svg)
+
+## CVE-2026-114015
+
+- [https://github.com/HuJK/BoringSuccessVPN](https://github.com/HuJK/BoringSuccessVPN) : ![starts](https://img.shields.io/github/stars/HuJK/BoringSuccessVPN.svg) ![forks](https://img.shields.io/github/forks/HuJK/BoringSuccessVPN.svg)
 
 ## CVE-2026-115547
 > An input validation issue in the Okta Access Gateway (OAG) Admin Console allows the processing of specially formatted configuration values. An authenticated administrator can leverage this to execute system commands within the context of the OAG service account.
@@ -46,9 +67,52 @@ We recommend upgrading past commit 382c27f4ed28f803b1f1473ac2d8db0afc795a1b.
 
 - [https://github.com/Dannners/CVE-2026-132566_POC](https://github.com/Dannners/CVE-2026-132566_POC) : ![starts](https://img.shields.io/github/stars/Dannners/CVE-2026-132566_POC.svg) ![forks](https://img.shields.io/github/forks/Dannners/CVE-2026-132566_POC.svg)
 
+## CVE-2026-142202
+> PHPOffice PHPWord through 1.4.0 contains a path traversal vulnerability in Element\Image::getImageString() and Writer\AbstractWriter::addFileToPackage() that allows attackers to read and delete arbitrary files via crafted zip entry names. Attackers can submit a docx whose image relationship targets and zip entries contain ../ sequences, exposing server files in converted output and unlinking files writable by the web server.
+
+- [https://github.com/johnyProDev/CVE-2026-142202-Study](https://github.com/johnyProDev/CVE-2026-142202-Study) : ![starts](https://img.shields.io/github/stars/johnyProDev/CVE-2026-142202-Study.svg) ![forks](https://img.shields.io/github/forks/johnyProDev/CVE-2026-142202-Study.svg)
+
 ## CVE-2026-142748
 
 - [https://github.com/Keller-EC/NemesIIS](https://github.com/Keller-EC/NemesIIS) : ![starts](https://img.shields.io/github/stars/Keller-EC/NemesIIS.svg) ![forks](https://img.shields.io/github/forks/Keller-EC/NemesIIS.svg)
+
+## CVE-2026-143204
+> In the Linux kernel, the following vulnerability has been resolved:
+
+tcp: Do not allow buggy transitions between ehash and lhash2.
+
+The following state transitions have long been a playground for
+syzbot, and recently AI joined in, reporting a lot more bugs.
+
+  * listen() + shutdown() + connect()
+  * connect() + connect(AF_UNSPEC) + listen()
+
+All the fix attempts would add more code to the fast path, which
+is not worth it.
+
+Instead of playing whack-a-mole with these edge-case bugs,
+let&#x27;s disallow
+
+- [https://github.com/KeruxNeo/CVE-2026-143204-UAR-APP](https://github.com/KeruxNeo/CVE-2026-143204-UAR-APP) : ![starts](https://img.shields.io/github/stars/KeruxNeo/CVE-2026-143204-UAR-APP.svg) ![forks](https://img.shields.io/github/forks/KeruxNeo/CVE-2026-143204-UAR-APP.svg)
+- [https://github.com/u3211426934-ui/iqoo16-cve-2026-143204](https://github.com/u3211426934-ui/iqoo16-cve-2026-143204) : ![starts](https://img.shields.io/github/stars/u3211426934-ui/iqoo16-cve-2026-143204.svg) ![forks](https://img.shields.io/github/forks/u3211426934-ui/iqoo16-cve-2026-143204.svg)
+
+## CVE-2026-145420
+> An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3. An app may be able to cause unexpected process termination or disclose process memory.
+
+- [https://github.com/SpyGdev/CVE-2026-145420](https://github.com/SpyGdev/CVE-2026-145420) : ![starts](https://img.shields.io/github/stars/SpyGdev/CVE-2026-145420.svg) ![forks](https://img.shields.io/github/forks/SpyGdev/CVE-2026-145420.svg)
+
+## CVE-2026-145717
+> When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured on a virtual server, undisclosed requests may lead to remote code execution (RCE). 
+
+Impact:
+An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only.
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.
+
+- [https://github.com/ashrafzaryouh/CVE-2026-145717](https://github.com/ashrafzaryouh/CVE-2026-145717) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-145717.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-145717.svg)
 
 ## CVE-2026-15409
 
@@ -65,6 +129,30 @@ We recommend upgrading past commit 382c27f4ed28f803b1f1473ac2d8db0afc795a1b.
 ## CVE-2026-160417
 
 - [https://github.com/googlesky/CVE-2026-160417](https://github.com/googlesky/CVE-2026-160417) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-160417.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-160417.svg)
+
+## CVE-2026-160567
+
+- [https://github.com/googlesky/CVE-2026-160567](https://github.com/googlesky/CVE-2026-160567) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-160567.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-160567.svg)
+
+## CVE-2026-160569
+
+- [https://github.com/superslop/CVE-2026-160569](https://github.com/superslop/CVE-2026-160569) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160569.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160569.svg)
+
+## CVE-2026-160577
+
+- [https://github.com/zapstiko/CVE-2026-160577](https://github.com/zapstiko/CVE-2026-160577) : ![starts](https://img.shields.io/github/stars/zapstiko/CVE-2026-160577.svg) ![forks](https://img.shields.io/github/forks/zapstiko/CVE-2026-160577.svg)
+
+## CVE-2026-160584
+
+- [https://github.com/superslop/CVE-2026-160584](https://github.com/superslop/CVE-2026-160584) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160584.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160584.svg)
+
+## CVE-2026-21876
+
+- [https://github.com/renadg0/CVE-2026-21876](https://github.com/renadg0/CVE-2026-21876) : ![starts](https://img.shields.io/github/stars/renadg0/CVE-2026-21876.svg) ![forks](https://img.shields.io/github/forks/renadg0/CVE-2026-21876.svg)
+
+## CVE-2026-39987
+
+- [https://github.com/TheAslanDev/CVE-2026-39987-marimo-Pre-Auth-RCE](https://github.com/TheAslanDev/CVE-2026-39987-marimo-Pre-Auth-RCE) : ![starts](https://img.shields.io/github/stars/TheAslanDev/CVE-2026-39987-marimo-Pre-Auth-RCE.svg) ![forks](https://img.shields.io/github/forks/TheAslanDev/CVE-2026-39987-marimo-Pre-Auth-RCE.svg)
 
 ## CVE-2026-41940
 > cPanel and WHM versions after 11.40 contain an authentication bypass vulnerability in the login flow that allows unauthenticated remote attackers to gain unauthorized access to the control panel.
@@ -86,6 +174,7 @@ problems:
 
   1) the rbtree dequeue happens without waiter::task::pi_l
 
+- [https://github.com/sosukigara/oppo-a5-root](https://github.com/sosukigara/oppo-a5-root) : ![starts](https://img.shields.io/github/stars/sosukigara/oppo-a5-root.svg) ![forks](https://img.shields.io/github/forks/sosukigara/oppo-a5-root.svg)
 - [https://github.com/zz1231me/ghostlock-a54x-a55x-CVE-2026-43499](https://github.com/zz1231me/ghostlock-a54x-a55x-CVE-2026-43499) : ![starts](https://img.shields.io/github/stars/zz1231me/ghostlock-a54x-a55x-CVE-2026-43499.svg) ![forks](https://img.shields.io/github/forks/zz1231me/ghostlock-a54x-a55x-CVE-2026-43499.svg)
 
 ## CVE-2026-97555

@@ -18,6 +18,22 @@
 
 - [https://github.com/SangSenimanWartefak/CVE-2026-490949](https://github.com/SangSenimanWartefak/CVE-2026-490949) : ![starts](https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-490949.svg) ![forks](https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-490949.svg)
 
+## CVE-2026-160584
+
+- [https://github.com/superslop/CVE-2026-160584](https://github.com/superslop/CVE-2026-160584) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160584.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160584.svg)
+
+## CVE-2026-160577
+
+- [https://github.com/zapstiko/CVE-2026-160577](https://github.com/zapstiko/CVE-2026-160577) : ![starts](https://img.shields.io/github/stars/zapstiko/CVE-2026-160577.svg) ![forks](https://img.shields.io/github/forks/zapstiko/CVE-2026-160577.svg)
+
+## CVE-2026-160569
+
+- [https://github.com/superslop/CVE-2026-160569](https://github.com/superslop/CVE-2026-160569) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160569.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160569.svg)
+
+## CVE-2026-160567
+
+- [https://github.com/googlesky/CVE-2026-160567](https://github.com/googlesky/CVE-2026-160567) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-160567.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-160567.svg)
+
 ## CVE-2026-160417
 
 - [https://github.com/googlesky/CVE-2026-160417](https://github.com/googlesky/CVE-2026-160417) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-160417.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-160417.svg)
@@ -448,6 +464,7 @@ A vulnerable instance can be patched without upgrading by applying the changes p
 - [https://github.com/begzaad/CVE-2026-150509-poc](https://github.com/begzaad/CVE-2026-150509-poc) : ![starts](https://img.shields.io/github/stars/begzaad/CVE-2026-150509-poc.svg) ![forks](https://img.shields.io/github/forks/begzaad/CVE-2026-150509-poc.svg)
 
 ## CVE-2026-150504
+> Wizarr 2025.7.5 before 2026.12.0 contains an authentication bypass vulnerability that allows attackers knowing an admin password to skip the passkey second factor via /complete-2fa. Attackers can submit the password to /login then POST directly to /complete-2fa to obtain an admin session controlling invitations, media server users, and stored credentials.
 
 - [https://github.com/begzaad/CVE-2026-150504-poc](https://github.com/begzaad/CVE-2026-150504-poc) : ![starts](https://img.shields.io/github/stars/begzaad/CVE-2026-150504-poc.svg) ![forks](https://img.shields.io/github/forks/begzaad/CVE-2026-150504-poc.svg)
 
@@ -862,6 +879,8 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 
 - [https://github.com/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717](https://github.com/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717) : ![starts](https://img.shields.io/github/stars/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717.svg) ![forks](https://img.shields.io/github/forks/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717.svg)
 
+- [https://github.com/ashrafzaryouh/CVE-2026-145717](https://github.com/ashrafzaryouh/CVE-2026-145717) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-145717.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-145717.svg)
+
 ## CVE-2026-145705
 
 - [https://github.com/Ibonok/CVE-2026-145705-Poc](https://github.com/Ibonok/CVE-2026-145705-Poc) : ![starts](https://img.shields.io/github/stars/Ibonok/CVE-2026-145705-Poc.svg) ![forks](https://img.shields.io/github/forks/Ibonok/CVE-2026-145705-Poc.svg)
@@ -948,6 +967,11 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 > An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing maliciously crafted web content may lead to memory corruption.
 
 - [https://github.com/spencerzach70-sketch/cve-2026-145441-appleavd](https://github.com/spencerzach70-sketch/cve-2026-145441-appleavd) : ![starts](https://img.shields.io/github/stars/spencerzach70-sketch/cve-2026-145441-appleavd.svg) ![forks](https://img.shields.io/github/forks/spencerzach70-sketch/cve-2026-145441-appleavd.svg)
+
+## CVE-2026-145420
+> An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3. An app may be able to cause unexpected process termination or disclose process memory.
+
+- [https://github.com/SpyGdev/CVE-2026-145420](https://github.com/SpyGdev/CVE-2026-145420) : ![starts](https://img.shields.io/github/stars/SpyGdev/CVE-2026-145420.svg) ![forks](https://img.shields.io/github/forks/SpyGdev/CVE-2026-145420.svg)
 
 ## CVE-2026-145404
 > A type confusion issue was addressed with improved checks. This issue is fixed in Safari 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.
@@ -1229,6 +1253,10 @@ let&#x27;s disallow
 - [https://github.com/misavv/BingsuQuest3sRoot](https://github.com/misavv/BingsuQuest3sRoot) : ![starts](https://img.shields.io/github/stars/misavv/BingsuQuest3sRoot.svg) ![forks](https://img.shields.io/github/forks/misavv/BingsuQuest3sRoot.svg)
 
 - [https://github.com/lingling1145145/K90Max-Dimensity-Root](https://github.com/lingling1145145/K90Max-Dimensity-Root) : ![starts](https://img.shields.io/github/stars/lingling1145145/K90Max-Dimensity-Root.svg) ![forks](https://img.shields.io/github/forks/lingling1145145/K90Max-Dimensity-Root.svg)
+
+- [https://github.com/KeruxNeo/CVE-2026-143204-UAR-APP](https://github.com/KeruxNeo/CVE-2026-143204-UAR-APP) : ![starts](https://img.shields.io/github/stars/KeruxNeo/CVE-2026-143204-UAR-APP.svg) ![forks](https://img.shields.io/github/forks/KeruxNeo/CVE-2026-143204-UAR-APP.svg)
+
+- [https://github.com/u3211426934-ui/iqoo16-cve-2026-143204](https://github.com/u3211426934-ui/iqoo16-cve-2026-143204) : ![starts](https://img.shields.io/github/stars/u3211426934-ui/iqoo16-cve-2026-143204.svg) ![forks](https://img.shields.io/github/forks/u3211426934-ui/iqoo16-cve-2026-143204.svg)
 
 ## CVE-2026-143152
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -1917,6 +1945,11 @@ For example, five AH tunnel st
 - [https://github.com/raikoit/CVE-2026-142383-fortiweb-admin-audit](https://github.com/raikoit/CVE-2026-142383-fortiweb-admin-audit) : ![starts](https://img.shields.io/github/stars/raikoit/CVE-2026-142383-fortiweb-admin-audit.svg) ![forks](https://img.shields.io/github/forks/raikoit/CVE-2026-142383-fortiweb-admin-audit.svg)
 
 - [https://github.com/0x45dd/CVE-2026-142383](https://github.com/0x45dd/CVE-2026-142383) : ![starts](https://img.shields.io/github/stars/0x45dd/CVE-2026-142383.svg) ![forks](https://img.shields.io/github/forks/0x45dd/CVE-2026-142383.svg)
+
+## CVE-2026-142202
+> PHPOffice PHPWord through 1.4.0 contains a path traversal vulnerability in Element\Image::getImageString() and Writer\AbstractWriter::addFileToPackage() that allows attackers to read and delete arbitrary files via crafted zip entry names. Attackers can submit a docx whose image relationship targets and zip entries contain ../ sequences, exposing server files in converted output and unlinking files writable by the web server.
+
+- [https://github.com/johnyProDev/CVE-2026-142202-Study](https://github.com/johnyProDev/CVE-2026-142202-Study) : ![starts](https://img.shields.io/github/stars/johnyProDev/CVE-2026-142202-Study.svg) ![forks](https://img.shields.io/github/forks/johnyProDev/CVE-2026-142202-Study.svg)
 
 ## CVE-2026-142142
 > Joomla Extension - fabrikar.com - Remote code execution via user placeholders in evaluated templates in Fabrik 1.0.0-4.7.9, 5.0.0-5.5.0 - User placeholders such as {$my-&gt;name} were inserted into evaluated PHP and SQL templates without escaping, allowing a registered user to execute arbitrary PHP code by setting a crafted display name if an administrator uses such a placeholder in an evaluated template.
@@ -2916,6 +2949,7 @@ handle_callback!/1 in lib/ueberauth/strategy/apple.ex merges the user JSON param
 - [https://github.com/cveForge/CVE-2026-135686](https://github.com/cveForge/CVE-2026-135686) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-135686.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-135686.svg)
 
 ## CVE-2026-135648
+> The User Frontend – Membership, User Registration, User Profile, User Directory &amp; Content Restriction with Frontend Post Submission plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in all versions up to, and including, 4.3.15 This is due to an asymmetry between the protected-shortcode guard in the `submit_post` function — which uses `wpuf_normalize_for_shortcode_check()` to perform a literal `stripos()` search for `[wpuf-registration` — and the save path, which add
 
 - [https://github.com/Nxploited/CVE-2026-135648](https://github.com/Nxploited/CVE-2026-135648) : ![starts](https://img.shields.io/github/stars/Nxploited/CVE-2026-135648.svg) ![forks](https://img.shields.io/github/forks/Nxploited/CVE-2026-135648.svg)
 
@@ -8280,6 +8314,8 @@ Security Update for ASUS Control Center Express Agent  &#x27; section on the A
 - [https://github.com/xiki45/airdrop-ios-cve-2026-114015](https://github.com/xiki45/airdrop-ios-cve-2026-114015) : ![starts](https://img.shields.io/github/stars/xiki45/airdrop-ios-cve-2026-114015.svg) ![forks](https://img.shields.io/github/forks/xiki45/airdrop-ios-cve-2026-114015.svg)
 
 - [https://github.com/viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64](https://github.com/viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64) : ![starts](https://img.shields.io/github/stars/viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64.svg) ![forks](https://img.shields.io/github/forks/viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64.svg)
+
+- [https://github.com/HuJK/BoringSuccessVPN](https://github.com/HuJK/BoringSuccessVPN) : ![starts](https://img.shields.io/github/stars/HuJK/BoringSuccessVPN.svg) ![forks](https://img.shields.io/github/forks/HuJK/BoringSuccessVPN.svg)
 
 ## CVE-2026-113929
 > A logic issue was addressed with improved checks. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges.
@@ -26343,6 +26379,8 @@ remove_waiter() to cure those problems.
 
 - [https://github.com/zz1231me/ghostlock-a54x-a55x-CVE-2026-43499](https://github.com/zz1231me/ghostlock-a54x-a55x-CVE-2026-43499) : ![starts](https://img.shields.io/github/stars/zz1231me/ghostlock-a54x-a55x-CVE-2026-43499.svg) ![forks](https://img.shields.io/github/forks/zz1231me/ghostlock-a54x-a55x-CVE-2026-43499.svg)
 
+- [https://github.com/sosukigara/oppo-a5-root](https://github.com/sosukigara/oppo-a5-root) : ![starts](https://img.shields.io/github/stars/sosukigara/oppo-a5-root.svg) ![forks](https://img.shields.io/github/forks/sosukigara/oppo-a5-root.svg)
+
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:
 
@@ -28243,6 +28281,8 @@ Users are recommended to upgrade to version 4.20.0, which fixes the issue. If us
 - [https://github.com/Jonathan1010/CVE-2026-39987](https://github.com/Jonathan1010/CVE-2026-39987) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-39987.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-39987.svg)
 
 - [https://github.com/achrafzaryouh/CVE-2026-39987](https://github.com/achrafzaryouh/CVE-2026-39987) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-39987.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-39987.svg)
+
+- [https://github.com/TheAslanDev/CVE-2026-39987-marimo-Pre-Auth-RCE](https://github.com/TheAslanDev/CVE-2026-39987-marimo-Pre-Auth-RCE) : ![starts](https://img.shields.io/github/stars/TheAslanDev/CVE-2026-39987-marimo-Pre-Auth-RCE.svg) ![forks](https://img.shields.io/github/forks/TheAslanDev/CVE-2026-39987-marimo-Pre-Auth-RCE.svg)
 
 ## CVE-2026-39983
  basic-ftp is an FTP client for Node.js. Prior to 5.2.1, basic-ftp allows FTP command injection via CRLF sequences (\r\n) in file path parameters passed to high-level path APIs such as cd(), remove(), rename(), uploadFrom(), downloadTo(), list(), and removeDir(). The library's protectWhitespace() helper only handles leading spaces and returns other paths unchanged, while FtpContext.send() writes the resulting command string directly to the control socket with \r\n appended. This lets attacker-controlled path strings split one intended FTP command into multiple commands. This vulnerability is fixed in 5.2.1.
@@ -34932,6 +34972,8 @@ This issue does not affect Junos OS.
 - [https://github.com/Mefhika120/CVE-2026-21876](https://github.com/Mefhika120/CVE-2026-21876) : ![starts](https://img.shields.io/github/stars/Mefhika120/CVE-2026-21876.svg) ![forks](https://img.shields.io/github/forks/Mefhika120/CVE-2026-21876.svg)
 
 - [https://github.com/CVEs-Labs/CVE-2026-21876](https://github.com/CVEs-Labs/CVE-2026-21876) : ![starts](https://img.shields.io/github/stars/CVEs-Labs/CVE-2026-21876.svg) ![forks](https://img.shields.io/github/forks/CVEs-Labs/CVE-2026-21876.svg)
+
+- [https://github.com/renadg0/CVE-2026-21876](https://github.com/renadg0/CVE-2026-21876) : ![starts](https://img.shields.io/github/stars/renadg0/CVE-2026-21876.svg) ![forks](https://img.shields.io/github/forks/renadg0/CVE-2026-21876.svg)
 
 ## CVE-2026-21875
 

@@ -414,6 +414,8 @@ You should upgrade to version 6.0.0 of the provider to avoid even that risk.
 
 - [https://github.com/d0lf1/htb-enigma-poc](https://github.com/d0lf1/htb-enigma-poc) : ![starts](https://img.shields.io/github/stars/d0lf1/htb-enigma-poc.svg) ![forks](https://img.shields.io/github/forks/d0lf1/htb-enigma-poc.svg)
 
+- [https://github.com/Amoru-Bek/CVE-2025-69212-POC](https://github.com/Amoru-Bek/CVE-2025-69212-POC) : ![starts](https://img.shields.io/github/stars/Amoru-Bek/CVE-2025-69212-POC.svg) ![forks](https://img.shields.io/github/forks/Amoru-Bek/CVE-2025-69212-POC.svg)
+
 ## CVE-2025-69194
  A security issue was discovered in GNU Wget2 when handling Metalink documents. The application fails to properly validate file paths provided in Metalink file name elements. An attacker can abuse this behavior to write files to unintended locations on the system. This can lead to data loss or potentially allow further compromise of the user’s environment.
 
@@ -6145,6 +6147,8 @@ Impact: Successful exploitation of this vulnerability may affect availability.
 - [https://github.com/boxed-dev/vibe-coding-security](https://github.com/boxed-dev/vibe-coding-security) : ![starts](https://img.shields.io/github/stars/boxed-dev/vibe-coding-security.svg) ![forks](https://img.shields.io/github/forks/boxed-dev/vibe-coding-security.svg)
 
 - [https://github.com/git-akki/cso-vibecheck](https://github.com/git-akki/cso-vibecheck) : ![starts](https://img.shields.io/github/stars/git-akki/cso-vibecheck.svg) ![forks](https://img.shields.io/github/forks/git-akki/cso-vibecheck.svg)
+
+- [https://github.com/hazephoenix/agent-gate](https://github.com/hazephoenix/agent-gate) : ![starts](https://img.shields.io/github/stars/hazephoenix/agent-gate.svg) ![forks](https://img.shields.io/github/forks/hazephoenix/agent-gate.svg)
 
 ## CVE-2025-48734
  Improper Access Control vulnerability in Apache Commons.

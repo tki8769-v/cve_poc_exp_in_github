@@ -6055,3 +6055,9 @@
 {"cve_id": "CVE-2025-1023", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T07:50:09Z", "url": "https://github.com/nehkark/CVE-2025-10230", "url_ids": ["CVE-2025-10230"]}
 {"cve_id": "CVE-2025-1023", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T07:50:09Z", "url": "https://github.com/sweetpotatohack/CVE-2025-10230", "url_ids": ["CVE-2025-10230"]}
 {"cve_id": "CVE-2026-12168", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T08:26:04Z", "url": "https://github.com/im0xfay/CVE-2026-121684", "url_ids": ["CVE-2026-121684"]}
+{"cve_id": "CVE-2026-1052", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T18:43:07Z", "url": "https://github.com/ashrafzaryouh/CVE-2026-10520", "url_ids": ["CVE-2026-10520"]}
+{"cve_id": "CVE-2026-1052", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T18:43:07Z", "url": "https://github.com/gagaltotal/CVE-2026-10523-Ivanti-sentry", "url_ids": ["CVE-2026-10523"]}
+{"cve_id": "CVE-2026-1052", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T18:43:07Z", "url": "https://github.com/fixedbyreboot/CVE-2026-105211-POC", "url_ids": ["CVE-2026-105211"]}
+{"cve_id": "CVE-2026-1052", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T18:43:07Z", "url": "https://github.com/01xJB/CVE-2026-10520-POC", "url_ids": ["CVE-2026-10520"]}
+{"cve_id": "CVE-2026-1052", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T18:43:07Z", "url": "https://github.com/HORKimhab/CVE-2026-10520-10523", "url_ids": ["CVE-2026-10520"]}
+{"cve_id": "CVE-2026-1052", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T18:43:07Z", "url": "https://github.com/abraxas/cve-2026-105221-gist-tls", "url_ids": ["CVE-2026-105221"]}

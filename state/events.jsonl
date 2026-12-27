@@ -18742,3 +18742,26 @@
 {"cve_id": "CVE-2026-151982", "ts": "2026-12-27T17:34:07Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-72706", "ts": "2026-12-27T17:55:37Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-75075", "ts": "2026-12-27T17:56:26Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-63176", "ts": "2026-12-27T18:31:22Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-63176", "ts": "2026-12-27T18:31:29Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-63176", "ts": "2026-12-27T18:32:03Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-63176", "ts": "2026-12-27T18:33:14Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-63176", "ts": "2026-12-27T18:35:05Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-63176", "ts": "2026-12-27T18:37:07Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-145717", "ts": "2026-12-27T18:37:50Z", "type": "new_poc", "url": "https://github.com/ashrafzaryouh/CVE-2026-145717"}
+{"cve_id": "CVE-2026-160577", "ts": "2026-12-27T18:37:50Z", "type": "new_poc", "url": "https://github.com/zapstiko/CVE-2026-160577"}
+{"cve_id": "CVE-2026-160567", "ts": "2026-12-27T18:37:51Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-160567"}
+{"cve_id": "CVE-2026-160569", "ts": "2026-12-27T18:37:51Z", "type": "new_poc", "url": "https://github.com/superslop/CVE-2026-160569"}
+{"cve_id": "CVE-2026-160584", "ts": "2026-12-27T18:37:52Z", "type": "new_poc", "url": "https://github.com/superslop/CVE-2026-160584"}
+{"cve_id": "CVE-2026-145420", "ts": "2026-12-27T18:37:52Z", "type": "new_poc", "url": "https://github.com/SpyGdev/CVE-2026-145420"}
+{"cve_id": "CVE-2026-142202", "ts": "2026-12-27T18:37:52Z", "type": "new_poc", "url": "https://github.com/johnyProDev/CVE-2026-142202-Study"}
+{"cve_id": "CVE-2025-69212", "ts": "2026-12-27T18:37:53Z", "type": "new_poc", "url": "https://github.com/Amoru-Bek/CVE-2025-69212-POC"}
+{"cve_id": "CVE-2026-143204", "ts": "2026-12-27T18:37:53Z", "type": "new_poc", "url": "https://github.com/KeruxNeo/CVE-2026-143204-UAR-APP"}
+{"cve_id": "CVE-2020-11022", "ts": "2026-12-27T18:37:53Z", "type": "new_poc", "url": "https://github.com/DilaraIleri/jquery-xss-cve-2020-11022"}
+{"cve_id": "CVE-2026-143204", "ts": "2026-12-27T18:37:54Z", "type": "new_poc", "url": "https://github.com/u3211426934-ui/iqoo16-cve-2026-143204"}
+{"cve_id": "CVE-2026-39987", "ts": "2026-12-27T18:37:54Z", "type": "new_poc", "url": "https://github.com/TheAslanDev/CVE-2026-39987-marimo-Pre-Auth-RCE"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-27T18:37:55Z", "type": "new_poc", "url": "https://github.com/sosukigara/oppo-a5-root"}
+{"cve_id": "CVE-2025-48757", "ts": "2026-12-27T18:37:56Z", "type": "new_poc", "url": "https://github.com/hazephoenix/agent-gate"}
+{"cve_id": "CVE-2011-2523", "ts": "2026-12-27T18:37:56Z", "type": "new_poc", "url": "https://github.com/abdallahallham1/2.-metasploitable-vsftpd-234-lab"}
+{"cve_id": "CVE-2026-114015", "ts": "2026-12-27T18:39:05Z", "type": "new_poc", "url": "https://github.com/HuJK/BoringSuccessVPN"}
+{"cve_id": "CVE-2026-21876", "ts": "2026-12-27T18:44:26Z", "type": "new_poc", "url": "https://github.com/renadg0/CVE-2026-21876"}
