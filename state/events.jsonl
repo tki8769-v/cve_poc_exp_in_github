@@ -18698,3 +18698,16 @@
 {"cve_id": "CVE-2026-99491", "ts": "2026-12-27T01:33:37Z", "type": "new_poc", "url": "https://github.com/imeiplus/s948_poc_draft-2026-99491"}
 {"cve_id": "CVE-2016-6914", "ts": "2026-12-27T01:40:31Z", "type": "new_poc", "url": "https://github.com/Root200X/CVE-2016-6914-UniFiVideo-LPE"}
 {"cve_id": "CVE-2025-61884", "ts": "2026-12-27T01:41:31Z", "type": "new_poc", "url": "https://github.com/siddu7575/CVE-2025-61882-CVE-2025-61884"}
+{"cve_id": "CVE-2026-10728", "ts": "2026-12-27T07:11:06Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135065", "ts": "2026-12-27T07:19:36Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135108", "ts": "2026-12-27T07:19:38Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-137038", "ts": "2026-12-27T07:20:28Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-151982", "ts": "2026-12-27T07:30:07Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-75075", "ts": "2026-12-27T07:32:16Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-124237", "ts": "2026-12-27T07:40:42Z", "type": "new_poc", "url": "https://github.com/Dannners/CVE-2026-124237_POC"}
+{"cve_id": "CVE-2026-132566", "ts": "2026-12-27T07:40:42Z", "type": "new_poc", "url": "https://github.com/Dannners/CVE-2026-132566_POC"}
+{"cve_id": "CVE-2026-160415", "ts": "2026-12-27T07:40:43Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-160415"}
+{"cve_id": "CVE-2026-160417", "ts": "2026-12-27T07:40:43Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-160417"}
+{"cve_id": "CVE-2020-14871", "ts": "2026-12-27T07:40:43Z", "type": "new_poc", "url": "https://github.com/SeanBurford/cve-2020-14871"}
+{"cve_id": "CVE-2026-160086", "ts": "2026-12-27T07:40:43Z", "type": "new_poc", "url": "https://github.com/Dannners/CVE-2026-160086_POC"}
+{"cve_id": "CVE-2026-115547", "ts": "2026-12-27T07:40:45Z", "type": "new_poc", "url": "https://github.com/CyberProjects341/enterprise-identity-perimeter-defense-oag-capstone"}

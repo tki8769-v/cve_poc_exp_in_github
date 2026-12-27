@@ -24,6 +24,14 @@
 
 - [https://github.com/SangSenimanWartefak/CVE-2026-490949](https://github.com/SangSenimanWartefak/CVE-2026-490949) : ![starts](https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-490949.svg) ![forks](https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-490949.svg)
 
+## CVE-2026-160417
+
+- [https://github.com/googlesky/CVE-2026-160417](https://github.com/googlesky/CVE-2026-160417) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-160417.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-160417.svg)
+
+## CVE-2026-160415
+
+- [https://github.com/googlesky/CVE-2026-160415](https://github.com/googlesky/CVE-2026-160415) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-160415.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-160415.svg)
+
 ## CVE-2026-160212
 
 - [https://github.com/superslop/CVE-2026-160212](https://github.com/superslop/CVE-2026-160212) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160212.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160212.svg)
@@ -49,6 +57,8 @@
 ## CVE-2026-160086
 
 - [https://github.com/superslop/CVE-2026-160086](https://github.com/superslop/CVE-2026-160086) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160086.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160086.svg)
+
+- [https://github.com/Dannners/CVE-2026-160086_POC](https://github.com/Dannners/CVE-2026-160086_POC) : ![starts](https://img.shields.io/github/stars/Dannners/CVE-2026-160086_POC.svg) ![forks](https://img.shields.io/github/forks/Dannners/CVE-2026-160086_POC.svg)
 
 ## CVE-2026-160082
 
@@ -472,6 +482,7 @@ A vulnerable instance can be patched without upgrading by applying the changes p
 - [https://github.com/ManoelVictorD/pasta-sem-fuga-mcp](https://github.com/ManoelVictorD/pasta-sem-fuga-mcp) : ![starts](https://img.shields.io/github/stars/ManoelVictorD/pasta-sem-fuga-mcp.svg) ![forks](https://img.shields.io/github/forks/ManoelVictorD/pasta-sem-fuga-mcp.svg)
 
 ## CVE-2026-150232
+> context-mode before 2.0.0 contains an incorrect authorization vulnerability in the command deny policy enforcement of its MCP server that allows untrusted input steering the AI agent to execute shell commands blocked by the user&#x27;s permissions.deny rules. The ctx_execute, ctx_execute_file and ctx_batch_execute tools match deny rules with anchored regular expressions against the raw command text and run the command through a shell, so quoting, backslash escapes, line continuations, variable expans
 
 - [https://github.com/elmatador27/cve-2026-150232-context-mode-check](https://github.com/elmatador27/cve-2026-150232-context-mode-check) : ![starts](https://img.shields.io/github/stars/elmatador27/cve-2026-150232-context-mode-check.svg) ![forks](https://img.shields.io/github/forks/elmatador27/cve-2026-150232-context-mode-check.svg)
 
@@ -4173,6 +4184,10 @@ System performance can degrade until the NGINX worker process is either forced t
 
 - [https://github.com/cveForge/CVE-2026-132658](https://github.com/cveForge/CVE-2026-132658) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-132658.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-132658.svg)
 
+## CVE-2026-132566
+
+- [https://github.com/Dannners/CVE-2026-132566_POC](https://github.com/Dannners/CVE-2026-132566_POC) : ![starts](https://img.shields.io/github/stars/Dannners/CVE-2026-132566_POC.svg) ![forks](https://img.shields.io/github/forks/Dannners/CVE-2026-132566_POC.svg)
+
 ## CVE-2026-132450
 > An authorization issue was addressed with improved state management. This issue is fixed in iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. A shortcut may be able to use sensitive data with certain actions without prompting the user.
 
@@ -5717,6 +5732,10 @@ Django would like to thank Mohammed Fathy for reporting this issue.
 When a server sends no Certificate message and a ServerKeyExchange without a signature, ssl_handshake:decode_server_key/3 reports the signature algorithm as anon, and ssl_handshake:verify_signature/5 returns true for anon without a public key. The client does not require a certificate for a certificate-authentic
 
 - [https://github.com/Quaerendir/cve-2026-124286-erlang-audit](https://github.com/Quaerendir/cve-2026-124286-erlang-audit) : ![starts](https://img.shields.io/github/stars/Quaerendir/cve-2026-124286-erlang-audit.svg) ![forks](https://img.shields.io/github/forks/Quaerendir/cve-2026-124286-erlang-audit.svg)
+
+## CVE-2026-124237
+
+- [https://github.com/Dannners/CVE-2026-124237_POC](https://github.com/Dannners/CVE-2026-124237_POC) : ![starts](https://img.shields.io/github/stars/Dannners/CVE-2026-124237_POC.svg) ![forks](https://img.shields.io/github/forks/Dannners/CVE-2026-124237_POC.svg)
 
 ## CVE-2026-124216
 > The Orphans plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the &#x27;comment&#x27; parameter in all versions up to, and including, 3.4.5 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Exploitation requires a two-step comment chain: a benign first comment must be approved under a given name and email so that WordPress&#x27;
@@ -7738,6 +7757,11 @@ Session upload progress, when enabled, can store attacker-controlled data in a s
 - [https://github.com/LLCForge/CVE-2026-115560](https://github.com/LLCForge/CVE-2026-115560) : ![starts](https://img.shields.io/github/stars/LLCForge/CVE-2026-115560.svg) ![forks](https://img.shields.io/github/forks/LLCForge/CVE-2026-115560.svg)
 
 - [https://github.com/cveForge/CVE-2026-115560](https://github.com/cveForge/CVE-2026-115560) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-115560.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-115560.svg)
+
+## CVE-2026-115547
+> An input validation issue in the Okta Access Gateway (OAG) Admin Console allows the processing of specially formatted configuration values. An authenticated administrator can leverage this to execute system commands within the context of the OAG service account.
+
+- [https://github.com/CyberProjects341/enterprise-identity-perimeter-defense-oag-capstone](https://github.com/CyberProjects341/enterprise-identity-perimeter-defense-oag-capstone) : ![starts](https://img.shields.io/github/stars/CyberProjects341/enterprise-identity-perimeter-defense-oag-capstone.svg) ![forks](https://img.shields.io/github/forks/CyberProjects341/enterprise-identity-perimeter-defense-oag-capstone.svg)
 
 ## CVE-2026-115499
 
@@ -102156,6 +102180,8 @@ pThe update addresses the vulnerability by correcting how the Windows TCP/IP sta
 - [https://github.com/FromPartsUnknown/EvilSunCheck](https://github.com/FromPartsUnknown/EvilSunCheck) : ![starts](https://img.shields.io/github/stars/FromPartsUnknown/EvilSunCheck.svg) ![forks](https://img.shields.io/github/forks/FromPartsUnknown/EvilSunCheck.svg)
 
 - [https://github.com/FromPartsUnknown/CoreTrawler](https://github.com/FromPartsUnknown/CoreTrawler) : ![starts](https://img.shields.io/github/stars/FromPartsUnknown/CoreTrawler.svg) ![forks](https://img.shields.io/github/forks/FromPartsUnknown/CoreTrawler.svg)
+
+- [https://github.com/SeanBurford/cve-2020-14871](https://github.com/SeanBurford/cve-2020-14871) : ![starts](https://img.shields.io/github/stars/SeanBurford/cve-2020-14871.svg) ![forks](https://img.shields.io/github/forks/SeanBurford/cve-2020-14871.svg)
 
 ## CVE-2020-14756
  Vulnerability in the Oracle Coherence product of Oracle Fusion Middleware (component: Core Components). Supported versions that are affected are 3.7.1.0, 12.1.3.0.0, 12.2.1.3.0, 12.2.1.4.0 and 14.1.1.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via IIOP, T3 to compromise Oracle Coherence. Successful attacks of this vulnerability can result in takeover of Oracle Coherence. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts). CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).

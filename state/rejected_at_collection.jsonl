@@ -6040,3 +6040,17 @@
 {"cve_id": "CVE-2026-1340", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T01:35:32Z", "url": "https://github.com/googlesky/CVE-2026-134019", "url_ids": ["CVE-2026-134019"]}
 {"cve_id": "CVE-2026-1340", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T01:35:32Z", "url": "https://github.com/googlesky/CVE-2026-134023", "url_ids": ["CVE-2026-134023"]}
 {"cve_id": "CVE-2026-1340", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T01:35:32Z", "url": "https://github.com/googlesky/CVE-2026-134022", "url_ids": ["CVE-2026-134022"]}
+{"cve_id": "CVE-2026-13152", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T07:42:01Z", "url": "https://github.com/MrMusaaa/cve-2026-131524-recon", "url_ids": ["CVE-2026-131524"]}
+{"cve_id": "CVE-2026-13152", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T07:42:01Z", "url": "https://github.com/raikoit/CVE-2026-131524-cisco-asa-check", "url_ids": ["CVE-2026-131524"]}
+{"cve_id": "CVE-2026-13152", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T07:42:01Z", "url": "https://github.com/donxud/Cisco-ASA-FTD-CVE-2026-131524-Defensive-Playbook", "url_ids": ["CVE-2026-131524"]}
+{"cve_id": "CVE-2026-4484", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T07:43:08Z", "url": "https://github.com/Boreas37/CVE-2026-44848-PoC", "url_ids": ["CVE-2026-44848"]}
+{"cve_id": "CVE-2026-4484", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T07:43:08Z", "url": "https://github.com/mnk-works/portainer-cve-2026-44848-checker", "url_ids": ["CVE-2026-44848"]}
+{"cve_id": "CVE-2026-14265", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T07:48:13Z", "url": "https://github.com/googlesky/CVE-2026-142651", "url_ids": ["CVE-2026-142651"]}
+{"cve_id": "CVE-2026-14265", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T07:48:13Z", "url": "https://github.com/googlesky/CVE-2026-142652", "url_ids": ["CVE-2026-142652"]}
+{"cve_id": "CVE-2021-3163", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T07:50:08Z", "url": "https://github.com/Hunt3r0x/CVE-2021-31630-HTB", "url_ids": ["CVE-2021-31630"]}
+{"cve_id": "CVE-2021-3163", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T07:50:08Z", "url": "https://github.com/adibna/cve-2021-31630", "url_ids": ["CVE-2021-31630"]}
+{"cve_id": "CVE-2021-3163", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T07:50:08Z", "url": "https://github.com/junnythemarksman/CVE-2021-31630", "url_ids": ["CVE-2021-31630"]}
+{"cve_id": "CVE-2021-3163", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T07:50:08Z", "url": "https://github.com/FlojBoj/CVE-2021-31630", "url_ids": ["CVE-2021-31630"]}
+{"cve_id": "CVE-2025-1023", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T07:50:09Z", "url": "https://github.com/dptsec/CVE-2025-10230", "url_ids": ["CVE-2025-10230"]}
+{"cve_id": "CVE-2025-1023", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T07:50:09Z", "url": "https://github.com/nehkark/CVE-2025-10230", "url_ids": ["CVE-2025-10230"]}
+{"cve_id": "CVE-2025-1023", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T07:50:09Z", "url": "https://github.com/sweetpotatohack/CVE-2025-10230", "url_ids": ["CVE-2025-10230"]}
