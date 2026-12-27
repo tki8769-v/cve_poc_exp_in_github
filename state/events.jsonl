@@ -18687,3 +18687,14 @@
 {"cve_id": "CVE-2026-151982", "ts": "2026-12-27T01:08:10Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-75075", "ts": "2026-12-27T01:09:05Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-99489", "ts": "2026-12-27T01:22:03Z", "type": "new_poc", "url": "https://github.com/AwesomeHyper/CVE-2026-99489"}
+{"cve_id": "CVE-2026-10728", "ts": "2026-12-27T01:23:46Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135065", "ts": "2026-12-27T01:25:03Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135108", "ts": "2026-12-27T01:25:05Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-137038", "ts": "2026-12-27T01:25:19Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-151982", "ts": "2026-12-27T01:29:35Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-75075", "ts": "2026-12-27T01:30:34Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2023-6931", "ts": "2026-12-27T01:33:19Z", "type": "new_poc", "url": "https://github.com/R0rt1z2/CVE-2023-6931"}
+{"cve_id": "CVE-2026-99491", "ts": "2026-12-27T01:33:37Z", "type": "new_poc", "url": "https://github.com/MaheshSharan/Vivo-T3Ultra-CVE-2026-99491"}
+{"cve_id": "CVE-2026-99491", "ts": "2026-12-27T01:33:37Z", "type": "new_poc", "url": "https://github.com/imeiplus/s948_poc_draft-2026-99491"}
+{"cve_id": "CVE-2016-6914", "ts": "2026-12-27T01:40:31Z", "type": "new_poc", "url": "https://github.com/Root200X/CVE-2016-6914-UniFiVideo-LPE"}
+{"cve_id": "CVE-2025-61884", "ts": "2026-12-27T01:41:31Z", "type": "new_poc", "url": "https://github.com/siddu7575/CVE-2025-61882-CVE-2025-61884"}

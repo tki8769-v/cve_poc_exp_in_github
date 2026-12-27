@@ -1,7 +1,28 @@
 # Update 2026-12-27
+## CVE-2016-6914
+
+- [https://github.com/Root200X/CVE-2016-6914-UniFiVideo-LPE](https://github.com/Root200X/CVE-2016-6914-UniFiVideo-LPE) : ![starts](https://img.shields.io/github/stars/Root200X/CVE-2016-6914-UniFiVideo-LPE.svg) ![forks](https://img.shields.io/github/forks/Root200X/CVE-2016-6914-UniFiVideo-LPE.svg)
+
+## CVE-2023-6931
+> A heap out-of-bounds write vulnerability in the Linux kernel&#x27;s Performance Events system component can be exploited to achieve local privilege escalation.
+
+
+
+A perf_event&#x27;s read_size can overflow, leading to an heap out-of-bounds increment or write in perf_read_group().
+
+
+
+We recommend upgrading past commit 382c27f4ed28f803b1f1473ac2d8db0afc795a1b.
+
+- [https://github.com/R0rt1z2/CVE-2023-6931](https://github.com/R0rt1z2/CVE-2023-6931) : ![starts](https://img.shields.io/github/stars/R0rt1z2/CVE-2023-6931.svg) ![forks](https://img.shields.io/github/forks/R0rt1z2/CVE-2023-6931.svg)
+
 ## CVE-2025-31207
 
 - [https://github.com/jsjsjwieje658-spec/AppEnumGuard](https://github.com/jsjsjwieje658-spec/AppEnumGuard) : ![starts](https://img.shields.io/github/stars/jsjsjwieje658-spec/AppEnumGuard.svg) ![forks](https://img.shields.io/github/forks/jsjsjwieje658-spec/AppEnumGuard.svg)
+
+## CVE-2025-61884
+
+- [https://github.com/siddu7575/CVE-2025-61882-CVE-2025-61884](https://github.com/siddu7575/CVE-2025-61882-CVE-2025-61884) : ![starts](https://img.shields.io/github/stars/siddu7575/CVE-2025-61882-CVE-2025-61884.svg) ![forks](https://img.shields.io/github/forks/siddu7575/CVE-2025-61882-CVE-2025-61884.svg)
 
 ## CVE-2026-142748
 
@@ -60,3 +81,18 @@ This pointer management is fragile.  When the representative device
 i
 
 - [https://github.com/AwesomeHyper/CVE-2026-99489](https://github.com/AwesomeHyper/CVE-2026-99489) : ![starts](https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-99489.svg) ![forks](https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-99489.svg)
+
+## CVE-2026-99491
+> In the Linux kernel, the following vulnerability has been resolved:
+
+HID: wacom: Fix Use-After-Free in wacom_intuos_pad
+
+wacom_intuos_pad() accesses wacom-&gt;shared-&gt;touch_input locklessly
+inside the interrupt handler context.  If the Touch sibling device
+is disconnected, wacom_remove_shared_data() clears &#x27;touch_input&#x27;
+outside any lock, creating a Time-of-Check to Time-of-Use (TOCTOU)
+race condition where a preempted reader in interrupt context
+dereferences the freed pointer, leading to a Use-Afte
+
+- [https://github.com/MaheshSharan/Vivo-T3Ultra-CVE-2026-99491](https://github.com/MaheshSharan/Vivo-T3Ultra-CVE-2026-99491) : ![starts](https://img.shields.io/github/stars/MaheshSharan/Vivo-T3Ultra-CVE-2026-99491.svg) ![forks](https://img.shields.io/github/forks/MaheshSharan/Vivo-T3Ultra-CVE-2026-99491.svg)
+- [https://github.com/imeiplus/s948_poc_draft-2026-99491](https://github.com/imeiplus/s948_poc_draft-2026-99491) : ![starts](https://img.shields.io/github/stars/imeiplus/s948_poc_draft-2026-99491.svg) ![forks](https://img.shields.io/github/forks/imeiplus/s948_poc_draft-2026-99491.svg)

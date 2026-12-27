@@ -12334,6 +12334,10 @@ dereferences the freed pointer, leading to a Use-Afte
 
 - [https://github.com/R0rt1z2/CVE-2026-99491](https://github.com/R0rt1z2/CVE-2026-99491) : ![starts](https://img.shields.io/github/stars/R0rt1z2/CVE-2026-99491.svg) ![forks](https://img.shields.io/github/forks/R0rt1z2/CVE-2026-99491.svg)
 
+- [https://github.com/MaheshSharan/Vivo-T3Ultra-CVE-2026-99491](https://github.com/MaheshSharan/Vivo-T3Ultra-CVE-2026-99491) : ![starts](https://img.shields.io/github/stars/MaheshSharan/Vivo-T3Ultra-CVE-2026-99491.svg) ![forks](https://img.shields.io/github/forks/MaheshSharan/Vivo-T3Ultra-CVE-2026-99491.svg)
+
+- [https://github.com/imeiplus/s948_poc_draft-2026-99491](https://github.com/imeiplus/s948_poc_draft-2026-99491) : ![starts](https://img.shields.io/github/stars/imeiplus/s948_poc_draft-2026-99491.svg) ![forks](https://img.shields.io/github/forks/imeiplus/s948_poc_draft-2026-99491.svg)
+
 ## CVE-2026-99490
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -36199,6 +36203,7 @@ This issue affects N-central: through 2026.1.
 - [https://github.com/HORKimhab/CVE-2026-18431](https://github.com/HORKimhab/CVE-2026-18431) : ![starts](https://img.shields.io/github/stars/HORKimhab/CVE-2026-18431.svg) ![forks](https://img.shields.io/github/forks/HORKimhab/CVE-2026-18431.svg)
 
 ## CVE-2026-18407
+> node-wkhtmltopdf versions 0.3.0 through 0.4.0 derive command-line option names from arbitrary options-object keys and, on macOS and Linux, join the resulting arguments into a command interpreted by a shell. An attacker who can cause a consuming application to pass an attacker-controlled options object can use shell metacharacters in an option name to execute commands with the Node.js process privileges.
 
 - [https://github.com/hashgraph-online/wkhtmltopdf-18407-command-injection](https://github.com/hashgraph-online/wkhtmltopdf-18407-command-injection) : ![starts](https://img.shields.io/github/stars/hashgraph-online/wkhtmltopdf-18407-command-injection.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/wkhtmltopdf-18407-command-injection.svg)
 
