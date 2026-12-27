@@ -6061,3 +6061,5 @@
 {"cve_id": "CVE-2026-1052", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T18:43:07Z", "url": "https://github.com/01xJB/CVE-2026-10520-POC", "url_ids": ["CVE-2026-10520"]}
 {"cve_id": "CVE-2026-1052", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T18:43:07Z", "url": "https://github.com/HORKimhab/CVE-2026-10520-10523", "url_ids": ["CVE-2026-10520"]}
 {"cve_id": "CVE-2026-1052", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T18:43:07Z", "url": "https://github.com/abraxas/cve-2026-105221-gist-tls", "url_ids": ["CVE-2026-105221"]}
+{"cve_id": "CVE-2026-13017", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T21:37:41Z", "url": "https://github.com/googlesky/CVE-2026-130178", "url_ids": ["CVE-2026-130178"]}
+{"cve_id": "CVE-2026-13017", "reason": "prefix_conflict_evidenced", "ts": "2026-12-27T21:37:41Z", "url": "https://github.com/googlesky/CVE-2026-130176", "url_ids": ["CVE-2026-130176"]}

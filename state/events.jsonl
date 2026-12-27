@@ -18765,3 +18765,14 @@
 {"cve_id": "CVE-2011-2523", "ts": "2026-12-27T18:37:56Z", "type": "new_poc", "url": "https://github.com/abdallahallham1/2.-metasploitable-vsftpd-234-lab"}
 {"cve_id": "CVE-2026-114015", "ts": "2026-12-27T18:39:05Z", "type": "new_poc", "url": "https://github.com/HuJK/BoringSuccessVPN"}
 {"cve_id": "CVE-2026-21876", "ts": "2026-12-27T18:44:26Z", "type": "new_poc", "url": "https://github.com/renadg0/CVE-2026-21876"}
+{"cve_id": "CVE-2026-63176", "ts": "2026-12-27T21:28:02Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-63176", "ts": "2026-12-27T21:30:13Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-63176", "ts": "2026-12-27T21:33:41Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-145683", "ts": "2026-12-27T21:34:40Z", "type": "new_poc", "url": "https://github.com/Dannners/CVE-2026-145683_POC"}
+{"cve_id": "CVE-2021-41773", "ts": "2026-12-27T21:34:40Z", "type": "new_poc", "url": "https://github.com/Fadiminuru05/apache-cve-2021-41773-lab"}
+{"cve_id": "CVE-2023-33107", "ts": "2026-12-27T21:34:41Z", "type": "new_poc", "url": "https://github.com/MocaRanOfficial/cve-2023-33107-4.19-research-preview"}
+{"cve_id": "CVE-2026-99235", "ts": "2026-12-27T21:34:42Z", "type": "new_poc", "url": "https://github.com/jejhssy/redmi15-creek-515-root"}
+{"cve_id": "CVE-2019-2215", "ts": "2026-12-27T21:34:43Z", "type": "new_poc", "url": "https://github.com/marinkovicPavle/w204-ch007-root"}
+{"cve_id": "CVE-2019-11687", "ts": "2026-12-27T21:34:43Z", "type": "new_poc", "url": "https://github.com/Daividdi/dicom-security-anonymizer"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-27T21:34:43Z", "type": "new_poc", "url": "https://github.com/llllllllqpwo/quest2-v66-ghostlock"}
+{"cve_id": "CVE-2026-99491", "ts": "2026-12-27T21:35:00Z", "type": "new_poc", "url": "https://github.com/SuTeCH007/DirtyVivo"}

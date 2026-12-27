@@ -945,6 +945,10 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 
 - [https://github.com/Fland0ru/CVE-2026-145693-Exploit](https://github.com/Fland0ru/CVE-2026-145693-Exploit) : ![starts](https://img.shields.io/github/stars/Fland0ru/CVE-2026-145693-Exploit.svg) ![forks](https://img.shields.io/github/forks/Fland0ru/CVE-2026-145693-Exploit.svg)
 
+## CVE-2026-145683
+
+- [https://github.com/Dannners/CVE-2026-145683_POC](https://github.com/Dannners/CVE-2026-145683_POC) : ![starts](https://img.shields.io/github/stars/Dannners/CVE-2026-145683_POC.svg) ![forks](https://img.shields.io/github/forks/Dannners/CVE-2026-145683_POC.svg)
+
 ## CVE-2026-145672
 > BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file read vulnerability on Enterprise-licensed proxies, where callback parameters such as gcs_path_service_account in requests to LLM routes control a local file path that the proxy reads and sends to an attacker-chosen URL. Remote attackers can exfiltrate /proc/self/environ to obtain LITELLM_MASTER_KEY and provider API keys, gaining full admin access to the pro
 
@@ -12409,6 +12413,8 @@ dereferences the freed pointer, leading to a Use-Afte
 
 - [https://github.com/imeiplus/s948_poc_draft-2026-99491](https://github.com/imeiplus/s948_poc_draft-2026-99491) : ![starts](https://img.shields.io/github/stars/imeiplus/s948_poc_draft-2026-99491.svg) ![forks](https://img.shields.io/github/forks/imeiplus/s948_poc_draft-2026-99491.svg)
 
+- [https://github.com/SuTeCH007/DirtyVivo](https://github.com/SuTeCH007/DirtyVivo) : ![starts](https://img.shields.io/github/stars/SuTeCH007/DirtyVivo.svg) ![forks](https://img.shields.io/github/forks/SuTeCH007/DirtyVivo.svg)
+
 ## CVE-2026-99490
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -12654,6 +12660,8 @@ hist_data is not the histogram it creates. It is one that was al
 - [https://github.com/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra](https://github.com/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra) : ![starts](https://img.shields.io/github/stars/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra.svg) ![forks](https://img.shields.io/github/forks/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra.svg)
 
 - [https://github.com/xiaohainb666/railgun-app](https://github.com/xiaohainb666/railgun-app) : ![starts](https://img.shields.io/github/stars/xiaohainb666/railgun-app.svg) ![forks](https://img.shields.io/github/forks/xiaohainb666/railgun-app.svg)
+
+- [https://github.com/jejhssy/redmi15-creek-515-root](https://github.com/jejhssy/redmi15-creek-515-root) : ![starts](https://img.shields.io/github/stars/jejhssy/redmi15-creek-515-root.svg) ![forks](https://img.shields.io/github/forks/jejhssy/redmi15-creek-515-root.svg)
 
 ## CVE-2026-99233
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -26386,6 +26394,8 @@ remove_waiter() to cure those problems.
 - [https://github.com/zz1231me/ghostlock-a54x-a55x-CVE-2026-43499](https://github.com/zz1231me/ghostlock-a54x-a55x-CVE-2026-43499) : ![starts](https://img.shields.io/github/stars/zz1231me/ghostlock-a54x-a55x-CVE-2026-43499.svg) ![forks](https://img.shields.io/github/forks/zz1231me/ghostlock-a54x-a55x-CVE-2026-43499.svg)
 
 - [https://github.com/sosukigara/oppo-a5-root](https://github.com/sosukigara/oppo-a5-root) : ![starts](https://img.shields.io/github/stars/sosukigara/oppo-a5-root.svg) ![forks](https://img.shields.io/github/forks/sosukigara/oppo-a5-root.svg)
+
+- [https://github.com/llllllllqpwo/quest2-v66-ghostlock](https://github.com/llllllllqpwo/quest2-v66-ghostlock) : ![starts](https://img.shields.io/github/stars/llllllllqpwo/quest2-v66-ghostlock.svg) ![forks](https://img.shields.io/github/forks/llllllllqpwo/quest2-v66-ghostlock.svg)
 
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:
@@ -75874,6 +75884,8 @@ To prevent these attacks, users are recommended to upgrade to version 5.1.1 or a
 
 - [https://github.com/Angelkawaii2/byd-dilink3-root](https://github.com/Angelkawaii2/byd-dilink3-root) : ![starts](https://img.shields.io/github/stars/Angelkawaii2/byd-dilink3-root.svg) ![forks](https://img.shields.io/github/forks/Angelkawaii2/byd-dilink3-root.svg)
 
+- [https://github.com/MocaRanOfficial/cve-2023-33107-4.19-research-preview](https://github.com/MocaRanOfficial/cve-2023-33107-4.19-research-preview) : ![starts](https://img.shields.io/github/stars/MocaRanOfficial/cve-2023-33107-4.19-research-preview.svg) ![forks](https://img.shields.io/github/forks/MocaRanOfficial/cve-2023-33107-4.19-research-preview.svg)
+
 ## CVE-2023-33105
  Transient DOS in WLAN Host and Firmware when large number of open authentication frames are sent with an invalid transaction sequence number.
 
@@ -93378,6 +93390,8 @@ Discovered by Eugene Lim of GovTech Singapore.
 
 - [https://github.com/Sadia-tahir2309/nuclei-cve-2021-41773](https://github.com/Sadia-tahir2309/nuclei-cve-2021-41773) : ![starts](https://img.shields.io/github/stars/Sadia-tahir2309/nuclei-cve-2021-41773.svg) ![forks](https://img.shields.io/github/forks/Sadia-tahir2309/nuclei-cve-2021-41773.svg)
 
+- [https://github.com/Fadiminuru05/apache-cve-2021-41773-lab](https://github.com/Fadiminuru05/apache-cve-2021-41773-lab) : ![starts](https://img.shields.io/github/stars/Fadiminuru05/apache-cve-2021-41773-lab.svg) ![forks](https://img.shields.io/github/forks/Fadiminuru05/apache-cve-2021-41773-lab.svg)
+
 ## CVE-2021-41753
  A denial-of-service attack in WPA2, and WPA3-SAE authentication methods in D-Link DIR-X1560, v1.04B04, and DIR-X6060, v1.11B04 allows a remote unauthenticated attacker to disconnect a wireless client via sending specific spoofed SAE authentication frames.
 
@@ -109130,6 +109144,8 @@ use after free.
 
 - [https://github.com/kosmokato/bad-dicom](https://github.com/kosmokato/bad-dicom) : ![starts](https://img.shields.io/github/stars/kosmokato/bad-dicom.svg) ![forks](https://img.shields.io/github/forks/kosmokato/bad-dicom.svg)
 
+- [https://github.com/Daividdi/dicom-security-anonymizer](https://github.com/Daividdi/dicom-security-anonymizer) : ![starts](https://img.shields.io/github/stars/Daividdi/dicom-security-anonymizer.svg) ![forks](https://img.shields.io/github/forks/Daividdi/dicom-security-anonymizer.svg)
+
 ## CVE-2019-11581
  There was a server-side template injection vulnerability in Jira Server and Data Center, in the ContactAdministrators and the SendBulkMail actions. An attacker is able to remotely execute code on systems that run a vulnerable version of Jira Server or Data Center. All versions of Jira Server and Data Center from 4.4.0 before 7.6.14, from 7.7.0 before 7.13.5, from 8.0.0 before 8.0.3, from 8.1.0 before 8.1.2, and from 8.2.0 before 8.2.3 are affected by this vulnerability.
 
@@ -111378,6 +111394,8 @@ use after free.
 - [https://github.com/cnwc/lg-g6-h870s-temp-root](https://github.com/cnwc/lg-g6-h870s-temp-root) : ![starts](https://img.shields.io/github/stars/cnwc/lg-g6-h870s-temp-root.svg) ![forks](https://img.shields.io/github/forks/cnwc/lg-g6-h870s-temp-root.svg)
 
 - [https://github.com/lyzyyds66/mi-max2-cve-2019-2215](https://github.com/lyzyyds66/mi-max2-cve-2019-2215) : ![starts](https://img.shields.io/github/stars/lyzyyds66/mi-max2-cve-2019-2215.svg) ![forks](https://img.shields.io/github/forks/lyzyyds66/mi-max2-cve-2019-2215.svg)
+
+- [https://github.com/marinkovicPavle/w204-ch007-root](https://github.com/marinkovicPavle/w204-ch007-root) : ![starts](https://img.shields.io/github/stars/marinkovicPavle/w204-ch007-root.svg) ![forks](https://img.shields.io/github/forks/marinkovicPavle/w204-ch007-root.svg)
 
 ## CVE-2019-2205
  In ProxyResolverV8::SetPacScript of proxy_resolver_v8.cc, there is a possible memory corruption due to a use after free. This could lead to remote code execution with no additional execution privileges needed. User interaction is not needed for exploitation.Product: AndroidVersions: Android-8.0 Android-8.1 Android-9 Android-10Android ID: A-139806216
