@@ -18734,3 +18734,11 @@
 {"cve_id": "CVE-2026-151982", "ts": "2026-12-27T16:32:01Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-72706", "ts": "2026-12-27T16:47:00Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-75075", "ts": "2026-12-27T16:47:17Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-10728", "ts": "2026-12-27T17:06:13Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-108170", "ts": "2026-12-27T17:06:21Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135065", "ts": "2026-12-27T17:22:22Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135108", "ts": "2026-12-27T17:22:24Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-137038", "ts": "2026-12-27T17:23:19Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-151982", "ts": "2026-12-27T17:34:07Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-72706", "ts": "2026-12-27T17:55:37Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-75075", "ts": "2026-12-27T17:56:26Z", "type": "cve_rejected"}
