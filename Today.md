@@ -44,3 +44,19 @@ that PID. pid_task(timer-&gt;it.cpu.pid, PIDTYPE_PID) then returns NULL,
 but the node is still queued on tsk, which
 
 - [https://github.com/cookedkids/honor-temp-root](https://github.com/cookedkids/honor-temp-root) : ![starts](https://img.shields.io/github/stars/cookedkids/honor-temp-root.svg) ![forks](https://img.shields.io/github/forks/cookedkids/honor-temp-root.svg)
+
+## CVE-2026-99489
+> In the Linux kernel, the following vulnerability has been resolved:
+
+HID: wacom: Redesign shared sibling data lifecycle
+
+The Wacom driver coordinates state between sibling interfaces of
+the same physical device using a shared structure &#x27;wacom_shared&#x27;
+inside &#x27;wacom_hdev_data&#x27;.  The driver kept a volatile representative
+pointer &#x27;data-&gt;dev&#x27; pointing to a sibling &#x27;hid_device&#x27; for physical
+path comparisons during sibling matching.
+
+This pointer management is fragile.  When the representative device
+i
+
+- [https://github.com/AwesomeHyper/CVE-2026-99489](https://github.com/AwesomeHyper/CVE-2026-99489) : ![starts](https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-99489.svg) ![forks](https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-99489.svg)

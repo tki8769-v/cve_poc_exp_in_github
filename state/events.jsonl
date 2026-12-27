@@ -18681,3 +18681,9 @@
 {"cve_id": "CVE-2026-15409", "ts": "2026-12-27T00:51:48Z", "type": "new_poc", "url": "https://github.com/Keller-EC/SMA-15409"}
 {"cve_id": "CVE-2026-97555", "ts": "2026-12-27T00:53:54Z", "type": "new_poc", "url": "https://github.com/CrackerCat/CVE-2026-97555"}
 {"cve_id": "CVE-2026-98260", "ts": "2026-12-27T00:58:03Z", "type": "new_poc", "url": "https://github.com/cookedkids/honor-temp-root"}
+{"cve_id": "CVE-2026-10728", "ts": "2026-12-27T01:02:52Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135065", "ts": "2026-12-27T01:04:02Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-135108", "ts": "2026-12-27T01:04:04Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-151982", "ts": "2026-12-27T01:08:10Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-75075", "ts": "2026-12-27T01:09:05Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-99489", "ts": "2026-12-27T01:22:03Z", "type": "new_poc", "url": "https://github.com/AwesomeHyper/CVE-2026-99489"}

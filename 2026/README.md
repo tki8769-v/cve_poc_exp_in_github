@@ -301,6 +301,7 @@
 - [https://github.com/begzaad/CVE-2026-152920-poc](https://github.com/begzaad/CVE-2026-152920-poc) : ![starts](https://img.shields.io/github/stars/begzaad/CVE-2026-152920-poc.svg) ![forks](https://img.shields.io/github/forks/begzaad/CVE-2026-152920-poc.svg)
 
 ## CVE-2026-152809
+> Neovim 0.10.0 before 0.13.0 contains a stack-based buffer overflow in the TUI client that allows a malicious server to overwrite the client stack by sending oversized grid_line cell text. Attackers controlling a server attached via --remote-ui, :connect or remote ssh can send one redraw notification so print_cell_at_pos() overflows a 32-byte buffer, overwriting the saved return address and crashing the client.
 
 - [https://github.com/D7EAD/CVE-2026-152809](https://github.com/D7EAD/CVE-2026-152809) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-152809.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-152809.svg)
 
@@ -2220,6 +2221,15 @@ Header field.
 - [https://github.com/googlesky/CVE-2026-138092](https://github.com/googlesky/CVE-2026-138092) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-138092.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-138092.svg)
 
 ## CVE-2026-138046
+> Authentication bypass using an alternate path or channel vulnerability in Apache Tomcat processing requests with a trailing slash on WebDAV PUT/DELETE/PROPPATCH bypasses exact-path and extension constraints.
+
+
+
+This issue affects Apache Tomcat: from 11.0.1 through 11.0.29, from 10.1.32 through 10.1.62, from 9.0.97 through 9.0.124.
+
+
+
+Users are recommended to upgrade to version 11.0.30, 10.1.63, 9.0.125, which fix the issue.
 
 - [https://github.com/Xeyalm/CVE-2026-138046](https://github.com/Xeyalm/CVE-2026-138046) : ![starts](https://img.shields.io/github/stars/Xeyalm/CVE-2026-138046.svg) ![forks](https://img.shields.io/github/forks/Xeyalm/CVE-2026-138046.svg)
 
@@ -12373,6 +12383,8 @@ This pointer management is fragile.  When the representative device
 i
 
 - [https://github.com/Aoki-Shinshi/CVE-2026-99489](https://github.com/Aoki-Shinshi/CVE-2026-99489) : ![starts](https://img.shields.io/github/stars/Aoki-Shinshi/CVE-2026-99489.svg) ![forks](https://img.shields.io/github/forks/Aoki-Shinshi/CVE-2026-99489.svg)
+
+- [https://github.com/AwesomeHyper/CVE-2026-99489](https://github.com/AwesomeHyper/CVE-2026-99489) : ![starts](https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-99489.svg) ![forks](https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-99489.svg)
 
 ## CVE-2026-99477
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -36191,6 +36203,7 @@ This issue affects N-central: through 2026.1.
 - [https://github.com/hashgraph-online/wkhtmltopdf-18407-command-injection](https://github.com/hashgraph-online/wkhtmltopdf-18407-command-injection) : ![starts](https://img.shields.io/github/stars/hashgraph-online/wkhtmltopdf-18407-command-injection.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/wkhtmltopdf-18407-command-injection.svg)
 
 ## CVE-2026-18389
+> A flaw was found in the Red Hat Dependency Analytics VS Code extension. The extension processes tool executable paths from project-specific settings without proper validation. A remote attacker could exploit this by creating a malicious project with specially crafted settings. When a developer opens such a project and views a dependency manifest file, the extension can execute arbitrary code with the developer&#x27;s full user privileges. This could lead to significant security breaches, including th
 
 - [https://github.com/aastikgakhar/CVE-2026-18389](https://github.com/aastikgakhar/CVE-2026-18389) : ![starts](https://img.shields.io/github/stars/aastikgakhar/CVE-2026-18389.svg) ![forks](https://img.shields.io/github/forks/aastikgakhar/CVE-2026-18389.svg)
 
