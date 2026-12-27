@@ -36396,6 +36396,7 @@ The practical impact on Red Hat products is limited by several factors: checkpoi
 - [https://github.com/Oscar-Collado/langflow-CVE-2026-17633-PoC](https://github.com/Oscar-Collado/langflow-CVE-2026-17633-PoC) : ![starts](https://img.shields.io/github/stars/Oscar-Collado/langflow-CVE-2026-17633-PoC.svg) ![forks](https://img.shields.io/github/forks/Oscar-Collado/langflow-CVE-2026-17633-PoC.svg)
 
 ## CVE-2026-17588
+> A use-after-free vulnerability was found in QEMU&#x27;s xHCI USB controller emulation. The timer callback functions process USB events without engaging the device&#x27;s memory reentrancy guard, allowing a malicious guest to trigger DMA reentrancy by pointing the event ring at the xHCI doorbell MMIO region.
 
 - [https://github.com/abraxas/qemu-xhci-complete-uaf](https://github.com/abraxas/qemu-xhci-complete-uaf) : ![starts](https://img.shields.io/github/stars/abraxas/qemu-xhci-complete-uaf.svg) ![forks](https://img.shields.io/github/forks/abraxas/qemu-xhci-complete-uaf.svg)
 

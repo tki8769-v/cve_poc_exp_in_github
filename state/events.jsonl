@@ -18776,3 +18776,5 @@
 {"cve_id": "CVE-2019-11687", "ts": "2026-12-27T21:34:43Z", "type": "new_poc", "url": "https://github.com/Daividdi/dicom-security-anonymizer"}
 {"cve_id": "CVE-2026-43499", "ts": "2026-12-27T21:34:43Z", "type": "new_poc", "url": "https://github.com/llllllllqpwo/quest2-v66-ghostlock"}
 {"cve_id": "CVE-2026-99491", "ts": "2026-12-27T21:35:00Z", "type": "new_poc", "url": "https://github.com/SuTeCH007/DirtyVivo"}
+{"cve_id": "CVE-2026-63176", "ts": "2026-12-27T21:48:32Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-63176", "ts": "2026-12-27T21:53:04Z", "type": "cve_rejected"}
