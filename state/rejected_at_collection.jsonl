@@ -6224,3 +6224,7 @@
 {"cve_id": "CVE-2026-1357", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T08:21:37Z", "url": "https://github.com/googlesky/CVE-2026-135706", "url_ids": ["CVE-2026-135706"]}
 {"cve_id": "CVE-2026-1357", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T08:21:37Z", "url": "https://github.com/googlesky/CVE-2026-135734", "url_ids": ["CVE-2026-135734"]}
 {"cve_id": "CVE-2026-2576", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T08:22:36Z", "url": "https://github.com/ashrafzaryouh/CVE-2026-25769", "url_ids": ["CVE-2026-25769"]}
+{"cve_id": "CVE-2026-1492", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T08:45:45Z", "url": "https://github.com/googlesky/CVE-2026-149213", "url_ids": ["CVE-2026-149213"]}
+{"cve_id": "CVE-2026-1492", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T08:45:45Z", "url": "https://github.com/dark-argus/CVE-2026-149254", "url_ids": ["CVE-2026-149254"]}
+{"cve_id": "CVE-2026-1492", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T08:45:45Z", "url": "https://github.com/hashgraph-online/cve-2026-149213-webmin-extauth-bypass", "url_ids": ["CVE-2026-149213"]}
+{"cve_id": "CVE-2026-1492", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T08:45:45Z", "url": "https://github.com/Hybirdss/CVE-2026-149213-webmin-miniserv-extauth", "url_ids": ["CVE-2026-149213"]}

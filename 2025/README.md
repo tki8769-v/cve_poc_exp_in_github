@@ -14924,6 +14924,8 @@ Note that none of these vulnerabilities significantly affect the installation of
 
 - [https://github.com/Rohitberiwala/PyPath-Escape-CVE-2025-4517-Exploit-Research](https://github.com/Rohitberiwala/PyPath-Escape-CVE-2025-4517-Exploit-Research) : ![starts](https://img.shields.io/github/stars/Rohitberiwala/PyPath-Escape-CVE-2025-4517-Exploit-Research.svg) ![forks](https://img.shields.io/github/forks/Rohitberiwala/PyPath-Escape-CVE-2025-4517-Exploit-Research.svg)
 
+- [https://github.com/Bl4ckD34thz/CVE-2025-4517-poc](https://github.com/Bl4ckD34thz/CVE-2025-4517-poc) : ![starts](https://img.shields.io/github/stars/Bl4ckD34thz/CVE-2025-4517-poc.svg) ![forks](https://img.shields.io/github/forks/Bl4ckD34thz/CVE-2025-4517-poc.svg)
+
 ## CVE-2025-4481
  A vulnerability was found in SourceCodester Apartment Visitor Management System 1.0. It has been rated as critical. This issue affects some unknown processing of the file /search-result.php. The manipulation of the argument searchdata leads to sql injection. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used.
 

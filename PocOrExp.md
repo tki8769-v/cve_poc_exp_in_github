@@ -341,6 +341,7 @@
 - [https://github.com/D7EAD/CVE-2026-154253](https://github.com/D7EAD/CVE-2026-154253) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-154253.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-154253.svg)
 
 ## CVE-2026-154161
+> Valve Source SDK 2013 before commit f7095e3 contains an incorrect authorization vulnerability in the CC_Ent_Create handler that lets unprivileged players apply arbitrary keyvalues to spawned entities. On servers with sv_cheats 1, attackers can create a logic_auto entity whose OnMapSpawn output runs VScript to spawn point_servercommand, set rcon_password, and take over the server console.
 
 - [https://github.com/googlesky/CVE-2026-154161](https://github.com/googlesky/CVE-2026-154161) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-154161.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-154161.svg)
 
@@ -998,6 +999,7 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 - [https://github.com/Fland0ru/CVE-2026-145693-Exploit](https://github.com/Fland0ru/CVE-2026-145693-Exploit) : ![starts](https://img.shields.io/github/stars/Fland0ru/CVE-2026-145693-Exploit.svg) ![forks](https://img.shields.io/github/forks/Fland0ru/CVE-2026-145693-Exploit.svg)
 
 ## CVE-2026-145683
+> In transaction and statement pooling mode, PgBouncer before 1.26.2 can release a server connection back to the pool while its client is still forwarding a packet to it. The rest of that packet is then sent to whichever server connection next reuses the same slot, including one in another pool authenticated as a different user. An authenticated client can use this to execute SQL as another user, in another database.
 
 - [https://github.com/Dannners/CVE-2026-145683_POC](https://github.com/Dannners/CVE-2026-145683_POC) : ![starts](https://img.shields.io/github/stars/Dannners/CVE-2026-145683_POC.svg) ![forks](https://img.shields.io/github/forks/Dannners/CVE-2026-145683_POC.svg)
 
@@ -26485,6 +26487,8 @@ remove_waiter() to cure those problems.
 - [https://github.com/llllllllqpwo/quest2-v66-ghostlock](https://github.com/llllllllqpwo/quest2-v66-ghostlock) : ![starts](https://img.shields.io/github/stars/llllllllqpwo/quest2-v66-ghostlock.svg) ![forks](https://img.shields.io/github/forks/llllllllqpwo/quest2-v66-ghostlock.svg)
 
 - [https://github.com/ussct/reno8-gl603](https://github.com/ussct/reno8-gl603) : ![starts](https://img.shields.io/github/stars/ussct/reno8-gl603.svg) ![forks](https://img.shields.io/github/forks/ussct/reno8-gl603.svg)
+
+- [https://github.com/sofa7320/CVE-2026-43499-for-nova6](https://github.com/sofa7320/CVE-2026-43499-for-nova6) : ![starts](https://img.shields.io/github/stars/sofa7320/CVE-2026-43499-for-nova6.svg) ![forks](https://img.shields.io/github/forks/sofa7320/CVE-2026-43499-for-nova6.svg)
 
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:
@@ -56353,6 +56357,8 @@ Note that none of these vulnerabilities significantly affect the installation of
 - [https://github.com/kerburenthusiasm/CVE-2025-4517-PoC](https://github.com/kerburenthusiasm/CVE-2025-4517-PoC) : ![starts](https://img.shields.io/github/stars/kerburenthusiasm/CVE-2025-4517-PoC.svg) ![forks](https://img.shields.io/github/forks/kerburenthusiasm/CVE-2025-4517-PoC.svg)
 
 - [https://github.com/Rohitberiwala/PyPath-Escape-CVE-2025-4517-Exploit-Research](https://github.com/Rohitberiwala/PyPath-Escape-CVE-2025-4517-Exploit-Research) : ![starts](https://img.shields.io/github/stars/Rohitberiwala/PyPath-Escape-CVE-2025-4517-Exploit-Research.svg) ![forks](https://img.shields.io/github/forks/Rohitberiwala/PyPath-Escape-CVE-2025-4517-Exploit-Research.svg)
+
+- [https://github.com/Bl4ckD34thz/CVE-2025-4517-poc](https://github.com/Bl4ckD34thz/CVE-2025-4517-poc) : ![starts](https://img.shields.io/github/stars/Bl4ckD34thz/CVE-2025-4517-poc.svg) ![forks](https://img.shields.io/github/forks/Bl4ckD34thz/CVE-2025-4517-poc.svg)
 
 ## CVE-2025-4481
  A vulnerability was found in SourceCodester Apartment Visitor Management System 1.0. It has been rated as critical. This issue affects some unknown processing of the file /search-result.php. The manipulation of the argument searchdata leads to sql injection. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used.
