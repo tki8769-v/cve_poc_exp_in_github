@@ -4638,6 +4638,10 @@ Adopt appropriate SMB Server hardening measures.
 
 - [https://github.com/chadzaid/CVE-2025-55182-PoC](https://github.com/chadzaid/CVE-2025-55182-PoC) : ![starts](https://img.shields.io/github/stars/chadzaid/CVE-2025-55182-PoC.svg) ![forks](https://img.shields.io/github/forks/chadzaid/CVE-2025-55182-PoC.svg)
 
+- [https://github.com/Yordanosmelaku/react2shell-detector](https://github.com/Yordanosmelaku/react2shell-detector) : ![starts](https://img.shields.io/github/stars/Yordanosmelaku/react2shell-detector.svg) ![forks](https://img.shields.io/github/forks/Yordanosmelaku/react2shell-detector.svg)
+
+- [https://github.com/securityhamzariaz/React2Shell-CVE-2025-55182](https://github.com/securityhamzariaz/React2Shell-CVE-2025-55182) : ![starts](https://img.shields.io/github/stars/securityhamzariaz/React2Shell-CVE-2025-55182.svg) ![forks](https://img.shields.io/github/forks/securityhamzariaz/React2Shell-CVE-2025-55182.svg)
+
 ## CVE-2025-55177
  Incomplete authorization of linked device synchronization messages in WhatsApp for iOS prior to v2.25.21.73, WhatsApp Business for iOS v2.25.21.78, and WhatsApp for Mac v2.25.21.78 could have allowed an unrelated user to trigger processing of content from an arbitrary URL on a target’s device. We assess that this vulnerability, in combination with an OS-level vulnerability on Apple platforms (CVE-2025-43300), may have been exploited in a sophisticated attack against specific targeted users.
 
@@ -8139,6 +8143,10 @@ be in the smb2_sess_setup function which makes use of sess-user.
 
 - [https://github.com/salimelh94/Web-Penetration-Test](https://github.com/salimelh94/Web-Penetration-Test) : ![starts](https://img.shields.io/github/stars/salimelh94/Web-Penetration-Test.svg) ![forks](https://img.shields.io/github/forks/salimelh94/Web-Penetration-Test.svg)
 
+## CVE-2025-34073
+
+- [https://github.com/Anirudh958/CVE-2025-34073](https://github.com/Anirudh958/CVE-2025-34073) : ![starts](https://img.shields.io/github/stars/Anirudh958/CVE-2025-34073.svg) ![forks](https://img.shields.io/github/forks/Anirudh958/CVE-2025-34073.svg)
+
 ## CVE-2025-34071
 > A remote code execution vulnerability in GFI Kerio Control 9.4.5 allows attackers with administrative access to upload and execute arbitrary code through the firmware upgrade feature. The system upgrade mechanism accepts unsigned .img files, which can be modified to include malicious scripts within the upgrade.sh or disk image components. These modified upgrade images are not validated for authenticity or integrity, and are executed by the system post-upload, enabling root access.
 
@@ -8487,6 +8495,8 @@ This issue affects Command Center Innovation Release: 11.38.0 to 11.38.20. The v
 - [https://github.com/jonathan-k05/CVE-2025-32463](https://github.com/jonathan-k05/CVE-2025-32463) : ![starts](https://img.shields.io/github/stars/jonathan-k05/CVE-2025-32463.svg) ![forks](https://img.shields.io/github/forks/jonathan-k05/CVE-2025-32463.svg)
 
 - [https://github.com/DeddCode31251/CVE-2025-32463-Sudo-Chroot-Privilege-Escalation.](https://github.com/DeddCode31251/CVE-2025-32463-Sudo-Chroot-Privilege-Escalation.) : ![starts](https://img.shields.io/github/stars/DeddCode31251/CVE-2025-32463-Sudo-Chroot-Privilege-Escalation..svg) ![forks](https://img.shields.io/github/forks/DeddCode31251/CVE-2025-32463-Sudo-Chroot-Privilege-Escalation..svg)
+
+- [https://github.com/exploitcartel/top-of-the-stairs-sudo-chroot-privesc-writeup](https://github.com/exploitcartel/top-of-the-stairs-sudo-chroot-privesc-writeup) : ![starts](https://img.shields.io/github/stars/exploitcartel/top-of-the-stairs-sudo-chroot-privesc-writeup.svg) ![forks](https://img.shields.io/github/forks/exploitcartel/top-of-the-stairs-sudo-chroot-privesc-writeup.svg)
 
 ## CVE-2025-32462
  Sudo before 1.9.17p1, when used with a sudoers file that specifies a host that is neither the current host nor ALL, allows listed users to execute commands on unintended machines.

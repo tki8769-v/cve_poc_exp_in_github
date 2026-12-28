@@ -18,9 +18,17 @@
 
 - [https://github.com/SangSenimanWartefak/CVE-2026-490949](https://github.com/SangSenimanWartefak/CVE-2026-490949) : ![starts](https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-490949.svg) ![forks](https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-490949.svg)
 
+## CVE-2026-160967
+
+- [https://github.com/googlesky/CVE-2026-160967](https://github.com/googlesky/CVE-2026-160967) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-160967.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-160967.svg)
+
 ## CVE-2026-160697
 
 - [https://github.com/googlesky/CVE-2026-160697](https://github.com/googlesky/CVE-2026-160697) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-160697.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-160697.svg)
+
+## CVE-2026-160695
+
+- [https://github.com/superslop/CVE-2026-160695](https://github.com/superslop/CVE-2026-160695) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160695.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160695.svg)
 
 ## CVE-2026-160662
 
@@ -47,6 +55,14 @@
 - [https://github.com/superslop/CVE-2026-160591](https://github.com/superslop/CVE-2026-160591) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160591.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160591.svg)
 
 - [https://github.com/evenomn/CVE-2026-160591](https://github.com/evenomn/CVE-2026-160591) : ![starts](https://img.shields.io/github/stars/evenomn/CVE-2026-160591.svg) ![forks](https://img.shields.io/github/forks/evenomn/CVE-2026-160591.svg)
+
+- [https://github.com/YuzuSa1t/CVE-2026-160591-vim](https://github.com/YuzuSa1t/CVE-2026-160591-vim) : ![starts](https://img.shields.io/github/stars/YuzuSa1t/CVE-2026-160591-vim.svg) ![forks](https://img.shields.io/github/forks/YuzuSa1t/CVE-2026-160591-vim.svg)
+
+- [https://github.com/Nullbyte0x/CVE-2026-160591-WSL-PoC](https://github.com/Nullbyte0x/CVE-2026-160591-WSL-PoC) : ![starts](https://img.shields.io/github/stars/Nullbyte0x/CVE-2026-160591-WSL-PoC.svg) ![forks](https://img.shields.io/github/forks/Nullbyte0x/CVE-2026-160591-WSL-PoC.svg)
+
+- [https://github.com/ashrafzaryouh/CVE-2026-160591](https://github.com/ashrafzaryouh/CVE-2026-160591) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-160591.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-160591.svg)
+
+- [https://github.com/rockmelodies/vim-modeline-rce-poc](https://github.com/rockmelodies/vim-modeline-rce-poc) : ![starts](https://img.shields.io/github/stars/rockmelodies/vim-modeline-rce-poc.svg) ![forks](https://img.shields.io/github/forks/rockmelodies/vim-modeline-rce-poc.svg)
 
 ## CVE-2026-160584
 
@@ -159,6 +175,10 @@
 ## CVE-2026-159159
 
 - [https://github.com/googlesky/CVE-2026-159159](https://github.com/googlesky/CVE-2026-159159) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-159159.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-159159.svg)
+
+## CVE-2026-159153
+
+- [https://github.com/Keller-EC/CVE-2026-159153](https://github.com/Keller-EC/CVE-2026-159153) : ![starts](https://img.shields.io/github/stars/Keller-EC/CVE-2026-159153.svg) ![forks](https://img.shields.io/github/forks/Keller-EC/CVE-2026-159153.svg)
 
 ## CVE-2026-158941
 
@@ -345,6 +365,11 @@
 
 - [https://github.com/7Ragnarok7/CVE-2026-153512](https://github.com/7Ragnarok7/CVE-2026-153512) : ![starts](https://img.shields.io/github/stars/7Ragnarok7/CVE-2026-153512.svg) ![forks](https://img.shields.io/github/forks/7Ragnarok7/CVE-2026-153512.svg)
 
+## CVE-2026-153129
+> Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)
+
+- [https://github.com/xaocx-poc/le_grind_CVE-2026-153129](https://github.com/xaocx-poc/le_grind_CVE-2026-153129) : ![starts](https://img.shields.io/github/stars/xaocx-poc/le_grind_CVE-2026-153129.svg) ![forks](https://img.shields.io/github/forks/xaocx-poc/le_grind_CVE-2026-153129.svg)
+
 ## CVE-2026-152979
 > mcp-atlassian from 0.22.0 before 0.23.1 contains an authentication bypass vulnerability that allows unauthenticated attackers to execute tools because UserTokenMiddleware never matches the /sse and /messages paths under SSE transport. With ALLOW_GLOBAL_CRED_FALLBACK enabled, attackers can call tools like jira_search over SSE sessions to read, create, and delete Jira and Confluence content using the operator&#x27;s credentials.
 
@@ -483,6 +508,11 @@ A vulnerable instance can be patched without upgrading by applying the changes p
 > SGLang 0.5.9 through 1.0.0 with the Mori disaggregation backend contains a missing authentication vulnerability in MoriKVManager&#x27;s bootstrap worker, which accepts REGISTER and TRANSFER messages from any peer. Network-adjacent attackers can read the ZMQ socket address from the bootstrap /route endpoint and send uncapped registration frames to exhaust prefill memory or forge transfer entries.
 
 - [https://github.com/hashgraph-online/sglang-mori-150648](https://github.com/hashgraph-online/sglang-mori-150648) : ![starts](https://img.shields.io/github/stars/hashgraph-online/sglang-mori-150648.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/sglang-mori-150648.svg)
+
+## CVE-2026-150638
+> changedetection.io before 0.60.3 contains a cross-site request forgery vulnerability because state-changing actions such as /delete, /settings/reset-api-key and /tags/delete_all are registered as GET routes without CSRF token or Origin checks. Attackers can lure a logged-in operator to a page navigating to these URLs to delete all watches, pause monitoring, mute notifications, regenerate API tokens, or remove backups.
+
+- [https://github.com/ashrexon/CVE-2026-150638](https://github.com/ashrexon/CVE-2026-150638) : ![starts](https://img.shields.io/github/stars/ashrexon/CVE-2026-150638.svg) ![forks](https://img.shields.io/github/forks/ashrexon/CVE-2026-150638.svg)
 
 ## CVE-2026-150630
 
@@ -909,6 +939,10 @@ Since commit d829e9c4112b (&quot;tls: convert to generic sk_m
 
 - [https://github.com/sofa7320/CVE-2026-145930-for-nova6](https://github.com/sofa7320/CVE-2026-145930-for-nova6) : ![starts](https://img.shields.io/github/stars/sofa7320/CVE-2026-145930-for-nova6.svg) ![forks](https://img.shields.io/github/forks/sofa7320/CVE-2026-145930-for-nova6.svg)
 
+- [https://github.com/hylivibecoder/6.12.96-altlinux-temp-root](https://github.com/hylivibecoder/6.12.96-altlinux-temp-root) : ![starts](https://img.shields.io/github/stars/hylivibecoder/6.12.96-altlinux-temp-root.svg) ![forks](https://img.shields.io/github/forks/hylivibecoder/6.12.96-altlinux-temp-root.svg)
+
+- [https://github.com/imzlh/CVE-2026-145930-PLQ110](https://github.com/imzlh/CVE-2026-145930-PLQ110) : ![starts](https://img.shields.io/github/stars/imzlh/CVE-2026-145930-PLQ110.svg) ![forks](https://img.shields.io/github/forks/imzlh/CVE-2026-145930-PLQ110.svg)
+
 ## CVE-2026-145824
 > Red Star OS 3.0 contains a privilege escalation vulnerability in securityd, which listens on a world-writable Unix socket without checking callers. Local users can send an ExecuteWithPrivileges message naming a controlled script that the daemon executes as root.
 
@@ -1190,6 +1224,21 @@ and truncate_bdev_range()-&gt;truncate_inode_pages_range() is then called with
 lend=UINT64_MAX, whitch is the &quot;truncate to the end of fil
 
 - [https://github.com/devansh0703/CVE-2026-143665-poc](https://github.com/devansh0703/CVE-2026-143665-poc) : ![starts](https://img.shields.io/github/stars/devansh0703/CVE-2026-143665-poc.svg) ![forks](https://img.shields.io/github/forks/devansh0703/CVE-2026-143665-poc.svg)
+
+## CVE-2026-143568
+> In the Linux kernel, the following vulnerability has been resolved:
+
+mm/filemap: stop fault-around when the walk steps back
+
+filemap_map_pages() can dereference a PTE pointer outside the page table
+it locked.  KASAN has reported this as a use-after-free read [1].  The
+same path can also write out of bounds.  When the stray entry reads as
+none, the fault-around loop maps a page there with set_pte_range().
+
+Its fault-around loop walks the page cache and moves vmf-&gt;pte by the
+change in index.  A lo
+
+- [https://github.com/xaocx-poc/le_grind_CVE-2026-143568](https://github.com/xaocx-poc/le_grind_CVE-2026-143568) : ![starts](https://img.shields.io/github/stars/xaocx-poc/le_grind_CVE-2026-143568.svg) ![forks](https://img.shields.io/github/forks/xaocx-poc/le_grind_CVE-2026-143568.svg)
 
 ## CVE-2026-143532
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -1983,6 +2032,8 @@ For example, five AH tunnel st
 ## CVE-2026-142612
 
 - [https://github.com/googlesky/CVE-2026-142612](https://github.com/googlesky/CVE-2026-142612) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-142612.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-142612.svg)
+
+- [https://github.com/tegos-blog/article-laravel-11-trimstrings](https://github.com/tegos-blog/article-laravel-11-trimstrings) : ![starts](https://img.shields.io/github/stars/tegos-blog/article-laravel-11-trimstrings.svg) ![forks](https://img.shields.io/github/forks/tegos-blog/article-laravel-11-trimstrings.svg)
 
 ## CVE-2026-142610
 
@@ -4460,6 +4511,9 @@ This vulnerability is due to insufficient protections in the email headers parsi
 - [https://github.com/maxprog-svg/CVE-2026-131530](https://github.com/maxprog-svg/CVE-2026-131530) : ![starts](https://img.shields.io/github/stars/maxprog-svg/CVE-2026-131530.svg) ![forks](https://img.shields.io/github/forks/maxprog-svg/CVE-2026-131530.svg)
 
 ## CVE-2026-131524
+> A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.
+
+This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, r
 
 - [https://github.com/Sable-Research/CVE-2026-131524-Private-Module](https://github.com/Sable-Research/CVE-2026-131524-Private-Module) : ![starts](https://img.shields.io/github/stars/Sable-Research/CVE-2026-131524-Private-Module.svg) ![forks](https://img.shields.io/github/forks/Sable-Research/CVE-2026-131524-Private-Module.svg)
 
@@ -5499,6 +5553,7 @@ In an integration returning an OData result through the default servlet HTTP bin
 - [https://github.com/googlesky/CVE-2026-126473](https://github.com/googlesky/CVE-2026-126473) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-126473.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-126473.svg)
 
 ## CVE-2026-126341
+> A potential vulnerability was reported in the Lenovo Smart Paper Android application that could allow a third-party application to corrupt application data or cause denial of service.
 
 - [https://github.com/12ahmed32/CVE-2026-126341](https://github.com/12ahmed32/CVE-2026-126341) : ![starts](https://img.shields.io/github/stars/12ahmed32/CVE-2026-126341.svg) ![forks](https://img.shields.io/github/forks/12ahmed32/CVE-2026-126341.svg)
 
@@ -5831,6 +5886,8 @@ Django would like to thank Mohammed Fathy for reporting this issue.
 
 - [https://github.com/flexEST/django4shell-checker](https://github.com/flexEST/django4shell-checker) : ![starts](https://img.shields.io/github/stars/flexEST/django4shell-checker.svg) ![forks](https://img.shields.io/github/forks/flexEST/django4shell-checker.svg)
 
+- [https://github.com/Yordanosmelaku/django4shell-checker](https://github.com/Yordanosmelaku/django4shell-checker) : ![starts](https://img.shields.io/github/stars/Yordanosmelaku/django4shell-checker.svg) ![forks](https://img.shields.io/github/forks/Yordanosmelaku/django4shell-checker.svg)
+
 ## CVE-2026-124576
 > A security flaw has been discovered in BeikeShop up to 2.0.0.31. Impacted is the function OrderRepo::getOrderByNumber of the file beike/Repositories/OrderRepo.php of the component Guest Order Lookup. Performing a manipulation of the argument order_number results in enforcement of behavioral workflow. The attack can be initiated remotely. Upgrading to version 2.0.0.32 is recommended to address this issue. The patch is named 6cf25f8c15d27d1ff14a848faf645c94d20ba5f1. It is recommended to upgrade th
 
@@ -5845,6 +5902,16 @@ Django would like to thank Mohammed Fathy for reporting this issue.
 > Webmin through 2.670 contains a stored cross-site scripting vulnerability in the Shorewall and Shorewall6 modules&#x27; list.cgi, which renders table fields and COMMENT lines unescaped. Authenticated users with table edit permission can store JavaScript via savecmt.cgi or table entries that executes when other users, including root, view the list page.
 
 - [https://github.com/googlesky/CVE-2026-124552](https://github.com/googlesky/CVE-2026-124552) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-124552.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-124552.svg)
+
+## CVE-2026-124500
+> A security flaw has been discovered in Fengoffice Feng Office up to 3.11.13.11/4.2.1.2. This impacts the function upload_document_image of the file application/controllers/FilesController.class.php of the component File Handler. The manipulation of the argument url results in server-side request forgery. The attack may be launched remotely. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.
+
+- [https://github.com/Marsh232/CVE-2026-124500](https://github.com/Marsh232/CVE-2026-124500) : ![starts](https://img.shields.io/github/stars/Marsh232/CVE-2026-124500.svg) ![forks](https://img.shields.io/github/forks/Marsh232/CVE-2026-124500.svg)
+
+## CVE-2026-124499
+> A vulnerability was identified in Fengoffice Feng Office up to 3.11.13.11/4.2.1.2. This affects the function write_translations of the file application/controllers/ToolController.class.php of the component Translation Tool. The manipulation of the argument lang leads to code injection. The attack may be initiated remotely. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.
+
+- [https://github.com/Marsh232/CVE-2026-124499](https://github.com/Marsh232/CVE-2026-124499) : ![starts](https://img.shields.io/github/stars/Marsh232/CVE-2026-124499.svg) ![forks](https://img.shields.io/github/forks/Marsh232/CVE-2026-124499.svg)
 
 ## CVE-2026-124450
 > OpenEMR before 8.3.0 contains a broken access control and path traversal vulnerability in the fax/sms module disposeDocument action via an unvalidated file_path parameter. Authenticated low-privilege users can read sqlconf.php to recover database credentials and write arbitrary files as the web user, enabling remote code execution.
@@ -6251,6 +6318,8 @@ This vulnerability may allow remote attackers to cause a denial-of-service (D
 - [https://github.com/Fland0ru/CVE-2026-123158-Exploit](https://github.com/Fland0ru/CVE-2026-123158-Exploit) : ![starts](https://img.shields.io/github/stars/Fland0ru/CVE-2026-123158-Exploit.svg) ![forks](https://img.shields.io/github/forks/Fland0ru/CVE-2026-123158-Exploit.svg)
 
 - [https://github.com/Nexalyx/CVE-2026-123158_SSHole_PoC](https://github.com/Nexalyx/CVE-2026-123158_SSHole_PoC) : ![starts](https://img.shields.io/github/stars/Nexalyx/CVE-2026-123158_SSHole_PoC.svg) ![forks](https://img.shields.io/github/forks/Nexalyx/CVE-2026-123158_SSHole_PoC.svg)
+
+- [https://github.com/d0t0toxin/cve-2026-123158-poc](https://github.com/d0t0toxin/cve-2026-123158-poc) : ![starts](https://img.shields.io/github/stars/d0t0toxin/cve-2026-123158-poc.svg) ![forks](https://img.shields.io/github/forks/d0t0toxin/cve-2026-123158-poc.svg)
 
 ## CVE-2026-123039
 > The Gaia OS DynamicCLI daemon runs as root and listens on a world-writable local socket (/tmp/dynamic_socket) without authenticating connecting processes. An authenticated local user can send a command to the socket and have it executed as root.
@@ -9665,6 +9734,10 @@ This issue has been fixed in version 2.5.
 
 - [https://github.com/yakeworld/php2shell](https://github.com/yakeworld/php2shell) : ![starts](https://img.shields.io/github/stars/yakeworld/php2shell.svg) ![forks](https://img.shields.io/github/forks/yakeworld/php2shell.svg)
 
+- [https://github.com/NyxCatOno/php2shell-619-poc](https://github.com/NyxCatOno/php2shell-619-poc) : ![starts](https://img.shields.io/github/stars/NyxCatOno/php2shell-619-poc.svg) ![forks](https://img.shields.io/github/forks/NyxCatOno/php2shell-619-poc.svg)
+
+- [https://github.com/hosun-hwang/CVE-2026-109618_CVE-2026-109619_PoC](https://github.com/hosun-hwang/CVE-2026-109618_CVE-2026-109619_PoC) : ![starts](https://img.shields.io/github/stars/hosun-hwang/CVE-2026-109618_CVE-2026-109619_PoC.svg) ![forks](https://img.shields.io/github/forks/hosun-hwang/CVE-2026-109618_CVE-2026-109619_PoC.svg)
+
 ## CVE-2026-109618
 > PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling of the request. Some contexts may not properly account for this scenario and leave request memory in an uninitialized state before performing an allocation. The subsequent request cleanup procedure may read or branch on this memory. Multiple OOM strategies can consistently trigger this condition and lead to remote code execution (RCE).
 
@@ -10439,6 +10512,10 @@ This issue has been fixed in version 2.5.
 - [https://github.com/marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit](https://github.com/marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit) : ![starts](https://img.shields.io/github/stars/marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit.svg) ![forks](https://img.shields.io/github/forks/marcusvinisantos/CVE-2026-109618-109619-php2shell-Exploit.svg)
 
 - [https://github.com/sweetpotatohack/CVE-2026-109618](https://github.com/sweetpotatohack/CVE-2026-109618) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-109618.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-109618.svg)
+
+- [https://github.com/BITNBIT/radarwp](https://github.com/BITNBIT/radarwp) : ![starts](https://img.shields.io/github/stars/BITNBIT/radarwp.svg) ![forks](https://img.shields.io/github/forks/BITNBIT/radarwp.svg)
+
+- [https://github.com/hosun-hwang/CVE-2026-109618_CVE-2026-109619_PoC](https://github.com/hosun-hwang/CVE-2026-109618_CVE-2026-109619_PoC) : ![starts](https://img.shields.io/github/stars/hosun-hwang/CVE-2026-109618_CVE-2026-109619_PoC.svg) ![forks](https://img.shields.io/github/forks/hosun-hwang/CVE-2026-109618_CVE-2026-109619_PoC.svg)
 
 ## CVE-2026-109566
 > Rapyd Admin from 9.0.0 before 9.20.0 contains a hard-coded credentials vulnerability that allows remote unauthenticated attackers to gain super-admin access through an AuthSeeder-created admin@laravel account with password admin. The account is seeded by the setup installer and silently re-created on every rpd:make run, letting attackers log in as a global super admin bypassing per-record authorization and tenant scoping.
@@ -12399,6 +12476,21 @@ in depth measure, let&#x27;s also check before we complete the checksum
 
 - [https://github.com/zakinko/kpatch-rocky-cve-2026-99999](https://github.com/zakinko/kpatch-rocky-cve-2026-99999) : ![starts](https://img.shields.io/github/stars/zakinko/kpatch-rocky-cve-2026-99999.svg) ![forks](https://img.shields.io/github/forks/zakinko/kpatch-rocky-cve-2026-99999.svg)
 
+## CVE-2026-99730
+> In the Linux kernel, the following vulnerability has been resolved:
+
+mm/filemap: finish fault cleanup before dropping the fault lock
+
+On a retried fault, a fatal signal interrupting the folio lock wait
+makes lock_folio_maybe_drop_mmap() drop the fault lock without pinning
+the file. However, filemap_fault() may still need to release
+mapping-&gt;invalidate_lock. A concurrent munmap() can release the last
+file reference and free the mapping before that unlock.
+
+Defer dropping the fault lock to filemap
+
+- [https://github.com/xaocx-poc/le_grind_CVE-2026-99730](https://github.com/xaocx-poc/le_grind_CVE-2026-99730) : ![starts](https://img.shields.io/github/stars/xaocx-poc/le_grind_CVE-2026-99730.svg) ![forks](https://img.shields.io/github/forks/xaocx-poc/le_grind_CVE-2026-99730.svg)
+
 ## CVE-2026-99567
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -12506,6 +12598,10 @@ dereferences the freed pointer, leading to a Use-Afte
 - [https://github.com/imeiplus/s948_poc_draft-2026-99491](https://github.com/imeiplus/s948_poc_draft-2026-99491) : ![starts](https://img.shields.io/github/stars/imeiplus/s948_poc_draft-2026-99491.svg) ![forks](https://img.shields.io/github/forks/imeiplus/s948_poc_draft-2026-99491.svg)
 
 - [https://github.com/SuTeCH007/DirtyVivo](https://github.com/SuTeCH007/DirtyVivo) : ![starts](https://img.shields.io/github/stars/SuTeCH007/DirtyVivo.svg) ![forks](https://img.shields.io/github/forks/SuTeCH007/DirtyVivo.svg)
+
+- [https://github.com/zhaoxuya520/JANUS-KSU-kaixin-yili](https://github.com/zhaoxuya520/JANUS-KSU-kaixin-yili) : ![starts](https://img.shields.io/github/stars/zhaoxuya520/JANUS-KSU-kaixin-yili.svg) ![forks](https://img.shields.io/github/forks/zhaoxuya520/JANUS-KSU-kaixin-yili.svg)
+
+- [https://github.com/zhaoxuya520/prague-CVE-2026-99491-kaixin](https://github.com/zhaoxuya520/prague-CVE-2026-99491-kaixin) : ![starts](https://img.shields.io/github/stars/zhaoxuya520/prague-CVE-2026-99491-kaixin.svg) ![forks](https://img.shields.io/github/forks/zhaoxuya520/prague-CVE-2026-99491-kaixin.svg)
 
 ## CVE-2026-99490
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -12787,6 +12883,8 @@ order for each possible KASLR slide, and recover the kernel image address.
 On an
 
 - [https://github.com/0xdeadcat/CVE-2026-99223](https://github.com/0xdeadcat/CVE-2026-99223) : ![starts](https://img.shields.io/github/stars/0xdeadcat/CVE-2026-99223.svg) ![forks](https://img.shields.io/github/forks/0xdeadcat/CVE-2026-99223.svg)
+
+- [https://github.com/AwesomeHyper/CVE-2026-99223](https://github.com/AwesomeHyper/CVE-2026-99223) : ![starts](https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-99223.svg) ![forks](https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-99223.svg)
 
 ## CVE-2026-99163
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -14975,6 +15073,7 @@ JGroupsEndpoint.createExchange(Message), which CamelJGroupsReceiver calls for ev
 - [https://github.com/murrez/CVE-2026-88854](https://github.com/murrez/CVE-2026-88854) : ![starts](https://img.shields.io/github/stars/murrez/CVE-2026-88854.svg) ![forks](https://img.shields.io/github/forks/murrez/CVE-2026-88854.svg)
 
 ## CVE-2026-88821
+> In Eclipse Grizzly Memcached versions before 1.4.1, the client deserializes cache values whose flags mark them as Java objects using ObjectInputStream without any ObjectInputFilter. A party that can write to the memcached server, control a memcached node, or tamper with the plaintext memcached traffic can return a crafted value in response to a get request and trigger arbitrary Java deserialization in the application JVM, which can lead to remote code execution when a suitable gadget chain is on
 
 - [https://github.com/googlesky/CVE-2026-88821](https://github.com/googlesky/CVE-2026-88821) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-88821.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-88821.svg)
 
@@ -18048,6 +18147,21 @@ Users are recommended to upgrade to version 6.11.0 or 7.3.0, which fixes the iss
 
 - [https://github.com/federiconbaez/cortex9-ksmbd-preauth-info-race-model](https://github.com/federiconbaez/cortex9-ksmbd-preauth-info-race-model) : ![starts](https://img.shields.io/github/stars/federiconbaez/cortex9-ksmbd-preauth-info-race-model.svg) ![forks](https://img.shields.io/github/forks/federiconbaez/cortex9-ksmbd-preauth-info-race-model.svg)
 
+## CVE-2026-72402
+> In the Linux kernel, the following vulnerability has been resolved:
+
+bpf: Mask pseudo pointer values in verifier logs
+
+print_bpf_insn() masks ldimm64 immediates for pointer-bearing pseudo
+sources when pointer leaks are not allowed, but the mask only covers
+BPF_PSEUDO_MAP_FD and BPF_PSEUDO_MAP_VALUE.
+
+BPF_PSEUDO_MAP_IDX, BPF_PSEUDO_MAP_IDX_VALUE, and BPF_PSEUDO_BTF_ID can
+also be resolved to kernel pointer values before the verifier log prints
+the instruction. Include them in the existing pointer
+
+- [https://github.com/AwesomeHyper/CVE-2026-72402](https://github.com/AwesomeHyper/CVE-2026-72402) : ![starts](https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-72402.svg) ![forks](https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-72402.svg)
+
 ## CVE-2026-72243
  In the Linux kernel, the following vulnerability has been resolved:
 
@@ -19785,6 +19899,21 @@ with mt exec") added a temporary workaround for that in 2010 which surv
 - [https://github.com/Sulisong/OnePlus16-Jailbreak](https://github.com/Sulisong/OnePlus16-Jailbreak) : ![starts](https://img.shields.io/github/stars/Sulisong/OnePlus16-Jailbreak.svg) ![forks](https://img.shields.io/github/forks/Sulisong/OnePlus16-Jailbreak.svg)
 
 - [https://github.com/zhanghangjie/CVE-2026-64560-CYL1](https://github.com/zhanghangjie/CVE-2026-64560-CYL1) : ![starts](https://img.shields.io/github/stars/zhanghangjie/CVE-2026-64560-CYL1.svg) ![forks](https://img.shields.io/github/forks/zhanghangjie/CVE-2026-64560-CYL1.svg)
+
+## CVE-2026-64556
+> In the Linux kernel, the following vulnerability has been resolved:
+
+perf/core: Detach event groups during remove_on_exec
+
+perf_event_remove_on_exec() removes events by calling
+perf_event_exit_event(). For top-level events, this removes the event from
+the context with DETACH_EXIT only.
+
+This can leave inconsistent group state when a removed event is a group
+leader and the group contains siblings without remove_on_exec. If the group
+was active, the surviving siblings can remain active and attache
+
+- [https://github.com/AwesomeHyper/CVE-2026-64556](https://github.com/AwesomeHyper/CVE-2026-64556) : ![starts](https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-64556.svg) ![forks](https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-64556.svg)
 
 ## CVE-2026-64531
  In the Linux kernel, the following vulnerability has been resolved:
@@ -21656,6 +21785,10 @@ An authenticated attacker with the relevant broad role permission could abuse th
 
 - [https://github.com/Jonathan1010/CVE-2026-56290](https://github.com/Jonathan1010/CVE-2026-56290) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-56290.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-56290.svg)
 
+## CVE-2026-56286
+
+- [https://github.com/SaikiranJourney/SaikiranJourney](https://github.com/SaikiranJourney/SaikiranJourney) : ![starts](https://img.shields.io/github/stars/SaikiranJourney/SaikiranJourney.svg) ![forks](https://img.shields.io/github/forks/SaikiranJourney/SaikiranJourney.svg)
+
 ## CVE-2026-56265
 > Crawl4AI before 0.8.7 contains an authentication bypass vulnerability due to a hardcoded default JWT signing key in the Docker API server. Attackers who know the default key can forge valid authentication tokens for any user, bypassing authentication and gaining full access to protected functionality.
 
@@ -22446,6 +22579,8 @@ case, remove the MSG_SPLICE_PAGES exception from the negative copy check.
 - [https://github.com/matesz44/CVE-2026-53362](https://github.com/matesz44/CVE-2026-53362) : ![starts](https://img.shields.io/github/stars/matesz44/CVE-2026-53362.svg) ![forks](https://img.shields.io/github/forks/matesz44/CVE-2026-53362.svg)
 
 - [https://github.com/aix567/ipv6-fraggap-lab](https://github.com/aix567/ipv6-fraggap-lab) : ![starts](https://img.shields.io/github/stars/aix567/ipv6-fraggap-lab.svg) ![forks](https://img.shields.io/github/forks/aix567/ipv6-fraggap-lab.svg)
+
+- [https://github.com/AwesomeHyper/CVE-2026-53362](https://github.com/AwesomeHyper/CVE-2026-53362) : ![starts](https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-53362.svg) ![forks](https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-53362.svg)
 
 ## CVE-2026-53361
  In the Linux kernel, the following vulnerability has been resolved:
@@ -24637,6 +24772,21 @@ the behavior is unchanged when only one context runs.
 
 - [https://github.com/suominen/itscape](https://github.com/suominen/itscape) : ![starts](https://img.shields.io/github/stars/suominen/itscape.svg) ![forks](https://img.shields.io/github/forks/suominen/itscape.svg)
 
+## CVE-2026-46315
+> In the Linux kernel, the following vulnerability has been resolved:
+
+io_uring/waitid: clear waitid info before copying it to userspace
+
+IORING_OP_WAITID stores its result fields in struct io_waitid::info and
+later copies them to userspace siginfo. The prep path initializes the
+request arguments, but it does not initialize info itself.
+
+If the wait operation completes without reporting a child event, the common
+wait code can return without writing wo_info. In that case io_waitid_finish()
+still co
+
+- [https://github.com/AwesomeHyper/CVE-2026-46315](https://github.com/AwesomeHyper/CVE-2026-46315) : ![starts](https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-46315.svg) ![forks](https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-46315.svg)
+
 ## CVE-2026-46300
  In the Linux kernel, the following vulnerability has been resolved:
 
@@ -24839,6 +24989,21 @@ READ_ONCE(epi-dying) fast-path bailout stays.
 - [https://github.com/ashrafzaryouh/CVE-2026-46242](https://github.com/ashrafzaryouh/CVE-2026-46242) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-46242.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-46242.svg)
 
 - [https://github.com/achrafzaryouh/CVE-2026-46242](https://github.com/achrafzaryouh/CVE-2026-46242) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-46242.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-46242.svg)
+
+## CVE-2026-46227
+> In the Linux kernel, the following vulnerability has been resolved:
+
+sctp: revalidate list cursor after sctp_sendmsg_to_asoc() in SCTP_SENDALL
+
+The SCTP_SENDALL path in sctp_sendmsg() iterates ep-&gt;asocs with
+list_for_each_entry_safe(), which caches the next entry in @tmp before
+the loop body runs.  The body calls sctp_sendmsg_to_asoc(), which may
+drop the socket lock inside sctp_wait_for_sndbuf().
+
+While the lock is dropped, another thread can SCTP_SOCKOPT_PEELOFF the
+association cached in @tmp,
+
+- [https://github.com/xaocx-poc/le_grind_CVE-2026-46227](https://github.com/xaocx-poc/le_grind_CVE-2026-46227) : ![starts](https://img.shields.io/github/stars/xaocx-poc/le_grind_CVE-2026-46227.svg) ![forks](https://img.shields.io/github/forks/xaocx-poc/le_grind_CVE-2026-46227.svg)
 
 ## CVE-2026-46215
  In the Linux kernel, the following vulnerability has been resolved:
@@ -26539,6 +26704,8 @@ remove_waiter() to cure those problems.
 - [https://github.com/ussct/reno8-gl603](https://github.com/ussct/reno8-gl603) : ![starts](https://img.shields.io/github/stars/ussct/reno8-gl603.svg) ![forks](https://img.shields.io/github/forks/ussct/reno8-gl603.svg)
 
 - [https://github.com/sofa7320/CVE-2026-43499-for-nova6](https://github.com/sofa7320/CVE-2026-43499-for-nova6) : ![starts](https://img.shields.io/github/stars/sofa7320/CVE-2026-43499-for-nova6.svg) ![forks](https://img.shields.io/github/forks/sofa7320/CVE-2026-43499-for-nova6.svg)
+
+- [https://github.com/janewas/vivo-z3i-ghostlock-temproot](https://github.com/janewas/vivo-z3i-ghostlock-temproot) : ![starts](https://img.shields.io/github/stars/janewas/vivo-z3i-ghostlock-temproot.svg) ![forks](https://img.shields.io/github/forks/janewas/vivo-z3i-ghostlock-temproot.svg)
 
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:
@@ -32407,6 +32574,8 @@ Only instances in the following version ranges are affected:
 - [https://github.com/abdelhakimgaferNetworkSec/Enigm-Writeup](https://github.com/abdelhakimgaferNetworkSec/Enigm-Writeup) : ![starts](https://img.shields.io/github/stars/abdelhakimgaferNetworkSec/Enigm-Writeup.svg) ![forks](https://img.shields.io/github/forks/abdelhakimgaferNetworkSec/Enigm-Writeup.svg)
 
 - [https://github.com/Shisones/CVE-2026-27626](https://github.com/Shisones/CVE-2026-27626) : ![starts](https://img.shields.io/github/stars/Shisones/CVE-2026-27626.svg) ![forks](https://img.shields.io/github/forks/Shisones/CVE-2026-27626.svg)
+
+- [https://github.com/Amoru-Bek/CVE-2026-27626-POC](https://github.com/Amoru-Bek/CVE-2026-27626-POC) : ![starts](https://img.shields.io/github/stars/Amoru-Bek/CVE-2026-27626-POC.svg) ![forks](https://img.shields.io/github/forks/Amoru-Bek/CVE-2026-27626-POC.svg)
 
 ## CVE-2026-27621
  TypiCMS is a multilingual content management system based on the Laravel framework. A Stored Cross-Site Scripting (XSS) vulnerability exists in the file upload module of TypiCMS prior to version 16.1.7. The application allows users with file upload permissions to upload SVG files. While there is a MIME type validation, the content of the SVG file is not sanitized. An attacker can upload a specially crafted SVG file containing malicious JavaScript code. When another user (such as an administrator) views or accesses this file through the application, the script executes in their browser, leading to a compromise of that user's session. The issue is exacerbated by a bug in the SVG parsing logic, which can cause a 500 error if the uploaded SVG does not contain a `viewBox` attribute. However, this does not mitigate the XSS vulnerability, as an attacker can easily include a valid `viewBox` attribute in their malicious payload. Version 16.1.7 of TypiCMS Core fixes the issue.

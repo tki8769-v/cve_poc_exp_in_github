@@ -18827,3 +18827,45 @@
 {"cve_id": "CVE-2021-44228", "ts": "2026-12-28T09:02:57Z", "type": "new_poc", "url": "https://github.com/Xri0n/Log4Shell-LDAP-Lab"}
 {"cve_id": "CVE-2026-87005", "ts": "2026-12-28T09:06:55Z", "type": "new_poc", "url": "https://github.com/squeeze440/linux-entra-sso-PoC"}
 {"cve_id": "CVE-2026-87007", "ts": "2026-12-28T09:06:55Z", "type": "new_poc", "url": "https://github.com/squeeze440/crw-PoC"}
+{"cve_id": "CVE-2026-147336", "ts": "2026-12-28T20:03:47Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-63176", "ts": "2026-12-28T20:08:47Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-82036", "ts": "2026-12-28T20:09:00Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-53362", "ts": "2026-12-28T20:12:23Z", "type": "new_poc", "url": "https://github.com/AwesomeHyper/CVE-2026-53362"}
+{"cve_id": "CVE-2026-160591", "ts": "2026-12-28T20:12:23Z", "type": "new_poc", "url": "https://github.com/YuzuSa1t/CVE-2026-160591-vim"}
+{"cve_id": "CVE-2026-145930", "ts": "2026-12-28T20:12:24Z", "type": "new_poc", "url": "https://github.com/hylivibecoder/6.12.96-altlinux-temp-root"}
+{"cve_id": "CVE-2026-64556", "ts": "2026-12-28T20:12:24Z", "type": "new_poc", "url": "https://github.com/AwesomeHyper/CVE-2026-64556"}
+{"cve_id": "CVE-2026-142612", "ts": "2026-12-28T20:12:25Z", "type": "new_poc", "url": "https://github.com/tegos-blog/article-laravel-11-trimstrings"}
+{"cve_id": "CVE-2026-56286", "ts": "2026-12-28T20:12:26Z", "type": "new_poc", "url": "https://github.com/SaikiranJourney/SaikiranJourney"}
+{"cve_id": "CVE-2026-160591", "ts": "2026-12-28T20:12:26Z", "type": "new_poc", "url": "https://github.com/ashrafzaryouh/CVE-2026-160591"}
+{"cve_id": "CVE-2026-159153", "ts": "2026-12-28T20:12:27Z", "type": "new_poc", "url": "https://github.com/Keller-EC/CVE-2026-159153"}
+{"cve_id": "CVE-2026-46315", "ts": "2026-12-28T20:12:27Z", "type": "new_poc", "url": "https://github.com/AwesomeHyper/CVE-2026-46315"}
+{"cve_id": "CVE-2026-124500", "ts": "2026-12-28T20:12:27Z", "type": "new_poc", "url": "https://github.com/Marsh232/CVE-2026-124500"}
+{"cve_id": "CVE-2026-160695", "ts": "2026-12-28T20:12:28Z", "type": "new_poc", "url": "https://github.com/superslop/CVE-2026-160695"}
+{"cve_id": "CVE-2025-34073", "ts": "2026-12-28T20:12:29Z", "type": "new_poc", "url": "https://github.com/Anirudh958/CVE-2025-34073"}
+{"cve_id": "CVE-2026-72402", "ts": "2026-12-28T20:12:29Z", "type": "new_poc", "url": "https://github.com/AwesomeHyper/CVE-2026-72402"}
+{"cve_id": "CVE-2026-99223", "ts": "2026-12-28T20:12:29Z", "type": "new_poc", "url": "https://github.com/AwesomeHyper/CVE-2026-99223"}
+{"cve_id": "CVE-2026-160967", "ts": "2026-12-28T20:12:30Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-160967"}
+{"cve_id": "CVE-2026-124499", "ts": "2026-12-28T20:12:30Z", "type": "new_poc", "url": "https://github.com/Marsh232/CVE-2026-124499"}
+{"cve_id": "CVE-2026-150638", "ts": "2026-12-28T20:12:31Z", "type": "new_poc", "url": "https://github.com/ashrexon/CVE-2026-150638"}
+{"cve_id": "CVE-2026-123158", "ts": "2026-12-28T20:12:32Z", "type": "new_poc", "url": "https://github.com/d0t0toxin/cve-2026-123158-poc"}
+{"cve_id": "CVE-2026-27626", "ts": "2026-12-28T20:12:32Z", "type": "new_poc", "url": "https://github.com/Amoru-Bek/CVE-2026-27626-POC"}
+{"cve_id": "CVE-2026-99491", "ts": "2026-12-28T20:12:33Z", "type": "new_poc", "url": "https://github.com/zhaoxuya520/prague-CVE-2026-99491-kaixin"}
+{"cve_id": "CVE-2026-143568", "ts": "2026-12-28T20:12:33Z", "type": "new_poc", "url": "https://github.com/xaocx-poc/le_grind_CVE-2026-143568"}
+{"cve_id": "CVE-2026-145930", "ts": "2026-12-28T20:12:34Z", "type": "new_poc", "url": "https://github.com/imzlh/CVE-2026-145930-PLQ110"}
+{"cve_id": "CVE-2026-99730", "ts": "2026-12-28T20:12:34Z", "type": "new_poc", "url": "https://github.com/xaocx-poc/le_grind_CVE-2026-99730"}
+{"cve_id": "CVE-2026-153129", "ts": "2026-12-28T20:12:35Z", "type": "new_poc", "url": "https://github.com/xaocx-poc/le_grind_CVE-2026-153129"}
+{"cve_id": "CVE-2026-46227", "ts": "2026-12-28T20:12:35Z", "type": "new_poc", "url": "https://github.com/xaocx-poc/le_grind_CVE-2026-46227"}
+{"cve_id": "CVE-2026-160591", "ts": "2026-12-28T20:12:35Z", "type": "new_poc", "url": "https://github.com/Nullbyte0x/CVE-2026-160591-WSL-PoC"}
+{"cve_id": "CVE-2025-55182", "ts": "2026-12-28T20:12:36Z", "type": "new_poc", "url": "https://github.com/securityhamzariaz/React2Shell-CVE-2025-55182"}
+{"cve_id": "CVE-2026-99491", "ts": "2026-12-28T20:12:37Z", "type": "new_poc", "url": "https://github.com/zhaoxuya520/JANUS-KSU-kaixin-yili"}
+{"cve_id": "CVE-2026-160591", "ts": "2026-12-28T20:12:37Z", "type": "new_poc", "url": "https://github.com/rockmelodies/vim-modeline-rce-poc"}
+{"cve_id": "CVE-2026-124827", "ts": "2026-12-28T20:12:38Z", "type": "new_poc", "url": "https://github.com/Yordanosmelaku/django4shell-checker"}
+{"cve_id": "CVE-2023-36899", "ts": "2026-12-28T20:12:38Z", "type": "new_poc", "url": "https://github.com/harshdhamaniya/aspnet-cookieless-exfil"}
+{"cve_id": "CVE-2025-55182", "ts": "2026-12-28T20:12:38Z", "type": "new_poc", "url": "https://github.com/Yordanosmelaku/react2shell-detector"}
+{"cve_id": "CVE-2019-2215", "ts": "2026-12-28T20:12:39Z", "type": "new_poc", "url": "https://github.com/diknom/diknom-l01j-root"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-28T20:12:39Z", "type": "new_poc", "url": "https://github.com/janewas/vivo-z3i-ghostlock-temproot"}
+{"cve_id": "CVE-2025-32463", "ts": "2026-12-28T20:12:39Z", "type": "new_poc", "url": "https://github.com/exploitcartel/top-of-the-stairs-sudo-chroot-privesc-writeup"}
+{"cve_id": "CVE-2026-109618", "ts": "2026-12-28T20:16:32Z", "type": "new_poc", "url": "https://github.com/BITNBIT/radarwp"}
+{"cve_id": "CVE-2026-109618", "ts": "2026-12-28T20:16:39Z", "type": "new_poc", "url": "https://github.com/hosun-hwang/CVE-2026-109618_CVE-2026-109619_PoC"}
+{"cve_id": "CVE-2026-109619", "ts": "2026-12-28T20:16:54Z", "type": "new_poc", "url": "https://github.com/hosun-hwang/CVE-2026-109618_CVE-2026-109619_PoC"}
+{"cve_id": "CVE-2026-109619", "ts": "2026-12-28T20:16:54Z", "type": "new_poc", "url": "https://github.com/NyxCatOno/php2shell-619-poc"}

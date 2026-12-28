@@ -6239,3 +6239,4 @@
 {"cve_id": "CVE-2026-2391", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T08:59:37Z", "url": "https://github.com/CYFARE/CVE-2026-23918-Apache-HTTP-Server-DoubleFree-PoC", "url_ids": ["CVE-2026-23918"]}
 {"cve_id": "CVE-2026-2574", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T08:59:38Z", "url": "https://github.com/oscerd/CVE-2026-25747", "url_ids": ["CVE-2026-25747"]}
 {"cve_id": "CVE-2026-2574", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T08:59:38Z", "url": "https://github.com/ChrisSub08/CVE-2026-25746_SqlInjectionVulnerabilityOpenEMR7.0.4", "url_ids": ["CVE-2026-25746"]}
+{"cve_id": "CVE-2023-4278", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T20:19:41Z", "url": "https://github.com/jhonnybonny/CVE-2023-42789", "url_ids": ["CVE-2023-42789"]}

@@ -3785,6 +3785,8 @@ It is recommended for users to upgrade their NameServer version to 5.1.2 or abov
 
 - [https://github.com/d0rb/CVE-2023-36899](https://github.com/d0rb/CVE-2023-36899) : ![starts](https://img.shields.io/github/stars/d0rb/CVE-2023-36899.svg) ![forks](https://img.shields.io/github/forks/d0rb/CVE-2023-36899.svg)
 
+- [https://github.com/harshdhamaniya/aspnet-cookieless-exfil](https://github.com/harshdhamaniya/aspnet-cookieless-exfil) : ![starts](https://img.shields.io/github/stars/harshdhamaniya/aspnet-cookieless-exfil.svg) ![forks](https://img.shields.io/github/forks/harshdhamaniya/aspnet-cookieless-exfil.svg)
+
 ## CVE-2023-36884
  Windows Search Remote Code Execution Vulnerability
 
