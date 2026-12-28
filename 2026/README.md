@@ -772,6 +772,7 @@ This affects applications that use PlaywrightBrowser (from pydantic-ai-harness 0
 - [https://github.com/mda1r/CVE-2026-147536](https://github.com/mda1r/CVE-2026-147536) : ![starts](https://img.shields.io/github/stars/mda1r/CVE-2026-147536.svg) ![forks](https://img.shields.io/github/forks/mda1r/CVE-2026-147536.svg)
 
 ## CVE-2026-147463
+> Observable timing discrepancy in the login handling of the middleware (auth.login_ex) in TrueNAS 25.04.1 through 25.10.9 and in TrueNAS 27.0 before 27.1.0 allows remote attackers to determine whether a username exists via the time the server takes to reject a login attempt. A login for a name that does not exist was rejected at once, while a login for an existing user was rejected only after the failed-login delay.
 
 - [https://github.com/gabrielwonheld/CVE-2026-147463](https://github.com/gabrielwonheld/CVE-2026-147463) : ![starts](https://img.shields.io/github/stars/gabrielwonheld/CVE-2026-147463.svg) ![forks](https://img.shields.io/github/forks/gabrielwonheld/CVE-2026-147463.svg)
 
@@ -1126,6 +1127,11 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 > Metorial Platform from commit 7d5d360 before 8cfba7b contains an egress policy bypass vulnerability that allows authenticated tenant users to send OAuth secrets to blocked hosts by abusing the direct-egress OAuth token handling in oauthUtils.ts. Attackers can create a remote OAuth connection whose refreshAccessToken calls skip assertUrlAllowedByEgressPolicy, or redirect exchangeCodeForTokens via cross-host 307/308 responses, exfiltrating client secrets, refresh tokens, and authorization codes.
 
 - [https://github.com/Teycir/memorial-cve](https://github.com/Teycir/memorial-cve) : ![starts](https://img.shields.io/github/stars/Teycir/memorial-cve.svg) ![forks](https://img.shields.io/github/forks/Teycir/memorial-cve.svg)
+
+## CVE-2026-145356
+> open-multi-agent 1.5.0 before 1.27.0 contains a sandbox escape vulnerability in resolvePathWithinCwd that allows attackers to access host files by committing .agent-workspace as a symlink to the filesystem root. Attackers can use prompt injection in repository content to make file_read retrieve .env files, SSH keys and cloud credentials, or abuse file_write and file_edit when enabled.
+
+- [https://github.com/Teycir/open-multi-agent-sandbox-escape](https://github.com/Teycir/open-multi-agent-sandbox-escape) : ![starts](https://img.shields.io/github/stars/Teycir/open-multi-agent-sandbox-escape.svg) ![forks](https://img.shields.io/github/forks/Teycir/open-multi-agent-sandbox-escape.svg)
 
 ## CVE-2026-145355
 > Turso AgentFS 0.4.0 through 0.6.4 contains a path traversal vulnerability that allows NFS clients to escape the overlay base directory by supplying absolute or &#x27;../&#x27; filenames in LOOKUP requests. Attackers reaching the unauthenticated NFS listener can read and enumerate host files, including the AgentFS SQLite database, or exhaust memory and disk via large file copies.

@@ -6634,6 +6634,7 @@ Users are recommended to upgrade to version 11.0.7, 10.1.41 or 9.0.105, which fi
 - [https://github.com/samarthop2011/PoC-for-CVE-2025-46359](https://github.com/samarthop2011/PoC-for-CVE-2025-46359) : ![starts](https://img.shields.io/github/stars/samarthop2011/PoC-for-CVE-2025-46359.svg) ![forks](https://img.shields.io/github/forks/samarthop2011/PoC-for-CVE-2025-46359.svg)
 
 ## CVE-2025-46337
+> ADOdb is a PHP database class library that provides abstractions for performing queries and managing databases. Prior to version 5.22.9, improper escaping of a query parameter may allow an attacker to execute arbitrary SQL statements when the code using ADOdb connects to a PostgreSQL database and calls pg_insert_id() with user-supplied data. This issue has been patched in version 5.22.9.
 
 - [https://github.com/mahdirakizadeh/CVE-2025-46337](https://github.com/mahdirakizadeh/CVE-2025-46337) : ![starts](https://img.shields.io/github/stars/mahdirakizadeh/CVE-2025-46337.svg) ![forks](https://img.shields.io/github/forks/mahdirakizadeh/CVE-2025-46337.svg)
 

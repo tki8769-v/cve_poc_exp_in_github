@@ -149,6 +149,11 @@ change in index.  A lo
 
 - [https://github.com/xaocx-poc/le_grind_CVE-2026-143568](https://github.com/xaocx-poc/le_grind_CVE-2026-143568) : ![starts](https://img.shields.io/github/stars/xaocx-poc/le_grind_CVE-2026-143568.svg) ![forks](https://img.shields.io/github/forks/xaocx-poc/le_grind_CVE-2026-143568.svg)
 
+## CVE-2026-145356
+> open-multi-agent 1.5.0 before 1.27.0 contains a sandbox escape vulnerability in resolvePathWithinCwd that allows attackers to access host files by committing .agent-workspace as a symlink to the filesystem root. Attackers can use prompt injection in repository content to make file_read retrieve .env files, SSH keys and cloud credentials, or abuse file_write and file_edit when enabled.
+
+- [https://github.com/Teycir/open-multi-agent-sandbox-escape](https://github.com/Teycir/open-multi-agent-sandbox-escape) : ![starts](https://img.shields.io/github/stars/Teycir/open-multi-agent-sandbox-escape.svg) ![forks](https://img.shields.io/github/forks/Teycir/open-multi-agent-sandbox-escape.svg)
+
 ## CVE-2026-145930
 > In the Linux kernel, the following vulnerability has been resolved:
 

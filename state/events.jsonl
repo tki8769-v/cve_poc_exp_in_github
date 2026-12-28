@@ -18874,3 +18874,8 @@
 {"cve_id": "CVE-2026-82036", "ts": "2026-12-28T20:34:13Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2009-3103", "ts": "2026-12-28T20:38:12Z", "type": "new_poc", "url": "https://github.com/Exript/MS09-050-CVE-2009-3103-exploit-"}
 {"cve_id": "CVE-2023-46604", "ts": "2026-12-28T20:41:10Z", "type": "new_poc", "url": "https://github.com/Abdelhalim-Mostafa/CyberDefenders-OpenWire"}
+{"cve_id": "CVE-2026-147336", "ts": "2026-12-28T20:53:43Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-63176", "ts": "2026-12-28T21:01:13Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-82034", "ts": "2026-12-28T21:01:30Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-82036", "ts": "2026-12-28T21:01:32Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-145356", "ts": "2026-12-28T21:12:45Z", "type": "new_poc", "url": "https://github.com/Teycir/open-multi-agent-sandbox-escape"}

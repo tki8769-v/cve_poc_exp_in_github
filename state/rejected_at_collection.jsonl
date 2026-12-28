@@ -6241,3 +6241,13 @@
 {"cve_id": "CVE-2026-2574", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T08:59:38Z", "url": "https://github.com/ChrisSub08/CVE-2026-25746_SqlInjectionVulnerabilityOpenEMR7.0.4", "url_ids": ["CVE-2026-25746"]}
 {"cve_id": "CVE-2023-4278", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T20:19:41Z", "url": "https://github.com/jhonnybonny/CVE-2023-42789", "url_ids": ["CVE-2023-42789"]}
 {"cve_id": "CVE-2026-13182", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T20:38:51Z", "url": "https://github.com/googlesky/CVE-2026-131827", "url_ids": ["CVE-2026-131827"]}
+{"cve_id": "CVE-2026-1207", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T21:10:40Z", "url": "https://github.com/googlesky/CVE-2026-120705", "url_ids": ["CVE-2026-120705"]}
+{"cve_id": "CVE-2026-1207", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T21:10:40Z", "url": "https://github.com/rimuruA1/CVE-2026-120704", "url_ids": ["CVE-2026-120704"]}
+{"cve_id": "CVE-2026-1207", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T21:10:40Z", "url": "https://github.com/cveForge/CVE-2026-120777", "url_ids": ["CVE-2026-120777"]}
+{"cve_id": "CVE-2026-1207", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T21:10:40Z", "url": "https://github.com/googlesky/CVE-2026-120782", "url_ids": ["CVE-2026-120782"]}
+{"cve_id": "CVE-2026-1207", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T21:10:40Z", "url": "https://github.com/googlesky/CVE-2026-120779", "url_ids": ["CVE-2026-120779"]}
+{"cve_id": "CVE-2026-1207", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T21:10:40Z", "url": "https://github.com/cveForge/CVE-2026-120787", "url_ids": ["CVE-2026-120787"]}
+{"cve_id": "CVE-2026-1207", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T21:10:40Z", "url": "https://github.com/googlesky/CVE-2026-120780", "url_ids": ["CVE-2026-120780"]}
+{"cve_id": "CVE-2026-11118", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T21:15:37Z", "url": "https://github.com/coboliqcom/cve-2026-111182-orjson-safe-rust", "url_ids": ["CVE-2026-111182"]}
+{"cve_id": "CVE-2026-11118", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T21:15:37Z", "url": "https://github.com/googlesky/CVE-2026-111183", "url_ids": ["CVE-2026-111183"]}
+{"cve_id": "CVE-2026-8697", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T21:15:46Z", "url": "https://github.com/3j27/jsToWasm-CVE-2026-86974-partial-register-control", "url_ids": ["CVE-2026-86974"]}
