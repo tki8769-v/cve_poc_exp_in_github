@@ -1859,6 +1859,8 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 
 - [https://github.com/FORA444/Nokia-C01-Plus-TA1396-Bootloader-Unlock](https://github.com/FORA444/Nokia-C01-Plus-TA1396-Bootloader-Unlock) : ![starts](https://img.shields.io/github/stars/FORA444/Nokia-C01-Plus-TA1396-Bootloader-Unlock.svg) ![forks](https://img.shields.io/github/forks/FORA444/Nokia-C01-Plus-TA1396-Bootloader-Unlock.svg)
 
+- [https://github.com/GensOsOfc/oem-unlock](https://github.com/GensOsOfc/oem-unlock) : ![starts](https://img.shields.io/github/stars/GensOsOfc/oem-unlock.svg) ![forks](https://img.shields.io/github/forks/GensOsOfc/oem-unlock.svg)
+
 ## CVE-2022-38691
  In BootROM, there is a possible missing validation for Certificate Type 0. This could lead to local escalation of privilege with no additional execution privileges needed.
 

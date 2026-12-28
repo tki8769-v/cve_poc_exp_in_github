@@ -11851,6 +11851,8 @@ This vulnerability is due to insufficient validation of user-supplied input. An 
 
 - [https://github.com/Jonathan1010/CVE-2025-20281](https://github.com/Jonathan1010/CVE-2025-20281) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2025-20281.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2025-20281.svg)
 
+- [https://github.com/mister-utka/CVE-2025-20281-PoC](https://github.com/mister-utka/CVE-2025-20281-PoC) : ![starts](https://img.shields.io/github/stars/mister-utka/CVE-2025-20281-PoC.svg) ![forks](https://img.shields.io/github/forks/mister-utka/CVE-2025-20281-PoC.svg)
+
 ## CVE-2025-20265
  A vulnerability in the RADIUS subsystem implementation of Cisco Secure Firewall Management Center (FMC) Software could allow an unauthenticated, remote attacker to inject arbitrary shell commands that are executed by the device.&nbsp;
 

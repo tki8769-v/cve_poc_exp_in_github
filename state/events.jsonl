@@ -18780,3 +18780,36 @@
 {"cve_id": "CVE-2026-63176", "ts": "2026-12-27T21:53:04Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-63176", "ts": "2026-12-27T22:09:02Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-63176", "ts": "2026-12-27T22:14:30Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-147336", "ts": "2026-12-28T08:06:03Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-63176", "ts": "2026-12-28T08:10:16Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-80778", "ts": "2026-12-28T08:12:29Z", "type": "new_poc", "url": "https://github.com/AwesomeHyper/CVE-2026-80778"}
+{"cve_id": "CVE-2026-98937", "ts": "2026-12-28T08:12:31Z", "type": "new_poc", "url": "https://github.com/AwesomeHyper/CVE-2026-98937"}
+{"cve_id": "CVE-2026-146299", "ts": "2026-12-28T08:12:32Z", "type": "new_poc", "url": "https://github.com/AwesomeHyper/CVE-2026-146299"}
+{"cve_id": "CVE-2026-160591", "ts": "2026-12-28T08:12:33Z", "type": "new_poc", "url": "https://github.com/superslop/CVE-2026-160591"}
+{"cve_id": "CVE-2026-98499", "ts": "2026-12-28T08:12:34Z", "type": "new_poc", "url": "https://github.com/AwesomeHyper/CVE-2026-98499-ext"}
+{"cve_id": "CVE-2026-25302", "ts": "2026-12-28T08:12:37Z", "type": "new_poc", "url": "https://github.com/plomens/fold6-toolsfv-unlock"}
+{"cve_id": "CVE-2026-160651", "ts": "2026-12-28T08:12:40Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-160651"}
+{"cve_id": "CVE-2026-160639", "ts": "2026-12-28T08:12:40Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-160639"}
+{"cve_id": "CVE-2026-160414", "ts": "2026-12-28T08:12:41Z", "type": "new_poc", "url": "https://github.com/Christbowel/CVE-2026-160414-POC"}
+{"cve_id": "CVE-2026-149118", "ts": "2026-12-28T08:12:41Z", "type": "new_poc", "url": "https://github.com/Christbowel/CVE-2026-149118-POC"}
+{"cve_id": "CVE-2026-143204", "ts": "2026-12-28T08:12:41Z", "type": "new_poc", "url": "https://github.com/xkou/Pixel4XL-CVE143204"}
+{"cve_id": "CVE-2014-6271", "ts": "2026-12-28T08:12:42Z", "type": "new_poc", "url": "https://github.com/Sinclair-293/CVE_2014_6271-Shell-shock"}
+{"cve_id": "CVE-2020-13151", "ts": "2026-12-28T08:12:42Z", "type": "new_poc", "url": "https://github.com/muhammadhendro/CVE-2020-13151-"}
+{"cve_id": "CVE-2026-160662", "ts": "2026-12-28T08:12:42Z", "type": "new_poc", "url": "https://github.com/superslop/CVE-2026-160662"}
+{"cve_id": "CVE-2026-160697", "ts": "2026-12-28T08:12:43Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-160697"}
+{"cve_id": "CVE-2026-160603", "ts": "2026-12-28T08:12:43Z", "type": "new_poc", "url": "https://github.com/xiaobai718-ab/CVE-2026-160603"}
+{"cve_id": "CVE-2026-105478", "ts": "2026-12-28T08:12:44Z", "type": "new_poc", "url": "https://github.com/suce0155/CVE-2026-105478"}
+{"cve_id": "CVE-2026-160661", "ts": "2026-12-28T08:12:44Z", "type": "new_poc", "url": "https://github.com/superslop/CVE-2026-160661"}
+{"cve_id": "CVE-2026-114938", "ts": "2026-12-28T08:12:44Z", "type": "new_poc", "url": "https://github.com/shanon00/CVE-2026-114938-poc"}
+{"cve_id": "CVE-2026-145930", "ts": "2026-12-28T08:12:45Z", "type": "new_poc", "url": "https://github.com/MrDreamReal/Dirty-Wrap-CVE-2026-145930"}
+{"cve_id": "CVE-2014-0160", "ts": "2026-12-28T08:12:45Z", "type": "new_poc", "url": "https://github.com/Sinclair-293/CVE-2014-0160-Heart-Bleed"}
+{"cve_id": "CVE-2025-20281", "ts": "2026-12-28T08:12:45Z", "type": "new_poc", "url": "https://github.com/mister-utka/CVE-2025-20281-PoC"}
+{"cve_id": "CVE-2026-145930", "ts": "2026-12-28T08:12:46Z", "type": "new_poc", "url": "https://github.com/Quaerendir/cve-2026-145930-dirtywrap-ktls-audit"}
+{"cve_id": "CVE-2026-145930", "ts": "2026-12-28T08:12:46Z", "type": "new_poc", "url": "https://github.com/sofa7320/CVE-2026-145930-for-nova6"}
+{"cve_id": "CVE-2022-38694", "ts": "2026-12-28T08:12:46Z", "type": "new_poc", "url": "https://github.com/GensOsOfc/oem-unlock"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-28T08:12:47Z", "type": "new_poc", "url": "https://github.com/ussct/reno8-gl603"}
+{"cve_id": "CVE-2026-132519", "ts": "2026-12-28T08:13:19Z", "type": "new_poc", "url": "https://github.com/0xbadbeeef/Safari-27.2.1-arw"}
+{"cve_id": "CVE-2026-99163", "ts": "2026-12-28T08:13:37Z", "type": "new_poc", "url": "https://github.com/AwesomeHyper/CVE-2026-99163"}
+{"cve_id": "CVE-2026-145931", "ts": "2026-12-28T08:13:42Z", "type": "new_poc", "url": "https://github.com/akiyamatsiyuki/CVE-2026-145931"}
+{"cve_id": "CVE-2026-147579", "ts": "2026-12-28T08:14:48Z", "type": "new_poc", "url": "https://github.com/Teycir/agent-infra-sandbox-auth-bypass"}
+{"cve_id": "CVE-2026-1357", "ts": "2026-12-28T08:21:37Z", "type": "new_poc", "url": "https://github.com/renadg0/CVE-2026-1357"}

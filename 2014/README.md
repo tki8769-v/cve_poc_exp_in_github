@@ -481,6 +481,8 @@
 
 - [https://github.com/achrafzaryouh/CVE-2014-6271](https://github.com/achrafzaryouh/CVE-2014-6271) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2014-6271.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2014-6271.svg)
 
+- [https://github.com/Sinclair-293/CVE_2014_6271-Shell-shock](https://github.com/Sinclair-293/CVE_2014_6271-Shell-shock) : ![starts](https://img.shields.io/github/stars/Sinclair-293/CVE_2014_6271-Shell-shock.svg) ![forks](https://img.shields.io/github/forks/Sinclair-293/CVE_2014_6271-Shell-shock.svg)
+
 ## CVE-2014-5460
  Unrestricted file upload vulnerability in the Tribulant Slideshow Gallery plugin before 1.4.7 for WordPress allows remote authenticated users to execute arbitrary code by uploading a PHP file, then accessing it via a direct request to the file in wp-content/uploads/slideshow-gallery/.
 
@@ -1153,6 +1155,8 @@
 - [https://github.com/googlesky/CVE-2014-0160](https://github.com/googlesky/CVE-2014-0160) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2014-0160.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2014-0160.svg)
 
 - [https://github.com/achrafzaryouh/CVE-2014-0160](https://github.com/achrafzaryouh/CVE-2014-0160) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2014-0160.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2014-0160.svg)
+
+- [https://github.com/Sinclair-293/CVE-2014-0160-Heart-Bleed](https://github.com/Sinclair-293/CVE-2014-0160-Heart-Bleed) : ![starts](https://img.shields.io/github/stars/Sinclair-293/CVE-2014-0160-Heart-Bleed.svg) ![forks](https://img.shields.io/github/forks/Sinclair-293/CVE-2014-0160-Heart-Bleed.svg)
 
 ## CVE-2014-0130
  Directory traversal vulnerability in actionpack/lib/abstract_controller/base.rb in the implicit-render implementation in Ruby on Rails before 3.2.18, 4.0.x before 4.0.5, and 4.1.x before 4.1.1, when certain route globbing configurations are enabled, allows remote attackers to read arbitrary files via a crafted request.
