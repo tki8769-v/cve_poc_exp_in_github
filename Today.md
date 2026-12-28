@@ -11,6 +11,11 @@
 
 - [https://github.com/muhammadhendro/CVE-2020-13151-](https://github.com/muhammadhendro/CVE-2020-13151-) : ![starts](https://img.shields.io/github/stars/muhammadhendro/CVE-2020-13151-.svg) ![forks](https://img.shields.io/github/forks/muhammadhendro/CVE-2020-13151-.svg)
 
+## CVE-2021-44228
+
+- [https://github.com/Xri0n/Log4Shell-LDAP-Lab](https://github.com/Xri0n/Log4Shell-LDAP-Lab) : ![starts](https://img.shields.io/github/stars/Xri0n/Log4Shell-LDAP-Lab.svg) ![forks](https://img.shields.io/github/forks/Xri0n/Log4Shell-LDAP-Lab.svg)
+- [https://github.com/jamesrep/scan4log4j](https://github.com/jamesrep/scan4log4j) : ![starts](https://img.shields.io/github/stars/jamesrep/scan4log4j.svg) ![forks](https://img.shields.io/github/forks/jamesrep/scan4log4j.svg)
+
 ## CVE-2022-38694
 
 - [https://github.com/GensOsOfc/oem-unlock](https://github.com/GensOsOfc/oem-unlock) : ![starts](https://img.shields.io/github/stars/GensOsOfc/oem-unlock.svg) ![forks](https://img.shields.io/github/forks/GensOsOfc/oem-unlock.svg)
@@ -60,12 +65,37 @@ let&#x27;s disallow
 - [https://github.com/xkou/Pixel4XL-CVE143204](https://github.com/xkou/Pixel4XL-CVE143204) : ![starts](https://img.shields.io/github/stars/xkou/Pixel4XL-CVE143204.svg) ![forks](https://img.shields.io/github/forks/xkou/Pixel4XL-CVE143204.svg)
 
 ## CVE-2026-145930
+> In the Linux kernel, the following vulnerability has been resolved:
+
+tls: set the copy cursor before cloning plaintext
+
+tls_sw_sendmsg_locked() copies into the open record by cloning space
+with tls_clone_plaintext_msg() and filling it with
+sk_msg_memcopy_from_iter(), which starts at sg.curr and sg.copybreak
+as left by whatever last added to the record. The copy trusts other
+paths to leave that cursor in the right state, and they have not.
+
+Since commit d829e9c4112b (&quot;tls: convert to generic sk_m
 
 - [https://github.com/MrDreamReal/Dirty-Wrap-CVE-2026-145930](https://github.com/MrDreamReal/Dirty-Wrap-CVE-2026-145930) : ![starts](https://img.shields.io/github/stars/MrDreamReal/Dirty-Wrap-CVE-2026-145930.svg) ![forks](https://img.shields.io/github/forks/MrDreamReal/Dirty-Wrap-CVE-2026-145930.svg)
 - [https://github.com/Quaerendir/cve-2026-145930-dirtywrap-ktls-audit](https://github.com/Quaerendir/cve-2026-145930-dirtywrap-ktls-audit) : ![starts](https://img.shields.io/github/stars/Quaerendir/cve-2026-145930-dirtywrap-ktls-audit.svg) ![forks](https://img.shields.io/github/forks/Quaerendir/cve-2026-145930-dirtywrap-ktls-audit.svg)
 - [https://github.com/sofa7320/CVE-2026-145930-for-nova6](https://github.com/sofa7320/CVE-2026-145930-for-nova6) : ![starts](https://img.shields.io/github/stars/sofa7320/CVE-2026-145930-for-nova6.svg) ![forks](https://img.shields.io/github/forks/sofa7320/CVE-2026-145930-for-nova6.svg)
 
 ## CVE-2026-145931
+> In the Linux kernel, the following vulnerability has been resolved:
+
+ntfs3: fix OOB write in attr_wof_frame_info()
+
+In attr_wof_frame_info(), the offset-table read range for a nonresident
+WofCompressedData stream is:
+
+    u64 from = vbo[i] &amp; ~(u64)(PAGE_SIZE - 1);
+    u64 to   = min(from + PAGE_SIZE, wof_size);
+    ...
+    ntfs_read_run(sbi, run, addr, from, to - from);
+
+A crafted image sets WofCompressedData.nres.data_size to 0xfff while the
+file is large enough to request frame 1024 (offset 0x
 
 - [https://github.com/akiyamatsiyuki/CVE-2026-145931](https://github.com/akiyamatsiyuki/CVE-2026-145931) : ![starts](https://img.shields.io/github/stars/akiyamatsiyuki/CVE-2026-145931.svg) ![forks](https://img.shields.io/github/forks/akiyamatsiyuki/CVE-2026-145931.svg)
 
@@ -88,6 +118,7 @@ let&#x27;s disallow
 
 ## CVE-2026-160591
 
+- [https://github.com/evenomn/CVE-2026-160591](https://github.com/evenomn/CVE-2026-160591) : ![starts](https://img.shields.io/github/stars/evenomn/CVE-2026-160591.svg) ![forks](https://img.shields.io/github/forks/evenomn/CVE-2026-160591.svg)
 - [https://github.com/superslop/CVE-2026-160591](https://github.com/superslop/CVE-2026-160591) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160591.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160591.svg)
 
 ## CVE-2026-160603
@@ -152,6 +183,31 @@ hash bucket and acquires a reference to the waiter&#x27;s private hash. If the
 last
 
 - [https://github.com/AwesomeHyper/CVE-2026-80778](https://github.com/AwesomeHyper/CVE-2026-80778) : ![starts](https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-80778.svg) ![forks](https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-80778.svg)
+
+## CVE-2026-87005
+> linux-entra-sso is a browser plugin for Linux to SSO on Microsoft Entra ID. Prior to 1.10.2, the onBeforeSendHeaders handler in platform/firefox/js/platform-firefox.js uses startsWith to compare request URLs with Platform.SSO_URL for login.microsoftonline.com instead of validating the parsed origin. After a victim grants the Firefox extension host access covering an attacker-controlled look-alike origin and navigates to it, the prefix check accepts the request, passes the attacker&#x27;s URL to broke
+
+- [https://github.com/squeeze440/linux-entra-sso-PoC](https://github.com/squeeze440/linux-entra-sso-PoC) : ![starts](https://img.shields.io/github/stars/squeeze440/linux-entra-sso-PoC.svg) ![forks](https://img.shields.io/github/forks/squeeze440/linux-entra-sso-PoC.svg)
+
+## CVE-2026-87007
+> fastCRW is a fast, lightweight Rust web scraper, crawler, and search API with an MCP server for AI agents. Prior to 0.30.0, crw-server applies crw_core::url_safety only to the caller-supplied URL before a request with renderJs:true enters the Chrome or LightPanda CDP rendering tiers in crates/crw-renderer/src/cdp.rs. The shared Page.navigate path then permits browser-followed redirects, script-driven navigations, and in-page requests to proceed without another destination check, so a caller can 
+
+- [https://github.com/squeeze440/crw-PoC](https://github.com/squeeze440/crw-PoC) : ![starts](https://img.shields.io/github/stars/squeeze440/crw-PoC.svg) ![forks](https://img.shields.io/github/forks/squeeze440/crw-PoC.svg)
+
+## CVE-2026-89746
+> In the Linux kernel, the following vulnerability has been resolved:
+
+tracing: Fix use-after-free with same-name named triggers
+
+When two hist triggers on different events are registered with the same
+name=, the second one reuses the first as named_data.  Both are added to
+tr-&gt;hist_vars by save_hist_vars() during event_hist_trigger_parse(),
+because save_hist_vars() is called before event_trigger_register() while
+the named reuse is only detected later, in hist_register_trigger().
+
+In the named-dat
+
+- [https://github.com/AwesomeHyper/CVE-2026-89746](https://github.com/AwesomeHyper/CVE-2026-89746) : ![starts](https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-89746.svg) ![forks](https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-89746.svg)
 
 ## CVE-2026-98499
 > In the Linux kernel, the following vulnerability has been resolved:

@@ -46,6 +46,8 @@
 
 - [https://github.com/superslop/CVE-2026-160591](https://github.com/superslop/CVE-2026-160591) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160591.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160591.svg)
 
+- [https://github.com/evenomn/CVE-2026-160591](https://github.com/evenomn/CVE-2026-160591) : ![starts](https://img.shields.io/github/stars/evenomn/CVE-2026-160591.svg) ![forks](https://img.shields.io/github/forks/evenomn/CVE-2026-160591.svg)
+
 ## CVE-2026-160584
 
 - [https://github.com/superslop/CVE-2026-160584](https://github.com/superslop/CVE-2026-160584) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160584.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160584.svg)
@@ -815,10 +817,35 @@ Preconditions:
 - [https://github.com/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF](https://github.com/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF) : ![starts](https://img.shields.io/github/stars/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF.svg) ![forks](https://img.shields.io/github/forks/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF.svg)
 
 ## CVE-2026-145931
+> In the Linux kernel, the following vulnerability has been resolved:
+
+ntfs3: fix OOB write in attr_wof_frame_info()
+
+In attr_wof_frame_info(), the offset-table read range for a nonresident
+WofCompressedData stream is:
+
+    u64 from = vbo[i] &amp; ~(u64)(PAGE_SIZE - 1);
+    u64 to   = min(from + PAGE_SIZE, wof_size);
+    ...
+    ntfs_read_run(sbi, run, addr, from, to - from);
+
+A crafted image sets WofCompressedData.nres.data_size to 0xfff while the
+file is large enough to request frame 1024 (offset 0x
 
 - [https://github.com/akiyamatsiyuki/CVE-2026-145931](https://github.com/akiyamatsiyuki/CVE-2026-145931) : ![starts](https://img.shields.io/github/stars/akiyamatsiyuki/CVE-2026-145931.svg) ![forks](https://img.shields.io/github/forks/akiyamatsiyuki/CVE-2026-145931.svg)
 
 ## CVE-2026-145930
+> In the Linux kernel, the following vulnerability has been resolved:
+
+tls: set the copy cursor before cloning plaintext
+
+tls_sw_sendmsg_locked() copies into the open record by cloning space
+with tls_clone_plaintext_msg() and filling it with
+sk_msg_memcopy_from_iter(), which starts at sg.curr and sg.copybreak
+as left by whatever last added to the record. The copy trusts other
+paths to leave that cursor in the right state, and they have not.
+
+Since commit d829e9c4112b (&quot;tls: convert to generic sk_m
 
 - [https://github.com/davidwkr/CVE-2026-145930](https://github.com/davidwkr/CVE-2026-145930) : ![starts](https://img.shields.io/github/stars/davidwkr/CVE-2026-145930.svg) ![forks](https://img.shields.io/github/forks/davidwkr/CVE-2026-145930.svg)
 
@@ -7862,6 +7889,10 @@ Session upload progress, when enabled, can store attacker-controlled data in a s
 - [https://github.com/CyberProjects341/enterprise-identity-perimeter-defense-oag-capstone](https://github.com/CyberProjects341/enterprise-identity-perimeter-defense-oag-capstone) : ![starts](https://img.shields.io/github/stars/CyberProjects341/enterprise-identity-perimeter-defense-oag-capstone.svg) ![forks](https://img.shields.io/github/forks/CyberProjects341/enterprise-identity-perimeter-defense-oag-capstone.svg)
 
 ## CVE-2026-115499
+> An Argument Injection and Server-Side Request Forgery (SSRF) vulnerability in the command execution tools in Google Cloud Google Cloud CLI remote MCP server versions prior to 2026-10-09 on Google Cloud Platform allows an authenticated remote attacker to access internal endpoints and execute arbitrary code inside the execution sandbox using disallowed command-line flags.
+
+
+This vulnerability was patched on 09 October 2026, and no customer action is needed.
 
 - [https://github.com/elmatador27/cve-2026-115499-gcloud-mcp-check](https://github.com/elmatador27/cve-2026-115499-gcloud-mcp-check) : ![starts](https://img.shields.io/github/stars/elmatador27/cve-2026-115499-gcloud-mcp-check.svg) ![forks](https://img.shields.io/github/forks/elmatador27/cve-2026-115499-gcloud-mcp-check.svg)
 
@@ -14781,6 +14812,21 @@ This leaves walk-&gt;action erroneously set to ACTION_AGAIN, which is
 
 - [https://github.com/ylh440104/InfinityCore-Android-CVE-2026-89754](https://github.com/ylh440104/InfinityCore-Android-CVE-2026-89754) : ![starts](https://img.shields.io/github/stars/ylh440104/InfinityCore-Android-CVE-2026-89754.svg) ![forks](https://img.shields.io/github/forks/ylh440104/InfinityCore-Android-CVE-2026-89754.svg)
 
+## CVE-2026-89746
+> In the Linux kernel, the following vulnerability has been resolved:
+
+tracing: Fix use-after-free with same-name named triggers
+
+When two hist triggers on different events are registered with the same
+name=, the second one reuses the first as named_data.  Both are added to
+tr-&gt;hist_vars by save_hist_vars() during event_hist_trigger_parse(),
+because save_hist_vars() is called before event_trigger_register() while
+the named reuse is only detected later, in hist_register_trigger().
+
+In the named-dat
+
+- [https://github.com/AwesomeHyper/CVE-2026-89746](https://github.com/AwesomeHyper/CVE-2026-89746) : ![starts](https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-89746.svg) ![forks](https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-89746.svg)
+
 ## CVE-2026-89633
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -15218,6 +15264,16 @@ This issue affects Pardus About: before 1.2.5.
 > Code Graph RAG is an AI-powered knowledge graph and retrieval system for querying, understanding, and editing multi-language codebases. Prior to 0.0.589, AstGrepService in codebase_rag/tools/ast_grep_service.py enumerates files beneath project_root and relies on should_skip_path in codebase_rag/utils/path_utils.py to classify them, but the containment check operates on unresolved lexical paths. A symbolic link planted inside an analyzed repository can therefore reference a file outside the confi
 
 - [https://github.com/squeeze440/code-graph-rag-PoC](https://github.com/squeeze440/code-graph-rag-PoC) : ![starts](https://img.shields.io/github/stars/squeeze440/code-graph-rag-PoC.svg) ![forks](https://img.shields.io/github/forks/squeeze440/code-graph-rag-PoC.svg)
+
+## CVE-2026-87007
+> fastCRW is a fast, lightweight Rust web scraper, crawler, and search API with an MCP server for AI agents. Prior to 0.30.0, crw-server applies crw_core::url_safety only to the caller-supplied URL before a request with renderJs:true enters the Chrome or LightPanda CDP rendering tiers in crates/crw-renderer/src/cdp.rs. The shared Page.navigate path then permits browser-followed redirects, script-driven navigations, and in-page requests to proceed without another destination check, so a caller can 
+
+- [https://github.com/squeeze440/crw-PoC](https://github.com/squeeze440/crw-PoC) : ![starts](https://img.shields.io/github/stars/squeeze440/crw-PoC.svg) ![forks](https://img.shields.io/github/forks/squeeze440/crw-PoC.svg)
+
+## CVE-2026-87005
+> linux-entra-sso is a browser plugin for Linux to SSO on Microsoft Entra ID. Prior to 1.10.2, the onBeforeSendHeaders handler in platform/firefox/js/platform-firefox.js uses startsWith to compare request URLs with Platform.SSO_URL for login.microsoftonline.com instead of validating the parsed origin. After a victim grants the Firefox extension host access covering an attacker-controlled look-alike origin and navigates to it, the prefix check accepts the request, passes the attacker&#x27;s URL to broke
+
+- [https://github.com/squeeze440/linux-entra-sso-PoC](https://github.com/squeeze440/linux-entra-sso-PoC) : ![starts](https://img.shields.io/github/stars/squeeze440/linux-entra-sso-PoC.svg) ![forks](https://img.shields.io/github/forks/squeeze440/linux-entra-sso-PoC.svg)
 
 ## CVE-2026-87004
 > Tugtainer is a self-hosted app for automating updates of Docker containers. Prior to version 1.31.3, when the OIDC login flow completes, backend/modules/auth/providers/auth_oidc_provider.py decodes the id_token returned by the identity provider&#x27;s token endpoint using jose.jwt.get_unverified_claims() instead of jwt.decode(). This skips signature verification, audience (aud) validation, issuer (iss) validation, and expiry (exp) checking entirely. The extracted claims (email/sub/preferred_username)

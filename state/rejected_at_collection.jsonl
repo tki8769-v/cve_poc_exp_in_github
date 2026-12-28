@@ -6228,3 +6228,14 @@
 {"cve_id": "CVE-2026-1492", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T08:45:45Z", "url": "https://github.com/dark-argus/CVE-2026-149254", "url_ids": ["CVE-2026-149254"]}
 {"cve_id": "CVE-2026-1492", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T08:45:45Z", "url": "https://github.com/hashgraph-online/cve-2026-149213-webmin-extauth-bypass", "url_ids": ["CVE-2026-149213"]}
 {"cve_id": "CVE-2026-1492", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T08:45:45Z", "url": "https://github.com/Hybirdss/CVE-2026-149213-webmin-miniserv-extauth", "url_ids": ["CVE-2026-149213"]}
+{"cve_id": "CVE-2026-2391", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T08:59:37Z", "url": "https://github.com/xeloxa/CVE-2026-23918-Apache-H2-PoC", "url_ids": ["CVE-2026-23918"]}
+{"cve_id": "CVE-2026-2391", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T08:59:37Z", "url": "https://github.com/rhasan-com/CVE-2026-23918", "url_ids": ["CVE-2026-23918"]}
+{"cve_id": "CVE-2026-2391", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T08:59:37Z", "url": "https://github.com/qassam-315/CVE-2026-23918-Elite-Auditor", "url_ids": ["CVE-2026-23918"]}
+{"cve_id": "CVE-2026-2391", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T08:59:37Z", "url": "https://github.com/12lie20/CVE-2026-23918-test", "url_ids": ["CVE-2026-23918"]}
+{"cve_id": "CVE-2026-2391", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T08:59:37Z", "url": "https://github.com/alt3kx/CVE-2026-23918", "url_ids": ["CVE-2026-23918"]}
+{"cve_id": "CVE-2026-2391", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T08:59:37Z", "url": "https://github.com/aa022/CVE-2026-23918-Passive-Audit", "url_ids": ["CVE-2026-23918"]}
+{"cve_id": "CVE-2026-2391", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T08:59:37Z", "url": "https://github.com/rshosting/Apache-CVE-2026-23918-fix", "url_ids": ["CVE-2026-23918"]}
+{"cve_id": "CVE-2026-2391", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T08:59:37Z", "url": "https://github.com/sibersan/apache_audit_cve-2026-23918", "url_ids": ["CVE-2026-23918"]}
+{"cve_id": "CVE-2026-2391", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T08:59:37Z", "url": "https://github.com/CYFARE/CVE-2026-23918-Apache-HTTP-Server-DoubleFree-PoC", "url_ids": ["CVE-2026-23918"]}
+{"cve_id": "CVE-2026-2574", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T08:59:38Z", "url": "https://github.com/oscerd/CVE-2026-25747", "url_ids": ["CVE-2026-25747"]}
+{"cve_id": "CVE-2026-2574", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T08:59:38Z", "url": "https://github.com/ChrisSub08/CVE-2026-25746_SqlInjectionVulnerabilityOpenEMR7.0.4", "url_ids": ["CVE-2026-25746"]}
