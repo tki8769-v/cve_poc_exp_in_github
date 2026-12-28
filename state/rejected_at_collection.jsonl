@@ -6240,3 +6240,4 @@
 {"cve_id": "CVE-2026-2574", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T08:59:38Z", "url": "https://github.com/oscerd/CVE-2026-25747", "url_ids": ["CVE-2026-25747"]}
 {"cve_id": "CVE-2026-2574", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T08:59:38Z", "url": "https://github.com/ChrisSub08/CVE-2026-25746_SqlInjectionVulnerabilityOpenEMR7.0.4", "url_ids": ["CVE-2026-25746"]}
 {"cve_id": "CVE-2023-4278", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T20:19:41Z", "url": "https://github.com/jhonnybonny/CVE-2023-42789", "url_ids": ["CVE-2023-42789"]}
+{"cve_id": "CVE-2026-13182", "reason": "prefix_conflict_evidenced", "ts": "2026-12-28T20:38:51Z", "url": "https://github.com/googlesky/CVE-2026-131827", "url_ids": ["CVE-2026-131827"]}

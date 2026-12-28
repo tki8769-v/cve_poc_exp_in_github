@@ -612,6 +612,7 @@ An attacker without an account can run any SQL query
 - [https://github.com/hashgraph-online/cve-2026-149920-craft-cms-graphql-sqli](https://github.com/hashgraph-online/cve-2026-149920-craft-cms-graphql-sqli) : ![starts](https://img.shields.io/github/stars/hashgraph-online/cve-2026-149920-craft-cms-graphql-sqli.svg) ![forks](https://img.shields.io/github/forks/hashgraph-online/cve-2026-149920-craft-cms-graphql-sqli.svg)
 
 ## CVE-2026-149818
+> A use after free and an uncaught exception in the AsyncIO server (grpc.aio) of gRPC Python (grpcio) allow a remote attacker who can connect to the server to cause a denial of service and, on servers with registered methods, memory corruption that can lead to remote code execution, via an HTTP/2 request whose :path header (the method name) is not valid UTF-8. The request is processed before server interceptors and handlers run, including any authentication they perform. Turning the memory corrupt
 
 - [https://github.com/jeanmmiguel/CVE-2026-149818-POC](https://github.com/jeanmmiguel/CVE-2026-149818-POC) : ![starts](https://img.shields.io/github/stars/jeanmmiguel/CVE-2026-149818-POC.svg) ![forks](https://img.shields.io/github/forks/jeanmmiguel/CVE-2026-149818-POC.svg)
 

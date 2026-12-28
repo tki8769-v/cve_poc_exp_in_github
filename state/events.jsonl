@@ -18869,3 +18869,8 @@
 {"cve_id": "CVE-2026-109618", "ts": "2026-12-28T20:16:39Z", "type": "new_poc", "url": "https://github.com/hosun-hwang/CVE-2026-109618_CVE-2026-109619_PoC"}
 {"cve_id": "CVE-2026-109619", "ts": "2026-12-28T20:16:54Z", "type": "new_poc", "url": "https://github.com/hosun-hwang/CVE-2026-109618_CVE-2026-109619_PoC"}
 {"cve_id": "CVE-2026-109619", "ts": "2026-12-28T20:16:54Z", "type": "new_poc", "url": "https://github.com/NyxCatOno/php2shell-619-poc"}
+{"cve_id": "CVE-2026-147336", "ts": "2026-12-28T20:28:00Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-63176", "ts": "2026-12-28T20:33:59Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-82036", "ts": "2026-12-28T20:34:13Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2009-3103", "ts": "2026-12-28T20:38:12Z", "type": "new_poc", "url": "https://github.com/Exript/MS09-050-CVE-2009-3103-exploit-"}
+{"cve_id": "CVE-2023-46604", "ts": "2026-12-28T20:41:10Z", "type": "new_poc", "url": "https://github.com/Abdelhalim-Mostafa/CyberDefenders-OpenWire"}

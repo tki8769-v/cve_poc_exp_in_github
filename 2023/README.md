@@ -1359,6 +1359,8 @@ which fixes this issue.
 
 - [https://github.com/Muhkhoirisma/openwire-writeup](https://github.com/Muhkhoirisma/openwire-writeup) : ![starts](https://img.shields.io/github/stars/Muhkhoirisma/openwire-writeup.svg) ![forks](https://img.shields.io/github/forks/Muhkhoirisma/openwire-writeup.svg)
 
+- [https://github.com/Abdelhalim-Mostafa/CyberDefenders-OpenWire](https://github.com/Abdelhalim-Mostafa/CyberDefenders-OpenWire) : ![starts](https://img.shields.io/github/stars/Abdelhalim-Mostafa/CyberDefenders-OpenWire.svg) ![forks](https://img.shields.io/github/forks/Abdelhalim-Mostafa/CyberDefenders-OpenWire.svg)
+
 ## CVE-2023-46527
  TP-LINK TL-WR886N V7.0_3.0.14_Build_221115_Rel.56908n.bin and TL-WDR7660 2.0.30 was discovered to contain a stack overflow via the function bindRequestHandle.
 
