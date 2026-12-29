@@ -6281,3 +6281,5 @@
 {"cve_id": "CVE-2024-5037", "reason": "prefix_conflict_evidenced", "ts": "2026-12-29T05:02:26Z", "url": "https://github.com/Lux-J/CVE-2024-50379-exp", "url_ids": ["CVE-2024-50379"]}
 {"cve_id": "CVE-2024-5037", "reason": "prefix_conflict_evidenced", "ts": "2026-12-29T05:02:26Z", "url": "https://github.com/azilRababe/CVE-2024-50379", "url_ids": ["CVE-2024-50379"]}
 {"cve_id": "CVE-2024-5037", "reason": "prefix_conflict_evidenced", "ts": "2026-12-29T05:02:26Z", "url": "https://github.com/dkstar11q/CVE-2024-50379-nuclei", "url_ids": ["CVE-2024-50379"]}
+{"cve_id": "CVE-2026-1529", "reason": "prefix_conflict_evidenced", "ts": "2026-12-29T14:12:50Z", "url": "https://github.com/begzaad/CVE-2026-152920-poc", "url_ids": ["CVE-2026-152920"]}
+{"cve_id": "CVE-2026-4255", "reason": "prefix_conflict_evidenced", "ts": "2026-12-29T14:17:48Z", "url": "https://github.com/joaovicdev/EXPLOIT-CVE-2026-42559", "url_ids": ["CVE-2026-42559"]}

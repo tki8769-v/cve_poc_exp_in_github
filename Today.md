@@ -46,6 +46,10 @@ exclusive ownership for writing.
 
 - [https://github.com/saulftw/stack-bof-freefloat-cve-2025-5548](https://github.com/saulftw/stack-bof-freefloat-cve-2025-5548) : ![starts](https://img.shields.io/github/stars/saulftw/stack-bof-freefloat-cve-2025-5548.svg) ![forks](https://img.shields.io/github/forks/saulftw/stack-bof-freefloat-cve-2025-5548.svg)
 
+## CVE-2025-61882
+
+- [https://github.com/siddu7575/CVE-2025-61882-CVE-2025-61884](https://github.com/siddu7575/CVE-2025-61882-CVE-2025-61884) : ![starts](https://img.shields.io/github/stars/siddu7575/CVE-2025-61882-CVE-2025-61884.svg) ![forks](https://img.shields.io/github/forks/siddu7575/CVE-2025-61882-CVE-2025-61884.svg)
+
 ## CVE-2026-111182
 > Affects orjson 2.0.10 through 3.13.0. orjson.loads() caches JSON object keys by their 64-bit hashes. Releases beginning with 3.10.6 use XXH3, while earlier releases use WyHash or AHash; none of these hash functions are cryptographically secure. In all affected versions, the decoder reuses a cached key on a hash match without comparing the key strings. An attacker can supply a colliding key and thus poison the cache, causing the decoder to assign a value to the wrong field within the same documen
 
@@ -54,6 +58,11 @@ exclusive ownership for writing.
 ## CVE-2026-113824
 
 - [https://github.com/marciomendes-cmd/CVE-2026-113824-microsoft-clarity](https://github.com/marciomendes-cmd/CVE-2026-113824-microsoft-clarity) : ![starts](https://img.shields.io/github/stars/marciomendes-cmd/CVE-2026-113824-microsoft-clarity.svg) ![forks](https://img.shields.io/github/forks/marciomendes-cmd/CVE-2026-113824-microsoft-clarity.svg)
+
+## CVE-2026-113929
+> A logic issue was addressed with improved checks. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges.
+
+- [https://github.com/dragonkeep/CVE-2026-113929](https://github.com/dragonkeep/CVE-2026-113929) : ![starts](https://img.shields.io/github/stars/dragonkeep/CVE-2026-113929.svg) ![forks](https://img.shields.io/github/forks/dragonkeep/CVE-2026-113929.svg)
 
 ## CVE-2026-114015
 
@@ -75,6 +84,11 @@ exclusive ownership for writing.
 > A flaw was found in Keycloak. When completing an identity provider broker login flow, Keycloak records that the flow was finished in the authentication session without tracking which user completed it. A remote attacker with a valid brokered account can manipulate the active user in the session to bypass authentication, allowing them to log in as any local user—including realm administrators—without requiring the victim&#x27;s password or multi-factor authentication (MFA).
 
 - [https://github.com/majinet/CVE-2026-127227](https://github.com/majinet/CVE-2026-127227) : ![starts](https://img.shields.io/github/stars/majinet/CVE-2026-127227.svg) ![forks](https://img.shields.io/github/forks/majinet/CVE-2026-127227.svg)
+
+## CVE-2026-132470
+> A memory initialization issue was addressed with improved memory handling. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to disclose kernel memory.
+
+- [https://github.com/ecc521/CVE-2026-132470](https://github.com/ecc521/CVE-2026-132470) : ![starts](https://img.shields.io/github/stars/ecc521/CVE-2026-132470.svg) ![forks](https://img.shields.io/github/forks/ecc521/CVE-2026-132470.svg)
 
 ## CVE-2026-141323
 

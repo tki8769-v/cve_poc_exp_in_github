@@ -2,15 +2,13 @@
   "changed": [
     "/home/runner/work/cve_poc_exp_in_github/cve_poc_exp_in_github/2026/README.md",
     "/home/runner/work/cve_poc_exp_in_github/cve_poc_exp_in_github/2025/README.md",
-    "/home/runner/work/cve_poc_exp_in_github/cve_poc_exp_in_github/2024/README.md",
-    "/home/runner/work/cve_poc_exp_in_github/cve_poc_exp_in_github/2021/README.md",
     "/home/runner/work/cve_poc_exp_in_github/cve_poc_exp_in_github/PocOrExp.md",
     "/home/runner/work/cve_poc_exp_in_github/cve_poc_exp_in_github/Today.md"
   ],
-  "relations": 36928,
+  "relations": 36931,
   "rule_version": "2",
-  "sections": 14833,
+  "sections": 14834,
   "today_owned": true,
-  "ts": "2026-12-29T13:56:12Z",
+  "ts": "2026-12-29T14:22:08Z",
   "years": 29
 }
