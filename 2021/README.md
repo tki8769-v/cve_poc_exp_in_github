@@ -1,4 +1,5 @@
 ## CVE-2021-48030
+> http-server-spa 1.0.0 through 1.3.0 contains a path traversal vulnerability in the server.js request handler that allows unauthenticated remote attackers to read files outside the served root. Attackers can send ../ or %2e%2e/ sequences in the request path to read dotted files such as .env, .npmrc, or .git-credentials readable by the process.
 
 - [https://github.com/0xVyper/CVE-2021-48030-PoC](https://github.com/0xVyper/CVE-2021-48030-PoC) : ![starts](https://img.shields.io/github/stars/0xVyper/CVE-2021-48030-PoC.svg) ![forks](https://img.shields.io/github/forks/0xVyper/CVE-2021-48030-PoC.svg)
 

@@ -451,6 +451,7 @@
 - [https://github.com/gagaltotal/CVE-2026-155101-poc](https://github.com/gagaltotal/CVE-2026-155101-poc) : ![starts](https://img.shields.io/github/stars/gagaltotal/CVE-2026-155101-poc.svg) ![forks](https://img.shields.io/github/forks/gagaltotal/CVE-2026-155101-poc.svg)
 
 ## CVE-2026-154878
+> A weakness has been identified in Dennis Bush UFTP up to 4.10.2/5.0.4. Affected by this issue is the function get_naks of the file client_transfer.c. Executing a manipulation of the argument section can lead to out-of-bounds write. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks. Upgrading to version 4.10.3 and 5.0.5 can resolve this issue. Upgrading the affected component is recommended. The vendor was contacted early, res
 
 - [https://github.com/fuckth3w0r1d/utfp-poc](https://github.com/fuckth3w0r1d/utfp-poc) : ![starts](https://img.shields.io/github/stars/fuckth3w0r1d/utfp-poc.svg) ![forks](https://img.shields.io/github/forks/fuckth3w0r1d/utfp-poc.svg)
 
@@ -460,6 +461,15 @@
 - [https://github.com/Keller-EC/CVE-2026-154827](https://github.com/Keller-EC/CVE-2026-154827) : ![starts](https://img.shields.io/github/stars/Keller-EC/CVE-2026-154827.svg) ![forks](https://img.shields.io/github/forks/Keller-EC/CVE-2026-154827.svg)
 
 ## CVE-2026-154815
+> Incorrect Authorization vulnerability in Apache IoTDB MCP Server.
+
+
+
+This issue affects Apache IoTDB MCP Server: from 0.3.0 before 0.4.0.
+
+
+
+Users are recommended to upgrade to version 0.4.0, which fixes the issue.
 
 - [https://github.com/ManoelVictorD/somente-leitura-mcp](https://github.com/ManoelVictorD/somente-leitura-mcp) : ![starts](https://img.shields.io/github/stars/ManoelVictorD/somente-leitura-mcp.svg) ![forks](https://img.shields.io/github/forks/ManoelVictorD/somente-leitura-mcp.svg)
 
@@ -536,6 +546,7 @@ A vulnerable instance can be patched without upgrading by applying the changes p
 - [https://github.com/googlesky/CVE-2026-152762](https://github.com/googlesky/CVE-2026-152762) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-152762.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-152762.svg)
 
 ## CVE-2026-152654
+> The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.
 
 - [https://github.com/0x45dd/CVE-2026-152654](https://github.com/0x45dd/CVE-2026-152654) : ![starts](https://img.shields.io/github/stars/0x45dd/CVE-2026-152654.svg) ![forks](https://img.shields.io/github/forks/0x45dd/CVE-2026-152654.svg)
 
@@ -549,6 +560,7 @@ A vulnerable instance can be patched without upgrading by applying the changes p
 - [https://github.com/0xZep0/CVE-2026-152556](https://github.com/0xZep0/CVE-2026-152556) : ![starts](https://img.shields.io/github/stars/0xZep0/CVE-2026-152556.svg) ![forks](https://img.shields.io/github/forks/0xZep0/CVE-2026-152556.svg)
 
 ## CVE-2026-152070
+> Local privilege escalation due to improper authorization in system log collection. The following products are affected: Acronis Backup plugin for cPanel &amp; WHM (Linux) before build 1.9.3.1039.
 
 - [https://github.com/Christbowel/CVE-2026-152070-152079-POC](https://github.com/Christbowel/CVE-2026-152070-152079-POC) : ![starts](https://img.shields.io/github/stars/Christbowel/CVE-2026-152070-152079-POC.svg) ![forks](https://img.shields.io/github/forks/Christbowel/CVE-2026-152070-152079-POC.svg)
 
@@ -582,6 +594,9 @@ A vulnerable instance can be patched without upgrading by applying the changes p
 - [https://github.com/Usama-Hanif131/CVE-2026-151114](https://github.com/Usama-Hanif131/CVE-2026-151114) : ![starts](https://img.shields.io/github/stars/Usama-Hanif131/CVE-2026-151114.svg) ![forks](https://img.shields.io/github/forks/Usama-Hanif131/CVE-2026-151114.svg)
 
 ## CVE-2026-151113
+> PHP Apache module use-after-free during internal redirects.
+
+PHP running as an Apache module (apache2handler) can start and shut down a second PHP request when Apache internally redirects a request that PHP is still handling. The nested shutdown frees memory and request state that the first request continues to use. When a local ErrorDocument 400 is handled by PHP, an unauthenticated remote attacker can trigger this with a chunked multipart request with malformed framing sent to any PHP script, 
 
 - [https://github.com/TheGoauld/php-errdoc-check](https://github.com/TheGoauld/php-errdoc-check) : ![starts](https://img.shields.io/github/stars/TheGoauld/php-errdoc-check.svg) ![forks](https://img.shields.io/github/forks/TheGoauld/php-errdoc-check.svg)
 
@@ -590,6 +605,9 @@ A vulnerable instance can be patched without upgrading by applying the changes p
 - [https://github.com/everythingBlackkk/CVE-2026-151113-POC](https://github.com/everythingBlackkk/CVE-2026-151113-POC) : ![starts](https://img.shields.io/github/stars/everythingBlackkk/CVE-2026-151113-POC.svg) ![forks](https://img.shields.io/github/forks/everythingBlackkk/CVE-2026-151113-POC.svg)
 
 ## CVE-2026-151070
+> MySQL string escaping bypass with the gb18030 charset can lead to SQL injection.
+
+The MySQL native driver (mysqlnd) does not escape a gb18030 lead byte that is not followed by a valid continuation, so the MySQL server can combine it with the backslash that PHP adds in front of a following quote. On a connection that uses the gb18030 character set, an attacker who controls a string that is escaped with mysqli_real_escape_string() or PDO::quote(), or bound to a PDO_MySQL emulated prepared statemen
 
 - [https://github.com/0xVyper/CVE-2026-151070-PoC](https://github.com/0xVyper/CVE-2026-151070-PoC) : ![starts](https://img.shields.io/github/stars/0xVyper/CVE-2026-151070-PoC.svg) ![forks](https://img.shields.io/github/forks/0xVyper/CVE-2026-151070-PoC.svg)
 
@@ -598,6 +616,9 @@ A vulnerable instance can be patched without upgrading by applying the changes p
 - [https://github.com/h0p3sf4ll/CVE-2026-151070-Remote-Check](https://github.com/h0p3sf4ll/CVE-2026-151070-Remote-Check) : ![starts](https://img.shields.io/github/stars/h0p3sf4ll/CVE-2026-151070-Remote-Check.svg) ![forks](https://img.shields.io/github/forks/h0p3sf4ll/CVE-2026-151070-Remote-Check.svg)
 
 ## CVE-2026-151056
+> SOAP WSDL schema group references resolved without a depth limit can crash PHP.
+
+The SOAP extension follows xsd:group and xsd:attributeGroup references in the schema of a WSDL document without a depth limit. A group that refers back to itself, or a long chain of groups that refer to one another, exhausts the native stack and terminates the PHP process. An attacker who controls a WSDL that an application loads with SoapClient or SoapServer, for example through a malicious SOAP service, a WSDL fet
 
 - [https://github.com/Saku0512/CVE-2026-151056-poc](https://github.com/Saku0512/CVE-2026-151056-poc) : ![starts](https://img.shields.io/github/stars/Saku0512/CVE-2026-151056-poc.svg) ![forks](https://img.shields.io/github/forks/Saku0512/CVE-2026-151056-poc.svg)
 
@@ -642,6 +663,9 @@ A vulnerable instance can be patched without upgrading by applying the changes p
 - [https://github.com/ashrexon/CVE-2026-150638](https://github.com/ashrexon/CVE-2026-150638) : ![starts](https://img.shields.io/github/stars/ashrexon/CVE-2026-150638.svg) ![forks](https://img.shields.io/github/forks/ashrexon/CVE-2026-150638.svg)
 
 ## CVE-2026-150630
+> PHP Apache module memory corruption after an included script is aborted.
+
+PHP running as an Apache module (apache2handler) continues executing a script after a PHP script that it included through virtual() or a server-side include was aborted by a fatal error, an exceeded execution time limit or, unless ignore_user_abort is enabled, a closed client connection. The aborted include leaves shared variables and the VM stack in an invalid state, so the including script can access freed values or writ
 
 - [https://github.com/Attack-Phantom/php-cve-2026-150630-150691-repro](https://github.com/Attack-Phantom/php-cve-2026-150630-150691-repro) : ![starts](https://img.shields.io/github/stars/Attack-Phantom/php-cve-2026-150630-150691-repro.svg) ![forks](https://img.shields.io/github/forks/Attack-Phantom/php-cve-2026-150630-150691-repro.svg)
 
@@ -681,10 +705,12 @@ A vulnerable instance can be patched without upgrading by applying the changes p
 - [https://github.com/D7EAD/CVE-2026-150359](https://github.com/D7EAD/CVE-2026-150359) : ![starts](https://img.shields.io/github/stars/D7EAD/CVE-2026-150359.svg) ![forks](https://img.shields.io/github/forks/D7EAD/CVE-2026-150359.svg)
 
 ## CVE-2026-150239
+> rsyncwrapper versions prior to 4.0.0 contain an OS command injection vulnerability in lib/rsyncwrapper.js. The library always assembles the rsync invocation as a single command string and executes it through a shell, using /bin/sh -c on POSIX systems and cmd.exe /s /c on Windows. Its only sanitizer, escapeSpaces(), escapes space characters only and is applied only to the src, dest, include, exclude and excludeFirst options, while the host, port, privateKey and sshCmdArgs options are interpolated
 
 - [https://github.com/googlesky/CVE-2026-150239](https://github.com/googlesky/CVE-2026-150239) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-150239.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-150239.svg)
 
 ## CVE-2026-150238
+> @agent-infra/mcp-server-filesystem through 1.2.29, an MCP filesystem server in the archived ByteDance UI-TARS-desktop project, contains a path traversal vulnerability in validatePath() that allows MCP clients, including AI agents acting on a chat prompt, to read files outside the configured allowed directories through the read_file tool. The allowed-directory check compares the normalized requested path with String.prototype.startsWith() against each allowed directory without enforcing a path se
 
 - [https://github.com/ManoelVictorD/pasta-sem-fuga-mcp](https://github.com/ManoelVictorD/pasta-sem-fuga-mcp) : ![starts](https://img.shields.io/github/stars/ManoelVictorD/pasta-sem-fuga-mcp.svg) ![forks](https://img.shields.io/github/forks/ManoelVictorD/pasta-sem-fuga-mcp.svg)
 
@@ -1339,6 +1365,7 @@ Mint installs a default partial_chain handler that returns as the trusted anchor
 - [https://github.com/suominen/CVE-2026-143951](https://github.com/suominen/CVE-2026-143951) : ![starts](https://img.shields.io/github/stars/suominen/CVE-2026-143951.svg) ![forks](https://img.shields.io/github/forks/suominen/CVE-2026-143951.svg)
 
 ## CVE-2026-143945
+> A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from several syntax error paths without unwinding its continuation stack, so the per-level HandleScopes are closed out of order and a handle block that is still in use is released and later reused. The call throws a SyntaxError as 
 
 - [https://github.com/badrelhouari/cve-2026-143945](https://github.com/badrelhouari/cve-2026-143945) : ![starts](https://img.shields.io/github/stars/badrelhouari/cve-2026-143945.svg) ![forks](https://img.shields.io/github/forks/badrelhouari/cve-2026-143945.svg)
 
@@ -2522,6 +2549,9 @@ Header field.
 - [https://github.com/googlesky/CVE-2026-138444](https://github.com/googlesky/CVE-2026-138444) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-138444.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-138444.svg)
 
 ## CVE-2026-138442
+> ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. 
+ 
+ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were noti
 
 - [https://github.com/foxcornlab/servicenow-scanner](https://github.com/foxcornlab/servicenow-scanner) : ![starts](https://img.shields.io/github/stars/foxcornlab/servicenow-scanner.svg) ![forks](https://img.shields.io/github/forks/foxcornlab/servicenow-scanner.svg)
 
@@ -4373,6 +4403,7 @@ To remediate this issue, users should upgrade to version 2.9.5 or later.
 - [https://github.com/cveForge/CVE-2026-133168](https://github.com/cveForge/CVE-2026-133168) : ![starts](https://img.shields.io/github/stars/cveForge/CVE-2026-133168.svg) ![forks](https://img.shields.io/github/forks/cveForge/CVE-2026-133168.svg)
 
 ## CVE-2026-133146
+> An improper validation vulnerability exists in default, unhardened self-hosted deployments of PingAM (including standalone PingAM with PingIDM and ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.
 
 - [https://github.com/foxcornlab/pingam-scanner](https://github.com/foxcornlab/pingam-scanner) : ![starts](https://img.shields.io/github/stars/foxcornlab/pingam-scanner.svg) ![forks](https://img.shields.io/github/forks/foxcornlab/pingam-scanner.svg)
 
@@ -5209,6 +5240,9 @@ A fatal error raised while modified INI settings are restored during request shu
 - [https://github.com/kanokwut/CVE-2026-129024-poc](https://github.com/kanokwut/CVE-2026-129024-poc) : ![starts](https://img.shields.io/github/stars/kanokwut/CVE-2026-129024-poc.svg) ![forks](https://img.shields.io/github/forks/kanokwut/CVE-2026-129024-poc.svg)
 
 ## CVE-2026-128988
+> Shell escaping bypass with legacy charsets can lead to command injection.
+
+escapeshellcmd(), escapeshellarg() and the escaping of the fifth argument of mail() copy the bytes of a multibyte character, as determined by the LC_CTYPE locale, without checking them for shell metacharacters, and assume that the shell uses the same charset. With a charset whose trail bytes include ASCII, such as GBK, GB18030, Big5 or Shift_JIS, selected with setlocale(), inherited by a locale-aware /bin/sh such as bash,
 
 - [https://github.com/CyberTuz/CVE-2026-128988](https://github.com/CyberTuz/CVE-2026-128988) : ![starts](https://img.shields.io/github/stars/CyberTuz/CVE-2026-128988.svg) ![forks](https://img.shields.io/github/forks/CyberTuz/CVE-2026-128988.svg)
 
@@ -17883,6 +17917,7 @@ Successful exploitation may allow arbitrary command execution with elevated priv
 - [https://github.com/SneakyNachos/CVE-2026-74936-gc-potato](https://github.com/SneakyNachos/CVE-2026-74936-gc-potato) : ![starts](https://img.shields.io/github/stars/SneakyNachos/CVE-2026-74936-gc-potato.svg) ![forks](https://img.shields.io/github/forks/SneakyNachos/CVE-2026-74936-gc-potato.svg)
 
 ## CVE-2026-74910
+> An unauthenticated remote code execution is possible in RackTables due to a combination of two weaknesses in the installer.  One contributing weakness is that the function init_config() stores user-provided MySQL/MariaDB connection parameters into the installation-specific configuration file (wwwroot/inc/secret.php), but does not escape the parameter values, which enables injection of PHP code into the file.  Another contributing weakness is that the function does not check whether the file alre
 
 - [https://github.com/googlesky/CVE-2026-74910](https://github.com/googlesky/CVE-2026-74910) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-74910.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-74910.svg)
 
