@@ -2414,6 +2414,8 @@ This issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43.
 
 - [https://github.com/Quaerendir/cve-2026-140097-vite-audit](https://github.com/Quaerendir/cve-2026-140097-vite-audit) : ![starts](https://img.shields.io/github/stars/Quaerendir/cve-2026-140097-vite-audit.svg) ![forks](https://img.shields.io/github/forks/Quaerendir/cve-2026-140097-vite-audit.svg)
 
+- [https://github.com/ashrafzaryouh/CVE-2026-140097](https://github.com/ashrafzaryouh/CVE-2026-140097) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-140097.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-140097.svg)
+
 ## CVE-2026-140095
 > python-semver is a Python package for working with Semantic Versioning. Prior to 3.1.3, semver.Version.parse accepted an arbitrarily long alphabetic BUILD_IDENTIFIER and bump_build passed it through _increment_string to Version._LAST_NUMBER in src/semver/version.py. The expression contained ambiguous repeated non-digit quantifiers around a required digit run, causing super-quadratic backtracking when no digit was present and allowing an attacker-controlled valid version string to monopolize the 
 

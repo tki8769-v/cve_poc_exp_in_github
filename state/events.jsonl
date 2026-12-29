@@ -18953,3 +18953,5 @@
 {"cve_id": "CVE-2026-113929", "ts": "2026-12-29T14:11:45Z", "type": "new_poc", "url": "https://github.com/dragonkeep/CVE-2026-113929"}
 {"cve_id": "CVE-2025-61882", "ts": "2026-12-29T14:12:18Z", "type": "new_poc", "url": "https://github.com/siddu7575/CVE-2025-61882-CVE-2025-61884"}
 {"cve_id": "CVE-2026-132470", "ts": "2026-12-29T14:20:02Z", "type": "new_poc", "url": "https://github.com/ecc521/CVE-2026-132470"}
+{"cve_id": "CVE-2019-8601", "ts": "2026-12-29T14:38:40Z", "type": "new_poc", "url": "https://github.com/ziad626/My_Exploit_CVE-2019-8601"}
+{"cve_id": "CVE-2026-140097", "ts": "2026-12-29T14:43:40Z", "type": "new_poc", "url": "https://github.com/ashrafzaryouh/CVE-2026-140097"}

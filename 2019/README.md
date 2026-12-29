@@ -3549,6 +3549,8 @@ use after free.
 
 - [https://github.com/BadAccess11/CVE-2019-8601](https://github.com/BadAccess11/CVE-2019-8601) : ![starts](https://img.shields.io/github/stars/BadAccess11/CVE-2019-8601.svg) ![forks](https://img.shields.io/github/forks/BadAccess11/CVE-2019-8601.svg)
 
+- [https://github.com/ziad626/My_Exploit_CVE-2019-8601](https://github.com/ziad626/My_Exploit_CVE-2019-8601) : ![starts](https://img.shields.io/github/stars/ziad626/My_Exploit_CVE-2019-8601.svg) ![forks](https://img.shields.io/github/forks/ziad626/My_Exploit_CVE-2019-8601.svg)
+
 ## CVE-2019-8591
  A type confusion issue was addressed with improved memory handling. This issue is fixed in iOS 12.3, macOS Mojave 10.14.5, tvOS 12.3, watchOS 5.2.1. An application may be able to cause unexpected system termination or write kernel memory.
 

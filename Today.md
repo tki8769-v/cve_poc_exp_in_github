@@ -1,4 +1,8 @@
 # Update 2026-12-29
+## CVE-2019-8601
+
+- [https://github.com/ziad626/My_Exploit_CVE-2019-8601](https://github.com/ziad626/My_Exploit_CVE-2019-8601) : ![starts](https://img.shields.io/github/stars/ziad626/My_Exploit_CVE-2019-8601.svg) ![forks](https://img.shields.io/github/forks/ziad626/My_Exploit_CVE-2019-8601.svg)
+
 ## CVE-2021-1675
 
 - [https://github.com/rolodex1987/windows-spooler-mitigation](https://github.com/rolodex1987/windows-spooler-mitigation) : ![starts](https://img.shields.io/github/stars/rolodex1987/windows-spooler-mitigation.svg) ![forks](https://img.shields.io/github/forks/rolodex1987/windows-spooler-mitigation.svg)
@@ -89,6 +93,11 @@ exclusive ownership for writing.
 > A memory initialization issue was addressed with improved memory handling. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to disclose kernel memory.
 
 - [https://github.com/ecc521/CVE-2026-132470](https://github.com/ecc521/CVE-2026-132470) : ![starts](https://img.shields.io/github/stars/ecc521/CVE-2026-132470.svg) ![forks](https://img.shields.io/github/forks/ecc521/CVE-2026-132470.svg)
+
+## CVE-2026-140097
+> Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external:&lt;suffix&gt; and __vite-optional-peer-dep:&lt;suffix&gt; virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to the server.fs module allow list and can
+
+- [https://github.com/ashrafzaryouh/CVE-2026-140097](https://github.com/ashrafzaryouh/CVE-2026-140097) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-140097.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-140097.svg)
 
 ## CVE-2026-141323
 
