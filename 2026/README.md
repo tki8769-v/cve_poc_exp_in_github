@@ -5265,6 +5265,8 @@ The HTTP and FTP stream wrappers recognise URL schemes case-insensitively, but e
 
 - [https://github.com/Th4n9H04n9/CVE-2026-127227-poc](https://github.com/Th4n9H04n9/CVE-2026-127227-poc) : ![starts](https://img.shields.io/github/stars/Th4n9H04n9/CVE-2026-127227-poc.svg) ![forks](https://img.shields.io/github/forks/Th4n9H04n9/CVE-2026-127227-poc.svg)
 
+- [https://github.com/majinet/CVE-2026-127227](https://github.com/majinet/CVE-2026-127227) : ![starts](https://img.shields.io/github/stars/majinet/CVE-2026-127227.svg) ![forks](https://img.shields.io/github/forks/majinet/CVE-2026-127227.svg)
+
 ## CVE-2026-127224
 > GFI HelpDesk before 4.99.13 contains an SQL injection vulnerability in the archiver export feature that allows authenticated attackers with administrator privileges to execute arbitrary SQL queries by supplying crafted itemid[] array values to /admin/index.php?/archiver/Manager/ExportAll. The Controller_Manager.ExportAll() method joins the itemid values with implode() and GetWhere() concatenates them into an IN() clause without sanitization or parameterization, and DumpTables() executes the resu
 

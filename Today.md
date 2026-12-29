@@ -39,6 +39,11 @@
 
 - [https://github.com/superslop/CVE-2026-120029](https://github.com/superslop/CVE-2026-120029) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-120029.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-120029.svg)
 
+## CVE-2026-127227
+> A flaw was found in Keycloak. When completing an identity provider broker login flow, Keycloak records that the flow was finished in the authentication session without tracking which user completed it. A remote attacker with a valid brokered account can manipulate the active user in the session to bypass authentication, allowing them to log in as any local user—including realm administrators—without requiring the victim&#x27;s password or multi-factor authentication (MFA).
+
+- [https://github.com/majinet/CVE-2026-127227](https://github.com/majinet/CVE-2026-127227) : ![starts](https://img.shields.io/github/stars/majinet/CVE-2026-127227.svg) ![forks](https://img.shields.io/github/forks/majinet/CVE-2026-127227.svg)
+
 ## CVE-2026-141323
 
 - [https://github.com/Sirbu-Boeti-Eduard/better-auth-cve-2026-141323-poc](https://github.com/Sirbu-Boeti-Eduard/better-auth-cve-2026-141323-poc) : ![starts](https://img.shields.io/github/stars/Sirbu-Boeti-Eduard/better-auth-cve-2026-141323-poc.svg) ![forks](https://img.shields.io/github/forks/Sirbu-Boeti-Eduard/better-auth-cve-2026-141323-poc.svg)

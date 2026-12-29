@@ -6268,3 +6268,16 @@
 {"cve_id": "CVE-2026-6482", "reason": "prefix_conflict_evidenced", "ts": "2026-12-29T04:32:24Z", "url": "https://github.com/Boreas37/CVE-2026-64824-PoC", "url_ids": ["CVE-2026-64824"]}
 {"cve_id": "CVE-2026-9254", "reason": "prefix_conflict_evidenced", "ts": "2026-12-29T04:35:35Z", "url": "https://github.com/joomo-enterprises/docker-engine-cve-2026-92543", "url_ids": ["CVE-2026-92543"]}
 {"cve_id": "CVE-2026-4034", "reason": "prefix_conflict_evidenced", "ts": "2026-12-29T04:36:39Z", "url": "https://github.com/Jvr2022/CVE-2026-40345", "url_ids": ["CVE-2026-40345"]}
+{"cve_id": "CVE-2024-1139", "reason": "prefix_conflict_evidenced", "ts": "2026-12-29T04:54:18Z", "url": "https://github.com/Piyush-Bhor/CVE-2024-11393", "url_ids": ["CVE-2024-11393"]}
+{"cve_id": "CVE-2024-1139", "reason": "prefix_conflict_evidenced", "ts": "2026-12-29T04:54:18Z", "url": "https://github.com/Piyush-Bhor/CVE-2024-11392", "url_ids": ["CVE-2024-11392"]}
+{"cve_id": "CVE-2024-1139", "reason": "prefix_conflict_evidenced", "ts": "2026-12-29T04:54:18Z", "url": "https://github.com/Piyush-Bhor/CVE-2024-11394", "url_ids": ["CVE-2024-11394"]}
+{"cve_id": "CVE-2024-5037", "reason": "prefix_conflict_evidenced", "ts": "2026-12-29T05:02:26Z", "url": "https://github.com/SleepingBag945/CVE-2024-50379", "url_ids": ["CVE-2024-50379"]}
+{"cve_id": "CVE-2024-5037", "reason": "prefix_conflict_evidenced", "ts": "2026-12-29T05:02:26Z", "url": "https://github.com/iSee857/CVE-2024-50379-PoC", "url_ids": ["CVE-2024-50379"]}
+{"cve_id": "CVE-2024-5037", "reason": "prefix_conflict_evidenced", "ts": "2026-12-29T05:02:26Z", "url": "https://github.com/dragonked2/CVE-2024-50379-POC", "url_ids": ["CVE-2024-50379"]}
+{"cve_id": "CVE-2024-5037", "reason": "prefix_conflict_evidenced", "ts": "2026-12-29T05:02:26Z", "url": "https://github.com/pwnosec/CVE-2024-50379", "url_ids": ["CVE-2024-50379"]}
+{"cve_id": "CVE-2024-5037", "reason": "prefix_conflict_evidenced", "ts": "2026-12-29T05:02:26Z", "url": "https://github.com/JFOZ1010/Nuclei-Template-CVE-2024-50379", "url_ids": ["CVE-2024-50379"]}
+{"cve_id": "CVE-2024-5037", "reason": "prefix_conflict_evidenced", "ts": "2026-12-29T05:02:26Z", "url": "https://github.com/Alchemist3dot14/CVE-2024-50379", "url_ids": ["CVE-2024-50379"]}
+{"cve_id": "CVE-2024-5037", "reason": "prefix_conflict_evidenced", "ts": "2026-12-29T05:02:26Z", "url": "https://github.com/dear-cell/CVE-2024-50379", "url_ids": ["CVE-2024-50379"]}
+{"cve_id": "CVE-2024-5037", "reason": "prefix_conflict_evidenced", "ts": "2026-12-29T05:02:26Z", "url": "https://github.com/Lux-J/CVE-2024-50379-exp", "url_ids": ["CVE-2024-50379"]}
+{"cve_id": "CVE-2024-5037", "reason": "prefix_conflict_evidenced", "ts": "2026-12-29T05:02:26Z", "url": "https://github.com/azilRababe/CVE-2024-50379", "url_ids": ["CVE-2024-50379"]}
+{"cve_id": "CVE-2024-5037", "reason": "prefix_conflict_evidenced", "ts": "2026-12-29T05:02:26Z", "url": "https://github.com/dkstar11q/CVE-2024-50379-nuclei", "url_ids": ["CVE-2024-50379"]}

@@ -18905,3 +18905,4 @@
 {"cve_id": "CVE-2026-87002", "ts": "2026-12-29T04:35:34Z", "type": "new_poc", "url": "https://github.com/squeeze440/obsidian-note-toolbar-PoC"}
 {"cve_id": "CVE-2026-87003", "ts": "2026-12-29T04:35:34Z", "type": "new_poc", "url": "https://github.com/squeeze440/gortex-PoC"}
 {"cve_id": "CVE-2026-35628", "ts": "2026-12-29T04:36:36Z", "type": "new_poc", "url": "https://github.com/GaelzinLucky/CVE-2026-35628-Demon-Atack"}
+{"cve_id": "CVE-2026-127227", "ts": "2026-12-29T04:52:49Z", "type": "new_poc", "url": "https://github.com/majinet/CVE-2026-127227"}
