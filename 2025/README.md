@@ -7393,6 +7393,8 @@ exclusive ownership for writing.
 
 - [https://github.com/suominen/CVE-2025-39964](https://github.com/suominen/CVE-2025-39964) : ![starts](https://img.shields.io/github/stars/suominen/CVE-2025-39964.svg) ![forks](https://img.shields.io/github/forks/suominen/CVE-2025-39964.svg)
 
+- [https://github.com/daodaoshao/CVE-2025-39964-centos7-escape](https://github.com/daodaoshao/CVE-2025-39964-centos7-escape) : ![starts](https://img.shields.io/github/stars/daodaoshao/CVE-2025-39964-centos7-escape.svg) ![forks](https://img.shields.io/github/forks/daodaoshao/CVE-2025-39964-centos7-escape.svg)
+
 ## CVE-2025-39946
  In the Linux kernel, the following vulnerability has been resolved:
 

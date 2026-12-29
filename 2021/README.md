@@ -9456,6 +9456,8 @@ UPDATE August 10, 2021: Microsoft has completed the investigation and has releas
 
 - [https://github.com/pentagon404uzb/CVE-2021-1675-Local-Privilege-Escalation-CVSS-7.8-](https://github.com/pentagon404uzb/CVE-2021-1675-Local-Privilege-Escalation-CVSS-7.8-) : ![starts](https://img.shields.io/github/stars/pentagon404uzb/CVE-2021-1675-Local-Privilege-Escalation-CVSS-7.8-.svg) ![forks](https://img.shields.io/github/forks/pentagon404uzb/CVE-2021-1675-Local-Privilege-Escalation-CVSS-7.8-.svg)
 
+- [https://github.com/rolodex1987/windows-spooler-mitigation](https://github.com/rolodex1987/windows-spooler-mitigation) : ![starts](https://img.shields.io/github/stars/rolodex1987/windows-spooler-mitigation.svg) ![forks](https://img.shields.io/github/forks/rolodex1987/windows-spooler-mitigation.svg)
+
 ## CVE-2021-1656
  TPM Device Driver Information Disclosure Vulnerability
 
