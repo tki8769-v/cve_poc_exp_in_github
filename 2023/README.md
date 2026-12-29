@@ -7170,6 +7170,8 @@ Request splitting/smuggling could result in bypass of access controls in the pro
 
 - [https://github.com/roshanrajbanshi/cve-2023-25690-smuggler](https://github.com/roshanrajbanshi/cve-2023-25690-smuggler) : ![starts](https://img.shields.io/github/stars/roshanrajbanshi/cve-2023-25690-smuggler.svg) ![forks](https://img.shields.io/github/forks/roshanrajbanshi/cve-2023-25690-smuggler.svg)
 
+- [https://github.com/scale-org-A/CVE-2023-25690_lab](https://github.com/scale-org-A/CVE-2023-25690_lab) : ![starts](https://img.shields.io/github/stars/scale-org-A/CVE-2023-25690_lab.svg) ![forks](https://img.shields.io/github/forks/scale-org-A/CVE-2023-25690_lab.svg)
+
 ## CVE-2023-25610
  A buffer underwrite ('buffer underflow') vulnerability in the administrative interface of Fortinet FortiOS version 7.2.0 through 7.2.3, version 7.0.0 through 7.0.6, version 6.4.0 through 6.4.11 and version 6.2.12 and below, FortiProxy version 7.2.0 through 7.2.2, version 7.0.0 through 7.0.8, version 2.0.12 and below and FortiOS-6K7K version 7.0.5, version 6.4.0 through 6.4.10 and version 6.2.0 through 6.2.10 and below allows a remote unauthenticated attacker to execute arbitrary code or commands via specifically crafted requests.
 

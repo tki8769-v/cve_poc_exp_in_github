@@ -567,6 +567,8 @@
 
 - [https://github.com/logpresso/CVE-2021-44228-Scanner](https://github.com/logpresso/CVE-2021-44228-Scanner) : ![starts](https://img.shields.io/github/stars/logpresso/CVE-2021-44228-Scanner.svg) ![forks](https://img.shields.io/github/forks/logpresso/CVE-2021-44228-Scanner.svg)
 
+- [https://github.com/Amansinghrawat42/log4j](https://github.com/Amansinghrawat42/log4j) : ![starts](https://img.shields.io/github/stars/Amansinghrawat42/log4j.svg) ![forks](https://img.shields.io/github/forks/Amansinghrawat42/log4j.svg)
+
 ## CVE-2021-44827
  There is remote authenticated OS command injection on TP-Link Archer C20i 0.9.1 3.2 v003a.0 Build 170221 Rel.55462n devices vie the X_TP_ExternalIPv6Address HTTP parameter, allowing a remote attacker to run arbitrary commands on the router with root privileges.
 
@@ -9268,6 +9270,8 @@ UPDATE August 10, 2021: Microsoft has completed the investigation and has releas
 - [https://github.com/kaislate/lg-g7-thinq-root](https://github.com/kaislate/lg-g7-thinq-root) : ![starts](https://img.shields.io/github/stars/kaislate/lg-g7-thinq-root.svg) ![forks](https://img.shields.io/github/forks/kaislate/lg-g7-thinq-root.svg)
 
 - [https://github.com/HarcicYang/miwatch-baiji-rescue](https://github.com/HarcicYang/miwatch-baiji-rescue) : ![starts](https://img.shields.io/github/stars/HarcicYang/miwatch-baiji-rescue.svg) ![forks](https://img.shields.io/github/forks/HarcicYang/miwatch-baiji-rescue.svg)
+
+- [https://github.com/Zaffox/GalaxyS7-KGSL-Tempoary-root-shell](https://github.com/Zaffox/GalaxyS7-KGSL-Tempoary-root-shell) : ![starts](https://img.shields.io/github/stars/Zaffox/GalaxyS7-KGSL-Tempoary-root-shell.svg) ![forks](https://img.shields.io/github/forks/Zaffox/GalaxyS7-KGSL-Tempoary-root-shell.svg)
 
 ## CVE-2021-1883
  This issue was addressed with improved checks. This issue is fixed in Security Update 2021-004 Mojave, iOS 14.5 and iPadOS 14.5, watchOS 7.4, Security Update 2021-003 Catalina, tvOS 14.5, macOS Big Sur 11.3. Processing maliciously crafted server messages may lead to heap corruption.

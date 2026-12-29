@@ -11066,6 +11066,8 @@ Thank you [lio346](https://hackerone.com/lio346) for reporting this!
 
 - [https://github.com/DAEMON-404/PoC-CVE-2025-24071](https://github.com/DAEMON-404/PoC-CVE-2025-24071) : ![starts](https://img.shields.io/github/stars/DAEMON-404/PoC-CVE-2025-24071.svg) ![forks](https://img.shields.io/github/forks/DAEMON-404/PoC-CVE-2025-24071.svg)
 
+- [https://github.com/00x777/CVE-2025-24071](https://github.com/00x777/CVE-2025-24071) : ![starts](https://img.shields.io/github/stars/00x777/CVE-2025-24071.svg) ![forks](https://img.shields.io/github/forks/00x777/CVE-2025-24071.svg)
+
 ## CVE-2025-24054
  External control of file name or path in Windows NTLM allows an unauthorized attacker to perform spoofing over a network.
 
@@ -14537,6 +14539,8 @@ Users should upgrade to the latest version and ensure any forked or derivative c
 - [https://github.com/dc04265/CVE-2025-5548-Practica-Modulo-6](https://github.com/dc04265/CVE-2025-5548-Practica-Modulo-6) : ![starts](https://img.shields.io/github/stars/dc04265/CVE-2025-5548-Practica-Modulo-6.svg) ![forks](https://img.shields.io/github/forks/dc04265/CVE-2025-5548-Practica-Modulo-6.svg)
 
 - [https://github.com/ppolo1/CVE-2025-5548](https://github.com/ppolo1/CVE-2025-5548) : ![starts](https://img.shields.io/github/stars/ppolo1/CVE-2025-5548.svg) ![forks](https://img.shields.io/github/forks/ppolo1/CVE-2025-5548.svg)
+
+- [https://github.com/saulftw/stack-bof-freefloat-cve-2025-5548](https://github.com/saulftw/stack-bof-freefloat-cve-2025-5548) : ![starts](https://img.shields.io/github/stars/saulftw/stack-bof-freefloat-cve-2025-5548.svg) ![forks](https://img.shields.io/github/forks/saulftw/stack-bof-freefloat-cve-2025-5548.svg)
 
 ## CVE-2025-5518
  Authorization Bypass Through User-Controlled Key vulnerability with user privileges in ArgusTech BILGER allows Exploitation of Trusted Identifiers.

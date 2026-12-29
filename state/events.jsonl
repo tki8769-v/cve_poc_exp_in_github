@@ -18879,3 +18879,21 @@
 {"cve_id": "CVE-2026-82034", "ts": "2026-12-28T21:01:30Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-82036", "ts": "2026-12-28T21:01:32Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-145356", "ts": "2026-12-28T21:12:45Z", "type": "new_poc", "url": "https://github.com/Teycir/open-multi-agent-sandbox-escape"}
+{"cve_id": "CVE-2026-84255", "ts": "2026-12-29T03:56:41Z", "type": "new_poc", "url": "https://github.com/dan-codeScript/CVE-2026-84255"}
+{"cve_id": "CVE-2026-160840", "ts": "2026-12-29T03:56:42Z", "type": "new_poc", "url": "https://github.com/jennofrie/CVE-2026-160840-PoC"}
+{"cve_id": "CVE-2026-145930", "ts": "2026-12-29T03:56:45Z", "type": "new_poc", "url": "https://github.com/K3ysTr0K3R/CVE-2026-145930"}
+{"cve_id": "CVE-2026-154827", "ts": "2026-12-29T03:56:47Z", "type": "new_poc", "url": "https://github.com/Keller-EC/CVE-2026-154827"}
+{"cve_id": "CVE-2025-24071", "ts": "2026-12-29T03:56:48Z", "type": "new_poc", "url": "https://github.com/00x777/CVE-2025-24071"}
+{"cve_id": "CVE-2026-161211", "ts": "2026-12-29T03:56:48Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-161211"}
+{"cve_id": "CVE-2026-84255", "ts": "2026-12-29T03:56:49Z", "type": "new_poc", "url": "https://github.com/Mushr00w/CVE-2026-84255"}
+{"cve_id": "CVE-2026-113824", "ts": "2026-12-29T03:56:52Z", "type": "new_poc", "url": "https://github.com/marciomendes-cmd/CVE-2026-113824-microsoft-clarity"}
+{"cve_id": "CVE-2025-5548", "ts": "2026-12-29T03:56:54Z", "type": "new_poc", "url": "https://github.com/saulftw/stack-bof-freefloat-cve-2025-5548"}
+{"cve_id": "CVE-2026-141323", "ts": "2026-12-29T03:56:54Z", "type": "new_poc", "url": "https://github.com/Sirbu-Boeti-Eduard/better-auth-cve-2026-141323-poc"}
+{"cve_id": "CVE-2021-1905", "ts": "2026-12-29T03:56:56Z", "type": "new_poc", "url": "https://github.com/Zaffox/GalaxyS7-KGSL-Tempoary-root-shell"}
+{"cve_id": "CVE-2026-114938", "ts": "2026-12-29T03:56:57Z", "type": "new_poc", "url": "https://github.com/CG-Security/java4shell-audit-tools"}
+{"cve_id": "CVE-2026-43284", "ts": "2026-12-29T03:56:57Z", "type": "new_poc", "url": "https://github.com/shini159/vivo-iqoo-root-kernel-lt-6.6.138"}
+{"cve_id": "CVE-2026-120028", "ts": "2026-12-29T03:56:59Z", "type": "new_poc", "url": "https://github.com/superslop/CVE-2026-120028"}
+{"cve_id": "CVE-2026-120029", "ts": "2026-12-29T03:56:59Z", "type": "new_poc", "url": "https://github.com/superslop/CVE-2026-120029"}
+{"cve_id": "CVE-2023-25690", "ts": "2026-12-29T03:56:59Z", "type": "new_poc", "url": "https://github.com/scale-org-A/CVE-2023-25690_lab"}
+{"cve_id": "CVE-2026-3494", "ts": "2026-12-29T04:00:59Z", "type": "new_poc", "url": "https://github.com/Kelnor/CVE-2026-3494_Verification"}
+{"cve_id": "CVE-2021-44832", "ts": "2026-12-29T04:02:01Z", "type": "new_poc", "url": "https://github.com/Amansinghrawat42/log4j"}
