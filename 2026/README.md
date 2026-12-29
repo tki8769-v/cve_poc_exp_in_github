@@ -22,6 +22,10 @@
 
 - [https://github.com/googlesky/CVE-2026-161211](https://github.com/googlesky/CVE-2026-161211) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-161211.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-161211.svg)
 
+## CVE-2026-161174
+
+- [https://github.com/ph0neh0me/CVE-2026-161174](https://github.com/ph0neh0me/CVE-2026-161174) : ![starts](https://img.shields.io/github/stars/ph0neh0me/CVE-2026-161174.svg) ![forks](https://img.shields.io/github/forks/ph0neh0me/CVE-2026-161174.svg)
+
 ## CVE-2026-160967
 
 - [https://github.com/googlesky/CVE-2026-160967](https://github.com/googlesky/CVE-2026-160967) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-160967.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-160967.svg)
@@ -343,6 +347,7 @@
 - [https://github.com/fuckth3w0r1d/utfp-poc](https://github.com/fuckth3w0r1d/utfp-poc) : ![starts](https://img.shields.io/github/stars/fuckth3w0r1d/utfp-poc.svg) ![forks](https://img.shields.io/github/forks/fuckth3w0r1d/utfp-poc.svg)
 
 ## CVE-2026-154827
+> Monoscope before 0.6.32 contains an SQL injection vulnerability in the unauthenticated GET /chart_data_shot endpoint that allows remote attackers to run arbitrary SQL via the query_sql parameter. Attackers can supply crafted SQL that executes unparameterized without project_id scoping to read logs, spans, metrics, and other data of every tenant.
 
 - [https://github.com/Keller-EC/CVE-2026-154827](https://github.com/Keller-EC/CVE-2026-154827) : ![starts](https://img.shields.io/github/stars/Keller-EC/CVE-2026-154827.svg) ![forks](https://img.shields.io/github/forks/Keller-EC/CVE-2026-154827.svg)
 
@@ -15418,6 +15423,26 @@ This issue affects Pardus About: before 1.2.5.
 
 - [https://github.com/squeeze440/tugtainer-PoC](https://github.com/squeeze440/tugtainer-PoC) : ![starts](https://img.shields.io/github/stars/squeeze440/tugtainer-PoC.svg) ![forks](https://img.shields.io/github/forks/squeeze440/tugtainer-PoC.svg)
 
+## CVE-2026-87003
+> Gortex is a high-performance code-intelligence engine for AI agents and integrated development environments. Prior to 0.63.0, the repository file walk in internal/indexer/indexer.go admits a symlinked file whose target is outside the indexed repository because path-based language detection accepts the link name without verifying its resolved target. The search_text tool then uses internal/search/trigram/searcher.go to open the indexed path without repository-root confinement, so a matching liter
+
+- [https://github.com/squeeze440/gortex-PoC](https://github.com/squeeze440/gortex-PoC) : ![starts](https://img.shields.io/github/stars/squeeze440/gortex-PoC.svg) ![forks](https://img.shields.io/github/forks/squeeze440/gortex-PoC.svg)
+
+## CVE-2026-87002
+> Note Toolbar is an Obsidian plugin that adds customizable, context-aware toolbars to notes. Prior to 1.34.13, Note Toolbar substitutes raw note frontmatter values referenced through {{prop_NAME}} in src/Toolbar/VariableResolver.ts replaceVars() before checking whether the resulting text begins with a {{js: ...}} directive. When the Scripting setting is enabled, an attacker who can modify a note in a shared or synchronized vault can supply a property value that JavaScriptAdapter evaluates through
+
+- [https://github.com/squeeze440/obsidian-note-toolbar-PoC](https://github.com/squeeze440/obsidian-note-toolbar-PoC) : ![starts](https://img.shields.io/github/stars/squeeze440/obsidian-note-toolbar-PoC.svg) ![forks](https://img.shields.io/github/forks/squeeze440/obsidian-note-toolbar-PoC.svg)
+
+## CVE-2026-87001
+> OpenLore analyzes source repositories and generates OpenSpec specifications. Prior to 2.1.8, the openlore generate command sends raw analyzed-repository content to the Stage-3 extraction call, accepts an attacker-influenced ExtractedService.domain value, and passes it through OpenSpecFormatGenerator into OpenSpecWriter without traversal sanitization or project-root confinement. An operator who runs the LLM-backed generation command against a malicious repository can therefore be induced to write
+
+- [https://github.com/squeeze440/openlore-PoC](https://github.com/squeeze440/openlore-PoC) : ![starts](https://img.shields.io/github/stars/squeeze440/openlore-PoC.svg) ![forks](https://img.shields.io/github/forks/squeeze440/openlore-PoC.svg)
+
+## CVE-2026-86999
+> Supernote (Unofficial) is an Obsidian community plugin that integrates Supernote devices with Obsidian vaults. Prior to 3.0.2-beta.25, the device auto-sync workflow accepts a device-controlled uri field from the unauthenticated local HTTP directory listing without ensuring that it matches the separately validated name field. scanDeviceSupernoteTree() accepts the entry based on name, while deviceUriToVaultPath() preserves dot-dot path segments from uri and runDeviceSync() passes the resulting pat
+
+- [https://github.com/squeeze440/supernote-obsidian-plugin-PoC](https://github.com/squeeze440/supernote-obsidian-plugin-PoC) : ![starts](https://img.shields.io/github/stars/squeeze440/supernote-obsidian-plugin-PoC.svg) ![forks](https://img.shields.io/github/forks/squeeze440/supernote-obsidian-plugin-PoC.svg)
+
 ## CVE-2026-86974
 > A type confusion issue was addressed with improved checks. This issue is fixed in Safari 27.2, iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, visionOS 27.2. Processing maliciously crafted web content may lead to memory corruption.
 
@@ -23558,6 +23583,10 @@ Users are recommended to upgrade to version 11.0.23, 10.1.56 or 9.0.119, which f
 
 - [https://github.com/mehmet-emir-eroglu/CVE-2026-50053](https://github.com/mehmet-emir-eroglu/CVE-2026-50053) : ![starts](https://img.shields.io/github/stars/mehmet-emir-eroglu/CVE-2026-50053.svg) ![forks](https://img.shields.io/github/forks/mehmet-emir-eroglu/CVE-2026-50053.svg)
 
+## CVE-2026-50023
+
+- [https://github.com/pavanchow/CVE-2026-50023](https://github.com/pavanchow/CVE-2026-50023) : ![starts](https://img.shields.io/github/stars/pavanchow/CVE-2026-50023.svg) ![forks](https://img.shields.io/github/forks/pavanchow/CVE-2026-50023.svg)
+
 ## CVE-2026-50011
  Netty is a network application framework for development of protocol servers and clients. Prior to versions 4.1.135.Final and 4.2.15.Final, RedisArrayAggregator pre-allocates ArrayList with initial capacity equal to the RESP array element count declared in an array header. That count is taken from the wire before the corresponding child messages exist. A small malicious header can claim a huge initial capacity. Versions 4.1.135.Final and 4.2.15.Final patch the issue.
 
@@ -29284,6 +29313,8 @@ Users are recommended to upgrade to version 4.20.0, which fixes the issue. If us
 ## CVE-2026-35628
 
 - [https://github.com/Halimovku/CVE-2026-35628-Demon-Atack](https://github.com/Halimovku/CVE-2026-35628-Demon-Atack) : ![starts](https://img.shields.io/github/stars/Halimovku/CVE-2026-35628-Demon-Atack.svg) ![forks](https://img.shields.io/github/forks/Halimovku/CVE-2026-35628-Demon-Atack.svg)
+
+- [https://github.com/GaelzinLucky/CVE-2026-35628-Demon-Atack](https://github.com/GaelzinLucky/CVE-2026-35628-Demon-Atack) : ![starts](https://img.shields.io/github/stars/GaelzinLucky/CVE-2026-35628-Demon-Atack.svg) ![forks](https://img.shields.io/github/forks/GaelzinLucky/CVE-2026-35628-Demon-Atack.svg)
 
 ## CVE-2026-35616
  A improper access control vulnerability in Fortinet FortiClientEMS 7.4.5 through 7.4.6 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted requests.

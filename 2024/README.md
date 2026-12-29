@@ -13035,6 +13035,8 @@ This issue affects BIND 9 versions 9.18.1 through 9.18.27, 9.19.0 through 9.19.2
 
 - [https://github.com/JackTekno/Chrome-Forensic_CVE-2024-0044](https://github.com/JackTekno/Chrome-Forensic_CVE-2024-0044) : ![starts](https://img.shields.io/github/stars/JackTekno/Chrome-Forensic_CVE-2024-0044.svg) ![forks](https://img.shields.io/github/forks/JackTekno/Chrome-Forensic_CVE-2024-0044.svg)
 
+- [https://github.com/founder4/cve-2024-0044-coloros](https://github.com/founder4/cve-2024-0044-coloros) : ![starts](https://img.shields.io/github/stars/founder4/cve-2024-0044-coloros.svg) ![forks](https://img.shields.io/github/forks/founder4/cve-2024-0044-coloros.svg)
+
 ## CVE-2024-0040
  In setParameter of MtpPacket.cpp, there is a possible out of bounds read due to a heap buffer overflow. This could lead to remote information disclosure with no additional execution privileges needed. User interaction is not needed for exploitation.
 

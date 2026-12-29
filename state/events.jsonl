@@ -18897,3 +18897,11 @@
 {"cve_id": "CVE-2023-25690", "ts": "2026-12-29T03:56:59Z", "type": "new_poc", "url": "https://github.com/scale-org-A/CVE-2023-25690_lab"}
 {"cve_id": "CVE-2026-3494", "ts": "2026-12-29T04:00:59Z", "type": "new_poc", "url": "https://github.com/Kelnor/CVE-2026-3494_Verification"}
 {"cve_id": "CVE-2021-44832", "ts": "2026-12-29T04:02:01Z", "type": "new_poc", "url": "https://github.com/Amansinghrawat42/log4j"}
+{"cve_id": "CVE-2026-50023", "ts": "2026-12-29T04:25:00Z", "type": "new_poc", "url": "https://github.com/pavanchow/CVE-2026-50023"}
+{"cve_id": "CVE-2026-161174", "ts": "2026-12-29T04:25:00Z", "type": "new_poc", "url": "https://github.com/ph0neh0me/CVE-2026-161174"}
+{"cve_id": "CVE-2024-0044", "ts": "2026-12-29T04:25:03Z", "type": "new_poc", "url": "https://github.com/founder4/cve-2024-0044-coloros"}
+{"cve_id": "CVE-2026-86999", "ts": "2026-12-29T04:35:27Z", "type": "new_poc", "url": "https://github.com/squeeze440/supernote-obsidian-plugin-PoC"}
+{"cve_id": "CVE-2026-87001", "ts": "2026-12-29T04:35:28Z", "type": "new_poc", "url": "https://github.com/squeeze440/openlore-PoC"}
+{"cve_id": "CVE-2026-87002", "ts": "2026-12-29T04:35:34Z", "type": "new_poc", "url": "https://github.com/squeeze440/obsidian-note-toolbar-PoC"}
+{"cve_id": "CVE-2026-87003", "ts": "2026-12-29T04:35:34Z", "type": "new_poc", "url": "https://github.com/squeeze440/gortex-PoC"}
+{"cve_id": "CVE-2026-35628", "ts": "2026-12-29T04:36:36Z", "type": "new_poc", "url": "https://github.com/GaelzinLucky/CVE-2026-35628-Demon-Atack"}
