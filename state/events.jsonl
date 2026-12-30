@@ -19010,3 +19010,9 @@
 {"cve_id": "CVE-2026-75001", "ts": "2026-12-30T08:20:08Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-154017", "ts": "2026-12-30T08:21:43Z", "type": "new_poc", "url": "https://github.com/roman-sv-sec/CVE-2026-154017"}
 {"cve_id": "CVE-2026-43499", "ts": "2026-12-30T08:22:12Z", "type": "new_poc", "url": "https://github.com/DeveshTone/vivo-y75-temp-root-ksu"}
+{"cve_id": "CVE-2026-121253", "ts": "2026-12-30T08:33:46Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-55282", "ts": "2026-12-30T08:36:12Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-75001", "ts": "2026-12-30T08:36:13Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-121253", "ts": "2026-12-30T08:37:35Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-55282", "ts": "2026-12-30T08:40:39Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-75001", "ts": "2026-12-30T08:40:40Z", "type": "cve_rejected"}
