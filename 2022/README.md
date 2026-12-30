@@ -1861,6 +1861,8 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 
 - [https://github.com/GensOsOfc/oem-unlock](https://github.com/GensOsOfc/oem-unlock) : ![starts](https://img.shields.io/github/stars/GensOsOfc/oem-unlock.svg) ![forks](https://img.shields.io/github/forks/GensOsOfc/oem-unlock.svg)
 
+- [https://github.com/avirbeta/rmx3938-unlock](https://github.com/avirbeta/rmx3938-unlock) : ![starts](https://img.shields.io/github/stars/avirbeta/rmx3938-unlock.svg) ![forks](https://img.shields.io/github/forks/avirbeta/rmx3938-unlock.svg)
+
 ## CVE-2022-38691
  In BootROM, there is a possible missing validation for Certificate Type 0. This could lead to local escalation of privilege with no additional execution privileges needed.
 

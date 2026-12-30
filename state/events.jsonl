@@ -18958,3 +18958,46 @@
 {"cve_id": "CVE-2026-13067", "ts": "2026-12-29T22:56:31Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-13067", "ts": "2026-12-29T23:41:11Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-13067", "ts": "2026-12-30T00:26:14Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-121253", "ts": "2026-12-30T07:53:46Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-55282", "ts": "2026-12-30T07:55:07Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-121253", "ts": "2026-12-30T07:55:47Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-55282", "ts": "2026-12-30T07:57:06Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-121253", "ts": "2026-12-30T07:57:52Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-55282", "ts": "2026-12-30T07:59:13Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-162129", "ts": "2026-12-30T07:59:54Z", "type": "new_poc", "url": "https://github.com/yerodin/CVE-2026-162129"}
+{"cve_id": "CVE-2026-98260", "ts": "2026-12-30T07:59:58Z", "type": "new_poc", "url": "https://github.com/OswaldBrown/Root-OnePlusAce5Racing-Edition-Using-CVE-2026-98260"}
+{"cve_id": "CVE-2026-161950", "ts": "2026-12-30T07:59:59Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-161950"}
+{"cve_id": "CVE-2026-154827", "ts": "2026-12-30T08:00:01Z", "type": "new_poc", "url": "https://github.com/CrashizVok/CVE-2026-154827"}
+{"cve_id": "CVE-2026-161175", "ts": "2026-12-30T08:00:01Z", "type": "new_poc", "url": "https://github.com/superslop/CVE-2026-161175"}
+{"cve_id": "CVE-2026-91115", "ts": "2026-12-30T08:00:02Z", "type": "new_poc", "url": "https://github.com/clare8151214/cve-2026-91115-lab"}
+{"cve_id": "CVE-2026-145930", "ts": "2026-12-30T08:00:03Z", "type": "new_poc", "url": "https://github.com/FatBrother1/CVE-2026-145930-f171"}
+{"cve_id": "CVE-2026-82505", "ts": "2026-12-30T08:00:03Z", "type": "new_poc", "url": "https://github.com/zombieli21/CVE-2026-82505-MediaCMS"}
+{"cve_id": "CVE-2026-157642", "ts": "2026-12-30T08:00:04Z", "type": "new_poc", "url": "https://github.com/Quaerendir/cve-2026-157642-bunkerbuster-audit"}
+{"cve_id": "CVE-2026-97935", "ts": "2026-12-30T08:00:04Z", "type": "new_poc", "url": "https://github.com/FatBrother1/CVE-2026-97935-f171"}
+{"cve_id": "CVE-2026-143204", "ts": "2026-12-30T08:00:04Z", "type": "new_poc", "url": "https://github.com/mingyu0401/CVE-2026-143204-PCLM50"}
+{"cve_id": "CVE-2026-143204", "ts": "2026-12-30T08:00:04Z", "type": "new_poc", "url": "https://github.com/sofa7320/CVE-2026-143204-for-nova6"}
+{"cve_id": "CVE-2019-2215", "ts": "2026-12-30T08:00:05Z", "type": "new_poc", "url": "https://github.com/KanameRana0222/xperia-xzs-cve-2019-2215-temproot"}
+{"cve_id": "CVE-2026-143204", "ts": "2026-12-30T08:00:05Z", "type": "new_poc", "url": "https://github.com/Patrick-9936/uar419"}
+{"cve_id": "CVE-2026-143204", "ts": "2026-12-30T08:00:05Z", "type": "new_poc", "url": "https://github.com/Patrick-9936/pclm-cph"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-30T08:00:06Z", "type": "new_poc", "url": "https://github.com/Lasar105ch/ghostlock-y2s"}
+{"cve_id": "CVE-2026-158040", "ts": "2026-12-30T08:00:06Z", "type": "new_poc", "url": "https://github.com/xnamishx/djl-serving-customoplibrary-rce"}
+{"cve_id": "CVE-2019-2215", "ts": "2026-12-30T08:00:07Z", "type": "new_poc", "url": "https://github.com/KanameRana0222/xperia-xzs-oneclick-temproot-apk"}
+{"cve_id": "CVE-2026-25302", "ts": "2026-12-30T08:00:07Z", "type": "new_poc", "url": "https://github.com/console-ramoops/m55s-unlock-research"}
+{"cve_id": "CVE-2022-38694", "ts": "2026-12-30T08:00:07Z", "type": "new_poc", "url": "https://github.com/avirbeta/rmx3938-unlock"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-30T08:00:07Z", "type": "new_poc", "url": "https://github.com/sheanly/zte-z2359-root-"}
+{"cve_id": "CVE-2026-136270", "ts": "2026-12-30T08:00:09Z", "type": "new_poc", "url": "https://github.com/ul0gic/glibc-cve-2026-136270"}
+{"cve_id": "CVE-2026-157840", "ts": "2026-12-30T08:00:09Z", "type": "new_poc", "url": "https://github.com/topway-ai/confusedtcp-guard"}
+{"cve_id": "CVE-2026-114938", "ts": "2026-12-30T08:00:10Z", "type": "new_poc", "url": "https://github.com/SharpIceX/CVE-2026-114938"}
+{"cve_id": "CVE-2026-79381", "ts": "2026-12-30T08:00:10Z", "type": "new_poc", "url": "https://github.com/orca0xeaa5a/CVE-2026-79381"}
+{"cve_id": "CVE-2026-136270", "ts": "2026-12-30T08:00:10Z", "type": "new_poc", "url": "https://github.com/CaptainAI-Labs/CVE-2026-136270"}
+{"cve_id": "CVE-2026-149139", "ts": "2026-12-30T08:00:10Z", "type": "new_poc", "url": "https://github.com/hosun-hwang/CVE-2026-149139"}
+{"cve_id": "CVE-2026-157840", "ts": "2026-12-30T08:00:11Z", "type": "new_poc", "url": "https://github.com/re4/ConfusedTCP-CVE-2026-157840-POC"}
+{"cve_id": "CVE-2026-136270", "ts": "2026-12-30T08:00:11Z", "type": "new_poc", "url": "https://github.com/guanting112/check-cve-2026-136270"}
+{"cve_id": "CVE-2026-136270", "ts": "2026-12-30T08:00:11Z", "type": "new_poc", "url": "https://github.com/robertlane0/CVE-2026-136270-exploit"}
+{"cve_id": "CVE-2026-143204", "ts": "2026-12-30T08:00:11Z", "type": "new_poc", "url": "https://github.com/wzjwzjsd/cve-2026-143204-tcp-uaf"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-30T08:00:12Z", "type": "new_poc", "url": "https://github.com/zakyas1777/NemesIIS_CVE-2026-142748_Detection_Rules"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-30T08:00:12Z", "type": "new_poc", "url": "https://github.com/donturimon/GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9"}
+{"cve_id": "CVE-2013-0156", "ts": "2026-12-30T08:00:13Z", "type": "new_poc", "url": "https://github.com/peteronyeka/wireshark-traffic-analysis"}
+{"cve_id": "CVE-2026-152654", "ts": "2026-12-30T08:00:13Z", "type": "new_poc", "url": "https://github.com/Keller-EC/NullConsole"}
+{"cve_id": "CVE-2026-159651", "ts": "2026-12-30T08:00:52Z", "type": "new_poc", "url": "https://github.com/ul0gic/anacron-cve-2026-159651"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-30T08:00:53Z", "type": "new_poc", "url": "https://github.com/xuqianhui1001/P40pro-ghostlock"}
