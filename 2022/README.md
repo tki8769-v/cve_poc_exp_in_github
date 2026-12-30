@@ -5891,6 +5891,8 @@ The ping process runs in a capability mode sandbox on all affected versions of 
 
 - [https://github.com/jonathan-k05/CVE-2022-22965](https://github.com/jonathan-k05/CVE-2022-22965) : ![starts](https://img.shields.io/github/stars/jonathan-k05/CVE-2022-22965.svg) ![forks](https://img.shields.io/github/forks/jonathan-k05/CVE-2022-22965.svg)
 
+- [https://github.com/amal-antony-alex/Telstra-AU-Cybersecurity-Job](https://github.com/amal-antony-alex/Telstra-AU-Cybersecurity-Job) : ![starts](https://img.shields.io/github/stars/amal-antony-alex/Telstra-AU-Cybersecurity-Job.svg) ![forks](https://img.shields.io/github/forks/amal-antony-alex/Telstra-AU-Cybersecurity-Job.svg)
+
 ## CVE-2022-22963
  In Spring Cloud Function versions 3.1.6, 3.2.2 and older unsupported versions, when using routing functionality it is possible for a user to provide a specially crafted SpEL as a routing-expression that may result in remote code execution and access to local resources.
 

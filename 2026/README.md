@@ -2263,6 +2263,8 @@ For example, five AH tunnel st
 
 - [https://github.com/Globules/CVE-2026-142748-NemesIIS](https://github.com/Globules/CVE-2026-142748-NemesIIS) : ![starts](https://img.shields.io/github/stars/Globules/CVE-2026-142748-NemesIIS.svg) ![forks](https://img.shields.io/github/forks/Globules/CVE-2026-142748-NemesIIS.svg)
 
+- [https://github.com/t3jo/nemesiis-threat-hunt](https://github.com/t3jo/nemesiis-threat-hunt) : ![starts](https://img.shields.io/github/stars/t3jo/nemesiis-threat-hunt.svg) ![forks](https://img.shields.io/github/forks/t3jo/nemesiis-threat-hunt.svg)
+
 ## CVE-2026-142711
 > A vulnerability was determined in YouPin898 UURent 3.2.39.232. This impacts an unknown function in the library usafe.sys of the component Minifilter Driver. This manipulation causes improper authentication. The attack is restricted to local execution. The exploit has been publicly disclosed and may be utilized.
 
@@ -15746,6 +15748,11 @@ This issue affects Pardus About: before 1.2.5.
 
 - [https://github.com/squeeze440/crw-PoC](https://github.com/squeeze440/crw-PoC) : ![starts](https://img.shields.io/github/stars/squeeze440/crw-PoC.svg) ![forks](https://img.shields.io/github/forks/squeeze440/crw-PoC.svg)
 
+## CVE-2026-87006
+> Terrapod is a self-hosted, open-source platform for OpenTofu, Terraform, Pulumi, and Ansible. Prior to 1.2.3 and 1.3.3, the GPG-key management routes in services/terrapod/api/routers/gpg_keys.py require only an authenticated principal and do not enforce an authorization capability before create_gpg_key_endpoint, revoke_gpg_key_endpoint, or delete_gpg_key_endpoint mutates the platform-wide trust-anchor store. Because _verify_and_store_shasums_signature uses that shared store when verifying detach
+
+- [https://github.com/squeeze440/terrapod-PoC](https://github.com/squeeze440/terrapod-PoC) : ![starts](https://img.shields.io/github/stars/squeeze440/terrapod-PoC.svg) ![forks](https://img.shields.io/github/forks/squeeze440/terrapod-PoC.svg)
+
 ## CVE-2026-87005
 > linux-entra-sso is a browser plugin for Linux to SSO on Microsoft Entra ID. Prior to 1.10.2, the onBeforeSendHeaders handler in platform/firefox/js/platform-firefox.js uses startsWith to compare request URLs with Platform.SSO_URL for login.microsoftonline.com instead of validating the parsed origin. After a victim grants the Firefox extension host access covering an attacker-controlled look-alike origin and navigates to it, the prefix check accepts the request, passes the attacker&#x27;s URL to broke
 
@@ -15771,10 +15778,20 @@ This issue affects Pardus About: before 1.2.5.
 
 - [https://github.com/squeeze440/openlore-PoC](https://github.com/squeeze440/openlore-PoC) : ![starts](https://img.shields.io/github/stars/squeeze440/openlore-PoC.svg) ![forks](https://img.shields.io/github/forks/squeeze440/openlore-PoC.svg)
 
+## CVE-2026-87000
+> ZotLit is a Zotero research desk for Obsidian that supports browsing libraries, annotating PDFs, taking notes, and creating citations. From 2.0.0-beta.1 until 2.0.0-beta.4, ZotLit Attachment Import trusts attachment path metadata from the local Zotero database and can copy a linked attachment from an unapproved local path into the Obsidian vault. Exploitation requires attacker-influenced attachment metadata to reach the victim&#x27;s local Zotero database and the victim to process the attachment thro
+
+- [https://github.com/squeeze440/zotlit-PoC](https://github.com/squeeze440/zotlit-PoC) : ![starts](https://img.shields.io/github/stars/squeeze440/zotlit-PoC.svg) ![forks](https://img.shields.io/github/forks/squeeze440/zotlit-PoC.svg)
+
 ## CVE-2026-86999
 > Supernote (Unofficial) is an Obsidian community plugin that integrates Supernote devices with Obsidian vaults. Prior to 3.0.2-beta.25, the device auto-sync workflow accepts a device-controlled uri field from the unauthenticated local HTTP directory listing without ensuring that it matches the separately validated name field. scanDeviceSupernoteTree() accepts the entry based on name, while deviceUriToVaultPath() preserves dot-dot path segments from uri and runDeviceSync() passes the resulting pat
 
 - [https://github.com/squeeze440/supernote-obsidian-plugin-PoC](https://github.com/squeeze440/supernote-obsidian-plugin-PoC) : ![starts](https://img.shields.io/github/stars/squeeze440/supernote-obsidian-plugin-PoC.svg) ![forks](https://img.shields.io/github/forks/squeeze440/supernote-obsidian-plugin-PoC.svg)
+
+## CVE-2026-86998
+> PasteGuard is a privacy proxy that masks personal data and secrets before forwarding requests to AI providers. Prior to 0.9.2, PasteGuard applies wildcard cross-origin resource sharing to the /openai, /anthropic, and /codex proxy routes, allowing an attacker-controlled website visited by an operator to send requests to a browser-reachable PasteGuard instance and read the responses. When configured provider-key fallback is enabled and the browser supplies no provider authorization, PasteGuard att
+
+- [https://github.com/squeeze440/pasteguard-PoC](https://github.com/squeeze440/pasteguard-PoC) : ![starts](https://img.shields.io/github/stars/squeeze440/pasteguard-PoC.svg) ![forks](https://img.shields.io/github/forks/squeeze440/pasteguard-PoC.svg)
 
 ## CVE-2026-86974
 > A type confusion issue was addressed with improved checks. This issue is fixed in Safari 27.2, iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, visionOS 27.2. Processing maliciously crafted web content may lead to memory corruption.
@@ -35823,6 +35840,8 @@ This issue does not affect Junos OS.
 
 - [https://github.com/Perufitlife/dotclaude-security](https://github.com/Perufitlife/dotclaude-security) : ![starts](https://img.shields.io/github/stars/Perufitlife/dotclaude-security.svg) ![forks](https://img.shields.io/github/forks/Perufitlife/dotclaude-security.svg)
 
+- [https://github.com/quorumpulse/audit-action](https://github.com/quorumpulse/audit-action) : ![starts](https://img.shields.io/github/stars/quorumpulse/audit-action.svg) ![forks](https://img.shields.io/github/forks/quorumpulse/audit-action.svg)
+
 ## CVE-2026-21721
  The dashboard permissions API does not verify the target dashboard scope and only checks the dashboards.permissions:* action. As a result, a user who has permission management rights on one dashboard can read and modify permissions on other dashboards. This is an organization‑internal privilege escalation.
 
@@ -41971,6 +41990,8 @@ Panorama and Cloud NGFW are not impacted by these issues.
 ## CVE-2026-0124
 
 - [https://github.com/z905888415-beep/pixel8pro-arb-unbrick-guide](https://github.com/z905888415-beep/pixel8pro-arb-unbrick-guide) : ![starts](https://img.shields.io/github/stars/z905888415-beep/pixel8pro-arb-unbrick-guide.svg) ![forks](https://img.shields.io/github/forks/z905888415-beep/pixel8pro-arb-unbrick-guide.svg)
+
+- [https://github.com/tiezhuSeek/pixel8pro-arb-unbrick-guide](https://github.com/tiezhuSeek/pixel8pro-arb-unbrick-guide) : ![starts](https://img.shields.io/github/stars/tiezhuSeek/pixel8pro-arb-unbrick-guide.svg) ![forks](https://img.shields.io/github/forks/tiezhuSeek/pixel8pro-arb-unbrick-guide.svg)
 
 ## CVE-2026-0101
 > Improper validation of specified quantities in input within AMD Power Management Firmware (PMFW) could allow a local attacker to pass unsanitized input, potentially resulting in a system crash or denial of service.

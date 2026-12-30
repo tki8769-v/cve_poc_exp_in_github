@@ -13,9 +13,17 @@
 - [https://github.com/KanameRana0222/xperia-xzs-cve-2019-2215-temproot](https://github.com/KanameRana0222/xperia-xzs-cve-2019-2215-temproot) : ![starts](https://img.shields.io/github/stars/KanameRana0222/xperia-xzs-cve-2019-2215-temproot.svg) ![forks](https://img.shields.io/github/forks/KanameRana0222/xperia-xzs-cve-2019-2215-temproot.svg)
 - [https://github.com/KanameRana0222/xperia-xzs-oneclick-temproot-apk](https://github.com/KanameRana0222/xperia-xzs-oneclick-temproot-apk) : ![starts](https://img.shields.io/github/stars/KanameRana0222/xperia-xzs-oneclick-temproot-apk.svg) ![forks](https://img.shields.io/github/forks/KanameRana0222/xperia-xzs-oneclick-temproot-apk.svg)
 
+## CVE-2022-22965
+
+- [https://github.com/amal-antony-alex/Telstra-AU-Cybersecurity-Job](https://github.com/amal-antony-alex/Telstra-AU-Cybersecurity-Job) : ![starts](https://img.shields.io/github/stars/amal-antony-alex/Telstra-AU-Cybersecurity-Job.svg) ![forks](https://img.shields.io/github/forks/amal-antony-alex/Telstra-AU-Cybersecurity-Job.svg)
+
 ## CVE-2022-38694
 
 - [https://github.com/avirbeta/rmx3938-unlock](https://github.com/avirbeta/rmx3938-unlock) : ![starts](https://img.shields.io/github/stars/avirbeta/rmx3938-unlock.svg) ![forks](https://img.shields.io/github/forks/avirbeta/rmx3938-unlock.svg)
+
+## CVE-2026-0124
+
+- [https://github.com/tiezhuSeek/pixel8pro-arb-unbrick-guide](https://github.com/tiezhuSeek/pixel8pro-arb-unbrick-guide) : ![starts](https://img.shields.io/github/stars/tiezhuSeek/pixel8pro-arb-unbrick-guide.svg) ![forks](https://img.shields.io/github/forks/tiezhuSeek/pixel8pro-arb-unbrick-guide.svg)
 
 ## CVE-2026-114938
 
@@ -54,6 +62,7 @@ Restrict inbound access to each server’s query-worker port to trusted Pinot wo
 ## CVE-2026-142748
 
 - [https://github.com/Globules/CVE-2026-142748-NemesIIS](https://github.com/Globules/CVE-2026-142748-NemesIIS) : ![starts](https://img.shields.io/github/stars/Globules/CVE-2026-142748-NemesIIS.svg) ![forks](https://img.shields.io/github/forks/Globules/CVE-2026-142748-NemesIIS.svg)
+- [https://github.com/t3jo/nemesiis-threat-hunt](https://github.com/t3jo/nemesiis-threat-hunt) : ![starts](https://img.shields.io/github/stars/t3jo/nemesiis-threat-hunt.svg) ![forks](https://img.shields.io/github/forks/t3jo/nemesiis-threat-hunt.svg)
 - [https://github.com/zakyas1777/NemesIIS_CVE-2026-142748_Detection_Rules](https://github.com/zakyas1777/NemesIIS_CVE-2026-142748_Detection_Rules) : ![starts](https://img.shields.io/github/stars/zakyas1777/NemesIIS_CVE-2026-142748_Detection_Rules.svg) ![forks](https://img.shields.io/github/forks/zakyas1777/NemesIIS_CVE-2026-142748_Detection_Rules.svg)
 
 ## CVE-2026-143204
@@ -169,6 +178,10 @@ Since commit d829e9c4112b (&quot;tls: convert to generic sk_m
 
 - [https://github.com/mister-utka/CVE-2026-20305-PoC-Reverse-Shell](https://github.com/mister-utka/CVE-2026-20305-PoC-Reverse-Shell) : ![starts](https://img.shields.io/github/stars/mister-utka/CVE-2026-20305-PoC-Reverse-Shell.svg) ![forks](https://img.shields.io/github/forks/mister-utka/CVE-2026-20305-PoC-Reverse-Shell.svg)
 
+## CVE-2026-21852
+
+- [https://github.com/quorumpulse/audit-action](https://github.com/quorumpulse/audit-action) : ![starts](https://img.shields.io/github/stars/quorumpulse/audit-action.svg) ![forks](https://img.shields.io/github/forks/quorumpulse/audit-action.svg)
+
 ## CVE-2026-25302
 > Cryptographic Issue when processing non-ELF partitions, authentication and signature checks are bypassed, allowing unsigned or corrupted images to be mounted and processed.
 
@@ -204,6 +217,21 @@ problems:
 ## CVE-2026-82505
 
 - [https://github.com/zombieli21/CVE-2026-82505-MediaCMS](https://github.com/zombieli21/CVE-2026-82505-MediaCMS) : ![starts](https://img.shields.io/github/stars/zombieli21/CVE-2026-82505-MediaCMS.svg) ![forks](https://img.shields.io/github/forks/zombieli21/CVE-2026-82505-MediaCMS.svg)
+
+## CVE-2026-86998
+> PasteGuard is a privacy proxy that masks personal data and secrets before forwarding requests to AI providers. Prior to 0.9.2, PasteGuard applies wildcard cross-origin resource sharing to the /openai, /anthropic, and /codex proxy routes, allowing an attacker-controlled website visited by an operator to send requests to a browser-reachable PasteGuard instance and read the responses. When configured provider-key fallback is enabled and the browser supplies no provider authorization, PasteGuard att
+
+- [https://github.com/squeeze440/pasteguard-PoC](https://github.com/squeeze440/pasteguard-PoC) : ![starts](https://img.shields.io/github/stars/squeeze440/pasteguard-PoC.svg) ![forks](https://img.shields.io/github/forks/squeeze440/pasteguard-PoC.svg)
+
+## CVE-2026-87000
+> ZotLit is a Zotero research desk for Obsidian that supports browsing libraries, annotating PDFs, taking notes, and creating citations. From 2.0.0-beta.1 until 2.0.0-beta.4, ZotLit Attachment Import trusts attachment path metadata from the local Zotero database and can copy a linked attachment from an unapproved local path into the Obsidian vault. Exploitation requires attacker-influenced attachment metadata to reach the victim&#x27;s local Zotero database and the victim to process the attachment thro
+
+- [https://github.com/squeeze440/zotlit-PoC](https://github.com/squeeze440/zotlit-PoC) : ![starts](https://img.shields.io/github/stars/squeeze440/zotlit-PoC.svg) ![forks](https://img.shields.io/github/forks/squeeze440/zotlit-PoC.svg)
+
+## CVE-2026-87006
+> Terrapod is a self-hosted, open-source platform for OpenTofu, Terraform, Pulumi, and Ansible. Prior to 1.2.3 and 1.3.3, the GPG-key management routes in services/terrapod/api/routers/gpg_keys.py require only an authenticated principal and do not enforce an authorization capability before create_gpg_key_endpoint, revoke_gpg_key_endpoint, or delete_gpg_key_endpoint mutates the platform-wide trust-anchor store. Because _verify_and_store_shasums_signature uses that shared store when verifying detach
+
+- [https://github.com/squeeze440/terrapod-PoC](https://github.com/squeeze440/terrapod-PoC) : ![starts](https://img.shields.io/github/stars/squeeze440/terrapod-PoC.svg) ![forks](https://img.shields.io/github/forks/squeeze440/terrapod-PoC.svg)
 
 ## CVE-2026-91115
 > Silverstripe Framework is a PHP framework which powers the Silverstripe CMS. From 6.0.0 until 6.2.13, the writer option of i18nTextCollectorTask is passed to the dependency injector without validating that it names an allowed writer implementation. A crafted dev task URL can therefore instantiate arbitrary objects with attacker-controlled constructor arguments and execute code on the server. An administrator can be induced to run the task by following a link because the nested task did not requi
