@@ -530,6 +530,10 @@ Users are recommended to upgrade to version 0.4.0, which fixes the issue.
 
 - [https://github.com/googlesky/CVE-2026-154161](https://github.com/googlesky/CVE-2026-154161) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-154161.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-154161.svg)
 
+## CVE-2026-154017
+
+- [https://github.com/roman-sv-sec/CVE-2026-154017](https://github.com/roman-sv-sec/CVE-2026-154017) : ![starts](https://img.shields.io/github/stars/roman-sv-sec/CVE-2026-154017.svg) ![forks](https://img.shields.io/github/forks/roman-sv-sec/CVE-2026-154017.svg)
+
 ## CVE-2026-153512
 
 - [https://github.com/7Ragnarok7/CVE-2026-153512](https://github.com/7Ragnarok7/CVE-2026-153512) : ![starts](https://img.shields.io/github/stars/7Ragnarok7/CVE-2026-153512.svg) ![forks](https://img.shields.io/github/forks/7Ragnarok7/CVE-2026-153512.svg)
@@ -27065,6 +27069,8 @@ remove_waiter() to cure those problems.
 - [https://github.com/donturimon/GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9](https://github.com/donturimon/GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9) : ![starts](https://img.shields.io/github/stars/donturimon/GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9.svg) ![forks](https://img.shields.io/github/forks/donturimon/GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9.svg)
 
 - [https://github.com/sheanly/zte-z2359-root-](https://github.com/sheanly/zte-z2359-root-) : ![starts](https://img.shields.io/github/stars/sheanly/zte-z2359-root-.svg) ![forks](https://img.shields.io/github/forks/sheanly/zte-z2359-root-.svg)
+
+- [https://github.com/DeveshTone/vivo-y75-temp-root-ksu](https://github.com/DeveshTone/vivo-y75-temp-root-ksu) : ![starts](https://img.shields.io/github/stars/DeveshTone/vivo-y75-temp-root-ksu.svg) ![forks](https://img.shields.io/github/forks/DeveshTone/vivo-y75-temp-root-ksu.svg)
 
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:

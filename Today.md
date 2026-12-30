@@ -79,6 +79,10 @@ Since commit d829e9c4112b (&quot;tls: convert to generic sk_m
 
 - [https://github.com/Keller-EC/NullConsole](https://github.com/Keller-EC/NullConsole) : ![starts](https://img.shields.io/github/stars/Keller-EC/NullConsole.svg) ![forks](https://img.shields.io/github/forks/Keller-EC/NullConsole.svg)
 
+## CVE-2026-154017
+
+- [https://github.com/roman-sv-sec/CVE-2026-154017](https://github.com/roman-sv-sec/CVE-2026-154017) : ![starts](https://img.shields.io/github/stars/roman-sv-sec/CVE-2026-154017.svg) ![forks](https://img.shields.io/github/forks/roman-sv-sec/CVE-2026-154017.svg)
+
 ## CVE-2026-154827
 > Monoscope before 0.6.32 contains an SQL injection vulnerability in the unauthenticated GET /chart_data_shot endpoint that allows remote attackers to run arbitrary SQL via the query_sql parameter. Attackers can supply crafted SQL that executes unparameterized without project_id scoping to read logs, spans, metrics, and other data of every tenant.
 
@@ -133,6 +137,7 @@ problems:
 
   1) the rbtree dequeue happens without waiter::task::pi_l
 
+- [https://github.com/DeveshTone/vivo-y75-temp-root-ksu](https://github.com/DeveshTone/vivo-y75-temp-root-ksu) : ![starts](https://img.shields.io/github/stars/DeveshTone/vivo-y75-temp-root-ksu.svg) ![forks](https://img.shields.io/github/forks/DeveshTone/vivo-y75-temp-root-ksu.svg)
 - [https://github.com/Lasar105ch/ghostlock-y2s](https://github.com/Lasar105ch/ghostlock-y2s) : ![starts](https://img.shields.io/github/stars/Lasar105ch/ghostlock-y2s.svg) ![forks](https://img.shields.io/github/forks/Lasar105ch/ghostlock-y2s.svg)
 - [https://github.com/donturimon/GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9](https://github.com/donturimon/GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9) : ![starts](https://img.shields.io/github/stars/donturimon/GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9.svg) ![forks](https://img.shields.io/github/forks/donturimon/GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9.svg)
 - [https://github.com/sheanly/zte-z2359-root-](https://github.com/sheanly/zte-z2359-root-) : ![starts](https://img.shields.io/github/stars/sheanly/zte-z2359-root-.svg) ![forks](https://img.shields.io/github/forks/sheanly/zte-z2359-root-.svg)

@@ -19001,3 +19001,12 @@
 {"cve_id": "CVE-2026-152654", "ts": "2026-12-30T08:00:13Z", "type": "new_poc", "url": "https://github.com/Keller-EC/NullConsole"}
 {"cve_id": "CVE-2026-159651", "ts": "2026-12-30T08:00:52Z", "type": "new_poc", "url": "https://github.com/ul0gic/anacron-cve-2026-159651"}
 {"cve_id": "CVE-2026-43499", "ts": "2026-12-30T08:00:53Z", "type": "new_poc", "url": "https://github.com/xuqianhui1001/P40pro-ghostlock"}
+{"cve_id": "CVE-2026-121253", "ts": "2026-12-30T08:12:16Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-55282", "ts": "2026-12-30T08:13:53Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-121253", "ts": "2026-12-30T08:14:50Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-55282", "ts": "2026-12-30T08:16:49Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-121253", "ts": "2026-12-30T08:17:54Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-55282", "ts": "2026-12-30T08:20:06Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-75001", "ts": "2026-12-30T08:20:08Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-154017", "ts": "2026-12-30T08:21:43Z", "type": "new_poc", "url": "https://github.com/roman-sv-sec/CVE-2026-154017"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-30T08:22:12Z", "type": "new_poc", "url": "https://github.com/DeveshTone/vivo-y75-temp-root-ksu"}
