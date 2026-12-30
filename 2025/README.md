@@ -8024,6 +8024,10 @@ be in the smb2_sess_setup function which makes use of sess-user.
 
 - [https://github.com/NSM-Barii/CVE-2025-15474](https://github.com/NSM-Barii/CVE-2025-15474) : ![starts](https://img.shields.io/github/stars/NSM-Barii/CVE-2025-15474.svg) ![forks](https://img.shields.io/github/forks/NSM-Barii/CVE-2025-15474.svg)
 
+## CVE-2025-34328
+
+- [https://github.com/pap4yo/AudioCodes-RCE](https://github.com/pap4yo/AudioCodes-RCE) : ![starts](https://img.shields.io/github/stars/pap4yo/AudioCodes-RCE.svg) ![forks](https://img.shields.io/github/forks/pap4yo/AudioCodes-RCE.svg)
+
 ## CVE-2025-34327
  This CVE ID was rejected because it was reserved but not used for a vulnerability disclosure.
 
@@ -14589,6 +14593,8 @@ This issue affects BILGER: before 2.4.6.
 - [https://github.com/riemannj/CVE-2025-5419](https://github.com/riemannj/CVE-2025-5419) : ![starts](https://img.shields.io/github/stars/riemannj/CVE-2025-5419.svg) ![forks](https://img.shields.io/github/forks/riemannj/CVE-2025-5419.svg)
 
 - [https://github.com/dexteon/cve-2025-5419-poc](https://github.com/dexteon/cve-2025-5419-poc) : ![starts](https://img.shields.io/github/stars/dexteon/cve-2025-5419-poc.svg) ![forks](https://img.shields.io/github/forks/dexteon/cve-2025-5419-poc.svg)
+
+- [https://github.com/himazawa/CVE-2025-5419](https://github.com/himazawa/CVE-2025-5419) : ![starts](https://img.shields.io/github/stars/himazawa/CVE-2025-5419.svg) ![forks](https://img.shields.io/github/forks/himazawa/CVE-2025-5419.svg)
 
 ## CVE-2025-5394
  The Alone – Charity Multipurpose Non-profit WordPress Theme theme for WordPress is vulnerable to arbitrary file uploads due to a missing capability check on the alone_import_pack_install_plugin() function in all versions up to, and including, 7.8.3. This makes it possible for unauthenticated attackers to upload zip files containing webshells disguised as plugins from remote locations to achieve remote code execution. CVE-2025-54019 is likely a duplicate of this.

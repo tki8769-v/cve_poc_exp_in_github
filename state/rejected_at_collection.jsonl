@@ -6391,3 +6391,8 @@
 {"cve_id": "CVE-2019-1422", "reason": "prefix_conflict_evidenced", "ts": "2026-12-30T17:35:55Z", "url": "https://github.com/mbadanoiu/CVE-2019-14222", "url_ids": ["CVE-2019-14222"]}
 {"cve_id": "CVE-2019-1422", "reason": "prefix_conflict_evidenced", "ts": "2026-12-30T17:35:55Z", "url": "https://github.com/mbadanoiu/CVE-2019-14223", "url_ids": ["CVE-2019-14223"]}
 {"cve_id": "CVE-2026-11105", "reason": "prefix_conflict_evidenced", "ts": "2026-12-30T17:57:35Z", "url": "https://github.com/ExDev994/CVE-2026-111058-CVE-2026-111057-mercury-rce", "url_ids": ["CVE-2026-111057", "CVE-2026-111058"]}
+{"cve_id": "CVE-2026-15964", "reason": "prefix_conflict_evidenced", "ts": "2026-12-30T23:10:30Z", "url": "https://github.com/googlesky/CVE-2026-159640", "url_ids": ["CVE-2026-159640"]}
+{"cve_id": "CVE-2026-15964", "reason": "prefix_conflict_evidenced", "ts": "2026-12-30T23:10:30Z", "url": "https://github.com/superslop/CVE-2026-159640", "url_ids": ["CVE-2026-159640"]}
+{"cve_id": "CVE-2026-1111", "reason": "prefix_conflict_evidenced", "ts": "2026-12-30T23:13:33Z", "url": "https://github.com/coboliqcom/cve-2026-111182-orjson-safe-rust", "url_ids": ["CVE-2026-111182"]}
+{"cve_id": "CVE-2026-1111", "reason": "prefix_conflict_evidenced", "ts": "2026-12-30T23:13:33Z", "url": "https://github.com/googlesky/CVE-2026-111183", "url_ids": ["CVE-2026-111183"]}
+{"cve_id": "CVE-2026-1111", "reason": "prefix_conflict_evidenced", "ts": "2026-12-30T23:13:33Z", "url": "https://github.com/mansurmavlankulov/CVE-2026-111169", "url_ids": ["CVE-2026-111169"]}

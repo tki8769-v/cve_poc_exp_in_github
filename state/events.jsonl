@@ -19062,3 +19062,30 @@
 {"cve_id": "CVE-2026-87006", "ts": "2026-12-30T17:51:33Z", "type": "new_poc", "url": "https://github.com/squeeze440/terrapod-PoC"}
 {"cve_id": "CVE-2026-0124", "ts": "2026-12-30T17:54:23Z", "type": "new_poc", "url": "https://github.com/tiezhuSeek/pixel8pro-arb-unbrick-guide"}
 {"cve_id": "CVE-2022-22965", "ts": "2026-12-30T17:58:33Z", "type": "new_poc", "url": "https://github.com/amal-antony-alex/Telstra-AU-Cybersecurity-Job"}
+{"cve_id": "CVE-2024-58292", "ts": "2026-12-30T22:46:16Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-121253", "ts": "2026-12-30T22:47:09Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-130084", "ts": "2026-12-30T22:47:34Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-155630", "ts": "2026-12-30T22:56:39Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-55282", "ts": "2026-12-30T22:58:06Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-75001", "ts": "2026-12-30T22:58:26Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-136270", "ts": "2026-12-30T23:04:28Z", "type": "new_poc", "url": "https://github.com/oz9un/CVE-2026-136270"}
+{"cve_id": "CVE-2026-154967", "ts": "2026-12-30T23:04:33Z", "type": "new_poc", "url": "https://github.com/Nxploited/CVE-2026-154967"}
+{"cve_id": "CVE-2026-162538", "ts": "2026-12-30T23:04:34Z", "type": "new_poc", "url": "https://github.com/superslop/CVE-2026-162538"}
+{"cve_id": "CVE-2023-22809", "ts": "2026-12-30T23:04:35Z", "type": "new_poc", "url": "https://github.com/K3ysTr0K3R/CVE-2023-22809"}
+{"cve_id": "CVE-2025-5419", "ts": "2026-12-30T23:04:36Z", "type": "new_poc", "url": "https://github.com/himazawa/CVE-2025-5419"}
+{"cve_id": "CVE-2026-162579", "ts": "2026-12-30T23:04:36Z", "type": "new_poc", "url": "https://github.com/superslop/CVE-2026-162579"}
+{"cve_id": "CVE-2026-162436", "ts": "2026-12-30T23:04:37Z", "type": "new_poc", "url": "https://github.com/superslop/CVE-2026-162436"}
+{"cve_id": "CVE-2026-162435", "ts": "2026-12-30T23:04:38Z", "type": "new_poc", "url": "https://github.com/superslop/CVE-2026-162435"}
+{"cve_id": "CVE-2026-136270", "ts": "2026-12-30T23:04:39Z", "type": "new_poc", "url": "https://github.com/AshGreen1/CVE-2026-136270-POC"}
+{"cve_id": "CVE-2025-34328", "ts": "2026-12-30T23:04:39Z", "type": "new_poc", "url": "https://github.com/pap4yo/AudioCodes-RCE"}
+{"cve_id": "CVE-2026-137719", "ts": "2026-12-30T23:04:41Z", "type": "new_poc", "url": "https://github.com/barkleesanders/asus-cve-2026-137719-analysis"}
+{"cve_id": "CVE-2026-136270", "ts": "2026-12-30T23:04:41Z", "type": "new_poc", "url": "https://github.com/h1bomb/glibc-cve-2026-136270-check"}
+{"cve_id": "CVE-2026-115422", "ts": "2026-12-30T23:04:43Z", "type": "new_poc", "url": "https://github.com/piratemoo/389-Directory-Server-CVE-2026-115422-nday"}
+{"cve_id": "CVE-2026-23760", "ts": "2026-12-30T23:04:45Z", "type": "new_poc", "url": "https://github.com/Osman-adam/CS50-Cybersecurity-Final-Project-CVE-2026-23760-SmarterMail-Ransomware-Operations"}
+{"cve_id": "CVE-2026-25302", "ts": "2026-12-30T23:04:46Z", "type": "new_poc", "url": "https://github.com/notawhoree/S23-oem-unlock"}
+{"cve_id": "CVE-2026-136270", "ts": "2026-12-30T23:04:48Z", "type": "new_poc", "url": "https://github.com/0xSalik/glibchit"}
+{"cve_id": "CVE-2021-44228", "ts": "2026-12-30T23:04:49Z", "type": "new_poc", "url": "https://github.com/darrylcauldwell/vulnerable-log4shell-app"}
+{"cve_id": "CVE-2024-3094", "ts": "2026-12-30T23:04:49Z", "type": "new_poc", "url": "https://github.com/0xVyper/ghostkey"}
+{"cve_id": "CVE-2023-6931", "ts": "2026-12-30T23:04:49Z", "type": "new_poc", "url": "https://github.com/richstokes/Sony-TV-Exploit"}
+{"cve_id": "CVE-2026-43284", "ts": "2026-12-30T23:04:50Z", "type": "new_poc", "url": "https://github.com/Sayan201/dfroot-pipa"}
+{"cve_id": "CVE-2026-64638", "ts": "2026-12-30T23:13:49Z", "type": "new_poc", "url": "https://github.com/MR-LeonardoGomes/XSS2Shell-CVE-2026-64638"}
