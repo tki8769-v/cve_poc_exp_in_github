@@ -19046,3 +19046,8 @@
 {"cve_id": "CVE-2026-25302", "ts": "2026-12-30T17:10:26Z", "type": "new_poc", "url": "https://github.com/NoNameBuilder/oneunlock"}
 {"cve_id": "CVE-2026-43499", "ts": "2026-12-30T17:10:27Z", "type": "new_poc", "url": "https://github.com/Siu-Leung/vivo-x200-ultra-ksu-research"}
 {"cve_id": "CVE-2026-126605", "ts": "2026-12-30T17:10:49Z", "type": "new_poc", "url": "https://github.com/S-cpu3/CVE-2026-126605"}
+{"cve_id": "CVE-2026-121253", "ts": "2026-12-30T17:22:26Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-155630", "ts": "2026-12-30T17:26:25Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-55282", "ts": "2026-12-30T17:27:01Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-75001", "ts": "2026-12-30T17:27:11Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2014-3704", "ts": "2026-12-30T17:33:46Z", "type": "new_poc", "url": "https://github.com/Mohamed-Koko/vulnhub-DC1-pentest-lab"}
