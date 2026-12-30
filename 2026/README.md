@@ -484,6 +484,7 @@ Users are recommended to upgrade to version 0.4.0, which fixes the issue.
 - [https://github.com/googlesky/CVE-2026-154719](https://github.com/googlesky/CVE-2026-154719) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-154719.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-154719.svg)
 
 ## CVE-2026-154269
+> Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.
 
 - [https://github.com/dinosn/CVE-2026-154269](https://github.com/dinosn/CVE-2026-154269) : ![starts](https://img.shields.io/github/stars/dinosn/CVE-2026-154269.svg) ![forks](https://img.shields.io/github/forks/dinosn/CVE-2026-154269.svg)
 
