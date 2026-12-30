@@ -6396,3 +6396,9 @@
 {"cve_id": "CVE-2026-1111", "reason": "prefix_conflict_evidenced", "ts": "2026-12-30T23:13:33Z", "url": "https://github.com/coboliqcom/cve-2026-111182-orjson-safe-rust", "url_ids": ["CVE-2026-111182"]}
 {"cve_id": "CVE-2026-1111", "reason": "prefix_conflict_evidenced", "ts": "2026-12-30T23:13:33Z", "url": "https://github.com/googlesky/CVE-2026-111183", "url_ids": ["CVE-2026-111183"]}
 {"cve_id": "CVE-2026-1111", "reason": "prefix_conflict_evidenced", "ts": "2026-12-30T23:13:33Z", "url": "https://github.com/mansurmavlankulov/CVE-2026-111169", "url_ids": ["CVE-2026-111169"]}
+{"cve_id": "CVE-2026-2828", "reason": "prefix_conflict_evidenced", "ts": "2026-12-30T23:36:32Z", "url": "https://github.com/Rushi9/zimaos-cve-2026-28286-arbitrary-file-write", "url_ids": ["CVE-2026-28286"]}
+{"cve_id": "CVE-2026-2828", "reason": "prefix_conflict_evidenced", "ts": "2026-12-30T23:36:32Z", "url": "https://github.com/ashrafzaryouh/CVE-2026-28289", "url_ids": ["CVE-2026-28289"]}
+{"cve_id": "CVE-2026-4631", "reason": "prefix_conflict_evidenced", "ts": "2026-12-30T23:39:48Z", "url": "https://github.com/AwesomeHyper/CVE-2026-46315", "url_ids": ["CVE-2026-46315"]}
+{"cve_id": "CVE-2026-12563", "reason": "prefix_conflict_evidenced", "ts": "2026-12-30T23:42:55Z", "url": "https://github.com/its-mr-monday/cve-2026-125632", "url_ids": ["CVE-2026-125632"]}
+{"cve_id": "CVE-2026-2376", "reason": "prefix_conflict_evidenced", "ts": "2026-12-30T23:44:55Z", "url": "https://github.com/MaxMnMl/smartermail-CVE-2026-23760-poc", "url_ids": ["CVE-2026-23760"]}
+{"cve_id": "CVE-2026-2376", "reason": "prefix_conflict_evidenced", "ts": "2026-12-30T23:44:55Z", "url": "https://github.com/Osman-adam/CS50-Cybersecurity-Final-Project-CVE-2026-23760-SmarterMail-Ransomware-Operations", "url_ids": ["CVE-2026-23760"]}

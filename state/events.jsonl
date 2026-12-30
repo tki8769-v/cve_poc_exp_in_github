@@ -19089,3 +19089,9 @@
 {"cve_id": "CVE-2023-6931", "ts": "2026-12-30T23:04:49Z", "type": "new_poc", "url": "https://github.com/richstokes/Sony-TV-Exploit"}
 {"cve_id": "CVE-2026-43284", "ts": "2026-12-30T23:04:50Z", "type": "new_poc", "url": "https://github.com/Sayan201/dfroot-pipa"}
 {"cve_id": "CVE-2026-64638", "ts": "2026-12-30T23:13:49Z", "type": "new_poc", "url": "https://github.com/MR-LeonardoGomes/XSS2Shell-CVE-2026-64638"}
+{"cve_id": "CVE-2024-58292", "ts": "2026-12-30T23:16:39Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-121253", "ts": "2026-12-30T23:17:33Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-130084", "ts": "2026-12-30T23:18:01Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-155630", "ts": "2026-12-30T23:27:30Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-55282", "ts": "2026-12-30T23:28:58Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-75001", "ts": "2026-12-30T23:29:18Z", "type": "cve_rejected"}
