@@ -19016,3 +19016,33 @@
 {"cve_id": "CVE-2026-121253", "ts": "2026-12-30T08:37:35Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-55282", "ts": "2026-12-30T08:40:39Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-75001", "ts": "2026-12-30T08:40:40Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-121253", "ts": "2026-12-30T16:59:31Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-155630", "ts": "2026-12-30T17:02:19Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-55282", "ts": "2026-12-30T17:03:05Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-75001", "ts": "2026-12-30T17:03:06Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-121253", "ts": "2026-12-30T17:04:56Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-155630", "ts": "2026-12-30T17:08:05Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-55282", "ts": "2026-12-30T17:08:41Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-75001", "ts": "2026-12-30T17:08:44Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-162442", "ts": "2026-12-30T17:10:19Z", "type": "new_poc", "url": "https://github.com/MohamedXploit/CVE-2026-162442"}
+{"cve_id": "CVE-2026-136270", "ts": "2026-12-30T17:10:19Z", "type": "new_poc", "url": "https://github.com/Ridter/CVE-2026-136270"}
+{"cve_id": "CVE-2026-138348", "ts": "2026-12-30T17:10:19Z", "type": "new_poc", "url": "https://github.com/YounesHfa/CVE-2026-138348"}
+{"cve_id": "CVE-2026-162357", "ts": "2026-12-30T17:10:20Z", "type": "new_poc", "url": "https://github.com/ashrafzaryouh/CVE-2026-162357"}
+{"cve_id": "CVE-2026-136270", "ts": "2026-12-30T17:10:21Z", "type": "new_poc", "url": "https://github.com/ashrafzaryouh/CVE-2026-136270"}
+{"cve_id": "CVE-2026-160199", "ts": "2026-12-30T17:10:21Z", "type": "new_poc", "url": "https://github.com/superslop/CVE-2026-160199"}
+{"cve_id": "CVE-2026-136270", "ts": "2026-12-30T17:10:21Z", "type": "new_poc", "url": "https://github.com/ylh440104/CVE-2026-136270"}
+{"cve_id": "CVE-2026-136270", "ts": "2026-12-30T17:10:22Z", "type": "new_poc", "url": "https://github.com/Faton6/CVE-2026-136270"}
+{"cve_id": "CVE-2026-159389", "ts": "2026-12-30T17:10:22Z", "type": "new_poc", "url": "https://github.com/im0xfay/CVE-2026-159389"}
+{"cve_id": "CVE-2026-136270", "ts": "2026-12-30T17:10:22Z", "type": "new_poc", "url": "https://github.com/sweetpotatohack/CVE-2026-136270"}
+{"cve_id": "CVE-2026-157840", "ts": "2026-12-30T17:10:23Z", "type": "new_poc", "url": "https://github.com/mahdi-salmanzade/CVE-2026-157840"}
+{"cve_id": "CVE-2026-162164", "ts": "2026-12-30T17:10:23Z", "type": "new_poc", "url": "https://github.com/googlesky/CVE-2026-162164"}
+{"cve_id": "CVE-2026-137688", "ts": "2026-12-30T17:10:23Z", "type": "new_poc", "url": "https://github.com/afdulfauzan/cve-2026-137688-poc"}
+{"cve_id": "CVE-2026-142748", "ts": "2026-12-30T17:10:24Z", "type": "new_poc", "url": "https://github.com/Globules/CVE-2026-142748-NemesIIS"}
+{"cve_id": "CVE-2026-162357", "ts": "2026-12-30T17:10:24Z", "type": "new_poc", "url": "https://github.com/Quaerendir/cve-2026-162357-unifi-os-audit"}
+{"cve_id": "CVE-2026-157840", "ts": "2026-12-30T17:10:24Z", "type": "new_poc", "url": "https://github.com/scriptzteam/Paranoid-ConfusedTCP-CVE-2026-157840"}
+{"cve_id": "CVE-2026-20305", "ts": "2026-12-30T17:10:25Z", "type": "new_poc", "url": "https://github.com/mister-utka/CVE-2026-20305-PoC-Reverse-Shell"}
+{"cve_id": "CVE-2026-99235", "ts": "2026-12-30T17:10:25Z", "type": "new_poc", "url": "https://github.com/jejhssy/xiaomi13-fuxi-515-root"}
+{"cve_id": "CVE-2026-99491", "ts": "2026-12-30T17:10:26Z", "type": "new_poc", "url": "https://github.com/nsy1637964915-collab/iQOO12Pro-17.3.11.8-CVE-2026-99491-symbols"}
+{"cve_id": "CVE-2026-25302", "ts": "2026-12-30T17:10:26Z", "type": "new_poc", "url": "https://github.com/NoNameBuilder/oneunlock"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-30T17:10:27Z", "type": "new_poc", "url": "https://github.com/Siu-Leung/vivo-x200-ultra-ksu-research"}
+{"cve_id": "CVE-2026-126605", "ts": "2026-12-30T17:10:49Z", "type": "new_poc", "url": "https://github.com/S-cpu3/CVE-2026-126605"}

@@ -17,18 +17,39 @@
 
 - [https://github.com/SharpIceX/CVE-2026-114938](https://github.com/SharpIceX/CVE-2026-114938) : ![starts](https://img.shields.io/github/stars/SharpIceX/CVE-2026-114938.svg) ![forks](https://img.shields.io/github/forks/SharpIceX/CVE-2026-114938.svg)
 
+## CVE-2026-126605
+> Authentication bypass in the Face ID app lock in Proton Pass for iOS before v. 1.21.1 allows an attacker with physical access to an already unlocked device to open vault items behind the lock screen via VoiceOver, leading to the disclosure and modification of stored credentials.
+
+- [https://github.com/S-cpu3/CVE-2026-126605](https://github.com/S-cpu3/CVE-2026-126605) : ![starts](https://img.shields.io/github/stars/S-cpu3/CVE-2026-126605.svg) ![forks](https://img.shields.io/github/forks/S-cpu3/CVE-2026-126605.svg)
+
 ## CVE-2026-136270
 > The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation.
 
 The attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.
 
 - [https://github.com/CaptainAI-Labs/CVE-2026-136270](https://github.com/CaptainAI-Labs/CVE-2026-136270) : ![starts](https://img.shields.io/github/stars/CaptainAI-Labs/CVE-2026-136270.svg) ![forks](https://img.shields.io/github/forks/CaptainAI-Labs/CVE-2026-136270.svg)
+- [https://github.com/Faton6/CVE-2026-136270](https://github.com/Faton6/CVE-2026-136270) : ![starts](https://img.shields.io/github/stars/Faton6/CVE-2026-136270.svg) ![forks](https://img.shields.io/github/forks/Faton6/CVE-2026-136270.svg)
+- [https://github.com/Ridter/CVE-2026-136270](https://github.com/Ridter/CVE-2026-136270) : ![starts](https://img.shields.io/github/stars/Ridter/CVE-2026-136270.svg) ![forks](https://img.shields.io/github/forks/Ridter/CVE-2026-136270.svg)
+- [https://github.com/ashrafzaryouh/CVE-2026-136270](https://github.com/ashrafzaryouh/CVE-2026-136270) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-136270.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-136270.svg)
 - [https://github.com/guanting112/check-cve-2026-136270](https://github.com/guanting112/check-cve-2026-136270) : ![starts](https://img.shields.io/github/stars/guanting112/check-cve-2026-136270.svg) ![forks](https://img.shields.io/github/forks/guanting112/check-cve-2026-136270.svg)
 - [https://github.com/robertlane0/CVE-2026-136270-exploit](https://github.com/robertlane0/CVE-2026-136270-exploit) : ![starts](https://img.shields.io/github/stars/robertlane0/CVE-2026-136270-exploit.svg) ![forks](https://img.shields.io/github/forks/robertlane0/CVE-2026-136270-exploit.svg)
+- [https://github.com/sweetpotatohack/CVE-2026-136270](https://github.com/sweetpotatohack/CVE-2026-136270) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-136270.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-136270.svg)
 - [https://github.com/ul0gic/glibc-cve-2026-136270](https://github.com/ul0gic/glibc-cve-2026-136270) : ![starts](https://img.shields.io/github/stars/ul0gic/glibc-cve-2026-136270.svg) ![forks](https://img.shields.io/github/forks/ul0gic/glibc-cve-2026-136270.svg)
+- [https://github.com/ylh440104/CVE-2026-136270](https://github.com/ylh440104/CVE-2026-136270) : ![starts](https://img.shields.io/github/stars/ylh440104/CVE-2026-136270.svg) ![forks](https://img.shields.io/github/forks/ylh440104/CVE-2026-136270.svg)
+
+## CVE-2026-137688
+
+- [https://github.com/afdulfauzan/cve-2026-137688-poc](https://github.com/afdulfauzan/cve-2026-137688-poc) : ![starts](https://img.shields.io/github/stars/afdulfauzan/cve-2026-137688-poc.svg) ![forks](https://img.shields.io/github/forks/afdulfauzan/cve-2026-137688-poc.svg)
+
+## CVE-2026-138348
+> Apache Pinot 1.3.0 through 1.6.0 accepts unregistered plan-node types during time-series worker plan deserialization and allows Groovy script functions in time-series leaf expressions. A caller who can submit plans to a worker configured to execute those expressions could run code with the privileges of the Pinot server process. Code execution was reported on version 1.6.0.
+Restrict inbound access to each server’s query-worker port to trusted Pinot workloads. Where both multi-stage SQL and time-
+
+- [https://github.com/YounesHfa/CVE-2026-138348](https://github.com/YounesHfa/CVE-2026-138348) : ![starts](https://img.shields.io/github/stars/YounesHfa/CVE-2026-138348.svg) ![forks](https://img.shields.io/github/forks/YounesHfa/CVE-2026-138348.svg)
 
 ## CVE-2026-142748
 
+- [https://github.com/Globules/CVE-2026-142748-NemesIIS](https://github.com/Globules/CVE-2026-142748-NemesIIS) : ![starts](https://img.shields.io/github/stars/Globules/CVE-2026-142748-NemesIIS.svg) ![forks](https://img.shields.io/github/forks/Globules/CVE-2026-142748-NemesIIS.svg)
 - [https://github.com/zakyas1777/NemesIIS_CVE-2026-142748_Detection_Rules](https://github.com/zakyas1777/NemesIIS_CVE-2026-142748_Detection_Rules) : ![starts](https://img.shields.io/github/stars/zakyas1777/NemesIIS_CVE-2026-142748_Detection_Rules.svg) ![forks](https://img.shields.io/github/forks/zakyas1777/NemesIIS_CVE-2026-142748_Detection_Rules.svg)
 
 ## CVE-2026-143204
@@ -94,16 +115,26 @@ Since commit d829e9c4112b (&quot;tls: convert to generic sk_m
 
 ## CVE-2026-157840
 
+- [https://github.com/mahdi-salmanzade/CVE-2026-157840](https://github.com/mahdi-salmanzade/CVE-2026-157840) : ![starts](https://img.shields.io/github/stars/mahdi-salmanzade/CVE-2026-157840.svg) ![forks](https://img.shields.io/github/forks/mahdi-salmanzade/CVE-2026-157840.svg)
 - [https://github.com/re4/ConfusedTCP-CVE-2026-157840-POC](https://github.com/re4/ConfusedTCP-CVE-2026-157840-POC) : ![starts](https://img.shields.io/github/stars/re4/ConfusedTCP-CVE-2026-157840-POC.svg) ![forks](https://img.shields.io/github/forks/re4/ConfusedTCP-CVE-2026-157840-POC.svg)
+- [https://github.com/scriptzteam/Paranoid-ConfusedTCP-CVE-2026-157840](https://github.com/scriptzteam/Paranoid-ConfusedTCP-CVE-2026-157840) : ![starts](https://img.shields.io/github/stars/scriptzteam/Paranoid-ConfusedTCP-CVE-2026-157840.svg) ![forks](https://img.shields.io/github/forks/scriptzteam/Paranoid-ConfusedTCP-CVE-2026-157840.svg)
 - [https://github.com/topway-ai/confusedtcp-guard](https://github.com/topway-ai/confusedtcp-guard) : ![starts](https://img.shields.io/github/stars/topway-ai/confusedtcp-guard.svg) ![forks](https://img.shields.io/github/forks/topway-ai/confusedtcp-guard.svg)
 
 ## CVE-2026-158040
 
 - [https://github.com/xnamishx/djl-serving-customoplibrary-rce](https://github.com/xnamishx/djl-serving-customoplibrary-rce) : ![starts](https://img.shields.io/github/stars/xnamishx/djl-serving-customoplibrary-rce.svg) ![forks](https://img.shields.io/github/forks/xnamishx/djl-serving-customoplibrary-rce.svg)
 
+## CVE-2026-159389
+
+- [https://github.com/im0xfay/CVE-2026-159389](https://github.com/im0xfay/CVE-2026-159389) : ![starts](https://img.shields.io/github/stars/im0xfay/CVE-2026-159389.svg) ![forks](https://img.shields.io/github/forks/im0xfay/CVE-2026-159389.svg)
+
 ## CVE-2026-159651
 
 - [https://github.com/ul0gic/anacron-cve-2026-159651](https://github.com/ul0gic/anacron-cve-2026-159651) : ![starts](https://img.shields.io/github/stars/ul0gic/anacron-cve-2026-159651.svg) ![forks](https://img.shields.io/github/forks/ul0gic/anacron-cve-2026-159651.svg)
+
+## CVE-2026-160199
+
+- [https://github.com/superslop/CVE-2026-160199](https://github.com/superslop/CVE-2026-160199) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160199.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160199.svg)
 
 ## CVE-2026-161175
 
@@ -117,9 +148,27 @@ Since commit d829e9c4112b (&quot;tls: convert to generic sk_m
 
 - [https://github.com/yerodin/CVE-2026-162129](https://github.com/yerodin/CVE-2026-162129) : ![starts](https://img.shields.io/github/stars/yerodin/CVE-2026-162129.svg) ![forks](https://img.shields.io/github/forks/yerodin/CVE-2026-162129.svg)
 
+## CVE-2026-162164
+
+- [https://github.com/googlesky/CVE-2026-162164](https://github.com/googlesky/CVE-2026-162164) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-162164.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-162164.svg)
+
+## CVE-2026-162357
+
+- [https://github.com/Quaerendir/cve-2026-162357-unifi-os-audit](https://github.com/Quaerendir/cve-2026-162357-unifi-os-audit) : ![starts](https://img.shields.io/github/stars/Quaerendir/cve-2026-162357-unifi-os-audit.svg) ![forks](https://img.shields.io/github/forks/Quaerendir/cve-2026-162357-unifi-os-audit.svg)
+- [https://github.com/ashrafzaryouh/CVE-2026-162357](https://github.com/ashrafzaryouh/CVE-2026-162357) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-162357.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-162357.svg)
+
+## CVE-2026-162442
+
+- [https://github.com/MohamedXploit/CVE-2026-162442](https://github.com/MohamedXploit/CVE-2026-162442) : ![starts](https://img.shields.io/github/stars/MohamedXploit/CVE-2026-162442.svg) ![forks](https://img.shields.io/github/forks/MohamedXploit/CVE-2026-162442.svg)
+
+## CVE-2026-20305
+
+- [https://github.com/mister-utka/CVE-2026-20305-PoC-Reverse-Shell](https://github.com/mister-utka/CVE-2026-20305-PoC-Reverse-Shell) : ![starts](https://img.shields.io/github/stars/mister-utka/CVE-2026-20305-PoC-Reverse-Shell.svg) ![forks](https://img.shields.io/github/forks/mister-utka/CVE-2026-20305-PoC-Reverse-Shell.svg)
+
 ## CVE-2026-25302
 > Cryptographic Issue when processing non-ELF partitions, authentication and signature checks are bypassed, allowing unsigned or corrupted images to be mounted and processed.
 
+- [https://github.com/NoNameBuilder/oneunlock](https://github.com/NoNameBuilder/oneunlock) : ![starts](https://img.shields.io/github/stars/NoNameBuilder/oneunlock.svg) ![forks](https://img.shields.io/github/forks/NoNameBuilder/oneunlock.svg)
 - [https://github.com/console-ramoops/m55s-unlock-research](https://github.com/console-ramoops/m55s-unlock-research) : ![starts](https://img.shields.io/github/stars/console-ramoops/m55s-unlock-research.svg) ![forks](https://img.shields.io/github/forks/console-ramoops/m55s-unlock-research.svg)
 
 ## CVE-2026-43499
@@ -139,6 +188,7 @@ problems:
 
 - [https://github.com/DeveshTone/vivo-y75-temp-root-ksu](https://github.com/DeveshTone/vivo-y75-temp-root-ksu) : ![starts](https://img.shields.io/github/stars/DeveshTone/vivo-y75-temp-root-ksu.svg) ![forks](https://img.shields.io/github/forks/DeveshTone/vivo-y75-temp-root-ksu.svg)
 - [https://github.com/Lasar105ch/ghostlock-y2s](https://github.com/Lasar105ch/ghostlock-y2s) : ![starts](https://img.shields.io/github/stars/Lasar105ch/ghostlock-y2s.svg) ![forks](https://img.shields.io/github/forks/Lasar105ch/ghostlock-y2s.svg)
+- [https://github.com/Siu-Leung/vivo-x200-ultra-ksu-research](https://github.com/Siu-Leung/vivo-x200-ultra-ksu-research) : ![starts](https://img.shields.io/github/stars/Siu-Leung/vivo-x200-ultra-ksu-research.svg) ![forks](https://img.shields.io/github/forks/Siu-Leung/vivo-x200-ultra-ksu-research.svg)
 - [https://github.com/donturimon/GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9](https://github.com/donturimon/GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9) : ![starts](https://img.shields.io/github/stars/donturimon/GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9.svg) ![forks](https://img.shields.io/github/forks/donturimon/GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9.svg)
 - [https://github.com/sheanly/zte-z2359-root-](https://github.com/sheanly/zte-z2359-root-) : ![starts](https://img.shields.io/github/stars/sheanly/zte-z2359-root-.svg) ![forks](https://img.shields.io/github/forks/sheanly/zte-z2359-root-.svg)
 - [https://github.com/xuqianhui1001/P40pro-ghostlock](https://github.com/xuqianhui1001/P40pro-ghostlock) : ![starts](https://img.shields.io/github/stars/xuqianhui1001/P40pro-ghostlock.svg) ![forks](https://img.shields.io/github/forks/xuqianhui1001/P40pro-ghostlock.svg)
@@ -191,3 +241,35 @@ that PID. pid_task(timer-&gt;it.cpu.pid, PIDTYPE_PID) then returns NULL,
 but the node is still queued on tsk, which
 
 - [https://github.com/OswaldBrown/Root-OnePlusAce5Racing-Edition-Using-CVE-2026-98260](https://github.com/OswaldBrown/Root-OnePlusAce5Racing-Edition-Using-CVE-2026-98260) : ![starts](https://img.shields.io/github/stars/OswaldBrown/Root-OnePlusAce5Racing-Edition-Using-CVE-2026-98260.svg) ![forks](https://img.shields.io/github/forks/OswaldBrown/Root-OnePlusAce5Racing-Edition-Using-CVE-2026-98260.svg)
+
+## CVE-2026-99235
+> In the Linux kernel, the following vulnerability has been resolved:
+
+tracing: Save the event file instead of the compatible histogram
+
+create_field_var_hist() creates a histogram on the matched event to
+supply a field variable, and records it on the target so it can be torn
+down later:
+
+	hist_data = find_compatible_hist(target_hist_data, file);
+	...
+	/* Save the compatible histogram information */
+	var_hist-&gt;hist_data = hist_data;
+
+hist_data is not the histogram it creates. It is one that was al
+
+- [https://github.com/jejhssy/xiaomi13-fuxi-515-root](https://github.com/jejhssy/xiaomi13-fuxi-515-root) : ![starts](https://img.shields.io/github/stars/jejhssy/xiaomi13-fuxi-515-root.svg) ![forks](https://img.shields.io/github/forks/jejhssy/xiaomi13-fuxi-515-root.svg)
+
+## CVE-2026-99491
+> In the Linux kernel, the following vulnerability has been resolved:
+
+HID: wacom: Fix Use-After-Free in wacom_intuos_pad
+
+wacom_intuos_pad() accesses wacom-&gt;shared-&gt;touch_input locklessly
+inside the interrupt handler context.  If the Touch sibling device
+is disconnected, wacom_remove_shared_data() clears &#x27;touch_input&#x27;
+outside any lock, creating a Time-of-Check to Time-of-Use (TOCTOU)
+race condition where a preempted reader in interrupt context
+dereferences the freed pointer, leading to a Use-Afte
+
+- [https://github.com/nsy1637964915-collab/iQOO12Pro-17.3.11.8-CVE-2026-99491-symbols](https://github.com/nsy1637964915-collab/iQOO12Pro-17.3.11.8-CVE-2026-99491-symbols) : ![starts](https://img.shields.io/github/stars/nsy1637964915-collab/iQOO12Pro-17.3.11.8-CVE-2026-99491-symbols.svg) ![forks](https://img.shields.io/github/forks/nsy1637964915-collab/iQOO12Pro-17.3.11.8-CVE-2026-99491-symbols.svg)
