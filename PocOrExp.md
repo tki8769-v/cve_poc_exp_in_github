@@ -928,6 +928,7 @@ This affects applications that use PlaywrightBrowser (from pydantic-ai-harness 0
 - [https://github.com/Fland0ru/CVE-2026-147577-Exploit](https://github.com/Fland0ru/CVE-2026-147577-Exploit) : ![starts](https://img.shields.io/github/stars/Fland0ru/CVE-2026-147577-Exploit.svg) ![forks](https://img.shields.io/github/forks/Fland0ru/CVE-2026-147577-Exploit.svg)
 
 ## CVE-2026-147536
+> In all versions of Crebri ERP, an unauthenticated attacker can access the password reset token for any user allowing them to reset the password and takeover accounts.
 
 - [https://github.com/mda1r/CVE-2026-147536](https://github.com/mda1r/CVE-2026-147536) : ![starts](https://img.shields.io/github/stars/mda1r/CVE-2026-147536.svg) ![forks](https://img.shields.io/github/forks/mda1r/CVE-2026-147536.svg)
 

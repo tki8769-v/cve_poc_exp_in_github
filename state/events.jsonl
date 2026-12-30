@@ -18957,3 +18957,4 @@
 {"cve_id": "CVE-2026-140097", "ts": "2026-12-29T14:43:40Z", "type": "new_poc", "url": "https://github.com/ashrafzaryouh/CVE-2026-140097"}
 {"cve_id": "CVE-2026-13067", "ts": "2026-12-29T22:56:31Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-13067", "ts": "2026-12-29T23:41:11Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-13067", "ts": "2026-12-30T00:26:14Z", "type": "cve_rejected"}
