@@ -1,13 +1,9 @@
 {
-  "changed": [
-    "/home/runner/work/cve_poc_exp_in_github/cve_poc_exp_in_github/2026/README.md",
-    "/home/runner/work/cve_poc_exp_in_github/cve_poc_exp_in_github/PocOrExp.md",
-    "/home/runner/work/cve_poc_exp_in_github/cve_poc_exp_in_github/Today.md"
-  ],
+  "changed": [],
   "relations": 37047,
   "rule_version": "2",
   "sections": 14872,
   "today_owned": true,
-  "ts": "2026-12-31T08:33:41Z",
+  "ts": "2026-12-31T08:53:14Z",
   "years": 29
 }
