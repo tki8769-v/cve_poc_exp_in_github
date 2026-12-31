@@ -2558,6 +2558,10 @@ Only traffic directed to the affected system can be used to exploit this vulnera
 
 - [https://github.com/hemp3l/CVE-2017-6640-POC](https://github.com/hemp3l/CVE-2017-6640-POC) : ![starts](https://img.shields.io/github/stars/hemp3l/CVE-2017-6640-POC.svg) ![forks](https://img.shields.io/github/forks/hemp3l/CVE-2017-6640-POC.svg)
 
+## CVE-2017-6548
+
+- [https://github.com/Igor-Pupk0/CVE-2017-6548](https://github.com/Igor-Pupk0/CVE-2017-6548) : ![starts](https://img.shields.io/github/stars/Igor-Pupk0/CVE-2017-6548.svg) ![forks](https://img.shields.io/github/forks/Igor-Pupk0/CVE-2017-6548.svg)
+
 ## CVE-2017-6516
  A Local Privilege Escalation Vulnerability in MagniComp's Sysinfo before 10-H64 for Linux and UNIX platforms could allow a local attacker to gain elevated privileges. Parts of SysInfo require setuid-to-root access in order to access restricted system files and make restricted kernel calls. This access could be exploited by a local attacker to gain a root shell prompt using the right combination of environment variables and command line arguments.
 

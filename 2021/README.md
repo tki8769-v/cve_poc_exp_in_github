@@ -2360,6 +2360,8 @@
 
 - [https://github.com/Kishan-shah12/Personal-Data-Leak-Detector](https://github.com/Kishan-shah12/Personal-Data-Leak-Detector) : ![starts](https://img.shields.io/github/stars/Kishan-shah12/Personal-Data-Leak-Detector.svg) ![forks](https://img.shields.io/github/forks/Kishan-shah12/Personal-Data-Leak-Detector.svg)
 
+- [https://github.com/ta-amps/utf8-bidi-trojan-scan](https://github.com/ta-amps/utf8-bidi-trojan-scan) : ![starts](https://img.shields.io/github/stars/ta-amps/utf8-bidi-trojan-scan.svg) ![forks](https://img.shields.io/github/forks/ta-amps/utf8-bidi-trojan-scan.svg)
+
 ## CVE-2021-42562
  An issue was discovered in CALDERA 2.8.1. It does not properly segregate user privileges, resulting in non-admin users having access to read and modify configuration or other components that should only be accessible by admin users.
 

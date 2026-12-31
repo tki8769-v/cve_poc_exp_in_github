@@ -9214,6 +9214,8 @@ We recommend upgrading past commit 382c27f4ed28f803b1f1473ac2d8db0afc795a1b.
 
 - [https://github.com/XSlimeWazReal/mali-root-termux](https://github.com/XSlimeWazReal/mali-root-termux) : ![starts](https://img.shields.io/github/stars/XSlimeWazReal/mali-root-termux.svg) ![forks](https://img.shields.io/github/forks/XSlimeWazReal/mali-root-termux.svg)
 
+- [https://github.com/benchu985/jsn-al00-temp-root](https://github.com/benchu985/jsn-al00-temp-root) : ![starts](https://img.shields.io/github/stars/benchu985/jsn-al00-temp-root.svg) ![forks](https://img.shields.io/github/forks/benchu985/jsn-al00-temp-root.svg)
+
 ## CVE-2023-6199
  Book Stack version 23.10.2 allows filtering local files on the server. This is possible because the application is vulnerable to SSRF.
 

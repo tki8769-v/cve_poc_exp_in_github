@@ -8371,6 +8371,8 @@ the client's API server credentials to third parties.
 
 - [https://github.com/Perimora/cve_2022_0492](https://github.com/Perimora/cve_2022_0492) : ![starts](https://img.shields.io/github/stars/Perimora/cve_2022_0492.svg) ![forks](https://img.shields.io/github/forks/Perimora/cve_2022_0492.svg)
 
+- [https://github.com/Frank-lab-hash/syssec-lab4-cve-2022-0492](https://github.com/Frank-lab-hash/syssec-lab4-cve-2022-0492) : ![starts](https://img.shields.io/github/stars/Frank-lab-hash/syssec-lab4-cve-2022-0492.svg) ![forks](https://img.shields.io/github/forks/Frank-lab-hash/syssec-lab4-cve-2022-0492.svg)
+
 ## CVE-2022-0487
  A use-after-free vulnerability was found in rtsx_usb_ms_drv_remove in drivers/memstick/host/rtsx_usb_ms.c in memstick in the Linux kernel. In this flaw, a local attacker with a user privilege may impact system Confidentiality. This flaw affects kernel versions prior to 5.14 rc1.
 
