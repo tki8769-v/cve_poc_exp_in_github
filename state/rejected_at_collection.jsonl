@@ -6425,3 +6425,4 @@
 {"cve_id": "CVE-2026-2413", "reason": "prefix_conflict_evidenced", "ts": "2026-12-31T08:13:20Z", "url": "https://github.com/BlankBire/CVE-2026-24136-Lab", "url_ids": ["CVE-2026-24136"]}
 {"cve_id": "CVE-2024-2782", "reason": "prefix_conflict_evidenced", "ts": "2026-12-31T08:26:26Z", "url": "https://github.com/0xilis/CVE-2024-27821", "url_ids": ["CVE-2024-27821"]}
 {"cve_id": "CVE-2022-2980", "reason": "prefix_conflict_evidenced", "ts": "2026-12-31T17:25:17Z", "url": "https://github.com/Sigm0n/CVE-2022-29806", "url_ids": ["CVE-2022-29806"]}
+{"cve_id": "CVE-2026-10289", "reason": "prefix_conflict_evidenced", "ts": "2026-12-31T17:48:54Z", "url": "https://github.com/fixedbyreboot/CVE-2026-102895-POC", "url_ids": ["CVE-2026-102895"]}
