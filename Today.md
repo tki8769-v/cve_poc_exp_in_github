@@ -20,6 +20,7 @@ Proof of concept exploit:  https://github.com/JoakimBulow/CVE-2026-1337
 The attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.
 
 - [https://github.com/0xVyper/CVE-2026-136270-PoC](https://github.com/0xVyper/CVE-2026-136270-PoC) : ![starts](https://img.shields.io/github/stars/0xVyper/CVE-2026-136270-PoC.svg) ![forks](https://img.shields.io/github/forks/0xVyper/CVE-2026-136270-PoC.svg)
+- [https://github.com/Aayushbankar/cve-2026-136270](https://github.com/Aayushbankar/cve-2026-136270) : ![starts](https://img.shields.io/github/stars/Aayushbankar/cve-2026-136270.svg) ![forks](https://img.shields.io/github/forks/Aayushbankar/cve-2026-136270.svg)
 
 ## CVE-2026-138442
 > ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. 
@@ -37,6 +38,10 @@ ServiceNow deployed an update to hosted instances, and provided the update to ou
 
 - [https://github.com/foxcornlab/sonicwall-sma1000-scanner](https://github.com/foxcornlab/sonicwall-sma1000-scanner) : ![starts](https://img.shields.io/github/stars/foxcornlab/sonicwall-sma1000-scanner.svg) ![forks](https://img.shields.io/github/forks/foxcornlab/sonicwall-sma1000-scanner.svg)
 - [https://github.com/koalstingkdelaney-gif/ghostcorp-sma1000-remediation](https://github.com/koalstingkdelaney-gif/ghostcorp-sma1000-remediation) : ![starts](https://img.shields.io/github/stars/koalstingkdelaney-gif/ghostcorp-sma1000-remediation.svg) ![forks](https://img.shields.io/github/forks/koalstingkdelaney-gif/ghostcorp-sma1000-remediation.svg)
+
+## CVE-2026-159771
+
+- [https://github.com/HisokaDrip/CVE-2026-159771](https://github.com/HisokaDrip/CVE-2026-159771) : ![starts](https://img.shields.io/github/stars/HisokaDrip/CVE-2026-159771.svg) ![forks](https://img.shields.io/github/forks/HisokaDrip/CVE-2026-159771.svg)
 
 ## CVE-2026-160619
 

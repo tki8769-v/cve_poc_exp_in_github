@@ -19123,3 +19123,5 @@
 {"cve_id": "CVE-2026-152654", "ts": "2026-12-31T08:04:03Z", "type": "new_poc", "url": "https://github.com/foxcornlab/sonicwall-sma1000-scanner"}
 {"cve_id": "CVE-2026-162745", "ts": "2026-12-31T08:04:53Z", "type": "new_poc", "url": "https://github.com/Andoreatta/CVE-2026-162745-froala-iframe-javascript-url-bypass"}
 {"cve_id": "CVE-2026-162746", "ts": "2026-12-31T08:04:53Z", "type": "new_poc", "url": "https://github.com/Andoreatta/CVE-2026-162746-froala-5.6.1-encoded-colon-bypass"}
+{"cve_id": "CVE-2026-136270", "ts": "2026-12-31T08:23:11Z", "type": "new_poc", "url": "https://github.com/Aayushbankar/cve-2026-136270"}
+{"cve_id": "CVE-2026-159771", "ts": "2026-12-31T08:23:12Z", "type": "new_poc", "url": "https://github.com/HisokaDrip/CVE-2026-159771"}

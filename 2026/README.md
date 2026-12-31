@@ -304,6 +304,10 @@
 
 - [https://github.com/googlesky/CVE-2026-160082](https://github.com/googlesky/CVE-2026-160082) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-160082.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-160082.svg)
 
+## CVE-2026-159771
+
+- [https://github.com/HisokaDrip/CVE-2026-159771](https://github.com/HisokaDrip/CVE-2026-159771) : ![starts](https://img.shields.io/github/stars/HisokaDrip/CVE-2026-159771.svg) ![forks](https://img.shields.io/github/forks/HisokaDrip/CVE-2026-159771.svg)
+
 ## CVE-2026-159710
 
 - [https://github.com/tarxtuga/CVE-2026-159710](https://github.com/tarxtuga/CVE-2026-159710) : ![starts](https://img.shields.io/github/stars/tarxtuga/CVE-2026-159710.svg) ![forks](https://img.shields.io/github/forks/tarxtuga/CVE-2026-159710.svg)
@@ -3082,6 +3086,8 @@ The attacker must have access to influence the environment on the target system 
 - [https://github.com/h1bomb/glibc-cve-2026-136270-check](https://github.com/h1bomb/glibc-cve-2026-136270-check) : ![starts](https://img.shields.io/github/stars/h1bomb/glibc-cve-2026-136270-check.svg) ![forks](https://img.shields.io/github/forks/h1bomb/glibc-cve-2026-136270-check.svg)
 
 - [https://github.com/0xVyper/CVE-2026-136270-PoC](https://github.com/0xVyper/CVE-2026-136270-PoC) : ![starts](https://img.shields.io/github/stars/0xVyper/CVE-2026-136270-PoC.svg) ![forks](https://img.shields.io/github/forks/0xVyper/CVE-2026-136270-PoC.svg)
+
+- [https://github.com/Aayushbankar/cve-2026-136270](https://github.com/Aayushbankar/cve-2026-136270) : ![starts](https://img.shields.io/github/stars/Aayushbankar/cve-2026-136270.svg) ![forks](https://img.shields.io/github/forks/Aayushbankar/cve-2026-136270.svg)
 
 ## CVE-2026-136177
 > RayLabsHQ gitea-mirror before 3.38.1 contains a server-side request forgery vulnerability that allows unauthenticated attackers to make the server send HTTP requests by supplying a url to /api/gitea/test-connection or /api/github/test-connection. Attackers can target internal network services and cloud instance metadata endpoints, reading response content leaked through upstream error messages returned by httpGet.
