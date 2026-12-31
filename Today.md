@@ -121,6 +121,10 @@ Also
 
 - [https://github.com/ManoelVictorD/cofre-que-executa](https://github.com/ManoelVictorD/cofre-que-executa) : ![starts](https://img.shields.io/github/stars/ManoelVictorD/cofre-que-executa.svg) ![forks](https://img.shields.io/github/forks/ManoelVictorD/cofre-que-executa.svg)
 
+## CVE-2026-160695
+
+- [https://github.com/ManoelVictorD/origem-que-mente](https://github.com/ManoelVictorD/origem-que-mente) : ![starts](https://img.shields.io/github/stars/ManoelVictorD/origem-que-mente.svg) ![forks](https://img.shields.io/github/forks/ManoelVictorD/origem-que-mente.svg)
+
 ## CVE-2026-160777
 
 - [https://github.com/koalstingkdelaney-gif/ghostcorp-halopsa-mitigation](https://github.com/koalstingkdelaney-gif/ghostcorp-halopsa-mitigation) : ![starts](https://img.shields.io/github/stars/koalstingkdelaney-gif/ghostcorp-halopsa-mitigation.svg) ![forks](https://img.shields.io/github/forks/koalstingkdelaney-gif/ghostcorp-halopsa-mitigation.svg)

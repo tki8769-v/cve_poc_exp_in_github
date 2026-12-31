@@ -170,6 +170,8 @@
 
 - [https://github.com/superslop/CVE-2026-160695](https://github.com/superslop/CVE-2026-160695) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160695.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160695.svg)
 
+- [https://github.com/ManoelVictorD/origem-que-mente](https://github.com/ManoelVictorD/origem-que-mente) : ![starts](https://img.shields.io/github/stars/ManoelVictorD/origem-que-mente.svg) ![forks](https://img.shields.io/github/forks/ManoelVictorD/origem-que-mente.svg)
+
 ## CVE-2026-160662
 
 - [https://github.com/superslop/CVE-2026-160662](https://github.com/superslop/CVE-2026-160662) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160662.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160662.svg)

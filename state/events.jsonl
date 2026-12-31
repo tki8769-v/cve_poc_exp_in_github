@@ -19157,3 +19157,4 @@
 {"cve_id": "CVE-2026-25302", "ts": "2026-12-31T17:19:25Z", "type": "new_poc", "url": "https://github.com/hackyangwen-lgtm/s9180-chc-tgy-unlock"}
 {"cve_id": "CVE-2026-43499", "ts": "2026-12-31T17:19:57Z", "type": "new_poc", "url": "https://github.com/kknong/CVE-2026-43499-WLZ-AN00-KernelSU"}
 {"cve_id": "CVE-2026-143466", "ts": "2026-12-31T17:20:01Z", "type": "new_poc", "url": "https://github.com/Roboct424/cleanroot"}
+{"cve_id": "CVE-2026-160695", "ts": "2026-12-31T17:59:00Z", "type": "new_poc", "url": "https://github.com/ManoelVictorD/origem-que-mente"}
