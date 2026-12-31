@@ -15,6 +15,10 @@
 
 - [https://github.com/Frank-lab-hash/syssec-lab4-cve-2022-0492](https://github.com/Frank-lab-hash/syssec-lab4-cve-2022-0492) : ![starts](https://img.shields.io/github/stars/Frank-lab-hash/syssec-lab4-cve-2022-0492.svg) ![forks](https://img.shields.io/github/forks/Frank-lab-hash/syssec-lab4-cve-2022-0492.svg)
 
+## CVE-2023-25813
+
+- [https://github.com/c1avis/CVE-2023-25813-TEST](https://github.com/c1avis/CVE-2023-25813-TEST) : ![starts](https://img.shields.io/github/stars/c1avis/CVE-2023-25813-TEST.svg) ![forks](https://img.shields.io/github/forks/c1avis/CVE-2023-25813-TEST.svg)
+
 ## CVE-2023-6241
 
 - [https://github.com/benchu985/jsn-al00-temp-root](https://github.com/benchu985/jsn-al00-temp-root) : ![starts](https://img.shields.io/github/stars/benchu985/jsn-al00-temp-root.svg) ![forks](https://img.shields.io/github/forks/benchu985/jsn-al00-temp-root.svg)
@@ -23,10 +27,20 @@
 
 - [https://github.com/ahmedelsisii/cve-test](https://github.com/ahmedelsisii/cve-test) : ![starts](https://img.shields.io/github/stars/ahmedelsisii/cve-test.svg) ![forks](https://img.shields.io/github/forks/ahmedelsisii/cve-test.svg)
 
+## CVE-2024-6387
+> A security regression (CVE-2006-5051) was discovered in OpenSSH&#x27;s server (sshd). There is a race condition which can lead sshd to handle some signals in an unsafe manner. An unauthenticated, remote attacker may be able to trigger it by failing to authenticate within a set time period.
+
+- [https://github.com/Zworky/DIRTY_Trump_OpenSSH](https://github.com/Zworky/DIRTY_Trump_OpenSSH) : ![starts](https://img.shields.io/github/stars/Zworky/DIRTY_Trump_OpenSSH.svg) ![forks](https://img.shields.io/github/forks/Zworky/DIRTY_Trump_OpenSSH.svg)
+
 ## CVE-2026-114015
 
 - [https://github.com/OyamaMeek/CVE-2026-114015](https://github.com/OyamaMeek/CVE-2026-114015) : ![starts](https://img.shields.io/github/stars/OyamaMeek/CVE-2026-114015.svg) ![forks](https://img.shields.io/github/forks/OyamaMeek/CVE-2026-114015.svg)
 - [https://github.com/lofivo/cve-2026-114015](https://github.com/lofivo/cve-2026-114015) : ![starts](https://img.shields.io/github/stars/lofivo/cve-2026-114015.svg) ![forks](https://img.shields.io/github/forks/lofivo/cve-2026-114015.svg)
+
+## CVE-2026-132519
+> An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in Safari 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.
+
+- [https://github.com/neonmodder123/Safari-27.2.1-arw](https://github.com/neonmodder123/Safari-27.2.1-arw) : ![starts](https://img.shields.io/github/stars/neonmodder123/Safari-27.2.1-arw.svg) ![forks](https://img.shields.io/github/forks/neonmodder123/Safari-27.2.1-arw.svg)
 
 ## CVE-2026-1337
 > Insufficient escaping of unicode characters in query log in Neo4j Enterprise and Community editions prior to 2026.01 can lead to XSS if the user opens the logs in a tool that treats them as HTML. There is no security impact on Neo4j products, but this advisory is released as a precaution to treat the logs as plain text if using versions prior to 2026.01.
@@ -99,6 +113,13 @@ Also
 
 - [https://github.com/koalstingkdelaney-gif/ghostcorp-carel-boss-mitigation](https://github.com/koalstingkdelaney-gif/ghostcorp-carel-boss-mitigation) : ![starts](https://img.shields.io/github/stars/koalstingkdelaney-gif/ghostcorp-carel-boss-mitigation.svg) ![forks](https://img.shields.io/github/forks/koalstingkdelaney-gif/ghostcorp-carel-boss-mitigation.svg)
 
+## CVE-2026-151070
+> MySQL string escaping bypass with the gb18030 charset can lead to SQL injection.
+
+The MySQL native driver (mysqlnd) does not escape a gb18030 lead byte that is not followed by a valid continuation, so the MySQL server can combine it with the backslash that PHP adds in front of a following quote. On a connection that uses the gb18030 character set, an attacker who controls a string that is escaped with mysqli_real_escape_string() or PDO::quote(), or bound to a PDO_MySQL emulated prepared statemen
+
+- [https://github.com/voidfnc/cve-2026-151070-poc](https://github.com/voidfnc/cve-2026-151070-poc) : ![starts](https://img.shields.io/github/stars/voidfnc/cve-2026-151070-poc.svg) ![forks](https://img.shields.io/github/forks/voidfnc/cve-2026-151070-poc.svg)
+
 ## CVE-2026-152654
 > The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.
 
@@ -116,6 +137,10 @@ Also
 ## CVE-2026-160619
 
 - [https://github.com/koalstingkdelaney-gif/ghostcorp-papercut-mitigation](https://github.com/koalstingkdelaney-gif/ghostcorp-papercut-mitigation) : ![starts](https://img.shields.io/github/stars/koalstingkdelaney-gif/ghostcorp-papercut-mitigation.svg) ![forks](https://img.shields.io/github/forks/koalstingkdelaney-gif/ghostcorp-papercut-mitigation.svg)
+
+## CVE-2026-160650
+
+- [https://github.com/ManoelVictorD/notebook-apontado-mcp](https://github.com/ManoelVictorD/notebook-apontado-mcp) : ![starts](https://img.shields.io/github/stars/ManoelVictorD/notebook-apontado-mcp.svg) ![forks](https://img.shields.io/github/forks/ManoelVictorD/notebook-apontado-mcp.svg)
 
 ## CVE-2026-160654
 
@@ -140,6 +165,10 @@ Also
 ## CVE-2026-162003
 
 - [https://github.com/superslop/CVE-2026-162003](https://github.com/superslop/CVE-2026-162003) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-162003.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-162003.svg)
+
+## CVE-2026-162304
+
+- [https://github.com/ManoelVictorD/registro-com-limite-mcp](https://github.com/ManoelVictorD/registro-com-limite-mcp) : ![starts](https://img.shields.io/github/stars/ManoelVictorD/registro-com-limite-mcp.svg) ![forks](https://img.shields.io/github/forks/ManoelVictorD/registro-com-limite-mcp.svg)
 
 ## CVE-2026-162745
 
@@ -228,6 +257,10 @@ problems:
 - [https://github.com/Karitsu2281/honor400-dny-nx9-temp-root](https://github.com/Karitsu2281/honor400-dny-nx9-temp-root) : ![starts](https://img.shields.io/github/stars/Karitsu2281/honor400-dny-nx9-temp-root.svg) ![forks](https://img.shields.io/github/forks/Karitsu2281/honor400-dny-nx9-temp-root.svg)
 - [https://github.com/Sasni/s25-ayb4-temproot](https://github.com/Sasni/s25-ayb4-temproot) : ![starts](https://img.shields.io/github/stars/Sasni/s25-ayb4-temproot.svg) ![forks](https://img.shields.io/github/forks/Sasni/s25-ayb4-temproot.svg)
 - [https://github.com/kknong/CVE-2026-43499-WLZ-AN00-KernelSU](https://github.com/kknong/CVE-2026-43499-WLZ-AN00-KernelSU) : ![starts](https://img.shields.io/github/stars/kknong/CVE-2026-43499-WLZ-AN00-KernelSU.svg) ![forks](https://img.shields.io/github/forks/kknong/CVE-2026-43499-WLZ-AN00-KernelSU.svg)
+
+## CVE-2026-49451
+
+- [https://github.com/BrunoCoelho-dev/CVE-2026-49451-Microsoft-OpenAPI-Research](https://github.com/BrunoCoelho-dev/CVE-2026-49451-Microsoft-OpenAPI-Research) : ![starts](https://img.shields.io/github/stars/BrunoCoelho-dev/CVE-2026-49451-Microsoft-OpenAPI-Research.svg) ![forks](https://img.shields.io/github/forks/BrunoCoelho-dev/CVE-2026-49451-Microsoft-OpenAPI-Research.svg)
 
 ## CVE-2026-76886
 

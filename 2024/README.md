@@ -10565,6 +10565,8 @@ In the event an attacker has already gained network access, they could exploit t
 
 - [https://github.com/jocker2410/sshd-version-auditor](https://github.com/jocker2410/sshd-version-auditor) : ![starts](https://img.shields.io/github/stars/jocker2410/sshd-version-auditor.svg) ![forks](https://img.shields.io/github/forks/jocker2410/sshd-version-auditor.svg)
 
+- [https://github.com/Zworky/DIRTY_Trump_OpenSSH](https://github.com/Zworky/DIRTY_Trump_OpenSSH) : ![starts](https://img.shields.io/github/stars/Zworky/DIRTY_Trump_OpenSSH.svg) ![forks](https://img.shields.io/github/forks/Zworky/DIRTY_Trump_OpenSSH.svg)
+
 ## CVE-2024-6386
  The WPML plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 4.6.12 via Twig Server-Side Template Injection. This is due to missing input validation and sanitization on the render function. This makes it possible for authenticated attackers, with Contributor-level access and above, to execute code on the server.
 

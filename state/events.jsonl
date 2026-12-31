@@ -19158,3 +19158,10 @@
 {"cve_id": "CVE-2026-43499", "ts": "2026-12-31T17:19:57Z", "type": "new_poc", "url": "https://github.com/kknong/CVE-2026-43499-WLZ-AN00-KernelSU"}
 {"cve_id": "CVE-2026-143466", "ts": "2026-12-31T17:20:01Z", "type": "new_poc", "url": "https://github.com/Roboct424/cleanroot"}
 {"cve_id": "CVE-2026-160695", "ts": "2026-12-31T17:59:00Z", "type": "new_poc", "url": "https://github.com/ManoelVictorD/origem-que-mente"}
+{"cve_id": "CVE-2026-151070", "ts": "2026-12-31T22:46:24Z", "type": "new_poc", "url": "https://github.com/voidfnc/cve-2026-151070-poc"}
+{"cve_id": "CVE-2026-49451", "ts": "2026-12-31T22:46:26Z", "type": "new_poc", "url": "https://github.com/BrunoCoelho-dev/CVE-2026-49451-Microsoft-OpenAPI-Research"}
+{"cve_id": "CVE-2024-6387", "ts": "2026-12-31T22:46:26Z", "type": "new_poc", "url": "https://github.com/Zworky/DIRTY_Trump_OpenSSH"}
+{"cve_id": "CVE-2026-132519", "ts": "2026-12-31T22:46:27Z", "type": "new_poc", "url": "https://github.com/neonmodder123/Safari-27.2.1-arw"}
+{"cve_id": "CVE-2026-160650", "ts": "2026-12-31T22:46:29Z", "type": "new_poc", "url": "https://github.com/ManoelVictorD/notebook-apontado-mcp"}
+{"cve_id": "CVE-2026-162304", "ts": "2026-12-31T22:46:30Z", "type": "new_poc", "url": "https://github.com/ManoelVictorD/registro-com-limite-mcp"}
+{"cve_id": "CVE-2023-25813", "ts": "2026-12-31T22:54:26Z", "type": "new_poc", "url": "https://github.com/c1avis/CVE-2023-25813-TEST"}

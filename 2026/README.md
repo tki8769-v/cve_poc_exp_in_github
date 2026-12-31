@@ -80,6 +80,10 @@
 
 - [https://github.com/ashrafzaryouh/CVE-2026-162357](https://github.com/ashrafzaryouh/CVE-2026-162357) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-162357.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-162357.svg)
 
+## CVE-2026-162304
+
+- [https://github.com/ManoelVictorD/registro-com-limite-mcp](https://github.com/ManoelVictorD/registro-com-limite-mcp) : ![starts](https://img.shields.io/github/stars/ManoelVictorD/registro-com-limite-mcp.svg) ![forks](https://img.shields.io/github/forks/ManoelVictorD/registro-com-limite-mcp.svg)
+
 ## CVE-2026-162164
 
 - [https://github.com/googlesky/CVE-2026-162164](https://github.com/googlesky/CVE-2026-162164) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-162164.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-162164.svg)
@@ -187,6 +191,10 @@
 ## CVE-2026-160651
 
 - [https://github.com/googlesky/CVE-2026-160651](https://github.com/googlesky/CVE-2026-160651) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-160651.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-160651.svg)
+
+## CVE-2026-160650
+
+- [https://github.com/ManoelVictorD/notebook-apontado-mcp](https://github.com/ManoelVictorD/notebook-apontado-mcp) : ![starts](https://img.shields.io/github/stars/ManoelVictorD/notebook-apontado-mcp.svg) ![forks](https://img.shields.io/github/forks/ManoelVictorD/notebook-apontado-mcp.svg)
 
 ## CVE-2026-160639
 
@@ -774,6 +782,8 @@ The MySQL native driver (mysqlnd) does not escape a gb18030 lead byte that is no
 - [https://github.com/an00byss/php-CVE-2026-151070-checker](https://github.com/an00byss/php-CVE-2026-151070-checker) : ![starts](https://img.shields.io/github/stars/an00byss/php-CVE-2026-151070-checker.svg) ![forks](https://img.shields.io/github/forks/an00byss/php-CVE-2026-151070-checker.svg)
 
 - [https://github.com/h0p3sf4ll/CVE-2026-151070-Remote-Check](https://github.com/h0p3sf4ll/CVE-2026-151070-Remote-Check) : ![starts](https://img.shields.io/github/stars/h0p3sf4ll/CVE-2026-151070-Remote-Check.svg) ![forks](https://img.shields.io/github/forks/h0p3sf4ll/CVE-2026-151070-Remote-Check.svg)
+
+- [https://github.com/voidfnc/cve-2026-151070-poc](https://github.com/voidfnc/cve-2026-151070-poc) : ![starts](https://img.shields.io/github/stars/voidfnc/cve-2026-151070-poc.svg) ![forks](https://img.shields.io/github/forks/voidfnc/cve-2026-151070-poc.svg)
 
 ## CVE-2026-151056
 > SOAP WSDL schema group references resolved without a depth limit can crash PHP.
@@ -4813,6 +4823,8 @@ System performance can degrade until the NGINX worker process is either forced t
 > An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in Safari 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.
 
 - [https://github.com/0xbadbeeef/Safari-27.2.1-arw](https://github.com/0xbadbeeef/Safari-27.2.1-arw) : ![starts](https://img.shields.io/github/stars/0xbadbeeef/Safari-27.2.1-arw.svg) ![forks](https://img.shields.io/github/forks/0xbadbeeef/Safari-27.2.1-arw.svg)
+
+- [https://github.com/neonmodder123/Safari-27.2.1-arw](https://github.com/neonmodder123/Safari-27.2.1-arw) : ![starts](https://img.shields.io/github/stars/neonmodder123/Safari-27.2.1-arw.svg) ![forks](https://img.shields.io/github/forks/neonmodder123/Safari-27.2.1-arw.svg)
 
 ## CVE-2026-132470
 > A memory initialization issue was addressed with improved memory handling. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to disclose kernel memory.
@@ -24261,6 +24273,10 @@ This issue affects ash_authentication from 0.1.0 before 4.14.0 and from 5.0.0-rc
 - [https://github.com/BiiTts/CVE-2026-49468-LiteLLM-Auth-Bypass](https://github.com/BiiTts/CVE-2026-49468-LiteLLM-Auth-Bypass) : ![starts](https://img.shields.io/github/stars/BiiTts/CVE-2026-49468-LiteLLM-Auth-Bypass.svg) ![forks](https://img.shields.io/github/forks/BiiTts/CVE-2026-49468-LiteLLM-Auth-Bypass.svg)
 
 - [https://github.com/krevetkqqq/CVE-2026-49468](https://github.com/krevetkqqq/CVE-2026-49468) : ![starts](https://img.shields.io/github/stars/krevetkqqq/CVE-2026-49468.svg) ![forks](https://img.shields.io/github/forks/krevetkqqq/CVE-2026-49468.svg)
+
+## CVE-2026-49451
+
+- [https://github.com/BrunoCoelho-dev/CVE-2026-49451-Microsoft-OpenAPI-Research](https://github.com/BrunoCoelho-dev/CVE-2026-49451-Microsoft-OpenAPI-Research) : ![starts](https://img.shields.io/github/stars/BrunoCoelho-dev/CVE-2026-49451-Microsoft-OpenAPI-Research.svg) ![forks](https://img.shields.io/github/forks/BrunoCoelho-dev/CVE-2026-49451-Microsoft-OpenAPI-Research.svg)
 
 ## CVE-2026-49417
  Second, the audio buffer backing a mapping could be freed when the device was closed even though the mapping remained valid.  The freed memory could then be reused elsewhere while still accessible through the stale mapping.
