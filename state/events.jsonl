@@ -19095,3 +19095,11 @@
 {"cve_id": "CVE-2026-155630", "ts": "2026-12-30T23:27:30Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-55282", "ts": "2026-12-30T23:28:58Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-75001", "ts": "2026-12-30T23:29:18Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2024-58292", "ts": "2026-12-30T23:46:36Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-121253", "ts": "2026-12-30T23:47:31Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-130084", "ts": "2026-12-30T23:47:59Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-155630", "ts": "2026-12-30T23:57:31Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-55282", "ts": "2026-12-30T23:59:43Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-75001", "ts": "2026-12-31T00:00:03Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2017-0144", "ts": "2026-12-31T00:06:35Z", "type": "new_poc", "url": "https://github.com/CVE-2017-0144/CVE-2017-0144"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-31T00:06:48Z", "type": "new_poc", "url": "https://github.com/Karitsu2281/honor400-dny-nx9-temp-root"}

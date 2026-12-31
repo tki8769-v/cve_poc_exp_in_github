@@ -481,10 +481,12 @@
 - [https://github.com/miguelgonpam/CVE-2026-155970](https://github.com/miguelgonpam/CVE-2026-155970) : ![starts](https://img.shields.io/github/stars/miguelgonpam/CVE-2026-155970.svg) ![forks](https://img.shields.io/github/forks/miguelgonpam/CVE-2026-155970.svg)
 
 ## CVE-2026-155919
+> Lightpanda Browser 1.0.2 before 1.0.10 contains an integer overflow vulnerability in the WebCodecs AudioData constructor that allows attackers to bypass buffer length checks via wrapped size calculations. Attackers can serve a crafted page passing numberOfFrames and numberOfChannels of 2^31, then call AudioData.copyTo() with a large planeIndex to trigger an out-of-bounds read that crashes the shared browser process in CDP mode.
 
 - [https://github.com/Teycir/lightpanda-cve](https://github.com/Teycir/lightpanda-cve) : ![starts](https://img.shields.io/github/stars/Teycir/lightpanda-cve.svg) ![forks](https://img.shields.io/github/forks/Teycir/lightpanda-cve.svg)
 
 ## CVE-2026-155908
+> Agenta before 0.133.2 contains a use of default credentials vulnerability that allows unauthenticated remote attackers to gain administrator access when AGENTA_AUTH_KEY is unset or left as &#x27;replace-me&#x27;. Attackers can send &#x27;Authorization: Access replace-me&#x27; to /api/admin/ routes to reset passwords, create accounts and API keys, transfer organization ownership, and forge Secret tokens for any user.
 
 - [https://github.com/googlesky/CVE-2026-155908](https://github.com/googlesky/CVE-2026-155908) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-155908.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-155908.svg)
 
@@ -27196,6 +27198,8 @@ remove_waiter() to cure those problems.
 - [https://github.com/DeveshTone/vivo-y75-temp-root-ksu](https://github.com/DeveshTone/vivo-y75-temp-root-ksu) : ![starts](https://img.shields.io/github/stars/DeveshTone/vivo-y75-temp-root-ksu.svg) ![forks](https://img.shields.io/github/forks/DeveshTone/vivo-y75-temp-root-ksu.svg)
 
 - [https://github.com/Siu-Leung/vivo-x200-ultra-ksu-research](https://github.com/Siu-Leung/vivo-x200-ultra-ksu-research) : ![starts](https://img.shields.io/github/stars/Siu-Leung/vivo-x200-ultra-ksu-research.svg) ![forks](https://img.shields.io/github/forks/Siu-Leung/vivo-x200-ultra-ksu-research.svg)
+
+- [https://github.com/Karitsu2281/honor400-dny-nx9-temp-root](https://github.com/Karitsu2281/honor400-dny-nx9-temp-root) : ![starts](https://img.shields.io/github/stars/Karitsu2281/honor400-dny-nx9-temp-root.svg) ![forks](https://img.shields.io/github/forks/Karitsu2281/honor400-dny-nx9-temp-root.svg)
 
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:

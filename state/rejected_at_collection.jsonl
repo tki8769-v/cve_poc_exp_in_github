@@ -6402,3 +6402,12 @@
 {"cve_id": "CVE-2026-12563", "reason": "prefix_conflict_evidenced", "ts": "2026-12-30T23:42:55Z", "url": "https://github.com/its-mr-monday/cve-2026-125632", "url_ids": ["CVE-2026-125632"]}
 {"cve_id": "CVE-2026-2376", "reason": "prefix_conflict_evidenced", "ts": "2026-12-30T23:44:55Z", "url": "https://github.com/MaxMnMl/smartermail-CVE-2026-23760-poc", "url_ids": ["CVE-2026-23760"]}
 {"cve_id": "CVE-2026-2376", "reason": "prefix_conflict_evidenced", "ts": "2026-12-30T23:44:55Z", "url": "https://github.com/Osman-adam/CS50-Cybersecurity-Final-Project-CVE-2026-23760-SmarterMail-Ransomware-Operations", "url_ids": ["CVE-2026-23760"]}
+{"cve_id": "CVE-2026-11116", "reason": "prefix_conflict_evidenced", "ts": "2026-12-31T00:10:30Z", "url": "https://github.com/mansurmavlankulov/CVE-2026-111169", "url_ids": ["CVE-2026-111169"]}
+{"cve_id": "CVE-2021-3864", "reason": "prefix_conflict_evidenced", "ts": "2026-12-31T00:15:27Z", "url": "https://github.com/horizon3ai/CVE-2021-38647", "url_ids": ["CVE-2021-38647"]}
+{"cve_id": "CVE-2021-3864", "reason": "prefix_conflict_evidenced", "ts": "2026-12-31T00:15:27Z", "url": "https://github.com/AlteredSecurity/CVE-2021-38647", "url_ids": ["CVE-2021-38647"]}
+{"cve_id": "CVE-2021-3864", "reason": "prefix_conflict_evidenced", "ts": "2026-12-31T00:15:27Z", "url": "https://github.com/midoxnet/CVE-2021-38647", "url_ids": ["CVE-2021-38647"]}
+{"cve_id": "CVE-2021-3864", "reason": "prefix_conflict_evidenced", "ts": "2026-12-31T00:15:27Z", "url": "https://github.com/corelight/CVE-2021-38647", "url_ids": ["CVE-2021-38647"]}
+{"cve_id": "CVE-2021-3864", "reason": "prefix_conflict_evidenced", "ts": "2026-12-31T00:15:27Z", "url": "https://github.com/SimenBai/CVE-2021-38647-POC-and-Demo-environment", "url_ids": ["CVE-2021-38647"]}
+{"cve_id": "CVE-2021-3864", "reason": "prefix_conflict_evidenced", "ts": "2026-12-31T00:15:27Z", "url": "https://github.com/Immersive-Labs-Sec/cve-2021-38647", "url_ids": ["CVE-2021-38647"]}
+{"cve_id": "CVE-2021-3864", "reason": "prefix_conflict_evidenced", "ts": "2026-12-31T00:15:27Z", "url": "https://github.com/Vulnmachines/OMIGOD_cve-2021-38647", "url_ids": ["CVE-2021-38647"]}
+{"cve_id": "CVE-2021-3864", "reason": "prefix_conflict_evidenced", "ts": "2026-12-31T00:15:27Z", "url": "https://github.com/abousteif/cve-2021-38647", "url_ids": ["CVE-2021-38647"]}
