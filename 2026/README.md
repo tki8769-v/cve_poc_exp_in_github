@@ -18,6 +18,14 @@
 
 - [https://github.com/SangSenimanWartefak/CVE-2026-490949](https://github.com/SangSenimanWartefak/CVE-2026-490949) : ![starts](https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-490949.svg) ![forks](https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-490949.svg)
 
+## CVE-2026-162746
+
+- [https://github.com/Andoreatta/CVE-2026-162746-froala-5.6.1-encoded-colon-bypass](https://github.com/Andoreatta/CVE-2026-162746-froala-5.6.1-encoded-colon-bypass) : ![starts](https://img.shields.io/github/stars/Andoreatta/CVE-2026-162746-froala-5.6.1-encoded-colon-bypass.svg) ![forks](https://img.shields.io/github/forks/Andoreatta/CVE-2026-162746-froala-5.6.1-encoded-colon-bypass.svg)
+
+## CVE-2026-162745
+
+- [https://github.com/Andoreatta/CVE-2026-162745-froala-iframe-javascript-url-bypass](https://github.com/Andoreatta/CVE-2026-162745-froala-iframe-javascript-url-bypass) : ![starts](https://img.shields.io/github/stars/Andoreatta/CVE-2026-162745-froala-iframe-javascript-url-bypass.svg) ![forks](https://img.shields.io/github/forks/Andoreatta/CVE-2026-162745-froala-iframe-javascript-url-bypass.svg)
+
 ## CVE-2026-162579
 
 - [https://github.com/superslop/CVE-2026-162579](https://github.com/superslop/CVE-2026-162579) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-162579.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-162579.svg)
@@ -52,9 +60,15 @@
 
 - [https://github.com/yerodin/CVE-2026-162129](https://github.com/yerodin/CVE-2026-162129) : ![starts](https://img.shields.io/github/stars/yerodin/CVE-2026-162129.svg) ![forks](https://img.shields.io/github/forks/yerodin/CVE-2026-162129.svg)
 
+## CVE-2026-162003
+
+- [https://github.com/superslop/CVE-2026-162003](https://github.com/superslop/CVE-2026-162003) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-162003.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-162003.svg)
+
 ## CVE-2026-161950
 
 - [https://github.com/googlesky/CVE-2026-161950](https://github.com/googlesky/CVE-2026-161950) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-161950.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-161950.svg)
+
+- [https://github.com/superslop/CVE-2026-161950](https://github.com/superslop/CVE-2026-161950) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-161950.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-161950.svg)
 
 ## CVE-2026-161582
 
@@ -112,6 +126,10 @@
 
 - [https://github.com/jennofrie/CVE-2026-160838](https://github.com/jennofrie/CVE-2026-160838) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-160838.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-160838.svg)
 
+## CVE-2026-160777
+
+- [https://github.com/koalstingkdelaney-gif/ghostcorp-halopsa-mitigation](https://github.com/koalstingkdelaney-gif/ghostcorp-halopsa-mitigation) : ![starts](https://img.shields.io/github/stars/koalstingkdelaney-gif/ghostcorp-halopsa-mitigation.svg) ![forks](https://img.shields.io/github/forks/koalstingkdelaney-gif/ghostcorp-halopsa-mitigation.svg)
+
 ## CVE-2026-160697
 
 - [https://github.com/googlesky/CVE-2026-160697](https://github.com/googlesky/CVE-2026-160697) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-160697.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-160697.svg)
@@ -135,6 +153,10 @@
 ## CVE-2026-160639
 
 - [https://github.com/googlesky/CVE-2026-160639](https://github.com/googlesky/CVE-2026-160639) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-160639.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-160639.svg)
+
+## CVE-2026-160619
+
+- [https://github.com/koalstingkdelaney-gif/ghostcorp-papercut-mitigation](https://github.com/koalstingkdelaney-gif/ghostcorp-papercut-mitigation) : ![starts](https://img.shields.io/github/stars/koalstingkdelaney-gif/ghostcorp-papercut-mitigation.svg) ![forks](https://img.shields.io/github/forks/koalstingkdelaney-gif/ghostcorp-papercut-mitigation.svg)
 
 ## CVE-2026-160603
 
@@ -638,6 +660,10 @@ A vulnerable instance can be patched without upgrading by applying the changes p
 
 - [https://github.com/Keller-EC/NullConsole](https://github.com/Keller-EC/NullConsole) : ![starts](https://img.shields.io/github/stars/Keller-EC/NullConsole.svg) ![forks](https://img.shields.io/github/forks/Keller-EC/NullConsole.svg)
 
+- [https://github.com/foxcornlab/sonicwall-sma1000-scanner](https://github.com/foxcornlab/sonicwall-sma1000-scanner) : ![starts](https://img.shields.io/github/stars/foxcornlab/sonicwall-sma1000-scanner.svg) ![forks](https://img.shields.io/github/forks/foxcornlab/sonicwall-sma1000-scanner.svg)
+
+- [https://github.com/koalstingkdelaney-gif/ghostcorp-sma1000-remediation](https://github.com/koalstingkdelaney-gif/ghostcorp-sma1000-remediation) : ![starts](https://img.shields.io/github/stars/koalstingkdelaney-gif/ghostcorp-sma1000-remediation.svg) ![forks](https://img.shields.io/github/forks/koalstingkdelaney-gif/ghostcorp-sma1000-remediation.svg)
+
 ## CVE-2026-152634
 > Schmitech ORBIT before 2.23.1 contains an authentication bypass vulnerability that allows remote unauthenticated attackers to reach the /mcp endpoint by spoofing the Host header. Attackers can send Host: localhost to bypass MCPHostValidationMiddleware and invoke /admin, /auth, /api/files and /v1/chat routes without credentials.
 
@@ -897,6 +923,10 @@ An attacker without an account can run any SQL query
 > SiYuan before 3.9.0 contains a code execution vulnerability that allows web-based attackers to run JavaScript by forging clipboard content containing a JavaScript query embed. When a victim pastes the forged embed into a document, its code executes in the Node-enabled desktop renderer without any separate action to run it.
 
 - [https://github.com/Fland0ru/CVE-2026-149431-Exploit](https://github.com/Fland0ru/CVE-2026-149431-Exploit) : ![starts](https://img.shields.io/github/stars/Fland0ru/CVE-2026-149431-Exploit.svg) ![forks](https://img.shields.io/github/forks/Fland0ru/CVE-2026-149431-Exploit.svg)
+
+## CVE-2026-149358
+
+- [https://github.com/koalstingkdelaney-gif/ghostcorp-carel-boss-mitigation](https://github.com/koalstingkdelaney-gif/ghostcorp-carel-boss-mitigation) : ![starts](https://img.shields.io/github/stars/koalstingkdelaney-gif/ghostcorp-carel-boss-mitigation.svg) ![forks](https://img.shields.io/github/forks/koalstingkdelaney-gif/ghostcorp-carel-boss-mitigation.svg)
 
 ## CVE-2026-149254
 > DSpace before 8.5, 9.4, and 10.1 allows a submitter to trigger directory traversal (for write operations) via traversal sequences in a bitstream name.
@@ -2670,6 +2700,8 @@ ServiceNow deployed an update to hosted instances, and provided the update to ou
 
 - [https://github.com/foxcornlab/servicenow-scanner](https://github.com/foxcornlab/servicenow-scanner) : ![starts](https://img.shields.io/github/stars/foxcornlab/servicenow-scanner.svg) ![forks](https://img.shields.io/github/forks/foxcornlab/servicenow-scanner.svg)
 
+- [https://github.com/koalstingkdelaney-gif/ghostcorp-servicenow-mitigation](https://github.com/koalstingkdelaney-gif/ghostcorp-servicenow-mitigation) : ![starts](https://img.shields.io/github/stars/koalstingkdelaney-gif/ghostcorp-servicenow-mitigation.svg) ![forks](https://img.shields.io/github/forks/koalstingkdelaney-gif/ghostcorp-servicenow-mitigation.svg)
+
 ## CVE-2026-138431
 > A vulnerability was detected in kalcaddle kodbox up to 1.68.10. The impacted element is the function fileGet of the file app/controller/explorer/share.class.php of the component Explorer. The manipulation of the argument path results in server-side request forgery. The attack may be launched remotely. The exploit is now public and may be used.
 
@@ -3048,6 +3080,8 @@ The attacker must have access to influence the environment on the target system 
 - [https://github.com/AshGreen1/CVE-2026-136270-POC](https://github.com/AshGreen1/CVE-2026-136270-POC) : ![starts](https://img.shields.io/github/stars/AshGreen1/CVE-2026-136270-POC.svg) ![forks](https://img.shields.io/github/forks/AshGreen1/CVE-2026-136270-POC.svg)
 
 - [https://github.com/h1bomb/glibc-cve-2026-136270-check](https://github.com/h1bomb/glibc-cve-2026-136270-check) : ![starts](https://img.shields.io/github/stars/h1bomb/glibc-cve-2026-136270-check.svg) ![forks](https://img.shields.io/github/forks/h1bomb/glibc-cve-2026-136270-check.svg)
+
+- [https://github.com/0xVyper/CVE-2026-136270-PoC](https://github.com/0xVyper/CVE-2026-136270-PoC) : ![starts](https://img.shields.io/github/stars/0xVyper/CVE-2026-136270-PoC.svg) ![forks](https://img.shields.io/github/forks/0xVyper/CVE-2026-136270-PoC.svg)
 
 ## CVE-2026-136177
 > RayLabsHQ gitea-mirror before 3.38.1 contains a server-side request forgery vulnerability that allows unauthenticated attackers to make the server send HTTP requests by supplying a url to /api/gitea/test-connection or /api/github/test-connection. Attackers can target internal network services and cloud instance metadata endpoints, reading response content leaked through upstream error messages returned by httpGet.
@@ -8877,6 +8911,8 @@ Security Update for ASUS Control Center Express Agent  &#x27; section on the A
 
 - [https://github.com/nhutHao05/mdm-mitm-windows-assets](https://github.com/nhutHao05/mdm-mitm-windows-assets) : ![starts](https://img.shields.io/github/stars/nhutHao05/mdm-mitm-windows-assets.svg) ![forks](https://img.shields.io/github/forks/nhutHao05/mdm-mitm-windows-assets.svg)
 
+- [https://github.com/OyamaMeek/CVE-2026-114015](https://github.com/OyamaMeek/CVE-2026-114015) : ![starts](https://img.shields.io/github/stars/OyamaMeek/CVE-2026-114015.svg) ![forks](https://img.shields.io/github/forks/OyamaMeek/CVE-2026-114015.svg)
+
 ## CVE-2026-113929
 > A logic issue was addressed with improved checks. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges.
 
@@ -13876,6 +13912,8 @@ but the node is still queued on tsk, which
 
 - [https://github.com/OswaldBrown/Root-OnePlusAce5Racing-Edition-Using-CVE-2026-98260](https://github.com/OswaldBrown/Root-OnePlusAce5Racing-Edition-Using-CVE-2026-98260) : ![starts](https://img.shields.io/github/stars/OswaldBrown/Root-OnePlusAce5Racing-Edition-Using-CVE-2026-98260.svg) ![forks](https://img.shields.io/github/forks/OswaldBrown/Root-OnePlusAce5Racing-Edition-Using-CVE-2026-98260.svg)
 
+- [https://github.com/JJJJCG/sm-f7410-temp-root](https://github.com/JJJJCG/sm-f7410-temp-root) : ![starts](https://img.shields.io/github/stars/JJJJCG/sm-f7410-temp-root.svg) ![forks](https://img.shields.io/github/forks/JJJJCG/sm-f7410-temp-root.svg)
+
 ## CVE-2026-98258
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -15292,6 +15330,8 @@ XQueryBuilder in camel-saxon, which evaluates expressions for the xquery languag
 - [https://github.com/Jonathan1010/CVE-2026-90436](https://github.com/Jonathan1010/CVE-2026-90436) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-90436.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-90436.svg)
 
 - [https://github.com/sweetpotatohack/CVE-2026-90436](https://github.com/sweetpotatohack/CVE-2026-90436) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-90436.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-90436.svg)
+
+- [https://github.com/koalstingkdelaney-gif/ghostcorp-citrix-cem-mitigation](https://github.com/koalstingkdelaney-gif/ghostcorp-citrix-cem-mitigation) : ![starts](https://img.shields.io/github/stars/koalstingkdelaney-gif/ghostcorp-citrix-cem-mitigation.svg) ![forks](https://img.shields.io/github/forks/koalstingkdelaney-gif/ghostcorp-citrix-cem-mitigation.svg)
 
 ## CVE-2026-89791
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -16821,6 +16861,11 @@ This issue affects RUT: from 7.22 through 7.24.2; RUTX: from 7.22 through 7.24.2
 - [https://github.com/0xTerror/CVE-2026-81780-Hash-Form](https://github.com/0xTerror/CVE-2026-81780-Hash-Form) : ![starts](https://img.shields.io/github/stars/0xTerror/CVE-2026-81780-Hash-Form.svg) ![forks](https://img.shields.io/github/forks/0xTerror/CVE-2026-81780-Hash-Form.svg)
 
 - [https://github.com/0xCyp1337/CVE-2026-81780](https://github.com/0xCyp1337/CVE-2026-81780) : ![starts](https://img.shields.io/github/stars/0xCyp1337/CVE-2026-81780.svg) ![forks](https://img.shields.io/github/forks/0xCyp1337/CVE-2026-81780.svg)
+
+## CVE-2026-81735
+> startServer.ts in the mcp-http-server package of UI-TARS-desktop defaulted its listen address to &#x27;::&#x27; when no host was given, so startSseAndStreamableHttpMcpServer bound the Streamable HTTP and SSE MCP transports to every interface, and its authentication middleware was optional: middlewares are applied only when a caller supplies them. The @agent-infra/mcp-server-commands and @agent-infra/mcp-server-filesystem entry points call startSseAndStreamableHttpMcpServer with a host and port alone and p
+
+- [https://github.com/koalstingkdelaney-gif/ghostcorp-ui-tars-mitigation](https://github.com/koalstingkdelaney-gif/ghostcorp-ui-tars-mitigation) : ![starts](https://img.shields.io/github/stars/koalstingkdelaney-gif/ghostcorp-ui-tars-mitigation.svg) ![forks](https://img.shields.io/github/forks/koalstingkdelaney-gif/ghostcorp-ui-tars-mitigation.svg)
 
 ## CVE-2026-81648
  The CryptoPayment Gateway WordPress plugin from 1.2.1 to 1.2.2 does not apply an authorization check on one of its AJAX endpoints, allowing unauthenticated users to invoke administrative operations, including deleting arbitrary files on the server, overwriting the payment gateway configuration and recovering stored wallet credentials in cleartext.
@@ -27201,6 +27246,10 @@ remove_waiter() to cure those problems.
 
 - [https://github.com/Karitsu2281/honor400-dny-nx9-temp-root](https://github.com/Karitsu2281/honor400-dny-nx9-temp-root) : ![starts](https://img.shields.io/github/stars/Karitsu2281/honor400-dny-nx9-temp-root.svg) ![forks](https://img.shields.io/github/forks/Karitsu2281/honor400-dny-nx9-temp-root.svg)
 
+- [https://github.com/CNHanhan/ghostlock54-OPPO-K11-5G](https://github.com/CNHanhan/ghostlock54-OPPO-K11-5G) : ![starts](https://img.shields.io/github/stars/CNHanhan/ghostlock54-OPPO-K11-5G.svg) ![forks](https://img.shields.io/github/forks/CNHanhan/ghostlock54-OPPO-K11-5G.svg)
+
+- [https://github.com/GnuTLam/samsung-galaxy-s25fe-root-CVE-2026-43499-ghostlock](https://github.com/GnuTLam/samsung-galaxy-s25fe-root-CVE-2026-43499-ghostlock) : ![starts](https://img.shields.io/github/stars/GnuTLam/samsung-galaxy-s25fe-root-CVE-2026-43499-ghostlock.svg) ![forks](https://img.shields.io/github/forks/GnuTLam/samsung-galaxy-s25fe-root-CVE-2026-43499-ghostlock.svg)
+
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:
 
@@ -36503,6 +36552,8 @@ This vulnerability exists because the affected software does not properly valida
 
 - [https://github.com/achrafzaryouh/CVE-2026-20253](https://github.com/achrafzaryouh/CVE-2026-20253) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-20253.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-20253.svg)
 
+- [https://github.com/itstarsec/CVE-2026-20253](https://github.com/itstarsec/CVE-2026-20253) : ![starts](https://img.shields.io/github/stars/itstarsec/CVE-2026-20253.svg) ![forks](https://img.shields.io/github/forks/itstarsec/CVE-2026-20253.svg)
+
 ## CVE-2026-20251
  In Splunk Enterprise versions below 10.2.4, 10.0.7, 9.4.12, and 9.3.13, Splunk Cloud Platform versions below 10.3.2512.12, 10.2.2510.14, 10.1.2507.22, and 9.3.2411.132, and Splunk Secure Gateway versions below 3.10.6, 3.9.20, and 3.8.67, a low-privileged user that does not hold the 'admin' or 'power' Splunk roles could perform a Remote Code Execution (RCE) through the Splunk Secure Gateway app.brbrThe Remote Code Execution is possible because of unsafe deserialization of App Key Value Store (KV Store) data through the ‘jsonpickle’ Python library, which reconstructs arbitrary Python objects from specially crafted JavaScript Object Notation (JSON) without adequate validation.
 
@@ -37016,6 +37067,8 @@ Mitigation: keep a reference to every SSL
 - [https://github.com/orevim/CVE-2026-18963-PoC](https://github.com/orevim/CVE-2026-18963-PoC) : ![starts](https://img.shields.io/github/stars/orevim/CVE-2026-18963-PoC.svg) ![forks](https://img.shields.io/github/forks/orevim/CVE-2026-18963-PoC.svg)
 
 - [https://github.com/Jonathan1010/CVE-2026-18963](https://github.com/Jonathan1010/CVE-2026-18963) : ![starts](https://img.shields.io/github/stars/Jonathan1010/CVE-2026-18963.svg) ![forks](https://img.shields.io/github/forks/Jonathan1010/CVE-2026-18963.svg)
+
+- [https://github.com/Boybelajar/CVE-2026-18963_-_consentchain](https://github.com/Boybelajar/CVE-2026-18963_-_consentchain) : ![starts](https://img.shields.io/github/stars/Boybelajar/CVE-2026-18963_-_consentchain.svg) ![forks](https://img.shields.io/github/forks/Boybelajar/CVE-2026-18963_-_consentchain.svg)
 
 ## CVE-2026-18953
  Improper limitation of a pathname to a restricted directory in the get_resource tool in Amazon awslabs.aws-transform-mcp-server 0.1.0 through 0.1.4 might allow a context-dependent actor to write arbitrary files outside the intended working directory via the savePath parameter.
@@ -41508,6 +41561,8 @@ Proof of concept exploit:  https://github.com/JoakimBulow/CVE-2026-1337
 - [https://github.com/George0Papasotiriou/CVE-2026-1337-AI-Coding-Assistant-Prompt-Injection-to-Sandbox-Escape](https://github.com/George0Papasotiriou/CVE-2026-1337-AI-Coding-Assistant-Prompt-Injection-to-Sandbox-Escape) : ![starts](https://img.shields.io/github/stars/George0Papasotiriou/CVE-2026-1337-AI-Coding-Assistant-Prompt-Injection-to-Sandbox-Escape.svg) ![forks](https://img.shields.io/github/forks/George0Papasotiriou/CVE-2026-1337-AI-Coding-Assistant-Prompt-Injection-to-Sandbox-Escape.svg)
 
 - [https://github.com/primatelab/bash2shell](https://github.com/primatelab/bash2shell) : ![starts](https://img.shields.io/github/stars/primatelab/bash2shell.svg) ![forks](https://img.shields.io/github/forks/primatelab/bash2shell.svg)
+
+- [https://github.com/L11UM/CVE-2026-1337](https://github.com/L11UM/CVE-2026-1337) : ![starts](https://img.shields.io/github/stars/L11UM/CVE-2026-1337.svg) ![forks](https://img.shields.io/github/forks/L11UM/CVE-2026-1337.svg)
 
 ## CVE-2026-1312
  An issue was discovered in 6.0 before 6.0.2, 5.2 before 5.2.11, and 4.2 before 4.2.28.

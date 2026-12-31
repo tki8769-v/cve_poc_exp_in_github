@@ -19103,3 +19103,23 @@
 {"cve_id": "CVE-2026-75001", "ts": "2026-12-31T00:00:03Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2017-0144", "ts": "2026-12-31T00:06:35Z", "type": "new_poc", "url": "https://github.com/CVE-2017-0144/CVE-2017-0144"}
 {"cve_id": "CVE-2026-43499", "ts": "2026-12-31T00:06:48Z", "type": "new_poc", "url": "https://github.com/Karitsu2281/honor400-dny-nx9-temp-root"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-31T08:03:57Z", "type": "new_poc", "url": "https://github.com/GnuTLam/samsung-galaxy-s25fe-root-CVE-2026-43499-ghostlock"}
+{"cve_id": "CVE-2026-43499", "ts": "2026-12-31T08:03:57Z", "type": "new_poc", "url": "https://github.com/CNHanhan/ghostlock54-OPPO-K11-5G"}
+{"cve_id": "CVE-2026-18963", "ts": "2026-12-31T08:03:57Z", "type": "new_poc", "url": "https://github.com/Boybelajar/CVE-2026-18963_-_consentchain"}
+{"cve_id": "CVE-2026-162003", "ts": "2026-12-31T08:03:58Z", "type": "new_poc", "url": "https://github.com/superslop/CVE-2026-162003"}
+{"cve_id": "CVE-2026-161950", "ts": "2026-12-31T08:03:58Z", "type": "new_poc", "url": "https://github.com/superslop/CVE-2026-161950"}
+{"cve_id": "CVE-2026-20253", "ts": "2026-12-31T08:03:58Z", "type": "new_poc", "url": "https://github.com/itstarsec/CVE-2026-20253"}
+{"cve_id": "CVE-2026-114015", "ts": "2026-12-31T08:03:59Z", "type": "new_poc", "url": "https://github.com/OyamaMeek/CVE-2026-114015"}
+{"cve_id": "CVE-2026-1337", "ts": "2026-12-31T08:03:59Z", "type": "new_poc", "url": "https://github.com/L11UM/CVE-2026-1337"}
+{"cve_id": "CVE-2026-136270", "ts": "2026-12-31T08:04:00Z", "type": "new_poc", "url": "https://github.com/0xVyper/CVE-2026-136270-PoC"}
+{"cve_id": "CVE-2026-138442", "ts": "2026-12-31T08:04:00Z", "type": "new_poc", "url": "https://github.com/koalstingkdelaney-gif/ghostcorp-servicenow-mitigation"}
+{"cve_id": "CVE-2026-149358", "ts": "2026-12-31T08:04:01Z", "type": "new_poc", "url": "https://github.com/koalstingkdelaney-gif/ghostcorp-carel-boss-mitigation"}
+{"cve_id": "CVE-2026-160777", "ts": "2026-12-31T08:04:01Z", "type": "new_poc", "url": "https://github.com/koalstingkdelaney-gif/ghostcorp-halopsa-mitigation"}
+{"cve_id": "CVE-2026-81735", "ts": "2026-12-31T08:04:01Z", "type": "new_poc", "url": "https://github.com/koalstingkdelaney-gif/ghostcorp-ui-tars-mitigation"}
+{"cve_id": "CVE-2026-90436", "ts": "2026-12-31T08:04:02Z", "type": "new_poc", "url": "https://github.com/koalstingkdelaney-gif/ghostcorp-citrix-cem-mitigation"}
+{"cve_id": "CVE-2026-160619", "ts": "2026-12-31T08:04:02Z", "type": "new_poc", "url": "https://github.com/koalstingkdelaney-gif/ghostcorp-papercut-mitigation"}
+{"cve_id": "CVE-2026-152654", "ts": "2026-12-31T08:04:02Z", "type": "new_poc", "url": "https://github.com/koalstingkdelaney-gif/ghostcorp-sma1000-remediation"}
+{"cve_id": "CVE-2026-98260", "ts": "2026-12-31T08:04:03Z", "type": "new_poc", "url": "https://github.com/JJJJCG/sm-f7410-temp-root"}
+{"cve_id": "CVE-2026-152654", "ts": "2026-12-31T08:04:03Z", "type": "new_poc", "url": "https://github.com/foxcornlab/sonicwall-sma1000-scanner"}
+{"cve_id": "CVE-2026-162745", "ts": "2026-12-31T08:04:53Z", "type": "new_poc", "url": "https://github.com/Andoreatta/CVE-2026-162745-froala-iframe-javascript-url-bypass"}
+{"cve_id": "CVE-2026-162746", "ts": "2026-12-31T08:04:53Z", "type": "new_poc", "url": "https://github.com/Andoreatta/CVE-2026-162746-froala-5.6.1-encoded-colon-bypass"}
