@@ -16,6 +16,10 @@
 
 - [https://github.com/david-botelho-mariano/CVE-2026-132825](https://github.com/david-botelho-mariano/CVE-2026-132825) : ![starts](https://img.shields.io/github/stars/david-botelho-mariano/CVE-2026-132825.svg) ![forks](https://img.shields.io/github/forks/david-botelho-mariano/CVE-2026-132825.svg)
 
+## CVE-2026-142748
+
+- [https://github.com/5p1r1tu5/CVE-2026-142748](https://github.com/5p1r1tu5/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/5p1r1tu5/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/5p1r1tu5/CVE-2026-142748.svg)
+
 ## CVE-2026-143152
 > In the Linux kernel, the following vulnerability has been resolved:
 

@@ -638,6 +638,7 @@
 - [https://github.com/Ard33/CVE-2026-156280](https://github.com/Ard33/CVE-2026-156280) : ![starts](https://img.shields.io/github/stars/Ard33/CVE-2026-156280.svg) ![forks](https://img.shields.io/github/forks/Ard33/CVE-2026-156280.svg)
 
 ## CVE-2026-156237
+> A vulnerability has been found in Hangzhou Shandong Information Service Shandong School App up to 8.8.1 on Android. Impacted is an unknown function of the component com.huachenjie.shandong_school. The manipulation of the argument url leads to permissive list of allowed inputs. Remote exploitation of the attack is possible. The attack&#x27;s complexity is rated as high. The exploitability is considered difficult. The exploit has been disclosed to the public and may be used. The vendor was contacted ea
 
 - [https://github.com/tyldx/shandong-school-deeplink-jsbridge](https://github.com/tyldx/shandong-school-deeplink-jsbridge) : ![starts](https://img.shields.io/github/stars/tyldx/shandong-school-deeplink-jsbridge.svg) ![forks](https://img.shields.io/github/forks/tyldx/shandong-school-deeplink-jsbridge.svg)
 
@@ -2479,6 +2480,8 @@ For example, five AH tunnel st
 - [https://github.com/Globules/CVE-2026-142748-NemesIIS](https://github.com/Globules/CVE-2026-142748-NemesIIS) : ![starts](https://img.shields.io/github/stars/Globules/CVE-2026-142748-NemesIIS.svg) ![forks](https://img.shields.io/github/forks/Globules/CVE-2026-142748-NemesIIS.svg)
 
 - [https://github.com/t3jo/nemesiis-threat-hunt](https://github.com/t3jo/nemesiis-threat-hunt) : ![starts](https://img.shields.io/github/stars/t3jo/nemesiis-threat-hunt.svg) ![forks](https://img.shields.io/github/forks/t3jo/nemesiis-threat-hunt.svg)
+
+- [https://github.com/5p1r1tu5/CVE-2026-142748](https://github.com/5p1r1tu5/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/5p1r1tu5/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/5p1r1tu5/CVE-2026-142748.svg)
 
 ## CVE-2026-142711
 > A vulnerability was determined in YouPin898 UURent 3.2.39.232. This impacts an unknown function in the library usafe.sys of the component Minifilter Driver. This manipulation causes improper authentication. The attack is restricted to local execution. The exploit has been publicly disclosed and may be utilized.
