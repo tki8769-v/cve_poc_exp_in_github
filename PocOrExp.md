@@ -1,4 +1,8 @@
 ## 2027
+## CVE-2027-26554
+
+- [https://github.com/jennofrie/CVE-2027-26554](https://github.com/jennofrie/CVE-2027-26554) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2027-26554.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2027-26554.svg)
+
 ## CVE-2027-20601
 
 - [https://github.com/nullbyter19/CVE-2027-20601](https://github.com/nullbyter19/CVE-2027-20601) : ![starts](https://img.shields.io/github/stars/nullbyter19/CVE-2027-20601.svg) ![forks](https://img.shields.io/github/forks/nullbyter19/CVE-2027-20601.svg)
@@ -24,6 +28,30 @@
 
 - [https://github.com/SangSenimanWartefak/CVE-2026-490949](https://github.com/SangSenimanWartefak/CVE-2026-490949) : ![starts](https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-490949.svg) ![forks](https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-490949.svg)
 
+## CVE-2026-163739
+
+- [https://github.com/jennofrie/CVE-2026-163739](https://github.com/jennofrie/CVE-2026-163739) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-163739.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-163739.svg)
+
+## CVE-2026-163738
+
+- [https://github.com/jennofrie/CVE-2026-163738](https://github.com/jennofrie/CVE-2026-163738) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-163738.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-163738.svg)
+
+## CVE-2026-163526
+
+- [https://github.com/jennofrie/CVE-2026-163526](https://github.com/jennofrie/CVE-2026-163526) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-163526.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-163526.svg)
+
+## CVE-2026-163525
+
+- [https://github.com/jennofrie/CVE-2026-163525](https://github.com/jennofrie/CVE-2026-163525) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-163525.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-163525.svg)
+
+## CVE-2026-163524
+
+- [https://github.com/jennofrie/CVE-2026-163524](https://github.com/jennofrie/CVE-2026-163524) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-163524.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-163524.svg)
+
+## CVE-2026-163523
+
+- [https://github.com/jennofrie/CVE-2026-163523](https://github.com/jennofrie/CVE-2026-163523) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-163523.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-163523.svg)
+
 ## CVE-2026-163459
 
 - [https://github.com/zapstiko/CVE-2026-163459](https://github.com/zapstiko/CVE-2026-163459) : ![starts](https://img.shields.io/github/stars/zapstiko/CVE-2026-163459.svg) ![forks](https://img.shields.io/github/forks/zapstiko/CVE-2026-163459.svg)
@@ -36,9 +64,17 @@
 
 - [https://github.com/zapstiko/CVE-2026-163456](https://github.com/zapstiko/CVE-2026-163456) : ![starts](https://img.shields.io/github/stars/zapstiko/CVE-2026-163456.svg) ![forks](https://img.shields.io/github/forks/zapstiko/CVE-2026-163456.svg)
 
+## CVE-2026-162918
+
+- [https://github.com/carlosbudiman/CVE-2026-162918](https://github.com/carlosbudiman/CVE-2026-162918) : ![starts](https://img.shields.io/github/stars/carlosbudiman/CVE-2026-162918.svg) ![forks](https://img.shields.io/github/forks/carlosbudiman/CVE-2026-162918.svg)
+
 ## CVE-2026-162896
 
 - [https://github.com/sbani/CVE-2026-162896-PoC](https://github.com/sbani/CVE-2026-162896-PoC) : ![starts](https://img.shields.io/github/stars/sbani/CVE-2026-162896-PoC.svg) ![forks](https://img.shields.io/github/forks/sbani/CVE-2026-162896-PoC.svg)
+
+## CVE-2026-162826
+
+- [https://github.com/superslop/CVE-2026-162826](https://github.com/superslop/CVE-2026-162826) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-162826.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-162826.svg)
 
 ## CVE-2026-162819
 
@@ -67,6 +103,18 @@
 ## CVE-2026-162538
 
 - [https://github.com/superslop/CVE-2026-162538](https://github.com/superslop/CVE-2026-162538) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-162538.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-162538.svg)
+
+## CVE-2026-162535
+
+- [https://github.com/jennofrie/CVE-2026-162535](https://github.com/jennofrie/CVE-2026-162535) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-162535.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-162535.svg)
+
+## CVE-2026-162534
+
+- [https://github.com/jennofrie/CVE-2026-162534](https://github.com/jennofrie/CVE-2026-162534) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-162534.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-162534.svg)
+
+## CVE-2026-162448
+
+- [https://github.com/Nexxus67/cve-2026-162448](https://github.com/Nexxus67/cve-2026-162448) : ![starts](https://img.shields.io/github/stars/Nexxus67/cve-2026-162448.svg) ![forks](https://img.shields.io/github/forks/Nexxus67/cve-2026-162448.svg)
 
 ## CVE-2026-162442
 
@@ -120,6 +168,22 @@
 
 - [https://github.com/xiaobai718-ab/CVE-2026-161581](https://github.com/xiaobai718-ab/CVE-2026-161581) : ![starts](https://img.shields.io/github/stars/xiaobai718-ab/CVE-2026-161581.svg) ![forks](https://img.shields.io/github/forks/xiaobai718-ab/CVE-2026-161581.svg)
 
+## CVE-2026-161565
+
+- [https://github.com/jennofrie/CVE-2026-161565](https://github.com/jennofrie/CVE-2026-161565) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-161565.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-161565.svg)
+
+## CVE-2026-161564
+
+- [https://github.com/jennofrie/CVE-2026-161564](https://github.com/jennofrie/CVE-2026-161564) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-161564.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-161564.svg)
+
+## CVE-2026-161563
+
+- [https://github.com/jennofrie/CVE-2026-161563](https://github.com/jennofrie/CVE-2026-161563) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-161563.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-161563.svg)
+
+## CVE-2026-161562
+
+- [https://github.com/jennofrie/CVE-2026-161562](https://github.com/jennofrie/CVE-2026-161562) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-161562.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-161562.svg)
+
 ## CVE-2026-161355
 
 - [https://github.com/googlesky/CVE-2026-161355](https://github.com/googlesky/CVE-2026-161355) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-161355.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-161355.svg)
@@ -159,6 +223,8 @@
 ## CVE-2026-160840
 
 - [https://github.com/jennofrie/CVE-2026-160840-PoC](https://github.com/jennofrie/CVE-2026-160840-PoC) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-160840-PoC.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-160840-PoC.svg)
+
+- [https://github.com/jennofrie/CVE-2026-160840](https://github.com/jennofrie/CVE-2026-160840) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-160840.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-160840.svg)
 
 ## CVE-2026-160839
 
@@ -229,6 +295,8 @@
 - [https://github.com/rockmelodies/vim-modeline-rce-poc](https://github.com/rockmelodies/vim-modeline-rce-poc) : ![starts](https://img.shields.io/github/stars/rockmelodies/vim-modeline-rce-poc.svg) ![forks](https://img.shields.io/github/forks/rockmelodies/vim-modeline-rce-poc.svg)
 
 - [https://github.com/Quaerendir/cve-2026-160591-vim-audit](https://github.com/Quaerendir/cve-2026-160591-vim-audit) : ![starts](https://img.shields.io/github/stars/Quaerendir/cve-2026-160591-vim-audit.svg) ![forks](https://img.shields.io/github/forks/Quaerendir/cve-2026-160591-vim-audit.svg)
+
+- [https://github.com/daemoncibsec/CVE-2026-160591](https://github.com/daemoncibsec/CVE-2026-160591) : ![starts](https://img.shields.io/github/stars/daemoncibsec/CVE-2026-160591.svg) ![forks](https://img.shields.io/github/forks/daemoncibsec/CVE-2026-160591.svg)
 
 ## CVE-2026-160584
 
@@ -558,6 +626,7 @@
 - [https://github.com/googlesky/CVE-2026-156125](https://github.com/googlesky/CVE-2026-156125) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-156125.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-156125.svg)
 
 ## CVE-2026-155970
+> A vulnerability was found in MitraStar GPT-2741GNAC ES_g8.10_110WVI0b47. Affected by this vulnerability is an unknown functionality of the file mhs_diagnose.cgi of the component minihttpd_root. Performing a manipulation of the argument diagAddr results in os command injection. The attack is possible to be carried out remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.
 
 - [https://github.com/miguelgonpam/CVE-2026-155970](https://github.com/miguelgonpam/CVE-2026-155970) : ![starts](https://img.shields.io/github/stars/miguelgonpam/CVE-2026-155970.svg) ![forks](https://img.shields.io/github/forks/miguelgonpam/CVE-2026-155970.svg)
 
@@ -1414,6 +1483,10 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 ## CVE-2026-145650
 
 - [https://github.com/markmini1234/CVE-2026-145650-poc](https://github.com/markmini1234/CVE-2026-145650-poc) : ![starts](https://img.shields.io/github/stars/markmini1234/CVE-2026-145650-poc.svg) ![forks](https://img.shields.io/github/forks/markmini1234/CVE-2026-145650-poc.svg)
+
+## CVE-2026-145538
+
+- [https://github.com/charithherath251/CVE-2026-145538](https://github.com/charithherath251/CVE-2026-145538) : ![starts](https://img.shields.io/github/stars/charithherath251/CVE-2026-145538.svg) ![forks](https://img.shields.io/github/forks/charithherath251/CVE-2026-145538.svg)
 
 ## CVE-2026-145535
 > A heap-based buffer overflow exists in the ElGamal encryption of RNP when it is built with the OpenSSL backend. The function that builds the PKCS#1 v1.5 padding in `src/lib/crypto/elgamal_ossl.cpp` writes the key material into a buffer sized from the prime of the recipient key, without checking that the prime is long enough to hold the material and the padding overhead of at least 11 bytes. Encrypting to a recipient key whose prime is shorter therefore writes past the end of the buffer. With Ope
@@ -4771,6 +4844,8 @@ The camel-vertx-http producer sent requests for an https:// address over plain, 
 - [https://github.com/achrafzaryouh/CVE-2026-132825](https://github.com/achrafzaryouh/CVE-2026-132825) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-132825.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-132825.svg)
 
 - [https://github.com/sweetpotatohack/CVE-2026-132825](https://github.com/sweetpotatohack/CVE-2026-132825) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-132825.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-132825.svg)
+
+- [https://github.com/david-botelho-mariano/CVE-2026-132825](https://github.com/david-botelho-mariano/CVE-2026-132825) : ![starts](https://img.shields.io/github/stars/david-botelho-mariano/CVE-2026-132825.svg) ![forks](https://img.shields.io/github/forks/david-botelho-mariano/CVE-2026-132825.svg)
 
 ## CVE-2026-132779
 > When NGINX Plus or NGINX Open Source is configured to use TLS 1.3 early data using the ssl_early_data on directive, an attacker can use a specially crafted TLS 1.3 connection to drive an NGINX worker into a tight loop in which it repeatedly retries the same send without ever making progress. The worker continues accepting new connections and handling existing ones, but one CPU core is pinned at 100%.
@@ -10033,6 +10108,10 @@ This issue has been fixed in version 2.5.
 > Improper Neutralization of Input During Web Page Generation (&#x27;Cross-site Scripting&#x27;) vulnerability in Elementor Elementor Website Builder elementor allows Code Injection.This issue affects Elementor Website Builder: from n/a through 4.3.5.
 
 - [https://github.com/Z6ugl6u/elementor-cve-2026-109883-poc](https://github.com/Z6ugl6u/elementor-cve-2026-109883-poc) : ![starts](https://img.shields.io/github/stars/Z6ugl6u/elementor-cve-2026-109883-poc.svg) ![forks](https://img.shields.io/github/forks/Z6ugl6u/elementor-cve-2026-109883-poc.svg)
+
+## CVE-2026-109880
+
+- [https://github.com/synapes620/CVE-2026-109880](https://github.com/synapes620/CVE-2026-109880) : ![starts](https://img.shields.io/github/stars/synapes620/CVE-2026-109880.svg) ![forks](https://img.shields.io/github/forks/synapes620/CVE-2026-109880.svg)
 
 ## CVE-2026-109722
 > JIT miscompilation in the JavaScript Engine: JIT component. This vulnerability was fixed in Firefox 158, Firefox ESR 115.43, Firefox ESR 153.5, Thunderbird 158, and Thunderbird 153.5.
