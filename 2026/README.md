@@ -599,6 +599,7 @@
 - [https://github.com/googlesky/CVE-2026-156554](https://github.com/googlesky/CVE-2026-156554) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-156554.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-156554.svg)
 
 ## CVE-2026-156317
+> Floci 1.5.8 before 2.7.0 contains an external control of file path vulnerability in Lambda hot-reload that allows unauthenticated attackers to access the Docker host filesystem. Attackers can call CreateFunction or UpdateFunctionCode with Code.S3Bucket set to hot-reload and an absolute host path in Code.S3Key to bind-mount it at /var/task, reading host files and writing them before 2.2.0.
 
 - [https://github.com/googlesky/CVE-2026-156317](https://github.com/googlesky/CVE-2026-156317) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-156317.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-156317.svg)
 
