@@ -3,6 +3,10 @@
 
 - [https://github.com/jennofrie/CVE-2027-26554](https://github.com/jennofrie/CVE-2027-26554) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2027-26554.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2027-26554.svg)
 
+## CVE-2027-21409
+
+- [https://github.com/ashrafzaryouh/CVE-2027-21409](https://github.com/ashrafzaryouh/CVE-2027-21409) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2027-21409.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2027-21409.svg)
+
 ## CVE-2027-20601
 
 - [https://github.com/nullbyter19/CVE-2027-20601](https://github.com/nullbyter19/CVE-2027-20601) : ![starts](https://img.shields.io/github/stars/nullbyter19/CVE-2027-20601.svg) ![forks](https://img.shields.io/github/forks/nullbyter19/CVE-2027-20601.svg)
@@ -27,6 +31,10 @@
 ## CVE-2026-490949
 
 - [https://github.com/SangSenimanWartefak/CVE-2026-490949](https://github.com/SangSenimanWartefak/CVE-2026-490949) : ![starts](https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-490949.svg) ![forks](https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-490949.svg)
+
+## CVE-2026-163740
+
+- [https://github.com/superslop/CVE-2026-163740](https://github.com/superslop/CVE-2026-163740) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-163740.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-163740.svg)
 
 ## CVE-2026-163739
 
@@ -234,6 +242,10 @@
 
 - [https://github.com/jennofrie/CVE-2026-160838](https://github.com/jennofrie/CVE-2026-160838) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-160838.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-160838.svg)
 
+## CVE-2026-160808
+
+- [https://github.com/suominen/CVE-2026-160808](https://github.com/suominen/CVE-2026-160808) : ![starts](https://img.shields.io/github/stars/suominen/CVE-2026-160808.svg) ![forks](https://img.shields.io/github/forks/suominen/CVE-2026-160808.svg)
+
 ## CVE-2026-160777
 
 - [https://github.com/koalstingkdelaney-gif/ghostcorp-halopsa-mitigation](https://github.com/koalstingkdelaney-gif/ghostcorp-halopsa-mitigation) : ![starts](https://img.shields.io/github/stars/koalstingkdelaney-gif/ghostcorp-halopsa-mitigation.svg) ![forks](https://img.shields.io/github/forks/koalstingkdelaney-gif/ghostcorp-halopsa-mitigation.svg)
@@ -378,6 +390,8 @@
 
 - [https://github.com/Christbowel/CVE-2026-160414-POC](https://github.com/Christbowel/CVE-2026-160414-POC) : ![starts](https://img.shields.io/github/stars/Christbowel/CVE-2026-160414-POC.svg) ![forks](https://img.shields.io/github/forks/Christbowel/CVE-2026-160414-POC.svg)
 
+- [https://github.com/KOGA-AR/CVE-2026-160414](https://github.com/KOGA-AR/CVE-2026-160414) : ![starts](https://img.shields.io/github/stars/KOGA-AR/CVE-2026-160414.svg) ![forks](https://img.shields.io/github/forks/KOGA-AR/CVE-2026-160414.svg)
+
 ## CVE-2026-160237
 
 - [https://github.com/jennofrie/CVE-2026-160237](https://github.com/jennofrie/CVE-2026-160237) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-160237.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-160237.svg)
@@ -510,6 +524,10 @@
 
 - [https://github.com/googlesky/CVE-2026-158813](https://github.com/googlesky/CVE-2026-158813) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-158813.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-158813.svg)
 
+## CVE-2026-158615
+
+- [https://github.com/superslop/CVE-2026-158615](https://github.com/superslop/CVE-2026-158615) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-158615.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-158615.svg)
+
 ## CVE-2026-158336
 
 - [https://github.com/googlesky/CVE-2026-158336](https://github.com/googlesky/CVE-2026-158336) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-158336.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-158336.svg)
@@ -539,6 +557,8 @@
 - [https://github.com/mahdi-salmanzade/CVE-2026-157840](https://github.com/mahdi-salmanzade/CVE-2026-157840) : ![starts](https://img.shields.io/github/stars/mahdi-salmanzade/CVE-2026-157840.svg) ![forks](https://img.shields.io/github/forks/mahdi-salmanzade/CVE-2026-157840.svg)
 
 - [https://github.com/scriptzteam/Paranoid-ConfusedTCP-CVE-2026-157840](https://github.com/scriptzteam/Paranoid-ConfusedTCP-CVE-2026-157840) : ![starts](https://img.shields.io/github/stars/scriptzteam/Paranoid-ConfusedTCP-CVE-2026-157840.svg) ![forks](https://img.shields.io/github/forks/scriptzteam/Paranoid-ConfusedTCP-CVE-2026-157840.svg)
+
+- [https://github.com/suominen/CVE-2026-157840](https://github.com/suominen/CVE-2026-157840) : ![starts](https://img.shields.io/github/stars/suominen/CVE-2026-157840.svg) ![forks](https://img.shields.io/github/forks/suominen/CVE-2026-157840.svg)
 
 ## CVE-2026-157642
 
@@ -1872,6 +1892,8 @@ coalesced skb, rcv_nxt advances to the skb&#x27;s end_seq. When the receive
 path consumes all data in the skb, copied_se
 
 - [https://github.com/CaptainAI-Labs/CaptainAI-LPE-CVE-2026-143152](https://github.com/CaptainAI-Labs/CaptainAI-LPE-CVE-2026-143152) : ![starts](https://img.shields.io/github/stars/CaptainAI-Labs/CaptainAI-LPE-CVE-2026-143152.svg) ![forks](https://img.shields.io/github/forks/CaptainAI-Labs/CaptainAI-LPE-CVE-2026-143152.svg)
+
+- [https://github.com/meeeeeeeeeeeeeeepo/cve-2026-143152-arm64-lab](https://github.com/meeeeeeeeeeeeeeepo/cve-2026-143152-arm64-lab) : ![starts](https://img.shields.io/github/stars/meeeeeeeeeeeeeeepo/cve-2026-143152-arm64-lab.svg) ![forks](https://img.shields.io/github/forks/meeeeeeeeeeeeeeepo/cve-2026-143152-arm64-lab.svg)
 
 ## CVE-2026-143147
 > In the Linux kernel, the following vulnerability has been resolved:
@@ -14965,6 +14987,8 @@ This vulnerability allows an unauthenticated attacker to perform remot
 
 - [https://github.com/rmhowe425/POC-CVE-2026-93680](https://github.com/rmhowe425/POC-CVE-2026-93680) : ![starts](https://img.shields.io/github/stars/rmhowe425/POC-CVE-2026-93680.svg) ![forks](https://img.shields.io/github/forks/rmhowe425/POC-CVE-2026-93680.svg)
 
+- [https://github.com/anthonyk2923/CVE-2026-93680](https://github.com/anthonyk2923/CVE-2026-93680) : ![starts](https://img.shields.io/github/stars/anthonyk2923/CVE-2026-93680.svg) ![forks](https://img.shields.io/github/forks/anthonyk2923/CVE-2026-93680.svg)
+
 ## CVE-2026-93674
 > IBM Langflow OSS 1.0.0 through 1.12.2 could allow a remote attacker to execute arbitrary code due to improper neutralization of special elements used in an OS command.
 
@@ -16901,6 +16925,8 @@ The dynamic-router-control endpoint, introduced in 4.4.0, lets routing participa
 > Gogs is an open source self-hosted Git service. Prior to 0.14.4-rc.1, an authenticated user with repository write access can push a crafted branch and create a pull request through /:owner/:repo/compare, where ParseCompareInfo obtains the branch reference. DiffBinary in git-module/repo_diff.go passes the branch name to git diff without an option terminator. Git can interpret the branch name as an output option and write diff content to an attacker-selected path writable by the Gogs process. The 
 
 - [https://github.com/googlesky/CVE-2026-82401](https://github.com/googlesky/CVE-2026-82401) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-82401.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-82401.svg)
+
+- [https://github.com/wioui/gogs-CVE-2026-82401-exploit-provefinch](https://github.com/wioui/gogs-CVE-2026-82401-exploit-provefinch) : ![starts](https://img.shields.io/github/stars/wioui/gogs-CVE-2026-82401-exploit-provefinch.svg) ![forks](https://img.shields.io/github/forks/wioui/gogs-CVE-2026-82401-exploit-provefinch.svg)
 
 ## CVE-2026-82384
 > Deserialization of Untrusted Data in Apache Roller 6.1.5 allows an unauthenticated remote attacker to cause deserialization of attacker-controlled bytes, because the XML-RPC endpoint accepts vendor extension types that are deserialized during request parsing, before authentication. The servlet is mapped unconditionally, so parsing occurs even when the global XML-RPC feature is set to disabled; no non-default configuration is required for this path. This can lead to remote code execution. Users a
@@ -27427,6 +27453,8 @@ remove_waiter() to cure those problems.
 - [https://github.com/kknong/CVE-2026-43499-WLZ-AN00-KernelSU](https://github.com/kknong/CVE-2026-43499-WLZ-AN00-KernelSU) : ![starts](https://img.shields.io/github/stars/kknong/CVE-2026-43499-WLZ-AN00-KernelSU.svg) ![forks](https://img.shields.io/github/forks/kknong/CVE-2026-43499-WLZ-AN00-KernelSU.svg)
 
 - [https://github.com/Sasni/s25-ayb4-temproot](https://github.com/Sasni/s25-ayb4-temproot) : ![starts](https://img.shields.io/github/stars/Sasni/s25-ayb4-temproot.svg) ![forks](https://img.shields.io/github/forks/Sasni/s25-ayb4-temproot.svg)
+
+- [https://github.com/yangsongh/nova7p-root-toolkit](https://github.com/yangsongh/nova7p-root-toolkit) : ![starts](https://img.shields.io/github/stars/yangsongh/nova7p-root-toolkit.svg) ![forks](https://img.shields.io/github/forks/yangsongh/nova7p-root-toolkit.svg)
 
 ## CVE-2026-43494
  In the Linux kernel, the following vulnerability has been resolved:
@@ -39093,6 +39121,8 @@ Successful exploitation may result in complete device compromise and impact the 
 - [https://github.com/RiadhBenlamine/CVE-2026-9198-exploit](https://github.com/RiadhBenlamine/CVE-2026-9198-exploit) : ![starts](https://img.shields.io/github/stars/RiadhBenlamine/CVE-2026-9198-exploit.svg) ![forks](https://img.shields.io/github/forks/RiadhBenlamine/CVE-2026-9198-exploit.svg)
 
 - [https://github.com/araizcorp/CVE-2026-9198-FLOWWEAVER](https://github.com/araizcorp/CVE-2026-9198-FLOWWEAVER) : ![starts](https://img.shields.io/github/stars/araizcorp/CVE-2026-9198-FLOWWEAVER.svg) ![forks](https://img.shields.io/github/forks/araizcorp/CVE-2026-9198-FLOWWEAVER.svg)
+
+- [https://github.com/ashrafzaryouh/CVE-2026-9198](https://github.com/ashrafzaryouh/CVE-2026-9198) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-9198.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-9198.svg)
 
 ## CVE-2026-9158
  In Eclipse 4diac FORTE versions 3.0.0 to 3.1.0, a specially crafted DELETE connection command to the management interface can lead to a dangling pointer. This allows subsequent commands to access freed memory (use-after-free).
@@ -61723,6 +61753,8 @@ Users are recommended to upgrade to version 1.6.0, which fixes the issue.
 - [https://github.com/segunakinsoyinu/CVE-2024-42009-roundcube-xss](https://github.com/segunakinsoyinu/CVE-2024-42009-roundcube-xss) : ![starts](https://img.shields.io/github/stars/segunakinsoyinu/CVE-2024-42009-roundcube-xss.svg) ![forks](https://img.shields.io/github/forks/segunakinsoyinu/CVE-2024-42009-roundcube-xss.svg)
 
 - [https://github.com/Foxer131/CVE-2024-42008-9-exploit](https://github.com/Foxer131/CVE-2024-42008-9-exploit) : ![starts](https://img.shields.io/github/stars/Foxer131/CVE-2024-42008-9-exploit.svg) ![forks](https://img.shields.io/github/forks/Foxer131/CVE-2024-42008-9-exploit.svg)
+
+- [https://github.com/chadzaid/CVE-2024-42009](https://github.com/chadzaid/CVE-2024-42009) : ![starts](https://img.shields.io/github/stars/chadzaid/CVE-2024-42009.svg) ![forks](https://img.shields.io/github/forks/chadzaid/CVE-2024-42009.svg)
 
 ## CVE-2024-42008
  A Cross-Site Scripting vulnerability in rcmail_action_mail_get-run() in Roundcube through 1.5.7 and 1.6.x through 1.6.7 allows a remote attacker to steal and send emails of a victim via a malicious e-mail attachment served with a dangerous Content-Type header.
@@ -84818,6 +84850,8 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 - [https://github.com/sber-portal/sberportal-root](https://github.com/sber-portal/sberportal-root) : ![starts](https://img.shields.io/github/stars/sber-portal/sberportal-root.svg) ![forks](https://img.shields.io/github/forks/sber-portal/sberportal-root.svg)
 
 - [https://github.com/lRENyaaa/AGM3-W09HN-TMP-ROOT-CVE-2022-38181](https://github.com/lRENyaaa/AGM3-W09HN-TMP-ROOT-CVE-2022-38181) : ![starts](https://img.shields.io/github/stars/lRENyaaa/AGM3-W09HN-TMP-ROOT-CVE-2022-38181.svg) ![forks](https://img.shields.io/github/forks/lRENyaaa/AGM3-W09HN-TMP-ROOT-CVE-2022-38181.svg)
+
+- [https://github.com/theSoberSobber/bifrost-lpe-ksu-app](https://github.com/theSoberSobber/bifrost-lpe-ksu-app) : ![starts](https://img.shields.io/github/stars/theSoberSobber/bifrost-lpe-ksu-app.svg) ![forks](https://img.shields.io/github/forks/theSoberSobber/bifrost-lpe-ksu-app.svg)
 
 ## CVE-2022-38029
  Windows ALPC Elevation of Privilege Vulnerability

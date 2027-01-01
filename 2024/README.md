@@ -3005,6 +3005,8 @@ Users are recommended to upgrade to version 1.6.0, which fixes the issue.
 
 - [https://github.com/Foxer131/CVE-2024-42008-9-exploit](https://github.com/Foxer131/CVE-2024-42008-9-exploit) : ![starts](https://img.shields.io/github/stars/Foxer131/CVE-2024-42008-9-exploit.svg) ![forks](https://img.shields.io/github/forks/Foxer131/CVE-2024-42008-9-exploit.svg)
 
+- [https://github.com/chadzaid/CVE-2024-42009](https://github.com/chadzaid/CVE-2024-42009) : ![starts](https://img.shields.io/github/stars/chadzaid/CVE-2024-42009.svg) ![forks](https://img.shields.io/github/forks/chadzaid/CVE-2024-42009.svg)
+
 ## CVE-2024-42008
  A Cross-Site Scripting vulnerability in rcmail_action_mail_get-run() in Roundcube through 1.5.7 and 1.6.x through 1.6.7 allows a remote attacker to steal and send emails of a victim via a malicious e-mail attachment served with a dangerous Content-Type header.
 
