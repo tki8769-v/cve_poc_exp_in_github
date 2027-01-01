@@ -6438,3 +6438,5 @@
 {"cve_id": "CVE-2023-3640", "reason": "prefix_conflict_evidenced", "ts": "2026-12-31T22:47:27Z", "url": "https://github.com/pwndorei/CVE-2023-36407", "url_ids": ["CVE-2023-36407"]}
 {"cve_id": "CVE-2026-2674", "reason": "prefix_conflict_evidenced", "ts": "2026-12-31T22:52:43Z", "url": "https://github.com/lorenzobruno7/CVE-2026-26744", "url_ids": ["CVE-2026-26744"]}
 {"cve_id": "CVE-2024-3912", "reason": "prefix_conflict_evidenced", "ts": "2026-12-31T22:53:33Z", "url": "https://github.com/theexploiters/CVE-2024-39123-Exploit", "url_ids": ["CVE-2024-39123"]}
+{"cve_id": "CVE-2023-4622", "reason": "prefix_conflict_evidenced", "ts": "2027-01-01T08:51:37Z", "url": "https://github.com/JarvisDing-sdu/Yasa-CVE-2023-46229", "url_ids": ["CVE-2023-46229"]}
+{"cve_id": "CVE-2023-4622", "reason": "prefix_conflict_evidenced", "ts": "2027-01-01T08:51:37Z", "url": "https://github.com/dexteon/langchain-sitemap-ssrf-cve-2023-46229", "url_ids": ["CVE-2023-46229"]}
