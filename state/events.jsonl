@@ -19266,3 +19266,7 @@
 {"cve_id": "CVE-2026-145910", "ts": "2027-01-02T19:53:01Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-143219", "ts": "2027-01-02T20:16:35Z", "type": "new_poc", "url": "https://github.com/milcorix/CVE-2026-143219"}
 {"cve_id": "CVE-2022-38694", "ts": "2027-01-02T20:16:42Z", "type": "new_poc", "url": "https://github.com/santes210/desbloqueo-realme-note50-gsi"}
+{"cve_id": "CVE-2026-139086", "ts": "2027-01-02T20:21:17Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-142883", "ts": "2027-01-02T20:27:01Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143469", "ts": "2027-01-02T20:30:57Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-145910", "ts": "2027-01-02T20:33:21Z", "type": "cve_rejected"}

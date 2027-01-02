@@ -665,6 +665,7 @@
 - [https://github.com/t3rm1nal666/CVE-2026-156799](https://github.com/t3rm1nal666/CVE-2026-156799) : ![starts](https://img.shields.io/github/stars/t3rm1nal666/CVE-2026-156799.svg) ![forks](https://img.shields.io/github/forks/t3rm1nal666/CVE-2026-156799.svg)
 
 ## CVE-2026-156781
+> Authlib joserfc 1.7.7 before 1.8.0 contains an incomplete denylist in OctBinding.import_from_bytes() that accepts certificates and prefixed public keys as HMAC secrets. Unauthenticated attackers who know public key material passed to OctKey.import_key() or an oct JWK k value can forge HS256 tokens the application accepts.
 
 - [https://github.com/googlesky/CVE-2026-156781](https://github.com/googlesky/CVE-2026-156781) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-156781.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-156781.svg)
 
