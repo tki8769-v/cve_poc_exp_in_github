@@ -715,6 +715,7 @@ With version 1 of the mcp package, instrument_mcp() wraps the BaseSession.send_r
 - [https://github.com/gh5sty/CVE-2026-155441-](https://github.com/gh5sty/CVE-2026-155441-) : ![starts](https://img.shields.io/github/stars/gh5sty/CVE-2026-155441-.svg) ![forks](https://img.shields.io/github/forks/gh5sty/CVE-2026-155441-.svg)
 
 ## CVE-2026-155421
+> The AXWIO64.sys developed by Axiomtek has an Exposed IOCTL with Insufficient Access Control vulnerability. Authenticated local attackers can read and write arbitrary physical memory and I/O ports through the driver to read or modify kernel memory, escalate privileges, or cause a system crash.
 
 - [https://github.com/TheMalwareGuardian/CVE-2026-155421](https://github.com/TheMalwareGuardian/CVE-2026-155421) : ![starts](https://img.shields.io/github/stars/TheMalwareGuardian/CVE-2026-155421.svg) ![forks](https://img.shields.io/github/forks/TheMalwareGuardian/CVE-2026-155421.svg)
 
