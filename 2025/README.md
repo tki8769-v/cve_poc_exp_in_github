@@ -11690,6 +11690,8 @@ index an Out-Of-Bound class in ets_class_from_arg() when passed clid of
 
 - [https://github.com/xianwan1314/cheese-app](https://github.com/xianwan1314/cheese-app) : ![starts](https://img.shields.io/github/stars/xianwan1314/cheese-app.svg) ![forks](https://img.shields.io/github/forks/xianwan1314/cheese-app.svg)
 
+- [https://github.com/otherdrums/SM-F721U-root](https://github.com/otherdrums/SM-F721U-root) : ![starts](https://img.shields.io/github/stars/otherdrums/SM-F721U-root.svg) ![forks](https://img.shields.io/github/forks/otherdrums/SM-F721U-root.svg)
+
 ## CVE-2025-21420
  Windows Disk Cleanup Tool Elevation of Privilege Vulnerability
 

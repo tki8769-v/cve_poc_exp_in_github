@@ -1302,6 +1302,20 @@ Preconditions:
 
 - [https://github.com/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF](https://github.com/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF) : ![starts](https://img.shields.io/github/stars/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF.svg) ![forks](https://img.shields.io/github/forks/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF.svg)
 
+## CVE-2026-146217
+> In the Linux kernel, the following vulnerability has been resolved:
+
+rxrpc: Fix kvec overflow when padding a path-MTU probe ACK
+
+rxrpc_send_ACK() pads a PMTUD PING ACK out to call-&gt;peer-&gt;pmtud_trial +
+sizeof(struct rxrpc_wire_header) by appending one PAGE_SIZE zeropage kvec
+per page.  The table it fills is call-&gt;local-&gt;kvec[], sized
+1 + RXRPC_MAX_NR_JUMBO == 47 entries so that it can also hold a
+maximum-size jumbo DATA packet.  rxrpc_alloc_ack() has already used three
+entries, so only 44 zeropag
+
+- [https://github.com/FuckYourAndroid/CVE-2026-146217](https://github.com/FuckYourAndroid/CVE-2026-146217) : ![starts](https://img.shields.io/github/stars/FuckYourAndroid/CVE-2026-146217.svg) ![forks](https://img.shields.io/github/forks/FuckYourAndroid/CVE-2026-146217.svg)
+
 ## CVE-2026-145931
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -13293,6 +13307,8 @@ pointers:
 - [https://github.com/AnisJiang/Shark-Neo](https://github.com/AnisJiang/Shark-Neo) : ![starts](https://img.shields.io/github/stars/AnisJiang/Shark-Neo.svg) ![forks](https://img.shields.io/github/forks/AnisJiang/Shark-Neo.svg)
 
 - [https://github.com/mahtiranaskandar-ux/garnet-temproot](https://github.com/mahtiranaskandar-ux/garnet-temproot) : ![starts](https://img.shields.io/github/stars/mahtiranaskandar-ux/garnet-temproot.svg) ![forks](https://img.shields.io/github/forks/mahtiranaskandar-ux/garnet-temproot.svg)
+
+- [https://github.com/hawkinsDZ/garnet-temproot](https://github.com/hawkinsDZ/garnet-temproot) : ![starts](https://img.shields.io/github/stars/hawkinsDZ/garnet-temproot.svg) ![forks](https://img.shields.io/github/forks/hawkinsDZ/garnet-temproot.svg)
 
 ## CVE-2026-99489
 > In the Linux kernel, the following vulnerability has been resolved:

@@ -19219,3 +19219,6 @@
 {"cve_id": "CVE-2026-99235", "ts": "2027-01-02T02:45:43Z", "type": "new_poc", "url": "https://github.com/mumaosong/cve-2026-99235-app"}
 {"cve_id": "CVE-2026-114938", "ts": "2027-01-02T02:45:45Z", "type": "new_poc", "url": "https://github.com/minasemengesha/java4shell-analysis"}
 {"cve_id": "CVE-2026-163826", "ts": "2027-01-02T02:45:45Z", "type": "new_poc", "url": "https://github.com/BEND0US/ISPConfig-RCE-PoC"}
+{"cve_id": "CVE-2026-146217", "ts": "2027-01-02T03:26:54Z", "type": "new_poc", "url": "https://github.com/FuckYourAndroid/CVE-2026-146217"}
+{"cve_id": "CVE-2026-99490", "ts": "2027-01-02T03:26:55Z", "type": "new_poc", "url": "https://github.com/hawkinsDZ/garnet-temproot"}
+{"cve_id": "CVE-2025-21479", "ts": "2027-01-02T03:26:55Z", "type": "new_poc", "url": "https://github.com/otherdrums/SM-F721U-root"}

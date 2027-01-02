@@ -3,6 +3,10 @@
 
 - [https://github.com/suleymaz/cve-2022-42889-text4shell-lab](https://github.com/suleymaz/cve-2022-42889-text4shell-lab) : ![starts](https://img.shields.io/github/stars/suleymaz/cve-2022-42889-text4shell-lab.svg) ![forks](https://img.shields.io/github/forks/suleymaz/cve-2022-42889-text4shell-lab.svg)
 
+## CVE-2025-21479
+
+- [https://github.com/otherdrums/SM-F721U-root](https://github.com/otherdrums/SM-F721U-root) : ![starts](https://img.shields.io/github/stars/otherdrums/SM-F721U-root.svg) ![forks](https://img.shields.io/github/forks/otherdrums/SM-F721U-root.svg)
+
 ## CVE-2026-111497
 > A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.
 
@@ -25,6 +29,20 @@ Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.
 ## CVE-2026-145705
 
 - [https://github.com/5p1r1tu5/CVE-2026-145705-PoC](https://github.com/5p1r1tu5/CVE-2026-145705-PoC) : ![starts](https://img.shields.io/github/stars/5p1r1tu5/CVE-2026-145705-PoC.svg) ![forks](https://img.shields.io/github/forks/5p1r1tu5/CVE-2026-145705-PoC.svg)
+
+## CVE-2026-146217
+> In the Linux kernel, the following vulnerability has been resolved:
+
+rxrpc: Fix kvec overflow when padding a path-MTU probe ACK
+
+rxrpc_send_ACK() pads a PMTUD PING ACK out to call-&gt;peer-&gt;pmtud_trial +
+sizeof(struct rxrpc_wire_header) by appending one PAGE_SIZE zeropage kvec
+per page.  The table it fills is call-&gt;local-&gt;kvec[], sized
+1 + RXRPC_MAX_NR_JUMBO == 47 entries so that it can also hold a
+maximum-size jumbo DATA packet.  rxrpc_alloc_ack() has already used three
+entries, so only 44 zeropag
+
+- [https://github.com/FuckYourAndroid/CVE-2026-146217](https://github.com/FuckYourAndroid/CVE-2026-146217) : ![starts](https://img.shields.io/github/stars/FuckYourAndroid/CVE-2026-146217.svg) ![forks](https://img.shields.io/github/forks/FuckYourAndroid/CVE-2026-146217.svg)
 
 ## CVE-2026-156489
 
@@ -113,4 +131,5 @@ pointers:
  - Annotate &#x27;pen&#x27; and &#x27;touch&#x27; in wacom_shared struct with __rcu.
  - Wrap lock
 
+- [https://github.com/hawkinsDZ/garnet-temproot](https://github.com/hawkinsDZ/garnet-temproot) : ![starts](https://img.shields.io/github/stars/hawkinsDZ/garnet-temproot.svg) ![forks](https://img.shields.io/github/forks/hawkinsDZ/garnet-temproot.svg)
 - [https://github.com/mahtiranaskandar-ux/garnet-temproot](https://github.com/mahtiranaskandar-ux/garnet-temproot) : ![starts](https://img.shields.io/github/stars/mahtiranaskandar-ux/garnet-temproot.svg) ![forks](https://img.shields.io/github/forks/mahtiranaskandar-ux/garnet-temproot.svg)
