@@ -1,167 +1,75 @@
-# Update 2027-01-01
-## CVE-2022-38181
+# Update 2027-01-02
+## CVE-2022-42889
 
-- [https://github.com/theSoberSobber/bifrost-lpe-ksu-app](https://github.com/theSoberSobber/bifrost-lpe-ksu-app) : ![starts](https://img.shields.io/github/stars/theSoberSobber/bifrost-lpe-ksu-app.svg) ![forks](https://img.shields.io/github/forks/theSoberSobber/bifrost-lpe-ksu-app.svg)
-
-## CVE-2024-42009
-
-- [https://github.com/chadzaid/CVE-2024-42009](https://github.com/chadzaid/CVE-2024-42009) : ![starts](https://img.shields.io/github/stars/chadzaid/CVE-2024-42009.svg) ![forks](https://img.shields.io/github/forks/chadzaid/CVE-2024-42009.svg)
-
-## CVE-2026-109880
-
-- [https://github.com/synapes620/CVE-2026-109880](https://github.com/synapes620/CVE-2026-109880) : ![starts](https://img.shields.io/github/stars/synapes620/CVE-2026-109880.svg) ![forks](https://img.shields.io/github/forks/synapes620/CVE-2026-109880.svg)
-
-## CVE-2026-132825
-> Ruby before 3.3.14, 3.4.13, and 4.0.10 has a heap-based buffer overflow during case conversion. One byte can be written outside a buffer for, for example, ISO-8859-1 or Windows-1252.
-
-- [https://github.com/david-botelho-mariano/CVE-2026-132825](https://github.com/david-botelho-mariano/CVE-2026-132825) : ![starts](https://img.shields.io/github/stars/david-botelho-mariano/CVE-2026-132825.svg) ![forks](https://img.shields.io/github/forks/david-botelho-mariano/CVE-2026-132825.svg)
+- [https://github.com/suleymaz/cve-2022-42889-text4shell-lab](https://github.com/suleymaz/cve-2022-42889-text4shell-lab) : ![starts](https://img.shields.io/github/stars/suleymaz/cve-2022-42889-text4shell-lab.svg) ![forks](https://img.shields.io/github/forks/suleymaz/cve-2022-42889-text4shell-lab.svg)
 
 ## CVE-2026-142748
 
-- [https://github.com/5p1r1tu5/CVE-2026-142748](https://github.com/5p1r1tu5/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/5p1r1tu5/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/5p1r1tu5/CVE-2026-142748.svg)
+- [https://github.com/5p1r1tu5/CVE-2026-142748-PoC](https://github.com/5p1r1tu5/CVE-2026-142748-PoC) : ![starts](https://img.shields.io/github/stars/5p1r1tu5/CVE-2026-142748-PoC.svg) ![forks](https://img.shields.io/github/forks/5p1r1tu5/CVE-2026-142748-PoC.svg)
 
-## CVE-2026-143152
-> In the Linux kernel, the following vulnerability has been resolved:
+## CVE-2026-145705
 
-tcp: do not coalesce segments after FIN
+- [https://github.com/5p1r1tu5/CVE-2026-145705-PoC](https://github.com/5p1r1tu5/CVE-2026-145705-PoC) : ![starts](https://img.shields.io/github/stars/5p1r1tu5/CVE-2026-145705-PoC.svg) ![forks](https://img.shields.io/github/forks/5p1r1tu5/CVE-2026-145705-PoC.svg)
 
-A FIN consumes a sequence number. If another FIN segment is coalesced
-into an skb that already carries FIN, end_seq advances to account for
-the additional FIN, but tcp_flags still contains only one FIN bit.
+## CVE-2026-156489
 
-When the preceding gap is filled and tcp_ofo_queue() processes the
-coalesced skb, rcv_nxt advances to the skb&#x27;s end_seq. When the receive
-path consumes all data in the skb, copied_se
+- [https://github.com/wioui/logfire-CVE-2026-156489-exploit-provefinch](https://github.com/wioui/logfire-CVE-2026-156489-exploit-provefinch) : ![starts](https://img.shields.io/github/stars/wioui/logfire-CVE-2026-156489-exploit-provefinch.svg) ![forks](https://img.shields.io/github/forks/wioui/logfire-CVE-2026-156489-exploit-provefinch.svg)
 
-- [https://github.com/meeeeeeeeeeeeeeepo/cve-2026-143152-arm64-lab](https://github.com/meeeeeeeeeeeeeeepo/cve-2026-143152-arm64-lab) : ![starts](https://img.shields.io/github/stars/meeeeeeeeeeeeeeepo/cve-2026-143152-arm64-lab.svg) ![forks](https://img.shields.io/github/forks/meeeeeeeeeeeeeeepo/cve-2026-143152-arm64-lab.svg)
+## CVE-2026-160013
 
-## CVE-2026-145538
-
-- [https://github.com/charithherath251/CVE-2026-145538](https://github.com/charithherath251/CVE-2026-145538) : ![starts](https://img.shields.io/github/stars/charithherath251/CVE-2026-145538.svg) ![forks](https://img.shields.io/github/forks/charithherath251/CVE-2026-145538.svg)
-
-## CVE-2026-157840
-
-- [https://github.com/suominen/CVE-2026-157840](https://github.com/suominen/CVE-2026-157840) : ![starts](https://img.shields.io/github/stars/suominen/CVE-2026-157840.svg) ![forks](https://img.shields.io/github/forks/suominen/CVE-2026-157840.svg)
-
-## CVE-2026-158615
-
-- [https://github.com/superslop/CVE-2026-158615](https://github.com/superslop/CVE-2026-158615) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-158615.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-158615.svg)
-
-## CVE-2026-160414
-
-- [https://github.com/KOGA-AR/CVE-2026-160414](https://github.com/KOGA-AR/CVE-2026-160414) : ![starts](https://img.shields.io/github/stars/KOGA-AR/CVE-2026-160414.svg) ![forks](https://img.shields.io/github/forks/KOGA-AR/CVE-2026-160414.svg)
+- [https://github.com/1xPwn/CVE-2026-160013](https://github.com/1xPwn/CVE-2026-160013) : ![starts](https://img.shields.io/github/stars/1xPwn/CVE-2026-160013.svg) ![forks](https://img.shields.io/github/forks/1xPwn/CVE-2026-160013.svg)
 
 ## CVE-2026-160591
 
-- [https://github.com/daemoncibsec/CVE-2026-160591](https://github.com/daemoncibsec/CVE-2026-160591) : ![starts](https://img.shields.io/github/stars/daemoncibsec/CVE-2026-160591.svg) ![forks](https://img.shields.io/github/forks/daemoncibsec/CVE-2026-160591.svg)
+- [https://github.com/gewenbo01-debug/modeguard-x402](https://github.com/gewenbo01-debug/modeguard-x402) : ![starts](https://img.shields.io/github/stars/gewenbo01-debug/modeguard-x402.svg) ![forks](https://img.shields.io/github/forks/gewenbo01-debug/modeguard-x402.svg)
 
-## CVE-2026-160808
+## CVE-2026-161273
 
-- [https://github.com/suominen/CVE-2026-160808](https://github.com/suominen/CVE-2026-160808) : ![starts](https://img.shields.io/github/stars/suominen/CVE-2026-160808.svg) ![forks](https://img.shields.io/github/forks/suominen/CVE-2026-160808.svg)
+- [https://github.com/wioui/arangodb-CVE-2026-161273-exploit-provefinch](https://github.com/wioui/arangodb-CVE-2026-161273-exploit-provefinch) : ![starts](https://img.shields.io/github/stars/wioui/arangodb-CVE-2026-161273-exploit-provefinch.svg) ![forks](https://img.shields.io/github/forks/wioui/arangodb-CVE-2026-161273-exploit-provefinch.svg)
 
-## CVE-2026-160840
+## CVE-2026-162674
 
-- [https://github.com/jennofrie/CVE-2026-160840](https://github.com/jennofrie/CVE-2026-160840) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-160840.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-160840.svg)
+- [https://github.com/n4n45h1/CVE-2026-162674](https://github.com/n4n45h1/CVE-2026-162674) : ![starts](https://img.shields.io/github/stars/n4n45h1/CVE-2026-162674.svg) ![forks](https://img.shields.io/github/forks/n4n45h1/CVE-2026-162674.svg)
 
-## CVE-2026-161562
+## CVE-2026-163905
 
-- [https://github.com/jennofrie/CVE-2026-161562](https://github.com/jennofrie/CVE-2026-161562) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-161562.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-161562.svg)
+- [https://github.com/superslop/CVE-2026-163905](https://github.com/superslop/CVE-2026-163905) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-163905.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-163905.svg)
 
-## CVE-2026-161563
+## CVE-2026-163990
 
-- [https://github.com/jennofrie/CVE-2026-161563](https://github.com/jennofrie/CVE-2026-161563) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-161563.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-161563.svg)
+- [https://github.com/kaaangumus/litespeed-stderr-root](https://github.com/kaaangumus/litespeed-stderr-root) : ![starts](https://img.shields.io/github/stars/kaaangumus/litespeed-stderr-root.svg) ![forks](https://img.shields.io/github/forks/kaaangumus/litespeed-stderr-root.svg)
 
-## CVE-2026-161564
+## CVE-2026-34990
 
-- [https://github.com/jennofrie/CVE-2026-161564](https://github.com/jennofrie/CVE-2026-161564) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-161564.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-161564.svg)
+- [https://github.com/5p1r1tu5/CVE-2026-34990-PoC](https://github.com/5p1r1tu5/CVE-2026-34990-PoC) : ![starts](https://img.shields.io/github/stars/5p1r1tu5/CVE-2026-34990-PoC.svg) ![forks](https://img.shields.io/github/forks/5p1r1tu5/CVE-2026-34990-PoC.svg)
 
-## CVE-2026-161565
+## CVE-2026-49176
 
-- [https://github.com/jennofrie/CVE-2026-161565](https://github.com/jennofrie/CVE-2026-161565) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-161565.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-161565.svg)
+- [https://github.com/RMPOfficial/WalletServiceLPE](https://github.com/RMPOfficial/WalletServiceLPE) : ![starts](https://img.shields.io/github/stars/RMPOfficial/WalletServiceLPE.svg) ![forks](https://img.shields.io/github/forks/RMPOfficial/WalletServiceLPE.svg)
 
-## CVE-2026-162448
+## CVE-2026-6726
 
-- [https://github.com/Nexxus67/cve-2026-162448](https://github.com/Nexxus67/cve-2026-162448) : ![starts](https://img.shields.io/github/stars/Nexxus67/cve-2026-162448.svg) ![forks](https://img.shields.io/github/forks/Nexxus67/cve-2026-162448.svg)
+- [https://github.com/math-fournity/tpm-2027-reality-check](https://github.com/math-fournity/tpm-2027-reality-check) : ![starts](https://img.shields.io/github/stars/math-fournity/tpm-2027-reality-check.svg) ![forks](https://img.shields.io/github/forks/math-fournity/tpm-2027-reality-check.svg)
 
-## CVE-2026-162534
+## CVE-2026-82090
+> Pocket through 8.33.0.0 allows XSS because &quot;Save to Pocket&quot; injects external HTML into the DOM. JavaScript code can alter the application state via native bridge methods.
 
-- [https://github.com/jennofrie/CVE-2026-162534](https://github.com/jennofrie/CVE-2026-162534) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-162534.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-162534.svg)
+- [https://github.com/FUNFACTOR1/pocket-android-xss-0click-cve](https://github.com/FUNFACTOR1/pocket-android-xss-0click-cve) : ![starts](https://img.shields.io/github/stars/FUNFACTOR1/pocket-android-xss-0click-cve.svg) ![forks](https://img.shields.io/github/forks/FUNFACTOR1/pocket-android-xss-0click-cve.svg)
 
-## CVE-2026-162535
-
-- [https://github.com/jennofrie/CVE-2026-162535](https://github.com/jennofrie/CVE-2026-162535) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-162535.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-162535.svg)
-
-## CVE-2026-162826
-
-- [https://github.com/superslop/CVE-2026-162826](https://github.com/superslop/CVE-2026-162826) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-162826.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-162826.svg)
-
-## CVE-2026-162918
-
-- [https://github.com/carlosbudiman/CVE-2026-162918](https://github.com/carlosbudiman/CVE-2026-162918) : ![starts](https://img.shields.io/github/stars/carlosbudiman/CVE-2026-162918.svg) ![forks](https://img.shields.io/github/forks/carlosbudiman/CVE-2026-162918.svg)
-
-## CVE-2026-163523
-
-- [https://github.com/jennofrie/CVE-2026-163523](https://github.com/jennofrie/CVE-2026-163523) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-163523.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-163523.svg)
-
-## CVE-2026-163524
-
-- [https://github.com/jennofrie/CVE-2026-163524](https://github.com/jennofrie/CVE-2026-163524) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-163524.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-163524.svg)
-
-## CVE-2026-163525
-
-- [https://github.com/jennofrie/CVE-2026-163525](https://github.com/jennofrie/CVE-2026-163525) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-163525.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-163525.svg)
-
-## CVE-2026-163526
-
-- [https://github.com/jennofrie/CVE-2026-163526](https://github.com/jennofrie/CVE-2026-163526) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-163526.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-163526.svg)
-
-## CVE-2026-163738
-
-- [https://github.com/jennofrie/CVE-2026-163738](https://github.com/jennofrie/CVE-2026-163738) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-163738.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-163738.svg)
-
-## CVE-2026-163739
-
-- [https://github.com/jennofrie/CVE-2026-163739](https://github.com/jennofrie/CVE-2026-163739) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-163739.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-163739.svg)
-
-## CVE-2026-163740
-
-- [https://github.com/superslop/CVE-2026-163740](https://github.com/superslop/CVE-2026-163740) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-163740.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-163740.svg)
-
-## CVE-2026-43499
+## CVE-2026-99490
 > In the Linux kernel, the following vulnerability has been resolved:
 
-rtmutex: Use waiter::task instead of current in remove_waiter()
+HID: wacom: Fix Use-After-Free in wacom_bamboo_pad
 
-remove_waiter() is used by the slowlock paths, but it is also used for
-proxy-lock rollback in rt_mutex_start_proxy_lock() when invoked from
-futex_requeue().
+wacom_bamboo_pad_pen_event() accesses wacom-&gt;shared-&gt;pen locklessly
+relative to wacom_remove_shared_data() which nullifies it.  This
+can lead to a Use-After-Free if the sibling device is removed while
+events are being processed.
 
-In the latter case waiter::task is not current, but remove_waiter()
-operates on current for the dequeue operation. That results in several
-problems:
+Resolve this by introducing RCU protection for pen and touch
+pointers:
 
-  1) the rbtree dequeue happens without waiter::task::pi_l
+ - Annotate &#x27;pen&#x27; and &#x27;touch&#x27; in wacom_shared struct with __rcu.
+ - Wrap lock
 
-- [https://github.com/yangsongh/nova7p-root-toolkit](https://github.com/yangsongh/nova7p-root-toolkit) : ![starts](https://img.shields.io/github/stars/yangsongh/nova7p-root-toolkit.svg) ![forks](https://img.shields.io/github/forks/yangsongh/nova7p-root-toolkit.svg)
-
-## CVE-2026-82401
-> Gogs is an open source self-hosted Git service. Prior to 0.14.4-rc.1, an authenticated user with repository write access can push a crafted branch and create a pull request through /:owner/:repo/compare, where ParseCompareInfo obtains the branch reference. DiffBinary in git-module/repo_diff.go passes the branch name to git diff without an option terminator. Git can interpret the branch name as an output option and write diff content to an attacker-selected path writable by the Gogs process. The 
-
-- [https://github.com/wioui/gogs-CVE-2026-82401-exploit-provefinch](https://github.com/wioui/gogs-CVE-2026-82401-exploit-provefinch) : ![starts](https://img.shields.io/github/stars/wioui/gogs-CVE-2026-82401-exploit-provefinch.svg) ![forks](https://img.shields.io/github/forks/wioui/gogs-CVE-2026-82401-exploit-provefinch.svg)
-
-## CVE-2026-9198
-
-- [https://github.com/ashrafzaryouh/CVE-2026-9198](https://github.com/ashrafzaryouh/CVE-2026-9198) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-9198.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-9198.svg)
-
-## CVE-2026-93680
-> IBM Langflow OSS 1.0.0 through 1.12.8 could allow a remote attacker to bypass security restrictions due to improper authentication.
-
-- [https://github.com/anthonyk2923/CVE-2026-93680](https://github.com/anthonyk2923/CVE-2026-93680) : ![starts](https://img.shields.io/github/stars/anthonyk2923/CVE-2026-93680.svg) ![forks](https://img.shields.io/github/forks/anthonyk2923/CVE-2026-93680.svg)
-
-## CVE-2027-21409
-
-- [https://github.com/ashrafzaryouh/CVE-2027-21409](https://github.com/ashrafzaryouh/CVE-2027-21409) : ![starts](https://img.shields.io/github/stars/ashrafzaryouh/CVE-2027-21409.svg) ![forks](https://img.shields.io/github/forks/ashrafzaryouh/CVE-2027-21409.svg)
-
-## CVE-2027-26554
-
-- [https://github.com/jennofrie/CVE-2027-26554](https://github.com/jennofrie/CVE-2027-26554) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2027-26554.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2027-26554.svg)
+- [https://github.com/mahtiranaskandar-ux/garnet-temproot](https://github.com/mahtiranaskandar-ux/garnet-temproot) : ![starts](https://img.shields.io/github/stars/mahtiranaskandar-ux/garnet-temproot.svg) ![forks](https://img.shields.io/github/forks/mahtiranaskandar-ux/garnet-temproot.svg)

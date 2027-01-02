@@ -18,6 +18,14 @@
 
 - [https://github.com/SangSenimanWartefak/CVE-2026-490949](https://github.com/SangSenimanWartefak/CVE-2026-490949) : ![starts](https://img.shields.io/github/stars/SangSenimanWartefak/CVE-2026-490949.svg) ![forks](https://img.shields.io/github/forks/SangSenimanWartefak/CVE-2026-490949.svg)
 
+## CVE-2026-163990
+
+- [https://github.com/kaaangumus/litespeed-stderr-root](https://github.com/kaaangumus/litespeed-stderr-root) : ![starts](https://img.shields.io/github/stars/kaaangumus/litespeed-stderr-root.svg) ![forks](https://img.shields.io/github/forks/kaaangumus/litespeed-stderr-root.svg)
+
+## CVE-2026-163905
+
+- [https://github.com/superslop/CVE-2026-163905](https://github.com/superslop/CVE-2026-163905) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-163905.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-163905.svg)
+
 ## CVE-2026-163740
 
 - [https://github.com/superslop/CVE-2026-163740](https://github.com/superslop/CVE-2026-163740) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-163740.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-163740.svg)
@@ -89,6 +97,10 @@
 ## CVE-2026-162745
 
 - [https://github.com/Andoreatta/CVE-2026-162745-froala-iframe-javascript-url-bypass](https://github.com/Andoreatta/CVE-2026-162745-froala-iframe-javascript-url-bypass) : ![starts](https://img.shields.io/github/stars/Andoreatta/CVE-2026-162745-froala-iframe-javascript-url-bypass.svg) ![forks](https://img.shields.io/github/forks/Andoreatta/CVE-2026-162745-froala-iframe-javascript-url-bypass.svg)
+
+## CVE-2026-162674
+
+- [https://github.com/n4n45h1/CVE-2026-162674](https://github.com/n4n45h1/CVE-2026-162674) : ![starts](https://img.shields.io/github/stars/n4n45h1/CVE-2026-162674.svg) ![forks](https://img.shields.io/github/forks/n4n45h1/CVE-2026-162674.svg)
 
 ## CVE-2026-162579
 
@@ -181,6 +193,10 @@
 ## CVE-2026-161355
 
 - [https://github.com/googlesky/CVE-2026-161355](https://github.com/googlesky/CVE-2026-161355) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-161355.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-161355.svg)
+
+## CVE-2026-161273
+
+- [https://github.com/wioui/arangodb-CVE-2026-161273-exploit-provefinch](https://github.com/wioui/arangodb-CVE-2026-161273-exploit-provefinch) : ![starts](https://img.shields.io/github/stars/wioui/arangodb-CVE-2026-161273-exploit-provefinch.svg) ![forks](https://img.shields.io/github/forks/wioui/arangodb-CVE-2026-161273-exploit-provefinch.svg)
 
 ## CVE-2026-161211
 
@@ -295,6 +311,8 @@
 - [https://github.com/Quaerendir/cve-2026-160591-vim-audit](https://github.com/Quaerendir/cve-2026-160591-vim-audit) : ![starts](https://img.shields.io/github/stars/Quaerendir/cve-2026-160591-vim-audit.svg) ![forks](https://img.shields.io/github/forks/Quaerendir/cve-2026-160591-vim-audit.svg)
 
 - [https://github.com/daemoncibsec/CVE-2026-160591](https://github.com/daemoncibsec/CVE-2026-160591) : ![starts](https://img.shields.io/github/stars/daemoncibsec/CVE-2026-160591.svg) ![forks](https://img.shields.io/github/forks/daemoncibsec/CVE-2026-160591.svg)
+
+- [https://github.com/gewenbo01-debug/modeguard-x402](https://github.com/gewenbo01-debug/modeguard-x402) : ![starts](https://img.shields.io/github/stars/gewenbo01-debug/modeguard-x402.svg) ![forks](https://img.shields.io/github/forks/gewenbo01-debug/modeguard-x402.svg)
 
 ## CVE-2026-160584
 
@@ -423,6 +441,10 @@
 - [https://github.com/superslop/CVE-2026-160082](https://github.com/superslop/CVE-2026-160082) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-160082.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-160082.svg)
 
 - [https://github.com/googlesky/CVE-2026-160082](https://github.com/googlesky/CVE-2026-160082) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-160082.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-160082.svg)
+
+## CVE-2026-160013
+
+- [https://github.com/1xPwn/CVE-2026-160013](https://github.com/1xPwn/CVE-2026-160013) : ![starts](https://img.shields.io/github/stars/1xPwn/CVE-2026-160013.svg) ![forks](https://img.shields.io/github/forks/1xPwn/CVE-2026-160013.svg)
 
 ## CVE-2026-159771
 
@@ -614,12 +636,17 @@
 
 - [https://github.com/googlesky/CVE-2026-156554](https://github.com/googlesky/CVE-2026-156554) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-156554.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-156554.svg)
 
+## CVE-2026-156489
+
+- [https://github.com/wioui/logfire-CVE-2026-156489-exploit-provefinch](https://github.com/wioui/logfire-CVE-2026-156489-exploit-provefinch) : ![starts](https://img.shields.io/github/stars/wioui/logfire-CVE-2026-156489-exploit-provefinch.svg) ![forks](https://img.shields.io/github/forks/wioui/logfire-CVE-2026-156489-exploit-provefinch.svg)
+
 ## CVE-2026-156317
 > Floci 1.5.8 before 2.7.0 contains an external control of file path vulnerability in Lambda hot-reload that allows unauthenticated attackers to access the Docker host filesystem. Attackers can call CreateFunction or UpdateFunctionCode with Code.S3Bucket set to hot-reload and an absolute host path in Code.S3Key to bind-mount it at /var/task, reading host files and writing them before 2.2.0.
 
 - [https://github.com/googlesky/CVE-2026-156317](https://github.com/googlesky/CVE-2026-156317) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-156317.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-156317.svg)
 
 ## CVE-2026-156280
+> A security flaw has been discovered in rmalright TRCC 2.1.8.2. The impacted element is an unknown function of the component Web Background. Performing a manipulation results in os command injection. The attack requires a local approach. The vendor was contacted early about this disclosure but did not respond in any way.
 
 - [https://github.com/Ard33/CVE-2026-156280](https://github.com/Ard33/CVE-2026-156280) : ![starts](https://img.shields.io/github/stars/Ard33/CVE-2026-156280.svg) ![forks](https://img.shields.io/github/forks/Ard33/CVE-2026-156280.svg)
 
@@ -1459,6 +1486,8 @@ Note: Software versions which have reached End of Technical Support (EoTS) are n
 - [https://github.com/godylockz/CVE-2026-145705](https://github.com/godylockz/CVE-2026-145705) : ![starts](https://img.shields.io/github/stars/godylockz/CVE-2026-145705.svg) ![forks](https://img.shields.io/github/forks/godylockz/CVE-2026-145705.svg)
 
 - [https://github.com/hackpatato/CVE-2026-145705-iis2bleed](https://github.com/hackpatato/CVE-2026-145705-iis2bleed) : ![starts](https://img.shields.io/github/stars/hackpatato/CVE-2026-145705-iis2bleed.svg) ![forks](https://img.shields.io/github/forks/hackpatato/CVE-2026-145705-iis2bleed.svg)
+
+- [https://github.com/5p1r1tu5/CVE-2026-145705-PoC](https://github.com/5p1r1tu5/CVE-2026-145705-PoC) : ![starts](https://img.shields.io/github/stars/5p1r1tu5/CVE-2026-145705-PoC.svg) ![forks](https://img.shields.io/github/forks/5p1r1tu5/CVE-2026-145705-PoC.svg)
 
 ## CVE-2026-145693
 
@@ -2468,6 +2497,8 @@ For example, five AH tunnel st
 - [https://github.com/t3jo/nemesiis-threat-hunt](https://github.com/t3jo/nemesiis-threat-hunt) : ![starts](https://img.shields.io/github/stars/t3jo/nemesiis-threat-hunt.svg) ![forks](https://img.shields.io/github/forks/t3jo/nemesiis-threat-hunt.svg)
 
 - [https://github.com/5p1r1tu5/CVE-2026-142748](https://github.com/5p1r1tu5/CVE-2026-142748) : ![starts](https://img.shields.io/github/stars/5p1r1tu5/CVE-2026-142748.svg) ![forks](https://img.shields.io/github/forks/5p1r1tu5/CVE-2026-142748.svg)
+
+- [https://github.com/5p1r1tu5/CVE-2026-142748-PoC](https://github.com/5p1r1tu5/CVE-2026-142748-PoC) : ![starts](https://img.shields.io/github/stars/5p1r1tu5/CVE-2026-142748-PoC.svg) ![forks](https://img.shields.io/github/forks/5p1r1tu5/CVE-2026-142748-PoC.svg)
 
 ## CVE-2026-142711
 > A vulnerability was determined in YouPin898 UURent 3.2.39.232. This impacts an unknown function in the library usafe.sys of the component Minifilter Driver. This manipulation causes improper authentication. The attack is restricted to local execution. The exploit has been publicly disclosed and may be utilized.
@@ -13249,6 +13280,8 @@ pointers:
 
 - [https://github.com/AnisJiang/Shark-Neo](https://github.com/AnisJiang/Shark-Neo) : ![starts](https://img.shields.io/github/stars/AnisJiang/Shark-Neo.svg) ![forks](https://img.shields.io/github/forks/AnisJiang/Shark-Neo.svg)
 
+- [https://github.com/mahtiranaskandar-ux/garnet-temproot](https://github.com/mahtiranaskandar-ux/garnet-temproot) : ![starts](https://img.shields.io/github/stars/mahtiranaskandar-ux/garnet-temproot.svg) ![forks](https://img.shields.io/github/forks/mahtiranaskandar-ux/garnet-temproot.svg)
+
 ## CVE-2026-99489
 > In the Linux kernel, the following vulnerability has been resolved:
 
@@ -17002,6 +17035,8 @@ This issue affects RUT: from 7.22 through 7.24.2; RUTX: from 7.22 through 7.24.2
  Pocket through 8.33.0.0 allows XSS because "Save to Pocket" injects external HTML into the DOM.  JavaScript code can alter the application state via native bridge methods.
 
 - [https://github.com/FUNFACTOR1/CVE-2026-82090-18-Years-All-Versions-CVSS-9.2-CRITICAL-The-Pocket-Forever-Day](https://github.com/FUNFACTOR1/CVE-2026-82090-18-Years-All-Versions-CVSS-9.2-CRITICAL-The-Pocket-Forever-Day) : ![starts](https://img.shields.io/github/stars/FUNFACTOR1/CVE-2026-82090-18-Years-All-Versions-CVSS-9.2-CRITICAL-The-Pocket-Forever-Day.svg) ![forks](https://img.shields.io/github/forks/FUNFACTOR1/CVE-2026-82090-18-Years-All-Versions-CVSS-9.2-CRITICAL-The-Pocket-Forever-Day.svg)
+
+- [https://github.com/FUNFACTOR1/pocket-android-xss-0click-cve](https://github.com/FUNFACTOR1/pocket-android-xss-0click-cve) : ![starts](https://img.shields.io/github/stars/FUNFACTOR1/pocket-android-xss-0click-cve.svg) ![forks](https://img.shields.io/github/forks/FUNFACTOR1/pocket-android-xss-0click-cve.svg)
 
 ## CVE-2026-82078
  An unsafe dynamic class loading vulnerability exists in the database connection utilities of PaperCut MF and PaperCut NG. The application instantiates database driver classes based on configurable driver names without validating against an allowlist of approved drivers. If an attacker can manipulate system configuration parameters, this enables the execution of arbitrary Java bytecode residing on the application classpath under the security context of the PaperCut server process.
@@ -24442,6 +24477,8 @@ Users are recommended to upgrade to version 3.17.0, which fixes the issue.
 
 - [https://github.com/777erp/CVE-2026-49176_BOF](https://github.com/777erp/CVE-2026-49176_BOF) : ![starts](https://img.shields.io/github/stars/777erp/CVE-2026-49176_BOF.svg) ![forks](https://img.shields.io/github/forks/777erp/CVE-2026-49176_BOF.svg)
 
+- [https://github.com/RMPOfficial/WalletServiceLPE](https://github.com/RMPOfficial/WalletServiceLPE) : ![starts](https://img.shields.io/github/stars/RMPOfficial/WalletServiceLPE.svg) ![forks](https://img.shields.io/github/forks/RMPOfficial/WalletServiceLPE.svg)
+
 ## CVE-2026-49160
  Uncontrolled resource consumption in HTTP/2 allows an unauthorized attacker to deny service over a network.
 
@@ -30176,6 +30213,8 @@ Users are recommended to upgrade to either version 1.20.4, 2.0.2, 2.1.2 or 2.2.1
 - [https://github.com/deboravazx/cups-2.4.16-lpe](https://github.com/deboravazx/cups-2.4.16-lpe) : ![starts](https://img.shields.io/github/stars/deboravazx/cups-2.4.16-lpe.svg) ![forks](https://img.shields.io/github/forks/deboravazx/cups-2.4.16-lpe.svg)
 
 - [https://github.com/wayne47188/CVE-2026-34990-Check](https://github.com/wayne47188/CVE-2026-34990-Check) : ![starts](https://img.shields.io/github/stars/wayne47188/CVE-2026-34990-Check.svg) ![forks](https://img.shields.io/github/forks/wayne47188/CVE-2026-34990-Check.svg)
+
+- [https://github.com/5p1r1tu5/CVE-2026-34990-PoC](https://github.com/5p1r1tu5/CVE-2026-34990-PoC) : ![starts](https://img.shields.io/github/stars/5p1r1tu5/CVE-2026-34990-PoC.svg) ![forks](https://img.shields.io/github/forks/5p1r1tu5/CVE-2026-34990-PoC.svg)
 
 ## CVE-2026-34980
  OpenPrinting CUPS is an open source printing system for Linux and other Unix-like operating systems. In versions 2.4.16 and prior, in a network-exposed cupsd with a shared target queue, an unauthorized client can send a Print-Job to that shared PostScript queue without authentication. The server accepts a page-border value supplied as textWithoutLanguage, preserves an embedded newline through option escaping and reparse, and then reparses the resulting second-line PPD: text as a trusted scheduler control record. A follow-up raw print job can therefore make the server execute an attacker-chosen existing binary such as /usr/bin/vim as lp. At time of publication, there are no publicly available patches.
@@ -39872,6 +39911,10 @@ hardening of the XML parsing process.
 ## CVE-2026-6735
 
 - [https://github.com/Mkathe/Php-vulnerability-CVE-2026-6735](https://github.com/Mkathe/Php-vulnerability-CVE-2026-6735) : ![starts](https://img.shields.io/github/stars/Mkathe/Php-vulnerability-CVE-2026-6735.svg) ![forks](https://img.shields.io/github/forks/Mkathe/Php-vulnerability-CVE-2026-6735.svg)
+
+## CVE-2026-6726
+
+- [https://github.com/math-fournity/tpm-2027-reality-check](https://github.com/math-fournity/tpm-2027-reality-check) : ![starts](https://img.shields.io/github/stars/math-fournity/tpm-2027-reality-check.svg) ![forks](https://img.shields.io/github/forks/math-fournity/tpm-2027-reality-check.svg)
 
 ## CVE-2026-6666
  A possible null pointer reference in PgBouncer before 1.25.2 could lead to a crash, if a server sends an error response without SQLSTATE field.

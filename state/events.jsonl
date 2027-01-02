@@ -19200,3 +19200,17 @@
 {"cve_id": "CVE-2022-38181", "ts": "2027-01-01T17:30:13Z", "type": "new_poc", "url": "https://github.com/theSoberSobber/bifrost-lpe-ksu-app"}
 {"cve_id": "CVE-2024-42009", "ts": "2027-01-01T17:34:48Z", "type": "new_poc", "url": "https://github.com/chadzaid/CVE-2024-42009"}
 {"cve_id": "CVE-2026-142748", "ts": "2027-01-01T18:12:09Z", "type": "new_poc", "url": "https://github.com/5p1r1tu5/CVE-2026-142748"}
+{"cve_id": "CVE-2026-163905", "ts": "2027-01-02T02:14:04Z", "type": "new_poc", "url": "https://github.com/superslop/CVE-2026-163905"}
+{"cve_id": "CVE-2026-160013", "ts": "2027-01-02T02:14:05Z", "type": "new_poc", "url": "https://github.com/1xPwn/CVE-2026-160013"}
+{"cve_id": "CVE-2026-34990", "ts": "2027-01-02T02:14:07Z", "type": "new_poc", "url": "https://github.com/5p1r1tu5/CVE-2026-34990-PoC"}
+{"cve_id": "CVE-2026-142748", "ts": "2027-01-02T02:14:08Z", "type": "new_poc", "url": "https://github.com/5p1r1tu5/CVE-2026-142748-PoC"}
+{"cve_id": "CVE-2026-145705", "ts": "2027-01-02T02:14:08Z", "type": "new_poc", "url": "https://github.com/5p1r1tu5/CVE-2026-145705-PoC"}
+{"cve_id": "CVE-2026-161273", "ts": "2027-01-02T02:14:08Z", "type": "new_poc", "url": "https://github.com/wioui/arangodb-CVE-2026-161273-exploit-provefinch"}
+{"cve_id": "CVE-2026-156489", "ts": "2027-01-02T02:14:09Z", "type": "new_poc", "url": "https://github.com/wioui/logfire-CVE-2026-156489-exploit-provefinch"}
+{"cve_id": "CVE-2026-49176", "ts": "2027-01-02T02:14:09Z", "type": "new_poc", "url": "https://github.com/RMPOfficial/WalletServiceLPE"}
+{"cve_id": "CVE-2026-163990", "ts": "2027-01-02T02:14:11Z", "type": "new_poc", "url": "https://github.com/kaaangumus/litespeed-stderr-root"}
+{"cve_id": "CVE-2026-6726", "ts": "2027-01-02T02:14:11Z", "type": "new_poc", "url": "https://github.com/math-fournity/tpm-2027-reality-check"}
+{"cve_id": "CVE-2026-162674", "ts": "2027-01-02T02:14:12Z", "type": "new_poc", "url": "https://github.com/n4n45h1/CVE-2026-162674"}
+{"cve_id": "CVE-2022-42889", "ts": "2027-01-02T02:14:12Z", "type": "new_poc", "url": "https://github.com/suleymaz/cve-2022-42889-text4shell-lab"}
+{"cve_id": "CVE-2026-160591", "ts": "2027-01-02T02:14:12Z", "type": "new_poc", "url": "https://github.com/gewenbo01-debug/modeguard-x402"}
+{"cve_id": "CVE-2026-99490", "ts": "2027-01-02T02:14:12Z", "type": "new_poc", "url": "https://github.com/mahtiranaskandar-ux/garnet-temproot"}
