@@ -3,6 +3,21 @@
 
 - [https://github.com/suleymaz/cve-2022-42889-text4shell-lab](https://github.com/suleymaz/cve-2022-42889-text4shell-lab) : ![starts](https://img.shields.io/github/stars/suleymaz/cve-2022-42889-text4shell-lab.svg) ![forks](https://img.shields.io/github/forks/suleymaz/cve-2022-42889-text4shell-lab.svg)
 
+## CVE-2026-111497
+> A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.
+
+
+
+
+
+Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.0 to the latest available version: 1.0.10 or 1.1.1 or 1
+
+- [https://github.com/wioui/code-server-GHSA-gcvg-jpfh-4xm8-exploit-provefinch](https://github.com/wioui/code-server-GHSA-gcvg-jpfh-4xm8-exploit-provefinch) : ![starts](https://img.shields.io/github/stars/wioui/code-server-GHSA-gcvg-jpfh-4xm8-exploit-provefinch.svg) ![forks](https://img.shields.io/github/forks/wioui/code-server-GHSA-gcvg-jpfh-4xm8-exploit-provefinch.svg)
+
+## CVE-2026-114938
+
+- [https://github.com/minasemengesha/java4shell-analysis](https://github.com/minasemengesha/java4shell-analysis) : ![starts](https://img.shields.io/github/stars/minasemengesha/java4shell-analysis.svg) ![forks](https://img.shields.io/github/forks/minasemengesha/java4shell-analysis.svg)
+
 ## CVE-2026-142748
 
 - [https://github.com/5p1r1tu5/CVE-2026-142748-PoC](https://github.com/5p1r1tu5/CVE-2026-142748-PoC) : ![starts](https://img.shields.io/github/stars/5p1r1tu5/CVE-2026-142748-PoC.svg) ![forks](https://img.shields.io/github/forks/5p1r1tu5/CVE-2026-142748-PoC.svg)
@@ -31,6 +46,14 @@
 
 - [https://github.com/n4n45h1/CVE-2026-162674](https://github.com/n4n45h1/CVE-2026-162674) : ![starts](https://img.shields.io/github/stars/n4n45h1/CVE-2026-162674.svg) ![forks](https://img.shields.io/github/forks/n4n45h1/CVE-2026-162674.svg)
 
+## CVE-2026-163474
+
+- [https://github.com/0x75YunFeng/sk163474-poc](https://github.com/0x75YunFeng/sk163474-poc) : ![starts](https://img.shields.io/github/stars/0x75YunFeng/sk163474-poc.svg) ![forks](https://img.shields.io/github/forks/0x75YunFeng/sk163474-poc.svg)
+
+## CVE-2026-163826
+
+- [https://github.com/BEND0US/ISPConfig-RCE-PoC](https://github.com/BEND0US/ISPConfig-RCE-PoC) : ![starts](https://img.shields.io/github/stars/BEND0US/ISPConfig-RCE-PoC.svg) ![forks](https://img.shields.io/github/forks/BEND0US/ISPConfig-RCE-PoC.svg)
+
 ## CVE-2026-163905
 
 - [https://github.com/superslop/CVE-2026-163905](https://github.com/superslop/CVE-2026-163905) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-163905.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-163905.svg)
@@ -55,6 +78,24 @@
 > Pocket through 8.33.0.0 allows XSS because &quot;Save to Pocket&quot; injects external HTML into the DOM. JavaScript code can alter the application state via native bridge methods.
 
 - [https://github.com/FUNFACTOR1/pocket-android-xss-0click-cve](https://github.com/FUNFACTOR1/pocket-android-xss-0click-cve) : ![starts](https://img.shields.io/github/stars/FUNFACTOR1/pocket-android-xss-0click-cve.svg) ![forks](https://img.shields.io/github/forks/FUNFACTOR1/pocket-android-xss-0click-cve.svg)
+
+## CVE-2026-99235
+> In the Linux kernel, the following vulnerability has been resolved:
+
+tracing: Save the event file instead of the compatible histogram
+
+create_field_var_hist() creates a histogram on the matched event to
+supply a field variable, and records it on the target so it can be torn
+down later:
+
+	hist_data = find_compatible_hist(target_hist_data, file);
+	...
+	/* Save the compatible histogram information */
+	var_hist-&gt;hist_data = hist_data;
+
+hist_data is not the histogram it creates. It is one that was al
+
+- [https://github.com/mumaosong/cve-2026-99235-app](https://github.com/mumaosong/cve-2026-99235-app) : ![starts](https://img.shields.io/github/stars/mumaosong/cve-2026-99235-app.svg) ![forks](https://img.shields.io/github/forks/mumaosong/cve-2026-99235-app.svg)
 
 ## CVE-2026-99490
 > In the Linux kernel, the following vulnerability has been resolved:

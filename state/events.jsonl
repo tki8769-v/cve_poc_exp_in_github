@@ -19214,3 +19214,8 @@
 {"cve_id": "CVE-2022-42889", "ts": "2027-01-02T02:14:12Z", "type": "new_poc", "url": "https://github.com/suleymaz/cve-2022-42889-text4shell-lab"}
 {"cve_id": "CVE-2026-160591", "ts": "2027-01-02T02:14:12Z", "type": "new_poc", "url": "https://github.com/gewenbo01-debug/modeguard-x402"}
 {"cve_id": "CVE-2026-99490", "ts": "2027-01-02T02:14:12Z", "type": "new_poc", "url": "https://github.com/mahtiranaskandar-ux/garnet-temproot"}
+{"cve_id": "CVE-2026-163474", "ts": "2027-01-02T02:44:49Z", "type": "new_poc", "url": "https://github.com/0x75YunFeng/sk163474-poc"}
+{"cve_id": "CVE-2026-111497", "ts": "2027-01-02T02:45:29Z", "type": "new_poc", "url": "https://github.com/wioui/code-server-GHSA-gcvg-jpfh-4xm8-exploit-provefinch"}
+{"cve_id": "CVE-2026-99235", "ts": "2027-01-02T02:45:43Z", "type": "new_poc", "url": "https://github.com/mumaosong/cve-2026-99235-app"}
+{"cve_id": "CVE-2026-114938", "ts": "2027-01-02T02:45:45Z", "type": "new_poc", "url": "https://github.com/minasemengesha/java4shell-analysis"}
+{"cve_id": "CVE-2026-163826", "ts": "2027-01-02T02:45:45Z", "type": "new_poc", "url": "https://github.com/BEND0US/ISPConfig-RCE-PoC"}

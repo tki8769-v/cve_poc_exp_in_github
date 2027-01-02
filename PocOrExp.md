@@ -40,6 +40,10 @@
 
 - [https://github.com/superslop/CVE-2026-163905](https://github.com/superslop/CVE-2026-163905) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-163905.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-163905.svg)
 
+## CVE-2026-163826
+
+- [https://github.com/BEND0US/ISPConfig-RCE-PoC](https://github.com/BEND0US/ISPConfig-RCE-PoC) : ![starts](https://img.shields.io/github/stars/BEND0US/ISPConfig-RCE-PoC.svg) ![forks](https://img.shields.io/github/forks/BEND0US/ISPConfig-RCE-PoC.svg)
+
 ## CVE-2026-163740
 
 - [https://github.com/superslop/CVE-2026-163740](https://github.com/superslop/CVE-2026-163740) : ![starts](https://img.shields.io/github/stars/superslop/CVE-2026-163740.svg) ![forks](https://img.shields.io/github/forks/superslop/CVE-2026-163740.svg)
@@ -67,6 +71,10 @@
 ## CVE-2026-163523
 
 - [https://github.com/jennofrie/CVE-2026-163523](https://github.com/jennofrie/CVE-2026-163523) : ![starts](https://img.shields.io/github/stars/jennofrie/CVE-2026-163523.svg) ![forks](https://img.shields.io/github/forks/jennofrie/CVE-2026-163523.svg)
+
+## CVE-2026-163474
+
+- [https://github.com/0x75YunFeng/sk163474-poc](https://github.com/0x75YunFeng/sk163474-poc) : ![starts](https://img.shields.io/github/stars/0x75YunFeng/sk163474-poc.svg) ![forks](https://img.shields.io/github/forks/0x75YunFeng/sk163474-poc.svg)
 
 ## CVE-2026-163459
 
@@ -8876,6 +8884,8 @@ The bugfix is released with iceoryx2 version 0.10.1 and on main branch (commi
 
 - [https://github.com/SharpIceX/CVE-2026-114938](https://github.com/SharpIceX/CVE-2026-114938) : ![starts](https://img.shields.io/github/stars/SharpIceX/CVE-2026-114938.svg) ![forks](https://img.shields.io/github/forks/SharpIceX/CVE-2026-114938.svg)
 
+- [https://github.com/minasemengesha/java4shell-analysis](https://github.com/minasemengesha/java4shell-analysis) : ![starts](https://img.shields.io/github/stars/minasemengesha/java4shell-analysis.svg) ![forks](https://img.shields.io/github/forks/minasemengesha/java4shell-analysis.svg)
+
 ## CVE-2026-114820
 
 - [https://github.com/joedayz/cve-2026-114820-java-scan](https://github.com/joedayz/cve-2026-114820-java-scan) : ![starts](https://img.shields.io/github/stars/joedayz/cve-2026-114820-java-scan.svg) ![forks](https://img.shields.io/github/forks/joedayz/cve-2026-114820-java-scan.svg)
@@ -9827,6 +9837,8 @@ Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.
 - [https://github.com/achrafzaryouh/CVE-2026-111497](https://github.com/achrafzaryouh/CVE-2026-111497) : ![starts](https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-111497.svg) ![forks](https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-111497.svg)
 
 - [https://github.com/sweetpotatohack/CVE-2026-111497](https://github.com/sweetpotatohack/CVE-2026-111497) : ![starts](https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-111497.svg) ![forks](https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-111497.svg)
+
+- [https://github.com/wioui/code-server-GHSA-gcvg-jpfh-4xm8-exploit-provefinch](https://github.com/wioui/code-server-GHSA-gcvg-jpfh-4xm8-exploit-provefinch) : ![starts](https://img.shields.io/github/stars/wioui/code-server-GHSA-gcvg-jpfh-4xm8-exploit-provefinch.svg) ![forks](https://img.shields.io/github/forks/wioui/code-server-GHSA-gcvg-jpfh-4xm8-exploit-provefinch.svg)
 
 ## CVE-2026-111476
 > Improper Neutralization of CRLF Sequences (&#x27;CRLF Injection&#x27;) vulnerability in Apache Camel Undertow component.
@@ -13511,6 +13523,8 @@ hist_data is not the histogram it creates. It is one that was al
 - [https://github.com/jejhssy/redmi15-creek-515-root](https://github.com/jejhssy/redmi15-creek-515-root) : ![starts](https://img.shields.io/github/stars/jejhssy/redmi15-creek-515-root.svg) ![forks](https://img.shields.io/github/forks/jejhssy/redmi15-creek-515-root.svg)
 
 - [https://github.com/jejhssy/xiaomi13-fuxi-515-root](https://github.com/jejhssy/xiaomi13-fuxi-515-root) : ![starts](https://img.shields.io/github/stars/jejhssy/xiaomi13-fuxi-515-root.svg) ![forks](https://img.shields.io/github/forks/jejhssy/xiaomi13-fuxi-515-root.svg)
+
+- [https://github.com/mumaosong/cve-2026-99235-app](https://github.com/mumaosong/cve-2026-99235-app) : ![starts](https://img.shields.io/github/stars/mumaosong/cve-2026-99235-app.svg) ![forks](https://img.shields.io/github/forks/mumaosong/cve-2026-99235-app.svg)
 
 ## CVE-2026-99233
 > In the Linux kernel, the following vulnerability has been resolved:
