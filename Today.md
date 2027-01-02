@@ -45,6 +45,9 @@ entries, so only 44 zeropag
 - [https://github.com/FuckYourAndroid/CVE-2026-146217](https://github.com/FuckYourAndroid/CVE-2026-146217) : ![starts](https://img.shields.io/github/stars/FuckYourAndroid/CVE-2026-146217.svg) ![forks](https://img.shields.io/github/forks/FuckYourAndroid/CVE-2026-146217.svg)
 
 ## CVE-2026-156489
+> When an application instrumented with logfire.instrument_mcp() from the Logfire Python SDK calls a tool of an MCP server, the name of the tool is used as part of the message template of the created span. As this name is provided by the MCP server, the message template used by Logfire can be controlled by the server, which can result in denial of service or arbitrary code execution.
+
+With version 1 of the mcp package, instrument_mcp() wraps the BaseSession.send_request() method to create a span f
 
 - [https://github.com/wioui/logfire-CVE-2026-156489-exploit-provefinch](https://github.com/wioui/logfire-CVE-2026-156489-exploit-provefinch) : ![starts](https://img.shields.io/github/stars/wioui/logfire-CVE-2026-156489-exploit-provefinch.svg) ![forks](https://img.shields.io/github/forks/wioui/logfire-CVE-2026-156489-exploit-provefinch.svg)
 
