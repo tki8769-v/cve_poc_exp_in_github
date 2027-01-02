@@ -19222,3 +19222,7 @@
 {"cve_id": "CVE-2026-146217", "ts": "2027-01-02T03:26:54Z", "type": "new_poc", "url": "https://github.com/FuckYourAndroid/CVE-2026-146217"}
 {"cve_id": "CVE-2026-99490", "ts": "2027-01-02T03:26:55Z", "type": "new_poc", "url": "https://github.com/hawkinsDZ/garnet-temproot"}
 {"cve_id": "CVE-2025-21479", "ts": "2027-01-02T03:26:55Z", "type": "new_poc", "url": "https://github.com/otherdrums/SM-F721U-root"}
+{"cve_id": "CVE-2026-139086", "ts": "2027-01-02T13:42:31Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-142883", "ts": "2027-01-02T13:49:45Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143469", "ts": "2027-01-02T13:54:54Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-145910", "ts": "2027-01-02T13:57:59Z", "type": "cve_rejected"}

@@ -15,7 +15,7 @@
     },
     "clean_apply": {
       "affected_years": [],
-      "applied_at": "2027-01-02T13:38:24Z",
+      "applied_at": "2027-01-02T14:22:24Z",
       "applied_rejected": 0,
       "revoked_accepted": 0,
       "revoked_rejected": 0,
@@ -49,18 +49,18 @@
     },
     "queue": {
       "due_by_priority": {
-        "0": 11966,
+        "0": 12004,
         "5": 7683,
-        "8": 53084
+        "8": 53131
       },
-      "due_now": 72733,
+      "due_now": 72818,
       "oldest_due": "2026-11-07T16:30:52Z",
       "oldest_due_by_priority": {
         "0": "2026-12-27T18:07:27Z",
         "5": "2026-12-24T12:30:43Z",
         "8": "2026-11-07T16:30:52Z"
       },
-      "tasks_total": 83291
+      "tasks_total": 83320
     },
     "recheck": {
       "conflict_evidenced": 166,
@@ -71,7 +71,7 @@
       "rule_version": "2"
     },
     "render": {
-      "changed_files": 2
+      "changed_files": 0
     },
     "repo_pushed": {
       "accepted_existing": 0,
@@ -127,27 +127,27 @@
     "sync": {
       "budget_stopped": true,
       "continuity_warning": true,
-      "cves_seen": 3450,
+      "cves_seen": 3495,
       "floor_tag": "cve_2026-09-24_0700Z",
-      "last_tag": "cve_2026-12-21_1100Z",
-      "new_tasks": 11,
-      "ref_candidates_added": 2,
-      "rejected": 0,
+      "last_tag": "cve_2026-12-21_1200Z",
+      "new_tasks": 33,
+      "ref_candidates_added": 0,
+      "rejected": 4,
       "releases_processed": 1,
       "releases_seen": 300
     },
     "timing": {
-      "backfill_conflicts": 0.394,
-      "backfill_queue": 0.3,
-      "clean_apply": 0.422,
-      "official_refs": 0.558,
-      "queue": 0.486,
-      "recheck": 0.255,
-      "render": 1.476,
+      "backfill_conflicts": 0.383,
+      "backfill_queue": 0.285,
+      "clean_apply": 0.399,
+      "official_refs": 0.532,
+      "queue": 0.497,
+      "recheck": 0.248,
+      "render": 1.423,
       "repo_pushed": 0.001,
-      "repo_watch": 0.45,
-      "scan": 0.512,
-      "sync": 2616.064,
+      "repo_watch": 0.451,
+      "scan": 0.504,
+      "sync": 2623.959,
       "verify": 0.889
     },
     "verify": {
@@ -157,5 +157,5 @@
       "problems": []
     }
   },
-  "ts": "2027-01-02T13:38:27Z"
+  "ts": "2027-01-02T14:22:27Z"
 }
