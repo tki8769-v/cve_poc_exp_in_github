@@ -655,6 +655,7 @@
 - [https://github.com/googlesky/CVE-2026-156781](https://github.com/googlesky/CVE-2026-156781) : ![starts](https://img.shields.io/github/stars/googlesky/CVE-2026-156781.svg) ![forks](https://img.shields.io/github/forks/googlesky/CVE-2026-156781.svg)
 
 ## CVE-2026-156671
+> Cursor renders Git commit metadata (author name, author email and commit message) into Markdown hovers for the blame, timeline and source-control graph views with the MarkdownString marked isTrusted=true. The author fields are appended without neutralizing Markdown link syntax, so a commit whose author name or email contains a command: URI (for example command:workbench.action.terminal.sendSequence) produces a clickable link that executes an editor command with no confirmation prompt when a vict
 
 - [https://github.com/trinathone/hovercheck](https://github.com/trinathone/hovercheck) : ![starts](https://img.shields.io/github/stars/trinathone/hovercheck.svg) ![forks](https://img.shields.io/github/forks/trinathone/hovercheck.svg)
 
@@ -1865,6 +1866,20 @@ This does not occur on x86.
 This is an unlikely path tha
 
 - [https://github.com/AwesomeHyper/CVE-2026-143222](https://github.com/AwesomeHyper/CVE-2026-143222) : ![starts](https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-143222.svg) ![forks](https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-143222.svg)
+
+## CVE-2026-143219
+> In the Linux kernel, the following vulnerability has been resolved:
+
+net: protect negative destination advice with RCU
+
+SO_CNX_ADVICE calls __dst_negative_advice() while holding the socket
+lock. Connected UDP sends can still invalidate or replace sk_dst_cache
+without that lock. A concurrent sk_dst_check() can drop the final
+destination reference and allow an RCU callback to destroy it while
+__dst_negative_advice() retains only a borrowed pointer. This can cause
+a use-after-free while accessing d
+
+- [https://github.com/milcorix/CVE-2026-143219](https://github.com/milcorix/CVE-2026-143219) : ![starts](https://img.shields.io/github/stars/milcorix/CVE-2026-143219.svg) ![forks](https://img.shields.io/github/forks/milcorix/CVE-2026-143219.svg)
 
 ## CVE-2026-143210
 > In the Linux kernel, the following vulnerability has been resolved:

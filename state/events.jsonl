@@ -19260,3 +19260,9 @@
 {"cve_id": "CVE-2023-6241", "ts": "2027-01-02T19:35:44Z", "type": "new_poc", "url": "https://github.com/Dlltec/mali-root-termux-jny"}
 {"cve_id": "CVE-2026-98260", "ts": "2027-01-02T19:35:44Z", "type": "new_poc", "url": "https://github.com/windowsclean/iQOO-Z10x-temproot"}
 {"cve_id": "CVE-2026-99491", "ts": "2027-01-02T19:35:44Z", "type": "new_poc", "url": "https://github.com/ZJ136/k60u-corot-temp-root-5.15.180"}
+{"cve_id": "CVE-2026-139086", "ts": "2027-01-02T19:40:57Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-142883", "ts": "2027-01-02T19:46:39Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143469", "ts": "2027-01-02T19:50:37Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-145910", "ts": "2027-01-02T19:53:01Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143219", "ts": "2027-01-02T20:16:35Z", "type": "new_poc", "url": "https://github.com/milcorix/CVE-2026-143219"}
+{"cve_id": "CVE-2022-38694", "ts": "2027-01-02T20:16:42Z", "type": "new_poc", "url": "https://github.com/santes210/desbloqueo-realme-note50-gsi"}

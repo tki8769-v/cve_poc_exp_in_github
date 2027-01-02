@@ -7,6 +7,10 @@
 
 - [https://github.com/usmankhan7327/CVE-2018-10583-python3](https://github.com/usmankhan7327/CVE-2018-10583-python3) : ![starts](https://img.shields.io/github/stars/usmankhan7327/CVE-2018-10583-python3.svg) ![forks](https://img.shields.io/github/forks/usmankhan7327/CVE-2018-10583-python3.svg)
 
+## CVE-2022-38694
+
+- [https://github.com/santes210/desbloqueo-realme-note50-gsi](https://github.com/santes210/desbloqueo-realme-note50-gsi) : ![starts](https://img.shields.io/github/stars/santes210/desbloqueo-realme-note50-gsi.svg) ![forks](https://img.shields.io/github/forks/santes210/desbloqueo-realme-note50-gsi.svg)
+
 ## CVE-2022-42889
 
 - [https://github.com/suleymaz/cve-2022-42889-text4shell-lab](https://github.com/suleymaz/cve-2022-42889-text4shell-lab) : ![starts](https://img.shields.io/github/stars/suleymaz/cve-2022-42889-text4shell-lab.svg) ![forks](https://img.shields.io/github/forks/suleymaz/cve-2022-42889-text4shell-lab.svg)
@@ -72,6 +76,20 @@ Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.
 ## CVE-2026-142748
 
 - [https://github.com/5p1r1tu5/CVE-2026-142748-PoC](https://github.com/5p1r1tu5/CVE-2026-142748-PoC) : ![starts](https://img.shields.io/github/stars/5p1r1tu5/CVE-2026-142748-PoC.svg) ![forks](https://img.shields.io/github/forks/5p1r1tu5/CVE-2026-142748-PoC.svg)
+
+## CVE-2026-143219
+> In the Linux kernel, the following vulnerability has been resolved:
+
+net: protect negative destination advice with RCU
+
+SO_CNX_ADVICE calls __dst_negative_advice() while holding the socket
+lock. Connected UDP sends can still invalidate or replace sk_dst_cache
+without that lock. A concurrent sk_dst_check() can drop the final
+destination reference and allow an RCU callback to destroy it while
+__dst_negative_advice() retains only a borrowed pointer. This can cause
+a use-after-free while accessing d
+
+- [https://github.com/milcorix/CVE-2026-143219](https://github.com/milcorix/CVE-2026-143219) : ![starts](https://img.shields.io/github/stars/milcorix/CVE-2026-143219.svg) ![forks](https://img.shields.io/github/forks/milcorix/CVE-2026-143219.svg)
 
 ## CVE-2026-143945
 > A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from several syntax error paths without unwinding its continuation stack, so the per-level HandleScopes are closed out of order and a handle block that is still in use is released and later reused. The call throws a SyntaxError as 
