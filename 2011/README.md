@@ -250,6 +250,8 @@
 
 - [https://github.com/abdallahallham1/2.-metasploitable-vsftpd-234-lab](https://github.com/abdallahallham1/2.-metasploitable-vsftpd-234-lab) : ![starts](https://img.shields.io/github/stars/abdallahallham1/2.-metasploitable-vsftpd-234-lab.svg) ![forks](https://img.shields.io/github/forks/abdallahallham1/2.-metasploitable-vsftpd-234-lab.svg)
 
+- [https://github.com/SADIYAVERSE/metasploitable-vapt-lab](https://github.com/SADIYAVERSE/metasploitable-vapt-lab) : ![starts](https://img.shields.io/github/stars/SADIYAVERSE/metasploitable-vapt-lab.svg) ![forks](https://img.shields.io/github/forks/SADIYAVERSE/metasploitable-vapt-lab.svg)
+
 ## CVE-2011-2461
  Cross-site scripting (XSS) vulnerability in the Adobe Flex SDK 3.x and 4.x before 4.6 allows remote attackers to inject arbitrary web script or HTML via vectors related to the loading of modules from different domains.
 

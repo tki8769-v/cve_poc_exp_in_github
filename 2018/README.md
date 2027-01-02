@@ -2123,6 +2123,8 @@
 
 - [https://github.com/octodi/CVE-2018-10583](https://github.com/octodi/CVE-2018-10583) : ![starts](https://img.shields.io/github/stars/octodi/CVE-2018-10583.svg) ![forks](https://img.shields.io/github/forks/octodi/CVE-2018-10583.svg)
 
+- [https://github.com/usmankhan7327/CVE-2018-10583-python3](https://github.com/usmankhan7327/CVE-2018-10583-python3) : ![starts](https://img.shields.io/github/stars/usmankhan7327/CVE-2018-10583-python3.svg) ![forks](https://img.shields.io/github/forks/usmankhan7327/CVE-2018-10583-python3.svg)
+
 ## CVE-2018-10562
  An issue was discovered on Dasan GPON home routers. Command Injection can occur via the dest_host parameter in a diag_action=ping request to a GponForm/diag_Form URI. Because the router saves ping results in /tmp and transmits them to the user when the user revisits /diag.html, it's quite simple to execute commands and retrieve their output.
 

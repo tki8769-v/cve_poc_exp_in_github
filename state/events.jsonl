@@ -19226,3 +19226,37 @@
 {"cve_id": "CVE-2026-142883", "ts": "2027-01-02T13:49:45Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-143469", "ts": "2027-01-02T13:54:54Z", "type": "cve_rejected"}
 {"cve_id": "CVE-2026-145910", "ts": "2027-01-02T13:57:59Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-139086", "ts": "2027-01-02T19:00:34Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-142883", "ts": "2027-01-02T19:06:14Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-143469", "ts": "2027-01-02T19:10:10Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-145910", "ts": "2027-01-02T19:12:33Z", "type": "cve_rejected"}
+{"cve_id": "CVE-2026-120674", "ts": "2027-01-02T19:35:33Z", "type": "new_poc", "url": "https://github.com/FaLLenSKiLL1/CVE-2026-120674"}
+{"cve_id": "CVE-2026-45585", "ts": "2027-01-02T19:35:33Z", "type": "new_poc", "url": "https://github.com/YellowKey-Bit-Locker/YellowKey-BitLocker-CVE-2026-45585"}
+{"cve_id": "CVE-2026-25302", "ts": "2027-01-02T19:35:33Z", "type": "new_poc", "url": "https://github.com/laserbirdx/X910-oem-unlock"}
+{"cve_id": "CVE-2026-121553", "ts": "2027-01-02T19:35:34Z", "type": "new_poc", "url": "https://github.com/SunKimsroul/cve-2026-121553"}
+{"cve_id": "CVE-2026-143945", "ts": "2027-01-02T19:35:34Z", "type": "new_poc", "url": "https://github.com/ramo-dev/cve-2026-143945"}
+{"cve_id": "CVE-2026-133457", "ts": "2027-01-02T19:35:34Z", "type": "new_poc", "url": "https://github.com/SunKimsroul/cve-2026-133457"}
+{"cve_id": "CVE-2026-110844", "ts": "2027-01-02T19:35:35Z", "type": "new_poc", "url": "https://github.com/SunKimsroul/cve-2026-110844"}
+{"cve_id": "CVE-2026-163803", "ts": "2027-01-02T19:35:35Z", "type": "new_poc", "url": "https://github.com/YongSheng109/CVE-2026-163803"}
+{"cve_id": "CVE-2026-97737", "ts": "2027-01-02T19:35:36Z", "type": "new_poc", "url": "https://github.com/SunKimsroul/cve-2026-97737"}
+{"cve_id": "CVE-2026-163815", "ts": "2027-01-02T19:35:36Z", "type": "new_poc", "url": "https://github.com/Igor-Pupk0/CVE-2026-163815"}
+{"cve_id": "CVE-2026-156503", "ts": "2027-01-02T19:35:36Z", "type": "new_poc", "url": "https://github.com/dan-codeScript/CVE-2026-156503"}
+{"cve_id": "CVE-2026-135251", "ts": "2027-01-02T19:35:37Z", "type": "new_poc", "url": "https://github.com/SunKimsroul/cve-2026-135251"}
+{"cve_id": "CVE-2026-163604", "ts": "2027-01-02T19:35:37Z", "type": "new_poc", "url": "https://github.com/Igor-Pupk0/CVE-2026-163604"}
+{"cve_id": "CVE-2026-147814", "ts": "2027-01-02T19:35:37Z", "type": "new_poc", "url": "https://github.com/sarvarr1/jetbackup-wordpress-cves"}
+{"cve_id": "CVE-2026-133704", "ts": "2027-01-02T19:35:38Z", "type": "new_poc", "url": "https://github.com/SunKimsroul/cve-2026-133704"}
+{"cve_id": "CVE-2026-164076", "ts": "2027-01-02T19:35:38Z", "type": "new_poc", "url": "https://github.com/superslop/CVE-2026-164076"}
+{"cve_id": "CVE-2026-107443", "ts": "2027-01-02T19:35:38Z", "type": "new_poc", "url": "https://github.com/SunKimsroul/cve-2026-107443"}
+{"cve_id": "CVE-2026-161903", "ts": "2027-01-02T19:35:39Z", "type": "new_poc", "url": "https://github.com/Dannners/CVE-2026-161903_POC"}
+{"cve_id": "CVE-2026-160591", "ts": "2027-01-02T19:35:39Z", "type": "new_poc", "url": "https://github.com/Aayushbankar/cve-2026-160591-vim-ledger"}
+{"cve_id": "CVE-2018-10583", "ts": "2027-01-02T19:35:40Z", "type": "new_poc", "url": "https://github.com/usmankhan7327/CVE-2018-10583-python3"}
+{"cve_id": "CVE-2026-98260", "ts": "2027-01-02T19:35:40Z", "type": "new_poc", "url": "https://github.com/anxi78/CVE-2026-98260-OPD2501-6172"}
+{"cve_id": "CVE-2026-23240", "ts": "2027-01-02T19:35:40Z", "type": "new_poc", "url": "https://github.com/sofa7320/CVE-2026-23240-for-nova6"}
+{"cve_id": "CVE-2026-43499", "ts": "2027-01-02T19:35:42Z", "type": "new_poc", "url": "https://github.com/void0x14/ghostlock-redmi9t-lime"}
+{"cve_id": "CVE-2026-161194", "ts": "2027-01-02T19:35:42Z", "type": "new_poc", "url": "https://github.com/VitoPyke/yasa-nday-repro"}
+{"cve_id": "CVE-2026-160777", "ts": "2027-01-02T19:35:42Z", "type": "new_poc", "url": "https://github.com/rennpereira/halo2shell-checker"}
+{"cve_id": "CVE-2011-2523", "ts": "2027-01-02T19:35:43Z", "type": "new_poc", "url": "https://github.com/SADIYAVERSE/metasploitable-vapt-lab"}
+{"cve_id": "CVE-2026-25302", "ts": "2027-01-02T19:35:43Z", "type": "new_poc", "url": "https://github.com/imeiplus/oneunlock-samsung-bootloader"}
+{"cve_id": "CVE-2023-6241", "ts": "2027-01-02T19:35:44Z", "type": "new_poc", "url": "https://github.com/Dlltec/mali-root-termux-jny"}
+{"cve_id": "CVE-2026-98260", "ts": "2027-01-02T19:35:44Z", "type": "new_poc", "url": "https://github.com/windowsclean/iQOO-Z10x-temproot"}
+{"cve_id": "CVE-2026-99491", "ts": "2027-01-02T19:35:44Z", "type": "new_poc", "url": "https://github.com/ZJ136/k60u-corot-temp-root-5.15.180"}
